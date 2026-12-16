@@ -1,0 +1,38 @@
+# Gold Quant Internship (XAUUSD)
+
+A 14-week, hands-on training program to become a **Systematic / Quant Trader** for gold (XAUUSD),
+run like a real trading firm internship: daily lessons, tickets (tasks), reviews and a live track record.
+
+> Firm (role-play): **Aurum Quant Desk** · Role: **Quant Trader Intern** · Start: 16 Dec 2026
+
+## The system we are building
+
+```
+DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION ──▶ MONITORING
+ OHLC     hypothesis    test rules   position    MT5 Expert      live vs
+ prices   → rules       on history   sizing      Advisor (bot)   backtest
+   ▲                                                               │
+   └──────────────────────── feedback loop ◀───────────────────────┘
+```
+
+## Roadmap
+
+| Phase | Weeks | Focus |
+|---|---|---|
+| 1. Foundations | 1-3 | Gold market, probability, statistics, returns, volatility, demo journal |
+| 2. Quant research | 4-7 | Hypotheses, backtesting, overfitting traps, metrics, walk-forward |
+| 3. Risk + execution | 8-10 | Position sizing, MT5 EA architecture, bot on demo |
+| 4. Live | 11-14 | Small-risk live trading, monitoring, analyst portfolio |
+
+## Progress log
+
+| Day | Lesson | Ticket | Score |
+|---|---|---|---|
+| 1 | [Onboarding + system architecture](lessons/01-onboarding.md) | [#001 MT5 recon](tickets/ticket-001.md) | in progress |
+| 1 | [Gold Market 101](lessons/02-gold-market-101.md) | [#002 Reading the market](tickets/ticket-002.md) | 4.5 / 5 |
+
+## Firm rules
+1. No live trade without risk sign-off.
+2. Every trade journaled, win or loss.
+3. No strategy goes live without a backtest.
+4. Risk is measured in dollars, not in stop distance.
