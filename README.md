@@ -30,7 +30,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 |---|---|---|---|
 | 1 | [Onboarding + system architecture](lessons/01-onboarding.md) | [#001 MT5 recon](tickets/ticket-001.md) | in progress |
 | 1 | [Gold Market 101](lessons/02-gold-market-101.md) | [#002 Reading the market](tickets/ticket-002.md) | 4.5 / 5 |
-| 2 | [Probability for traders](lessons/03-probability-for-traders.md) | [#003 Expectancy](tickets/ticket-003.md) | in progress |
+| 2 | [Probability for traders](lessons/03-probability-for-traders.md) | [#003 Expectancy](tickets/ticket-003.md) | 3 / 3 |
 
 ## Firm rules
 1. No live trade without risk sign-off.

@@ -1,4 +1,4 @@
-# Ticket #003: Expectancy (A, B reviewed; C open)
+# Ticket #003: Expectancy (closed, 3 / 3)
 
 ## A. Expectancy (spread cost $1): 3/3 correct
 | # | Win rate | Win / Loss | E |
@@ -18,4 +18,7 @@ Simulation (40% win rate, 200 trades, 20,000 runs):
 
 Takeaway: define stop-trading rules from data before going live, not from emotions.
 
-## C. Spread from MT5: pending
+## C. Spread from MT5 (live, 16 Dec 2026, quiet session)
+XAUUSD Bid 3680.78, Ask 3680.93 → **spread $0.15** (15 points; tick size 0.01).
+Cost: 0.01 lot $0.15 · 0.02 lot $0.30 · 0.04 lot $0.60. Spread widens around news.
+Bot rule idea: skip trades when spread > $0.40.
