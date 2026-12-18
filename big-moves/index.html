@@ -189,6 +189,16 @@ tr.click{cursor:pointer;transition:background .15s} tr.click:hover{background:#f
 .pb-d{background:var(--dn);display:flex;align-items:center;justify-content:center}
 .pb-n{font-size:11px;color:var(--mut)}.sm{background:#fff3cd;color:#8a6d00;border-radius:4px;padding:0 4px;font-weight:600}
 @media(max-width:700px){.pb{grid-template-columns:1fr;gap:4px}}
+.dayh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:16px 0 8px}
+.sr{display:grid;grid-template-columns:92px 1fr 300px;gap:14px;align-items:center}
+.sr-t b{display:block;font-size:15px}.sr-t .cd{margin:0;font-size:12px;font-weight:600}
+.sr-n{font-weight:700;line-height:1.35}.act{display:block;font-weight:500;font-size:12px;color:var(--mut)}
+.vs{display:flex;height:28px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:700;color:#fff}
+.vs-g{background:linear-gradient(90deg,#f59e0b,#d97706);display:flex;align-items:center;padding-left:9px;white-space:nowrap;transform-origin:left;animation:growx .8s var(--ease) both}
+.vs-u{background:#2563eb;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;white-space:nowrap}
+.w{display:inline-block;font-size:12px;margin-top:5px}.w.g{color:#b45309}.w.u{color:#1d4ed8}.w.n{color:var(--mut)}
+.more summary{cursor:pointer;font-size:12px;color:var(--mut);margin-top:8px}
+@media(max-width:700px){.sr{grid-template-columns:70px 1fr}.sr-p{grid-column:1/-1}}
 /* faq + cta */
 .faq{max-width:760px}
 .faq details{border-bottom:1px solid var(--line);padding:4px 0}
@@ -241,8 +251,8 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
 
 <section id="live-news" class="reveal"><div class="wrap">
   <div class="kicker">Live  News that moves gold</div>
-  <h2>This week's US news, and how gold usually reacts.</h2>
-  <p class="lead">Every high and medium impact US release this week, in your time zone, with what gold did after the same release over the last 17 months. Refreshed every 30 minutes.</p>
+  <h2>Today's news: who is more likely to win, gold or the dollar?</h2>
+  <p class="lead">Every high and medium impact US release this week, in your time zone. The bar is my estimate of who wins the 30 minutes after the news: <b style="color:#b45309">Gold</b> (gold price up) or <b style="color:#1d4ed8">USD</b> (gold price down). Before the release it uses history for that news; once the actual is out it updates to that result. Click Details for the numbers.</p>
   <div class="rule" id="nrule"></div>
   <div class="nl">
     <div><h3>US economic calendar</h3><div id="ncal"></div></div>
@@ -333,6 +343,6 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
 <footer><div class="wrap">Built by Narendra Ogety. Data through Dec 17, 2026. Educational research, not financial advice.</div></footer>
 <script src="data.js?v=20261218e"></script>
 <script src="app.js?v=20261218f"></script>
-<script src="news.js?v=20261218g"></script>
+<script src="news.js?v=20261218h"></script>
 </body>
 </html>

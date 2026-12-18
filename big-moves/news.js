@@ -15,6 +15,12 @@ const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const money=v=>(v<0?'-':'+')+'$'+Math.abs(v);
 const pct=(a,b)=>b?Math.round(a/b*100):null;
 
+const shr=(up,n)=>Math.round((up+5)/(n+10)*100);
+function goldChance(f,abw,released){const s=ST&&ST.stats[f];if(!s)return null;
+  if(!released)return {p:shr(s.up,s.n),n:s.n,why:'before release'};
+  if(abw==1)return {p:shr(s.b_up,s.b_up+s.b_down),n:s.b_up+s.b_down,why:'USD stronger'};
+  if(abw==2)return {p:shr(s.w_up,s.w_up+s.w_dn),n:s.w_up+s.w_dn,why:'USD weaker'};
+  return {p:shr(s.z_up,s.nz),n:s.nz,why:'in line'}}
 function bar(up,dn,label,sub,on){const n=up+dn;if(!n)return '';const u=Math.round(up/n*100),d=100-u;
   return `<div class="pb${on?' on':''}"><div class="pb-l"><b>${label}</b><em>${sub}</em></div>
    <div class="pb-bar"><div class="pb-u" style="width:${u}%">${u>=18?'UP '+u+'%':''}</div><div class="pb-d" style="width:${d}%">${d>=18?'DOWN '+d+'%':''}</div></div>
@@ -52,14 +58,22 @@ function drawCal(){
   const done=groups.filter(g=>g.d.getTime()<=now-3*3600e3).sort((a,b)=>b.d-a.d).slice(0,4);
   const card=(g,i)=>{const hi=g.items.some(x=>x.impact=='High'),t=g.d.getTime(),live=t<=now&&t>now-3*3600e3;
     const main=g.items.find(x=>x.actual&&x.abw)||g.items.find(x=>x.actual)||g.items[0];
+    const gc=g.f?goldChance(g.f,main.abw,!!main.actual):null;
+    const gp=gc?gc.p:50,up=100-gp;
+    const win=gc?(gp>=55?'<b class="w g">Gold favoured</b>':gp<=45?'<b class="w u">USD favoured</b>':'<b class="w n">Coin flip</b>'):'<span class="hint">no history</span>';
     return `<div class="ev${hi?' hi':''}${live?' live':''}${i===0&&!live&&t>now?' next':''}">
-      <div class="ev-h"><div><div class="ev-t">${fmtT(g.d)} <span class="cd">${t>now?until(t-now):live?'Just released':''}</span></div>
-      <div class="ev-n"><i class="imp ${hi?'h':'m'}"></i>${g.items.map(x=>esc(x.title)).join(', ')}</div></div>
-      ${g.f?`<span class="fam">${g.f}</span>`:''}</div>
-      <div class="ev-d">${g.items.map(x=>`<span>${esc(x.title.replace(/ m\/m| y\/y| q\/q/,m=>m))}: F <b>${esc(x.forecast||'-')}</b> P ${esc(x.previous||'-')}${x.actual?` A <b>${esc(x.actual)}</b>`:''}</span>`).join('')}</div>
-      ${verdict(main,g.f)}${g.f?guide(g.f,main.abw,!!main.actual):''}${g.f?past(g.f):''}</div>`};
-  box.innerHTML=(up.length?up.slice(0,8).map(card).join(''):'<div class="hint">No more high or medium USD events this week.</div>')
-   +(done.length?`<details class="donebox"><summary>Earlier this week (${done.length})</summary>${done.map(card).join('')}</details>`:'')
+      <div class="sr">
+        <div class="sr-t"><b>${g.d.toLocaleString('en-US',{timeZone:tz(),hour:'numeric',minute:'2-digit'})}</b><span class="cd">${t>now?until(t-now):live?'Just out':'Done'}</span></div>
+        <div class="sr-n"><i class="imp ${hi?'h':'m'}"></i>${esc(g.f||g.items[0].title)}${main.actual?`<span class="act">Actual ${esc(main.actual)} vs ${esc(main.forecast||'-')}${main.abw==1?', USD stronger':main.abw==2?', USD weaker':', in line'}</span>`:''}</div>
+        <div class="sr-p">${gc?`<div class="vs"><div class="vs-g" style="width:${gp}%">Gold ${gp}%</div><div class="vs-u" style="width:${up}%">USD ${up}%</div></div>`:''}${win}</div>
+      </div>
+      <details class="more"><summary>Details</summary>
+      <div class="ev-d">${g.items.map(x=>`<span>${esc(x.title)}: F <b>${esc(x.forecast||'-')}</b> P ${esc(x.previous||'-')}${x.actual?` A <b>${esc(x.actual)}</b>`:''}</span>`).join('')}</div>
+      ${verdict(main,g.f)}${g.f?guide(g.f,main.abw,!!main.actual):''}${g.f?past(g.f):''}</details></div>`};
+  const day=d=>d.toLocaleDateString('en-US',{timeZone:tz(),weekday:'long',month:'short',day:'numeric'});
+  const byDay=list=>{let out='',last='';list.forEach((g,i)=>{const dd=day(g.d);if(dd!=last){out+=`<div class="dayh">${dd}</div>`;last=dd}out+=card(g,i)});return out};
+  box.innerHTML=(up.length?byDay(up.slice(0,12)):'<div class="hint">No more high or medium USD events this week.</div>')
+   +(done.length?`<details class="donebox"><summary>Earlier this week (${done.length})</summary>${byDay(done)}</details>`:'')
    +`<div class="hint" style="margin-top:10px">Source: Forex Factory calendar (USD, high and medium impact). Actuals for jobs, CPI, PPI and JOLTS from the US Bureau of Labor Statistics. Updated ${WK.updated?ago(Date.parse(WK.updated)/1000):''}.</div>`;
 }
 function drawHL(){
