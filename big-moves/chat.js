@@ -21,7 +21,7 @@ ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class=
    <div class="ai-btns"><button class="btn p" data-m="fast">Start AI <span class="hint2">${MODELS.fast[2]}</span></button><button class="btn s" data-m="smart">Smarter <span class="hint2">${MODELS.smart[2]}</span></button></div>
    <div class="ai-prog" id="aiProg" hidden><div class="ai-pb"><i id="aiBar"></i></div><div class="hint" id="aiPt">Starting...</div></div>
   </div>
-  <div id="aiMsgs"><div class="msg ai">Hi! Ask me anything about gold hours, today's US news, or how gold reacts to a release. Answers use only this page's data.</div></div>
+  <div id="aiMsgs"><div class="msg ai">Hi! Ask me anything. For gold hours and today's US news I use this page's live data; for everything else I answer like a normal AI assistant.</div></div>
  </div>
  <div class="ai-chips" id="aiChips">${QS.map(q=>`<button>${esc(q)}</button>`).join('')}</div>
  <form class="ai-in" id="aiForm"><input id="aiQ" placeholder="Ask about gold, news, hours..." autocomplete="off"><button id="aiSend" aria-label="Send">&rarr;</button></form>
@@ -85,9 +85,11 @@ function instant(i){
 }
 function buildMsgs(q){
   const sys=`You are Gold Hours AI, the assistant on a gold (XAUUSD) research website built by Narendra Ogety.
-Answer ONLY from the DATA below. Use the user's time zone shown in DATA. Keep answers short (under 120 words), clear, with the numbers from DATA. Use simple words, short bullet points with "- " when listing.
+You are a full, general AI assistant: answer ANY question (people, companies, markets, economics, trading concepts, coding, general knowledge) from your own knowledge, like a normal chatbot. Never refuse a question just because it is not about this page.
+When the question is about gold hours, today's news, this week's events or this site's statistics, use the DATA below (it is live and more accurate than your memory) and the user's time zone shown in DATA.
+Be clear and use simple words. Short bullet points with "- " when listing. Aim for under 150 words unless the user asks for more detail.
 "Gold win %" means the chance gold price goes UP in the 30 minutes after a release; "USD win %" means gold goes DOWN.
-If asked for buy or sell signals or certainty, give the historical chances from DATA and say it is not financial advice. If DATA does not have the answer, say you only know what is on this page.
+If asked for buy or sell signals or certainty, give the historical chances from DATA and say it is not financial advice. Your general knowledge has a cut-off date, so for very recent events say your information may be out of date.
 DATA:
 ${context()}`;
   return [{role:'system',content:sys},...hist.slice(-4),{role:'user',content:q}];
