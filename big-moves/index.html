@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When does gold move? XAUUSD big-move map (Mountain Time)</title>
+<title>When does gold actually move? XAUUSD hour-by-hour map</title>
+<meta name="description" content="17 months of 5-minute gold (XAUUSD) data: which hours move most, which news matters, and why each big move happened.">
+<meta property="og:title" content="When does gold actually move? An hour-by-hour map of XAUUSD">
+<meta property="og:description" content="Gold moves most 6–9 AM Mountain (8–11 AM New York). Fed decision hours move 5× normal. Click any day to see what moved and why.">
+<meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--ink:#111;--mut:#6b6b6b;--line:#e8e6e1;--bg:#fbfaf7;--acc:#f26522;--up:#16a34a;--dn:#dc2626;--blue:#2563eb;--soft:#fff3eb}
 *{box-sizing:border-box}
@@ -60,9 +65,9 @@ footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
 <body>
 <div class="tip" id="tip"></div>
 <header><div class="wrap">
-  <div class="tag">Gold research · XAUUSD</div>
-  <h1>When does gold actually move?</h1>
-  <div class="sub">Every hour of gold trading from <b id="r0"></b> to <b id="r1"></b>, measured from 5-minute MT5 data. All times are <b>Mountain Time (Denver)</b>, daylight saving included. Each big move is tagged with its likely cause: scheduled US news, a market opening, or no clear scheduled reason.</div>
+  <div class="tag">When does gold actually move? · XAUUSD research</div>
+  <h1>Gold moves most between 6 and 9 AM Mountain Time.</h1>
+  <div class="sub">Every hour of gold trading from <b id="r0"></b> to <b id="r1"></b>, measured from 5-minute MT5 data. All times are <b>Mountain Time (Denver)</b>, daylight saving included (add 2 hours for New York). Each big move is tagged with its likely cause: scheduled US news, a market opening, or no clear scheduled reason.</div>
   <div class="stats" id="stats"></div>
 </div></header>
 
@@ -110,7 +115,7 @@ footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
   <p><b>Limits:</b> unscheduled headlines (tariffs, wars, central-bank buying, speeches) are not in the calendar, so they show as "no clear scheduled reason". Spread is in MT5 points (8 points = $0.08). One broker's demo feed; other brokers will differ slightly. Big movement means big opportunity <i>and</i> big risk, not a direction.</p>
   </div>
 </div></section>
-<footer><div class="wrap">Research for personal trading reference. Not financial advice.</div></footer>
+<footer><div class="wrap">Built by Narendra Ogety as part of a self-directed <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship" style="color:inherit">gold quant trading program</a>. Data through Dec 17, 2026. Educational research, not financial advice.</div></footer>
 
 <script src="data.js"></script>
 <script>
@@ -129,7 +134,7 @@ $('r0').textContent=fmtD(G.range[0]); $('r1').textContent=fmtD(G.range[1]);
 const P=G.prof, top3=[...P].sort((a,b)=>b.rng-a.rng).slice(0,3);
 const fomc=G.nn.find(x=>x.n=='FOMC'), nfp=G.nn.find(x=>x.n=='NFP');
 $('stats').innerHTML=[
- [top3.map(x=>short(x.h)).join(', ').replace(/,([^,]*)$/,' &$1')+' MT','Most active hours (start times)'],
+ ['6–9 AM MT','Busiest 3 hours (8–11 AM New York)'],
  ['$'+top3[0].rng.toFixed(0)+' / hr','Typical range in the busiest hour'],
  [(fomc.rng/fomc.base).toFixed(1)+'×','Fed decision hour vs a normal day'],
  [Object.keys(G.days).length+' days','Trading days analysed']
@@ -142,8 +147,8 @@ const nightMed=night.map(x=>x.rng).sort((a,b)=>a-b)[4];
 const usBlock=[6,7,8].map(h=>pr(h).big).reduce((a,b)=>a+b,0), allBig=P.reduce((a,b)=>a+b.big,0);
 const take=[
  ['The main event: 6 – 9 AM MT',`US news (6:30 AM), COMEX gold open and the New York stock open stack up here. These three hours average <b>$${pr(6).rng.toFixed(0)}–${pr(7).rng.toFixed(0)}</b> per hour and hold <b>${Math.round(usBlock/allBig*100)}%</b> of all big hours. Spreads are also the tightest of the day.`],
- ['Your night window has two lively spots',`<b>6 – 8 PM MT</b> (Shanghai gold open, Asia's main session) runs about <b>$${pr(18).rng.toFixed(0)}–${pr(19).rng.toFixed(0)}</b> per hour. Then it calms down: from 9 PM to 5 AM a typical hour is only about <b>$${nightMed.toFixed(0)}</b>. London's open (~1 AM MT) is mild for gold.`],
- ['Fed days are in a league of their own',`On FOMC days the 12 – 1 PM MT hour moves about <b>$${fomc.rng.toFixed(0)}</b> versus <b>$${fomc.base.toFixed(0)}</b> normally (${(fomc.rng/fomc.base).toFixed(1)}×). The jobs report (NFP) hour: <b>$${nfp.rng.toFixed(0)}</b> vs <b>$${nfp.base.toFixed(0)}</b>. CPI matters less than people think; PPI and JOLTS barely matter.`],
+ ['The overnight session has two lively spots',`<b>6 – 8 PM MT</b> (Shanghai gold open, Asia's main session) runs about <b>$${pr(18).rng.toFixed(0)}–${pr(19).rng.toFixed(0)}</b> per hour. Then it calms down: from 9 PM to 5 AM a typical hour is only about <b>$${nightMed.toFixed(0)}</b>. London's open (~1 AM MT) is mild for gold.`],
+ ['Fed days are in a league of their own',`On FOMC days the 12 – 1 PM MT hour moves about <b>$${fomc.rng.toFixed(0)}</b> versus <b>$${fomc.base.toFixed(0)}</b> normally (${(fomc.rng/fomc.base).toFixed(1)}×). The jobs report (NFP) hour: <b>$${nfp.rng.toFixed(0)}</b> vs <b>$${nfp.base.toFixed(0)}</b>. CPI moves gold less (${(G.nn.find(x=>x.n=='CPI').rng/G.nn.find(x=>x.n=='CPI').base).toFixed(1)}×); PPI and JOLTS barely matter.`],
  ['Time of day does not tell you direction',`In almost every hour, gold closed up about <b>half</b> the time (${Math.min(...P.filter(x=>x.h!=16).map(x=>x.up)).toFixed(0)}–${Math.max(...P.filter(x=>x.h!=16).map(x=>x.up)).toFixed(0)}%). Active hours give bigger moves, not a buy edge. The 4 PM reopen hour looks bullish only because of reopening gaps.`],
  ['Avoid 2 – 4 PM MT',`The market winds down before the daily break (3 – 4 PM MT). Volume collapses and spreads are the widest of the day (${pr(14).sp.toFixed(0)} points vs ${pr(8).sp.toFixed(0)} in the morning).`],
  ['Weekdays are similar',`Median daily range: ${Object.entries(G.wd).map(([k,v])=>k.slice(0,3)+' $'+v.toFixed(0)).join(', ')}. Wednesday is slightly wilder (Fed days are Wednesdays). The hour matters far more than the day.`]
@@ -162,7 +167,7 @@ function bars(svg,items,opt={}){
     r.addEventListener('mousemove',e=>showTip(e,d.tip));r.addEventListener('mouseleave',hideTip);
     if(d.click)r.addEventListener('click',d.click);
     if(d.mark)el('text',{x:L+i*bw+bw/2,y:y(Math.max(d.v,0))-4,'text-anchor':'middle','font-size':11},svg,d.mark);
-    if(!opt.every||i%opt.every==0)el('text',{x:L+i*bw+bw/2,y:H-B+16,'text-anchor':'middle','font-size':11,fill:'#777'},svg,d.x);
+    const ev=opt.every||(W<600?3:1);if(i%ev==0)el('text',{x:L+i*bw+bw/2,y:H-B+16,'text-anchor':'middle','font-size':11,fill:'#777'},svg,d.x);
   });
 }
 const colr=v=>v>=19?'var(--acc)':v>=15?'#f7a57a':'#d9d5cc';
@@ -171,7 +176,7 @@ function drawHours(){bars($('hourchart'),P.map(p=>({x:short(p.h),v:p.rng,c:colr(
  tip:`<b>${p.l} MT</b><br>Typical range: $${p.rng}<br>Big hours: ${p.big}<br>Activity (ticks): ${p.tv.toLocaleString()}<br>Spread: ${p.sp} pts<br>Closed up: ${p.up}% of the time${OPENS[p.h]?'<br><i>'+OPENS[p.h]+'</i>':''}`})),
  {band:d=>['7p','8p','9p','10p','11p','12a','1a','2a','3a','4a','5a','6a'].includes(d.x)});
  const svg=$('hourchart'),W=svg.clientWidth,bw=(W-50)/P.length;svg.querySelectorAll('rect').forEach(r=>{});
- P.forEach((p,i)=>{if(OPENS[p.h])el('text',{x:40+i*bw+bw/2,y:p.h==7?40:26,'text-anchor':'middle','font-size':10,fill:'#b4470f','font-weight':600},svg,OPENS[p.h])});
+ P.forEach((p,i)=>{if(OPENS[p.h]&&!(W<600&&(p.h==16||p.h==1)))el('text',{x:40+i*bw+bw/2,y:p.h==7?40:26,'text-anchor':'middle','font-size':10,fill:'#b4470f','font-weight':600},svg,OPENS[p.h])});
 }
 function drawNews(){const svg=$('newschart');svg.innerHTML='';const W=svg.clientWidth||900,rowH=44,L=90,max=Math.max(...G.nn.map(n=>n.rng))*1.1;
  G.nn.forEach((n,i)=>{const y=14+i*rowH,sx=v=>L+(W-L-80)*v/max;
