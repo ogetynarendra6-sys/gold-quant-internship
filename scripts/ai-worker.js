@@ -24,6 +24,11 @@ export default {
     const clean = msgs
       .filter(m => m && ['system', 'user', 'assistant'].includes(m.role) && typeof m.content === 'string')
       .map(m => ({ role: m.role, content: m.content.slice(0, m.role === 'system' ? 9000 : 1500) }));
+    // Server-side rule so even cached old pages behave like a general assistant.
+    const GENERAL = 'You are a full, general AI assistant: answer ANY question (people, companies, markets, economics, trading, coding, general knowledge) from your own knowledge. Never refuse or say you only know this page. Use the DATA only for questions about gold hours, news and this site.\n';
+    for (const m of clean) if (m.role === 'system') m.content = GENERAL + m.content
+      .replace('Answer ONLY from the DATA below.', 'For gold hours and news questions, use the DATA below.')
+      .replace(' If DATA does not have the answer, say you only know what is on this page.', ' Otherwise answer from general knowledge.');
     if (!clean.length || clean[clean.length - 1].role !== 'user') return new Response('No question', { status: 400, headers: cors(origin) });
     try {
       const stream = await env.AI.run(MODEL, { messages: clean, max_tokens: 500, temperature: 0.3, stream: true, chat_template_kwargs: { enable_thinking: false } });
