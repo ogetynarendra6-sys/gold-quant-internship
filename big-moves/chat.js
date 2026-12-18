@@ -1,6 +1,8 @@
-// Ask AI: open-source LLM (Qwen3.5 via WebLLM) running inside the visitor's browser.
+// Ask AI: open-source LLM. Default = Gemma 4 on Cloudflare Workers AI (worker scripts/ai-worker.js).
+// Backup / private mode = Qwen3.5 via WebLLM running inside the visitor's browser.
 // The model only sees a compact text snapshot of this page's live data (RAG-style context).
 (function(){
+const WORKER='https://gold-hours-ai.ogetynarendra6.workers.dev';
 const WEBLLM=new URL('vendor/web-llm-0.2.89.js',location.href).href;
 const MODELS={fast:['Qwen3.5-2B-q4f16_1-MLC','Qwen3.5-2B-q4f32_1-MLC','about 1.3 GB'],smart:['Qwen3.5-4B-q4f16_1-MLC','Qwen3.5-4B-q4f32_1-MLC','about 2.6 GB']};
 const QS=['What news is today and who is favoured, gold or USD?','When should I be at the screen today?','What happens to gold after NFP?','Which hours should I avoid?'];
@@ -11,15 +13,15 @@ const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
 const ui=document.createElement('div');ui.id='ai';
 ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class="ai-spark"></span>Ask AI</button>
 <div class="ai-panel" id="aiPanel" role="dialog" aria-label="Ask Gold Hours AI">
- <div class="ai-head"><div><b>Ask Gold Hours AI</b><small id="aiSub">Open-source model, runs in your browser</small></div><button class="ai-x" id="aiX" aria-label="Close">&times;</button></div>
+ <div class="ai-head"><div><b>Ask Gold Hours AI</b><small id="aiSub">Open-source Gemma 4 model, fast answers</small></div><button class="ai-x" id="aiX" aria-label="Close">&times;</button></div>
  <div class="ai-body" id="aiBody">
-  <div class="ai-start" id="aiStart">
-   <p><b>Quick questions below answer instantly.</b> For your own questions, start the AI.</p>
+  <div class="ai-start" id="aiStart" hidden>
+   <p><b>Private mode.</b> Run a smaller open-source model inside your own browser instead.</p>
    <p class="hint">The AI model (Qwen3.5, open source) downloads once to your browser, then works privately on your device. Nothing you type is sent to a server. Works best in Chrome or Edge on a laptop.</p>
    <div class="ai-btns"><button class="btn p" data-m="fast">Start AI <span class="hint2">${MODELS.fast[2]}</span></button><button class="btn s" data-m="smart">Smarter <span class="hint2">${MODELS.smart[2]}</span></button></div>
    <div class="ai-prog" id="aiProg" hidden><div class="ai-pb"><i id="aiBar"></i></div><div class="hint" id="aiPt">Starting...</div></div>
   </div>
-  <div id="aiMsgs"></div>
+  <div id="aiMsgs"><div class="msg ai">Hi! Ask me anything about gold hours, today's US news, or how gold reacts to a release. Answers use only this page's data.</div></div>
  </div>
  <div class="ai-chips" id="aiChips">${QS.map(q=>`<button>${esc(q)}</button>`).join('')}</div>
  <form class="ai-in" id="aiForm"><input id="aiQ" placeholder="Ask about gold, news, hours..." autocomplete="off"><button id="aiSend" aria-label="Send">&rarr;</button></form>
@@ -27,7 +29,7 @@ ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class=
 </div>`;
 document.body.appendChild(ui);
 const $=id=>document.getElementById(id);
-$('aiFab').onclick=()=>{ui.classList.toggle('open');if(ui.classList.contains('open')&&engine)$('aiQ').focus()};
+$('aiFab').onclick=()=>{ui.classList.toggle('open');if(ui.classList.contains('open'))$('aiQ').focus()};
 $('aiX').onclick=()=>ui.classList.remove('open');
 
 async function start(kind){
@@ -40,7 +42,7 @@ async function start(kind){
     const webllm=await import(WEBLLM);
     engine=await webllm.CreateMLCEngine(model,{initProgressCallback:r=>{$('aiBar').style.width=Math.round((r.progress||0)*100)+'%';$('aiPt').textContent=(r.text||'').replace(/\[.*?\]\s*/,'').slice(0,110)}});
     $('aiStart').hidden=true;$('aiChips').hidden=false;$('aiQ').disabled=false;$('aiSend').disabled=false;
-    $('aiSub').textContent=model.replace(/-q4.*$/,'')+' · ready, running on your device';
+    $('aiSub').textContent=model.replace(/-q4.*$/,'')+' · private mode, running on your device';
     add('ai','Ready. Ask me about today\'s US news, which hours move gold most in your time zone, or how gold reacts to a release.');
     $('aiQ').focus();
   }catch(e){$('aiPt').textContent='Could not start the AI: '+(e.message||e)+'. Try Chrome on a laptop, or the smaller model.';ui.querySelectorAll('.ai-btns button').forEach(b=>b.disabled=false);engine=null}
@@ -81,19 +83,39 @@ function instant(i){
   if(i==3){const c=document.querySelectorAll('#take .card')[4];return (c?'**'+c.querySelector('h3').textContent+'.** '+c.querySelector('p').textContent+'\n\n':'')+'Also avoid the first minutes after big news if you are not ready for $40+ swings, and the Saturday-Sunday market close.'}
   return null;
 }
-async function ask(q,idx){
-  if(busy||!q.trim())return;
-  if(idx!=null){add('me',q);add('ai',instant(idx));return}
-  if(!engine){add('me',q);$('aiQ').value='';add('ai','For your own questions, press **Start AI** above (first time downloads the model). The quick questions below answer instantly.');$('aiStart').hidden=false;return}
-  busy=true;$('aiQ').value='';add('me',q);
-  const out=add('ai','');out.classList.add('typing');
+function buildMsgs(q){
   const sys=`You are Gold Hours AI, the assistant on a gold (XAUUSD) research website built by Narendra Ogety.
-Answer ONLY from the DATA below. Use the user's time zone shown in DATA. Keep answers short (under 120 words), clear, with the numbers from DATA.
+Answer ONLY from the DATA below. Use the user's time zone shown in DATA. Keep answers short (under 120 words), clear, with the numbers from DATA. Use simple words, short bullet points with "- " when listing.
 "Gold win %" means the chance gold price goes UP in the 30 minutes after a release; "USD win %" means gold goes DOWN.
 If asked for buy or sell signals or certainty, give the historical chances from DATA and say it is not financial advice. If DATA does not have the answer, say you only know what is on this page.
 DATA:
 ${context()}`;
-  const msgs=[{role:'system',content:sys},...hist.slice(-2),{role:'user',content:q}];
+  return [{role:'system',content:sys},...hist.slice(-4),{role:'user',content:q}];
+}
+async function cloud(msgs,out){
+  const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),30000);
+  const r=await fetch(WORKER,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:msgs}),signal:ctl.signal});
+  if(!r.ok||!r.body)throw new Error('server '+r.status);
+  const rd=r.body.getReader(),dec=new TextDecoder();let buf='',txt='';
+  for(;;){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});
+    let i;while((i=buf.indexOf('\n'))>=0){const line=buf.slice(0,i).trim();buf=buf.slice(i+1);
+      if(!line.startsWith('data:'))continue;const d=line.slice(5).trim();if(d=='[DONE]')continue;
+      try{const j=JSON.parse(d);const c=j.choices?j.choices[0]?.delta?.content:j.response;if(c){txt+=c;out.innerHTML=md(txt.trim());$('aiBody').scrollTop=1e9}}catch(e){}}}
+  clearTimeout(to);
+  if(!txt.trim())throw new Error('empty answer');
+  return txt.trim();
+}
+async function ask(q,idx){
+  if(busy||!q.trim())return;
+  if(idx!=null){add('me',q);add('ai',instant(idx));return}
+  busy=true;$('aiQ').value='';add('me',q);
+  const out=add('ai','');out.classList.add('typing');
+  if(!engine){
+    try{const txt=await cloud(buildMsgs(q),out);hist.push({role:'user',content:q},{role:'assistant',content:txt})}
+    catch(e){out.innerHTML=md('The online AI is busy right now. Try again in a minute, or use **Private mode** above to run a model in your browser.');$('aiStart').hidden=false}
+    out.classList.remove('typing');busy=false;$('aiQ').focus();return;
+  }
+  const msgs=buildMsgs(q);
   let txt='';
   try{
     const st=await engine.chat.completions.create({messages:msgs,stream:true,temperature:0.3,max_tokens:350,extra_body:{enable_thinking:false}});
