@@ -92,6 +92,25 @@ async function load(){
   [ST,WK,HL]=await Promise.all([ST?Promise.resolve(ST):j('news/stats.json'),j('news/week.json'),j('news/headlines.json')]);
   drawRule();drawCal();drawHL();
 }
+window.newsContext=function(){
+  const out=[];
+  if(WK&&WK.events){
+    const now=Date.now(),ev=WK.events.map(e=>({...e,d:new Date(e.date),f:fam(e.title)}));
+    const groups=[];ev.forEach(e=>{const g=groups.find(g=>g.f&&g.f==e.f&&g.d.getTime()==e.d.getTime());if(g)g.items.push(e);else groups.push({f:e.f,d:e.d,items:[e]})});
+    groups.sort((a,b)=>a.d-b.d);
+    out.push('THIS WEEK US NEWS (time in user zone; Gold win % = chance gold goes up in next 30 min, USD win % = gold goes down):');
+    const fams=new Set();
+    groups.forEach(g=>{const main=g.items.find(x=>x.actual&&x.abw)||g.items.find(x=>x.actual)||g.items[0];const gc=g.f?goldChance(g.f,main.abw,!!main.actual):null;if(g.f)fams.add(g.f);
+      const when=g.d.toLocaleString('en-US',{timeZone:tz(),weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+      const st=g.d.getTime()>now?'upcoming':(main.actual?'released':'released, actual not available here');
+      out.push(`- ${when} [${st}] ${g.f||g.items[0].title} (${g.items.map(x=>x.title+': forecast '+(x.forecast||'-')+(x.actual?', actual '+x.actual:'')).join('; ')})${main.actual?(main.abw==1?' -> USD stronger than expected':main.abw==2?' -> USD weaker than expected':' -> in line'):''}${gc?` | Gold win ${gc.p}% / USD win ${100-gc.p}% (${gc.why}, ${gc.n} past cases)`:''}`)});
+    if(ST){out.push('HISTORY FOR THESE RELEASES (gold in 30 min after release, last 17 months):');
+      fams.forEach(f=>{const s=ST.stats[f];if(!s)return;out.push(`- ${f}: typical 30-min range $${s.rng30}; any result: gold up ${s.up} of ${s.n}; USD stronger: gold up ${s.b_up}, down ${s.b_down}; USD weaker: gold up ${s.w_up}, down ${s.w_dn}; in line: gold up ${s.z_up} of ${s.nz}`)});
+      const a=ST.all;out.push(`- All US releases: USD stronger -> gold fell ${a.b_down} of ${a.nb}; USD weaker -> gold rose ${a.w_up} of ${a.nw}.`)}
+  }
+  if(HL&&HL.items){out.push('LATEST HEADLINES:');HL.items.slice(0,6).forEach(h=>out.push(`- (${ago(h.t)}, ${h.src}) ${h.title}`))}
+  return out.join('\n');
+};
 window.drawNewsLive=()=>{drawCal();drawHL()};
 load();setInterval(load,5*60000);setInterval(()=>drawCal(),60000);
 })();
