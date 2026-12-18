@@ -179,7 +179,7 @@ function drawHours(){bars($('hourchart'),P.map(p=>({x:short(p.h),v:p.rng,c:colr(
  P.forEach((p,i)=>{if(OPENS[p.h]&&!(W<600&&(p.h==16||p.h==1)))el('text',{x:40+i*bw+bw/2,y:p.h==7?40:26,'text-anchor':'middle','font-size':10,fill:'#b4470f','font-weight':600},svg,OPENS[p.h])});
 }
 function drawNews(){const svg=$('newschart');svg.innerHTML='';const W=svg.clientWidth||900,rowH=44,L=90,max=Math.max(...G.nn.map(n=>n.rng))*1.1;
- G.nn.forEach((n,i)=>{const y=14+i*rowH,sx=v=>L+(W-L-80)*v/max;
+ G.nn.forEach((n,i)=>{const y=14+i*rowH,sx=v=>L+(W-L-(W<600?150:290))*v/max;
   el('text',{x:0,y:y+20,'font-size':14,'font-weight':600},svg,n.n);
   el('rect',{x:L,y:y,width:sx(n.base)-L,height:14,rx:3,fill:'#d9d5cc'},svg);
   el('rect',{x:L,y:y+17,width:sx(n.rng)-L,height:14,rx:3,fill:'var(--blue)'},svg);
