@@ -147,6 +147,38 @@ tr.click{cursor:pointer;transition:background .15s} tr.click:hover{background:#f
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 .reveal:not(.in) .grow,.reveal:not(.in) .growx,.reveal:not(.in) .wk .c,.reveal:not(.in) .heat div{animation-play-state:paused}
+/* live news */
+.nl{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}
+.rule{background:linear-gradient(135deg,#fff7f0,#fff);border:1px solid #f3d9c4;border-radius:14px;padding:16px 18px;margin:0 0 22px;color:#3a3a3a;font-size:15px}
+.ev{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px;background:#fff;transition:box-shadow .2s,transform .2s var(--ease);animation:fadeup .5s var(--ease) both}
+.ev:hover{box-shadow:0 12px 28px -18px rgba(60,30,0,.35);transform:translateY(-2px)}
+.ev.hi{border-left:3px solid var(--acc)}
+.ev.next{box-shadow:0 0 0 3px var(--soft);border-color:#f3c3a0}
+.ev.live{border-color:var(--up);box-shadow:0 0 0 3px rgba(22,163,74,.12)}
+.ev-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ev-t{font-size:13px;color:var(--mut);font-weight:600}
+.cd{color:var(--acc);margin-left:6px}
+.ev.live .cd{color:var(--up)}
+.ev-n{font-weight:700;margin-top:2px;line-height:1.35}
+.imp{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px}.imp.h{background:var(--dn)}.imp.m{background:var(--acc2)}
+.fam{font-size:11px;font-weight:700;background:#f1eee8;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.ev-d{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#555;margin:8px 0}
+.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.g-c{background:#faf8f4;border-radius:10px;padding:8px 10px;font-size:12px}
+.g-c span{color:var(--mut);display:block}.g-c b{display:block;font-size:15px}.g-c em{font-style:normal;color:#888;font-size:11px}
+.g-c.dn b{color:var(--dn)}.g-c.up b{color:var(--up)}
+.g-row{font-size:13px;color:#444;background:#faf8f4;border-radius:10px;padding:8px 10px}
+.verdict{border-radius:10px;padding:9px 12px;font-size:14px;margin:6px 0}
+.verdict.dn{background:#fdeaea;color:#7f1d1d}.verdict.up{background:#e8f6ec;color:#14532d}.verdict.n{background:#f1eee8;color:#444}
+.past{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mut);margin-top:8px}
+.donebox summary{cursor:pointer;color:var(--mut);font-size:14px;margin:6px 0 10px}
+.hl-i{display:block;text-decoration:none;padding:11px 4px;border-bottom:1px solid var(--line);transition:background .15s,padding .2s}
+.hl-i:hover{background:#fff6ef;padding-left:10px}
+.hl-m{font-size:12px;color:var(--mut)}
+.tg{font-size:10px;font-weight:700;background:#f1eee8;border-radius:99px;padding:1px 7px;margin-left:6px}
+.hl-t{font-weight:600;font-size:14px;line-height:1.4;margin-top:2px}
+@media(max-width:900px){.nl{grid-template-columns:1fr}}
+@media(max-width:700px){.g-grid{grid-template-columns:1fr 1fr}.g-grid .g-c:last-child{grid-column:span 2}}
 /* faq + cta */
 .faq{max-width:760px}
 .faq details{border-bottom:1px solid var(--line);padding:4px 0}
@@ -176,7 +208,7 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
   <div class="wrap navin">
     <a class="brand" href="#top"><span class="logo"></span>Gold Hours</a>
     <nav class="links">
-      <a href="#weekly">Weekly plan</a><a href="#map">24-hour map</a><a href="#news">News</a><a href="#explore">Explore</a><a href="#top30">Top 30</a><a href="#method">Method</a>
+      <a href="#live-news">Live news</a><a href="#weekly">Weekly plan</a><a href="#map">24-hour map</a><a href="#news">News</a><a href="#explore">Explore</a><a href="#top30">Top 30</a><a href="#method">Method</a>
     </nav>
     <a class="navcta" href="https://github.com/ogetynarendra6-sys/gold-quant-internship">GitHub</a>
   </div>
@@ -196,6 +228,18 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
   <div class="live" id="live"></div>
   <div class="stats" id="stats"></div>
 </div></header>
+
+<section id="live-news" class="reveal"><div class="wrap">
+  <div class="kicker">Live  News that moves gold</div>
+  <h2>This week's US news, and how gold usually reacts.</h2>
+  <p class="lead">Every high and medium impact US release this week, in your time zone, with what gold did after the same release over the last 17 months. Refreshed every 30 minutes.</p>
+  <div class="rule" id="nrule"></div>
+  <div class="nl">
+    <div><h3>US economic calendar</h3><div id="ncal"></div></div>
+    <div class="card" style="padding:16px 18px"><h3>Gold and dollar headlines</h3><div id="nhl"></div></div>
+  </div>
+  <p class="hint" style="margin-top:14px">"Better for USD" follows Forex Factory: higher jobs, inflation or growth than forecast, or lower unemployment. Gold reaction = price change in the 30 minutes after the release, from 5-minute MT5 data. History shows tendencies, not certainty.</p>
+</div></section>
 
 <section id="takeaways" class="reveal"><div class="wrap">
   <div class="kicker">01  Key takeaways</div>
@@ -278,6 +322,7 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
 </div></section>
 <footer><div class="wrap">Built by Narendra Ogety. Data through Dec 17, 2026. Educational research, not financial advice.</div></footer>
 <script src="data.js?v=20261218e"></script>
-<script src="app.js?v=20261218e"></script>
+<script src="app.js?v=20261218f"></script>
+<script src="news.js?v=20261218f"></script>
 </body>
 </html>

@@ -231,13 +231,13 @@ cSel.innerHTML=C.map((c,i)=>`<option value="${i}">${c[0]}</option>`).join('');
 function fillZones(ci,tz){zSel.innerHTML=C[ci][1].map(z=>`<option value="${z[1]}">${z[0]}</option>`).join('');if(tz)zSel.value=tz}
 function findCountry(tz){for(let i=0;i<C.length;i++)if(C[i][1].some(z=>z[1]==tz))return i;return C.length-1}
 function setTZ(tz,push){
-  TZ=tz;const ci=findCountry(tz);cSel.value=ci;fillZones(ci,tz);
+  TZ=tz;window.GM_TZ=tz;const ci=findCountry(tz);cSel.value=ci;fillZones(ci,tz);
   const z=C[ci][1].find(z=>z[1]==tz);TZLABEL=(C[ci][0]=='Other (all time zones)'||C[ci][1].length>1)?(z?z[0]:tz):(C[ci][0]=='Universal time'?'UTC':z[0]);
   try{localStorage.setItem('gm_tz',tz)}catch(e){}
   if(push){const u=new URL(location);u.searchParams.set('tz',tz);history.replaceState(null,'',u)}
   const now=new Date().toLocaleTimeString('en-US',{timeZone:tz,hour:'numeric',minute:'2-digit',timeZoneName:'short'});
   $('tznow').textContent='Now '+now;
-  localize(tz);renderAll();
+  localize(tz);renderAll();if(window.drawNewsLive)drawNewsLive();
 }
 cSel.onchange=()=>{const ci=+cSel.value;fillZones(ci);setTZ(zSel.value,true)};
 zSel.onchange=()=>setTZ(zSel.value,true);
