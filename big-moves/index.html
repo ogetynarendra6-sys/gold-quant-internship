@@ -6,7 +6,7 @@
 <title>When does gold actually move? XAUUSD hour-by-hour map</title>
 <meta name="description" content="17 months of 5-minute gold (XAUUSD) data: which hours move most, which news matters, and why each big move happened.">
 <meta property="og:title" content="When does gold actually move? An hour-by-hour map of XAUUSD">
-<meta property="og:description" content="Gold moves most 6–9 AM Mountain (8–11 AM New York). Fed decision hours move 5× normal. Click any day to see what moved and why.">
+<meta property="og:description" content="Gold moves most 8 to 11 AM New York time. Fed decision hours move 5× normal. Click any day to see what moved and why.">
 <meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>
@@ -56,8 +56,13 @@ tr.click{cursor:pointer} tr.click:hover{background:#fff8f3}
 .filters button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
 .filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .tip{position:fixed;pointer-events:none;background:#111;color:#fff;font-size:13px;padding:8px 10px;border-radius:8px;opacity:0;transition:opacity .1s;max-width:280px;z-index:9}
-.biglist .row{display:grid;grid-template-columns:130px 90px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.biglist .row{display:grid;grid-template-columns:170px 90px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .biglist .row:last-child{border:0}
+.tzbar{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.tzin{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.tzl{font-size:13px;color:var(--mut);font-weight:600}
+.tzbar select{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;max-width:260px}
+.tznow{font-size:13px;color:var(--mut);margin-left:auto}
 .wk{display:grid;grid-template-columns:90px repeat(24,minmax(26px,1fr));gap:3px;min-width:760px}
 .wk .c{height:34px;border-radius:5px}
 .wk .rl{font-weight:600;font-size:14px;align-self:center}
@@ -72,10 +77,16 @@ footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
 </head>
 <body>
 <div class="tip" id="tip"></div>
+<div class="tzbar"><div class="wrap tzin">
+  <span class="tzl">Show all times in</span>
+  <select id="country" aria-label="Country"></select>
+  <select id="zone" aria-label="Time zone"></select>
+  <span class="tznow" id="tznow"></span>
+</div></div>
 <header><div class="wrap">
   <div class="tag">When does gold actually move? · XAUUSD research</div>
-  <h1>Gold moves most between 6 and 9 AM Mountain Time.</h1>
-  <div class="sub">Every hour of gold trading from <b id="r0"></b> to <b id="r1"></b>, measured from 5-minute MT5 data. All times are <b>Mountain Time (Denver)</b>, daylight saving included (add 2 hours for New York). Each big move is tagged with its likely cause: scheduled US news, a market opening, or no clear scheduled reason.</div>
+  <h1 id="hero"></h1>
+  <div class="sub">Every hour of gold trading from <b id="r0"></b> to <b id="r1"></b>, measured from 5-minute MT5 data. All times are shown in <b id="tzname"></b>, daylight saving included. Each big move is tagged with its likely cause: scheduled US news, a market opening, or no clear scheduled reason.</div>
   <div class="stats" id="stats"></div>
 </div></header>
 
@@ -87,7 +98,7 @@ footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
 
 <section><div class="wrap">
   <h2>Weekly plan: when to be at the screen</h2>
-  <p class="lead">Every day of the week, every hour (Mountain Time). Darker = gold usually moves more in that hour. Hover a box for the numbers.</p>
+  <p class="lead">Every day of the week, every hour, in your chosen time zone. Darker = gold usually moves more in that hour. Hover a box for the numbers.</p>
   <div class="card" style="overflow-x:auto"><div id="week"></div>
   <div class="legend"><span><i style="background:var(--acc)"></i>Be active (big moves likely)</span><span><i style="background:#f7a57a"></i>Good</span><span><i style="background:#ece8e0"></i>Quiet</span><span><i style="background:#fbe4e4"></i>Avoid (thin, wide spreads)</span><span><i style="background:repeating-linear-gradient(45deg,#ddd,#ddd 3px,#fff 3px,#fff 6px)"></i>Market closed</span></div></div>
   <div class="card" style="margin-top:14px"><h3>Your weekly schedule</h3><div id="plan"></div></div>
@@ -95,9 +106,9 @@ footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
 
 <section><div class="wrap">
   <h2>The 24-hour map</h2>
-  <p class="lead">Typical (median) price range of gold in each hour, in dollars. The trading day starts at 4 PM MT when the market reopens. Shaded area = night 7 PM – 7 AM. Hover a bar for details.</p>
+  <p class="lead">Typical (median) price range of gold in each hour, in dollars. The trading day starts when the market reopens after its daily break. Hover a bar for details.</p>
   <div class="card"><svg id="hourchart" width="100%" height="300"></svg>
-  <div class="legend"><span><i style="background:var(--acc)"></i>Very active</span><span><i style="background:#f7a57a"></i>Active</span><span><i style="background:#d9d5cc"></i>Quiet</span><span><i style="background:#eef2ff"></i>Night (7 PM – 7 AM)</span></div></div>
+  <div class="legend"><span><i style="background:var(--acc)"></i>Very active</span><span><i style="background:#f7a57a"></i>Active</span><span><i style="background:#d9d5cc"></i>Quiet</span></div></div>
 </div></section>
 
 <section><div class="wrap">
@@ -124,148 +135,16 @@ footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
 <section><div class="wrap">
   <h2>How this was measured</h2>
   <div class="card" style="color:#333">
-  <p><b>Data:</b> XAUUSD 5-minute bars exported from MetaTrader 5 (MetaQuotes demo server), converted from server time to Mountain Time with daylight-saving changes in both Europe and the US handled.</p>
-  <p><b>Big hour:</b> an hour whose high-to-low range is at least 2.5× the median hourly range of the previous ~20 trading days. This adjusts for gold getting calmer or wilder over time. <b>Big 15-min candle:</b> at least 4× the recent median.</p>
-  <p><b>News:</b> US scheduled releases from official calendars (BLS for jobs/NFP, CPI, PPI, JOLTS; Federal Reserve for FOMC). A move is tagged "news" if a release fell within 15 minutes before or during that hour. Releases during the Oct–Nov 2025 government shutdown use their actual delayed dates.</p>
-  <p><b>Session opens:</b> Shanghai gold, Tokyo, London, COMEX gold (New York), New York stocks, London PM gold fix, and the daily reopen at 4 PM MT.</p>
+  <p><b>Data:</b> XAUUSD 5-minute bars exported from MetaTrader 5 (MetaQuotes demo server). Broker server time was converted to universal time, then to the time zone you pick above, with daylight-saving changes handled for every region.</p>
+  <p><b>Trading day:</b> a trading day runs from the market reopen (6 PM New York) to the daily break (5 PM New York the next day) and is named by the day it closes.</p>
+  <p><b>Big hour:</b> an hour whose high-to-low range is at least 2.5x the median hourly range of the previous ~20 trading days. This adjusts for gold getting calmer or wilder over time. <b>Big 15-min candle:</b> at least 4x the recent median.</p>
+  <p><b>News:</b> US scheduled releases from official calendars (BLS for jobs/NFP, CPI, PPI, JOLTS; Federal Reserve for FOMC). A move is tagged "news" if a release fell within 15 minutes before or during that hour. Releases during the Oct-Nov 2025 government shutdown use their actual delayed dates.</p>
+  <p><b>Session opens:</b> Shanghai gold, Tokyo, London, COMEX gold (New York), New York stocks, London PM gold fix, and the daily reopen.</p>
   <p><b>Limits:</b> unscheduled headlines (tariffs, wars, central-bank buying, speeches) are not in the calendar, so they show as "no clear scheduled reason". Spread is in MT5 points (8 points = $0.08). One broker's demo feed; other brokers will differ slightly. Big movement means big opportunity <i>and</i> big risk, not a direction.</p>
   </div>
 </div></section>
 <footer><div class="wrap">Built by Narendra Ogety as part of a self-directed <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship" style="color:inherit">gold quant trading program</a>. Data through Dec 17, 2026. Educational research, not financial advice.</div></footer>
-
-<script src="data.js?v=20261218b"></script>
-<script>
-const G=window.GM, tip=document.getElementById('tip');
-const $=id=>document.getElementById(id);
-const fmtD=s=>new Date(s+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
-const md=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
-function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;tip.style.left=Math.min(e.clientX+14,innerWidth-300)+'px';tip.style.top=(e.clientY+14)+'px'}
-function hideTip(){tip.style.opacity=0}
-const NS='http://www.w3.org/2000/svg';
-function el(tag,attrs,parent,text){const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(text!=null)n.textContent=text;parent&&parent.appendChild(n);return n}
-const short=h=>{const a=h%12||12;return a+(h<12?'a':'p')};
-
-$('r0').textContent=fmtD(G.range[0]); $('r1').textContent=fmtD(G.range[1]);
-// stats
-const P=G.prof, top3=[...P].sort((a,b)=>b.rng-a.rng).slice(0,3);
-const fomc=G.nn.find(x=>x.n=='FOMC'), nfp=G.nn.find(x=>x.n=='NFP');
-$('stats').innerHTML=[
- ['6–9 AM MT','Busiest 3 hours (8–11 AM New York)'],
- ['$'+top3[0].rng.toFixed(0)+' / hr','Typical range in the busiest hour'],
- [(fomc.rng/fomc.base).toFixed(1)+'×','Fed decision hour vs a normal day'],
- [Object.keys(G.days).length+' days','Trading days analysed']
-].map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
-
-// takeaways
-const pr=h=>P.find(x=>x.h==h);
-const night=P.filter(x=>[21,22,23,0,1,2,3,4].includes(x.h));
-const nightMed=night.map(x=>x.rng).sort((a,b)=>a-b)[4];
-const usBlock=[6,7,8].map(h=>pr(h).big).reduce((a,b)=>a+b,0), allBig=P.reduce((a,b)=>a+b.big,0);
-const take=[
- ['The main event: 6 – 9 AM MT',`US news (6:30 AM), COMEX gold open and the New York stock open stack up here. These three hours average <b>$${pr(6).rng.toFixed(0)}–${pr(7).rng.toFixed(0)}</b> per hour and hold <b>${Math.round(usBlock/allBig*100)}%</b> of all big hours. Spreads are also the tightest of the day.`],
- ['The overnight session has two lively spots',`<b>6 – 8 PM MT</b> (Shanghai gold open, Asia's main session) runs about <b>$${pr(18).rng.toFixed(0)}–${pr(19).rng.toFixed(0)}</b> per hour. Then it calms down: from 9 PM to 5 AM a typical hour is only about <b>$${nightMed.toFixed(0)}</b>. London's open (~1 AM MT) is mild for gold.`],
- ['Fed days are in a league of their own',`On FOMC days the 12 – 1 PM MT hour moves about <b>$${fomc.rng.toFixed(0)}</b> versus <b>$${fomc.base.toFixed(0)}</b> normally (${(fomc.rng/fomc.base).toFixed(1)}×). The jobs report (NFP) hour: <b>$${nfp.rng.toFixed(0)}</b> vs <b>$${nfp.base.toFixed(0)}</b>. CPI moves gold less (${(G.nn.find(x=>x.n=='CPI').rng/G.nn.find(x=>x.n=='CPI').base).toFixed(1)}×); PPI and JOLTS barely matter.`],
- ['Time of day does not tell you direction',`In almost every hour, gold closed up about <b>half</b> the time (${Math.min(...P.filter(x=>x.h!=16).map(x=>x.up)).toFixed(0)}–${Math.max(...P.filter(x=>x.h!=16).map(x=>x.up)).toFixed(0)}%). Active hours give bigger moves, not a buy edge. The 4 PM reopen hour looks bullish only because of reopening gaps.`],
- ['Avoid 2 – 4 PM MT',`The market winds down before the daily break (3 – 4 PM MT). Volume collapses and spreads are the widest of the day (${pr(14).sp.toFixed(0)} points vs ${pr(8).sp.toFixed(0)} in the morning).`],
- ['Weekdays are similar',`Median daily range: ${Object.entries(G.wd).map(([k,v])=>k.slice(0,3)+' $'+v.toFixed(0)).join(', ')}. Wednesday is slightly wilder (Fed days are Wednesdays). The hour matters far more than the day.`]
-];
-$('take').innerHTML=take.map((t,i)=>`<div class="card"><div class="n">${String(i+1).padStart(2,'0')}</div><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
-
-// generic bar chart
-function bars(svg,items,opt={}){
-  svg.innerHTML='';const W=svg.clientWidth||900,H=+svg.getAttribute('height'),L=opt.left||40,B=34,T=14,R=10;
-  let max=opt.max||Math.max(...items.map(d=>d.v))*1.08;{const st=[1,2,5,8,10,20,25,50,100,200,250,500].find(v=>v*4>=max)||1000;max=st*4}const bw=(W-L-R)/items.length;
-  const y=v=>T+(H-T-B)*(1-v/max);
-  if(opt.band){items.forEach((d,i)=>{if(opt.band(d))el('rect',{x:L+i*bw,y:T,width:bw,height:H-T-B,fill:'#eef2ff'},svg)})}
-  for(let k=0;k<=4;k++){const v=max/4*k;el('line',{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:'#eee'},svg);el('text',{x:L-6,y:y(v)+4,'text-anchor':'end','font-size':11,fill:'#999'},svg,opt.yfmt?opt.yfmt(v):'$'+v.toFixed(0))}
-  items.forEach((d,i)=>{
-    const r=el('rect',{x:L+i*bw+bw*.15,y:y(Math.max(d.v,0)),width:bw*.7,height:Math.max(1,y(0)-y(Math.max(d.v,0))),rx:3,fill:d.c||'var(--acc)',style:'cursor:'+(d.click?'pointer':'default')},svg);
-    r.addEventListener('mousemove',e=>showTip(e,d.tip));r.addEventListener('mouseleave',hideTip);
-    if(d.click)r.addEventListener('click',d.click);
-    if(d.mark)el('text',{x:L+i*bw+bw/2,y:y(Math.max(d.v,0))-4,'text-anchor':'middle','font-size':11},svg,d.mark);
-    const ev=opt.every||(W<600?3:1);if(i%ev==0)el('text',{x:L+i*bw+bw/2,y:H-B+16,'text-anchor':'middle','font-size':11,fill:'#777'},svg,d.x);
-  });
-}
-const colr=v=>v>=19?'var(--acc)':v>=15?'#f7a57a':'#d9d5cc';
-const OPENS={16:'Reopen',18:'Shanghai',1:'London',6:'US news',7:'NY open'};
-function drawHours(){bars($('hourchart'),P.map(p=>({x:short(p.h),v:p.rng,c:colr(p.rng),mark:OPENS[p.h]?'':'' ,
- tip:`<b>${p.l} MT</b><br>Typical range: $${p.rng}<br>Big hours: ${p.big}<br>Activity (ticks): ${p.tv.toLocaleString()}<br>Spread: ${p.sp} pts<br>Closed up: ${p.up}% of the time${OPENS[p.h]?'<br><i>'+OPENS[p.h]+'</i>':''}`})),
- {band:d=>['7p','8p','9p','10p','11p','12a','1a','2a','3a','4a','5a','6a'].includes(d.x)});
- const svg=$('hourchart'),W=svg.clientWidth,bw=(W-50)/P.length;svg.querySelectorAll('rect').forEach(r=>{});
- P.forEach((p,i)=>{if(OPENS[p.h]&&!(W<600&&(p.h==16||p.h==1)))el('text',{x:40+i*bw+bw/2,y:p.h==7?40:26,'text-anchor':'middle','font-size':10,fill:'#b4470f','font-weight':600},svg,OPENS[p.h])});
-}
-function drawNews(){const svg=$('newschart');svg.innerHTML='';const W=svg.clientWidth||900,rowH=44,L=90,max=Math.max(...G.nn.map(n=>n.rng))*1.1;
- G.nn.forEach((n,i)=>{const y=14+i*rowH,sx=v=>L+(W-L-(W<600?150:290))*v/max;
-  el('text',{x:0,y:y+20,'font-size':14,'font-weight':600},svg,n.n);
-  el('rect',{x:L,y:y,width:sx(n.base)-L,height:14,rx:3,fill:'#d9d5cc'},svg);
-  el('rect',{x:L,y:y+17,width:sx(n.rng)-L,height:14,rx:3,fill:'var(--blue)'},svg);
-  el('text',{x:sx(n.base)+6,y:y+11,'font-size':12,fill:'#777'},svg,`$${n.base} normal`);
-  el('text',{x:sx(n.rng)+6,y:y+28,'font-size':12,fill:'var(--blue)','font-weight':600},svg,`$${n.rng} on news (${(n.rng/n.base).toFixed(1)}×, ${n.cnt} releases)`);
- });svg.setAttribute('height',14+G.nn.length*rowH);}
-
-// months
-const months=Object.keys(G.months), maxM=Math.max(...months.map(m=>G.months[m].rng));
-$('months').innerHTML=months.map(m=>{const o=G.months[m],dt=new Date(m+'-15');return `<div class="mcard" data-m="${m}"><div class="mn">${dt.toLocaleDateString('en-US',{month:'short'})} ’${m.slice(2,4)}</div><div class="mm">$${o.rng.toFixed(0)}/day · <span class="${o.chg>=0?'up':'dn'}">${o.chg>=0?'+':''}${o.chg}%</span></div><div class="heat"><div style="width:${o.rng/maxM*100}%"></div></div></div>`}).join('');
-document.querySelectorAll('.mcard').forEach(c=>c.onclick=()=>openMonth(c.dataset.m,true));
-function openMonth(m,scroll){
- document.querySelectorAll('.mcard').forEach(c=>c.classList.toggle('on',c.dataset.m==m));
- const o=G.months[m],title=new Date(m+'-15').toLocaleDateString('en-US',{month:'long',year:'numeric'});
- $('mpanel').innerHTML=`<div class="card"><h3>${title}</h3><div class="hint">Daily range in $. <span class="up">Green</span> = gold closed up, <span class="dn">red</span> = down, 📰 = US news day. <b>Click a bar</b> to open the day.</div>
- <svg id="mchart" width="100%" height="240"></svg><div class="ins">${o.txt.map(t=>'<p>'+md(t)+'</p>').join('')}</div>
- <div class="hint" style="margin-top:6px">Typical range per hour this month (MT):</div><svg id="mprof" width="100%" height="150"></svg></div>`;
- bars($('mchart'),o.days.map(d=>{const x=G.days[d];return{x:d.slice(8),v:x?x.rng:0,c:x&&x.chg>=0?'var(--up)':'var(--dn)',mark:x&&x.news?'📰':'',click:()=>openDay(d),
-  tip:`<b>${fmtD(d)}</b><br>Range: $${x?x.rng:'-'}<br>Change: ${x?(x.chg>0?'+':'')+x.chg+' ('+x.pct+'%)':'-'}${x&&x.news?'<br>📰 US news day':''}<br><i>Click to open</i>`}}));
- bars($('mprof'),G.order.map((h,i)=>({x:short(h),v:o.prof[i],c:colr(o.prof[i]),tip:`${short(h)} MT: $${o.prof[i]} typical`})),{band:d=>['7p','8p','9p','10p','11p','12a','1a','2a','3a','4a','5a','6a'].includes(d.x)});
- $('dpanel').innerHTML='';
- if(scroll)$('mpanel').scrollIntoView({behavior:'smooth',block:'start'});
-}
-function openDay(d){
- const x=G.days[d];if(!x)return;
- const bigs=x.hours.filter(h=>h.big).sort((a,b)=>b.rng-a.rng);
- const cls=k=>k=='news'?'news':k=='open'?'open':'none', kname=k=>k=='news'?'News':k=='open'?'Session open':'No clear reason';
- const list=(bigs.length?bigs.slice(0,6):[...x.hours].sort((a,b)=>b.rng-a.rng).slice(0,3)).map(h=>`<div class="row"><div><b>${h.l} MT</b><br><span class="pill ${cls(h.kind)}">${kname(h.kind)}</span></div><div><b>$${h.rng.toFixed(0)}</b><br><span class="${h.chg>=0?'up':'dn'}">${h.chg>=0?'▲':'▼'} $${Math.abs(h.chg).toFixed(0)}</span></div><div>${h.why}${h.x?`<br><span class="hint">${h.x}× a normal hour</span>`:''}</div></div>`).join('');
- const m15=x.m15.length?`<div class="hint" style="margin-top:14px"><b>Biggest 15-minute candles:</b> ${x.m15.map(c=>`${new Date(c.t.replace(' ','T')).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})} ($${c.rng.toFixed(0)}, ${c.chg>=0?'▲':'▼'})`).join(' · ')}</div>`:'';
- $('dpanel').innerHTML=`<div class="card"><h3>${fmtD(d)} ${x.news?'📰':''}</h3><div class="hint">Trading day runs 4 PM MT (previous evening) to 3 PM MT. Open $${x.o} → close $${x.c} · <span class="${x.chg>=0?'up':'dn'}">${x.chg>=0?'+':''}${x.chg} (${x.pct}%)</span> · range $${x.rng}</div>
- <svg id="dchart" width="100%" height="230"></svg><div class="ins">${x.txt.map(t=>'<p>'+md(t)+'</p>').join('')}</div>
- <h3 style="margin-top:18px">${bigs.length?'Big hours and why'+(bigs.length>6?' (top 6 of '+bigs.length+')':''):'Most active hours'}</h3><div class="biglist">${list}</div>${m15}</div>`;
- bars($('dchart'),x.hours.map(h=>({x:short(h.h),v:h.rng,c:h.big?(h.kind=='news'?'var(--blue)':'var(--acc)'):'#d9d5cc',mark:h.kind=='news'?'📰':'',
-  tip:`<b>${h.l} MT</b><br>Range $${h.rng} · ${h.chg>=0?'▲':'▼'} $${Math.abs(h.chg)}<br>${h.x?h.x+'× normal<br>':''}${h.why}`})),{band:d=>['7p','8p','9p','10p','11p','12a','1a','2a','3a','4a','5a','6a'].includes(d.x)});
- $('dpanel').scrollIntoView({behavior:'smooth',block:'start'});
-}
-// top table
-let filt='all';
-const F=[['all','All'],['news','News'],['open','Session open'],['none','No clear reason'],['up','Up moves'],['dn','Down moves']];
-$('filters').innerHTML=F.map(f=>`<button data-f="${f[0]}" class="${f[0]=='all'?'on':''}">${f[1]}</button>`).join('');
-document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{filt=b.dataset.f;document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x==b));drawTop()});
-function drawTop(){const rows=G.top.filter(r=>filt=='all'||r.kind==filt||(filt=='up'&&r.chg>0)||(filt=='dn'&&r.chg<0));
- $('toptable').innerHTML='<tr><th>Date</th><th>Hour (MT)</th><th>Range</th><th>Move</th><th>Why</th></tr>'+rows.map(r=>`<tr class="click" data-d="${r.td}" data-m="${r.td.slice(0,7)}"><td>${fmtD(r.td)}</td><td>${r.l}</td><td><b>$${r.rng.toFixed(0)}</b></td><td class="${r.chg>=0?'up':'dn'}">${r.chg>=0?'▲':'▼'} $${Math.abs(r.chg).toFixed(0)}</td><td>${r.why}</td></tr>`).join('');
- document.querySelectorAll('#toptable tr.click').forEach(t=>t.onclick=()=>{openMonth(t.dataset.m,false);openDay(t.dataset.d)});}
-// weekly planner
-(function(){
- const W=G.wk, hl=h=>{const a=h%12||12;return a+(h<12?'a':'p')};
- const lvl=c=>!c?'closed':c.rng>=19?'act':c.rng>=15?'good':c.rng<10?'avoid':'quiet';
- const col={act:'var(--acc)',good:'#f7a57a',quiet:'#ece8e0',avoid:'#fbe4e4',closed:'repeating-linear-gradient(45deg,#ddd,#ddd 3px,#fff 3px,#fff 6px)'};
- const name={act:'Be active',good:'Good',quiet:'Quiet',avoid:'Avoid',closed:'Market closed'};
- let html='<div class="wk"><div></div>'+[...Array(24).keys()].map(h=>`<div class="hl">${hl(h)}</div>`).join('');
- W.forEach((d,di)=>{html+=`<div class="rl">${d.name.slice(0,3)}</div>`+d.cells.map((c,h)=>`<div class="c" data-d="${di}" data-h="${h}" style="background:${col[lvl(c)]}"></div>`).join('')});
- $('week').innerHTML=html+'</div>';
- document.querySelectorAll('.wk .c').forEach(e=>{const d=W[+e.dataset.d],h=+e.dataset.h,c=d.cells[h];
-  e.addEventListener('mousemove',ev=>showTip(ev,`<b>${d.name} ${hl(h)} to ${hl((h+1)%24)} MT</b><br>${name[lvl(c)]}`+(c?`<br>Typical range: $${c.rng}<br>Chance of a big move: ${c.p}%<br>Closed up: ${c.up}% of the time${d.name=='Sunday'&&h==16?'<br><i>Weekly reopen: gaps</i>':''}`:'')));
-  e.addEventListener('mouseleave',hideTip)});
- const wins=(cells,test)=>{const out=[];let st=null;for(let h=0;h<=24;h++){const ok=h<24&&test(cells[h]);if(ok&&st===null)st=h;if(!ok&&st!==null){out.push([st,h]);st=null}}return out};
- const t=x=>{const y=x%24,z=y%12||12;return z+(y<12?' AM':' PM')};
- const f=w=>t(w[0])+' to '+t(w[1]);
- $('plan').innerHTML='<div class="plan">'+W.map(d=>{
-  if(d.cells.every(c=>!c))return `<div class="row"><b>${d.name}</b><div class="hint">Market closed. Rest day.</div></div>`;
-  const act=wins(d.cells,c=>c&&c.rng>=19),good=wins(d.cells,c=>c&&c.rng>=15&&c.rng<19);
-  const note=d.name=='Sunday'?'<div class="hint">Market reopens 4 PM MT. The first hour is jumpy because of weekend gaps.</div>':d.name=='Friday'?'<div class="hint">Market closes for the weekend at 3 PM MT.</div>':'';
-  return `<div class="row"><b>${d.name}</b><div>${act.map(w=>`<span class="win">${f(w)}</span>`).join('')}${good.map(w=>`<span class="win g">${f(w)}</span>`).join('')}${note}</div></div>`}).join('')
-  +'</div><p class="hint" style="margin-top:10px">Orange = be active (typical hour $19 or more). Beige = good ($15 to $19). Everything else is quiet.</p>';
-})();
-
-function drawAll(){drawHours();drawNews()}
-drawAll();drawTop();openMonth(months[months.length-1],false);
-addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(drawAll,150)});
-</script>
+<script src="data.js?v=20261218c"></script>
+<script src="app.js?v=20261218c"></script>
 </body>
 </html>
