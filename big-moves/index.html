@@ -179,6 +179,16 @@ tr.click{cursor:pointer;transition:background .15s} tr.click:hover{background:#f
 .hl-t{font-weight:600;font-size:14px;line-height:1.4;margin-top:2px}
 @media(max-width:900px){.nl{grid-template-columns:1fr}}
 @media(max-width:700px){.g-grid{grid-template-columns:1fr 1fr}.g-grid .g-c:last-child{grid-column:span 2}}
+.pbs{background:#faf8f4;border-radius:12px;padding:10px 12px;margin-top:6px}
+.pb-h{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);font-weight:600;margin-bottom:6px}
+.pb{display:grid;grid-template-columns:130px 1fr 120px;gap:10px;align-items:center;padding:5px 6px;border-radius:8px}
+.pb.on{background:#fff;box-shadow:0 0 0 2px var(--ink)}
+.pb-l b{display:block;font-size:13px}.pb-l em{font-style:normal;font-size:11px;color:#888}
+.pb-bar{display:flex;height:24px;border-radius:7px;overflow:hidden;font-size:11px;font-weight:700;color:#fff}
+.pb-u{background:var(--up);display:flex;align-items:center;justify-content:center;transform-origin:left;animation:growx .8s var(--ease) both}
+.pb-d{background:var(--dn);display:flex;align-items:center;justify-content:center}
+.pb-n{font-size:11px;color:var(--mut)}.sm{background:#fff3cd;color:#8a6d00;border-radius:4px;padding:0 4px;font-weight:600}
+@media(max-width:700px){.pb{grid-template-columns:1fr;gap:4px}}
 /* faq + cta */
 .faq{max-width:760px}
 .faq details{border-bottom:1px solid var(--line);padding:4px 0}
@@ -323,6 +333,6 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
 <footer><div class="wrap">Built by Narendra Ogety. Data through Dec 17, 2026. Educational research, not financial advice.</div></footer>
 <script src="data.js?v=20261218e"></script>
 <script src="app.js?v=20261218f"></script>
-<script src="news.js?v=20261218f"></script>
+<script src="news.js?v=20261218g"></script>
 </body>
 </html>

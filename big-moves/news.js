@@ -15,24 +15,26 @@ const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const money=v=>(v<0?'-':'+')+'$'+Math.abs(v);
 const pct=(a,b)=>b?Math.round(a/b*100):null;
 
-function guide(f){
+function bar(up,dn,label,sub,on){const n=up+dn;if(!n)return '';const u=Math.round(up/n*100),d=100-u;
+  return `<div class="pb${on?' on':''}"><div class="pb-l"><b>${label}</b><em>${sub}</em></div>
+   <div class="pb-bar"><div class="pb-u" style="width:${u}%">${u>=18?'UP '+u+'%':''}</div><div class="pb-d" style="width:${d}%">${d>=18?'DOWN '+d+'%':''}</div></div>
+   <div class="pb-n">${up} up / ${dn} down${n<10?' <span class="sm">small sample</span>':''}</div></div>`}
+function guide(f,abw,released){
   const s=ST&&ST.stats[f];if(!s)return '<div class="g-row hint">No history for this release yet.</div>';
-  if(f=='FOMC')return `<div class="g-row"><b>Typical 30-min range: $${s.rng30}</b>. Direction depends on the Fed's tone (rate path, dots, press conference), not on a forecast number. Expect two-way swings.</div>`;
-  const all=ST.all,useAll=s.nsurp<8;
-  const bd=useAll?pct(all.b_down,all.nb):pct(s.b_down,s.nb),wu=useAll?pct(all.w_up,all.nw):pct(s.w_up,s.nw);
-  const bn=useAll?`all US news: ${all.b_down} of ${all.nb}`:`${s.b_down} of ${s.nb} times`+(s.b_avg!=null?`, avg ${money(s.b_avg)}`:'');
-  const wn=useAll?`all US news: ${all.w_up} of ${all.nw}`:`${s.w_up} of ${s.nw} times`+(s.w_avg!=null?`, avg ${money(s.w_avg)}`:'');
-  return `<div class="g-grid">
-   <div class="g-c dn"><span>If better for USD</span><b>Gold down ${bd!=null?bd+'%':'?'}</b><em>${bn}</em></div>
-   <div class="g-c up"><span>If worse for USD</span><b>Gold up ${wu!=null?wu+'%':'?'}</b><em>${wn}</em></div>
-   <div class="g-c"><span>Typical 30-min range</span><b>$${s.rng30}</b><em>${s.n} releases measured</em></div></div>`;
+  if(f=='FOMC')return `<div class="g-row"><b>Typical 30-min range: $${s.rng30}</b>. Direction depends on the Fed's tone (rate path, dots, press conference), not on a forecast number. Expect two-way swings.</div>`+bar(s.up,s.n-s.up,'Gold after Fed releases',`${s.n} releases`,false);
+  const st=released?(abw==1?'b':abw==2?'w':'z'):null;
+  return `<div class="pbs"><div class="pb-h"><span>Gold in the 30 min after the release</span><span>Typical range $${s.rng30}</span></div>
+   ${released?'':bar(s.up,s.n-s.up,'Before release','any result, '+s.n+' times',false)}
+   ${bar(s.b_up,s.b_down,'If better for USD','USD stronger',st=='b')}
+   ${bar(s.w_up,s.w_dn,'If worse for USD','USD weaker',st=='w')}
+   ${bar(s.z_up,s.nz-s.z_up,'If in line','no surprise',st=='z')}</div>`;
 }
 function verdict(e,f){
   if(!e.actual)return '';
   const s=ST&&ST.stats[f];
-  if(!e.abw)return `<div class="verdict n">Actual ${esc(e.actual)} vs forecast ${esc(e.forecast||'none')}: in line. No clear dollar surprise.</div>`;
-  const better=e.abw==1,p=s?(better?pct(s.b_down,s.nb):pct(s.w_up,s.nw)):null;
-  return `<div class="verdict ${better?'dn':'up'}">Actual <b>${esc(e.actual)}</b> vs forecast ${esc(e.forecast)}: <b>${better?'better':'worse'} for USD</b>, so gold bias is <b>${better?'DOWN':'UP'}</b>${p!=null?` (happened ${p}% of the time before)`:''}.</div>`;
+  if(!e.abw)return `<div class="verdict n">Actual <b>${esc(e.actual)}</b> vs forecast ${esc(e.forecast||'none')}: in line with forecast. USD neutral.${s&&s.nz?` Gold went up ${Math.round(s.z_up/s.nz*100)}% of the time after in-line releases.`:''}</div>`;
+  const better=e.abw==1,up=s?(better?s.b_up:s.w_up):0,dn=s?(better?s.b_down:s.w_dn):0,n=up+dn;
+  return `<div class="verdict ${better?'dn':'up'}">Actual <b>${esc(e.actual)}</b> vs forecast ${esc(e.forecast)}: <b>USD ${better?'STRONGER':'WEAKER'}</b> than expected.${n?` History: gold <b>UP ${Math.round(up/n*100)}% / DOWN ${Math.round(dn/n*100)}%</b> in the next 30 min (${n} times).`:''}</div>`;
 }
 function past(f){
   if(!ST)return '';const r=ST.recent.filter(x=>x[1]==f).slice(-3).reverse();if(!r.length)return '';
@@ -55,7 +57,7 @@ function drawCal(){
       <div class="ev-n"><i class="imp ${hi?'h':'m'}"></i>${g.items.map(x=>esc(x.title)).join(', ')}</div></div>
       ${g.f?`<span class="fam">${g.f}</span>`:''}</div>
       <div class="ev-d">${g.items.map(x=>`<span>${esc(x.title.replace(/ m\/m| y\/y| q\/q/,m=>m))}: F <b>${esc(x.forecast||'-')}</b> P ${esc(x.previous||'-')}${x.actual?` A <b>${esc(x.actual)}</b>`:''}</span>`).join('')}</div>
-      ${verdict(main,g.f)}${g.f?guide(g.f):''}${g.f?past(g.f):''}</div>`};
+      ${verdict(main,g.f)}${g.f?guide(g.f,main.abw,!!main.actual):''}${g.f?past(g.f):''}</div>`};
   box.innerHTML=(up.length?up.slice(0,8).map(card).join(''):'<div class="hint">No more high or medium USD events this week.</div>')
    +(done.length?`<details class="donebox"><summary>Earlier this week (${done.length})</summary>${done.map(card).join('')}</details>`:'')
    +`<div class="hint" style="margin-top:10px">Source: Forex Factory calendar (USD, high and medium impact). Actuals for jobs, CPI, PPI and JOLTS from the US Bureau of Labor Statistics. Updated ${WK.updated?ago(Date.parse(WK.updated)/1000):''}.</div>`;
