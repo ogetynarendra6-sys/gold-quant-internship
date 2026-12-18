@@ -14,15 +14,15 @@ ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class=
  <div class="ai-head"><div><b>Ask Gold Hours AI</b><small id="aiSub">Open-source model, runs in your browser</small></div><button class="ai-x" id="aiX" aria-label="Close">&times;</button></div>
  <div class="ai-body" id="aiBody">
   <div class="ai-start" id="aiStart">
-   <p>Ask about today's news, the best hours to trade, or how gold reacts to US data. Answers use this page's live data.</p>
+   <p><b>Quick questions below answer instantly.</b> For your own questions, start the AI.</p>
    <p class="hint">The AI model (Qwen3.5, open source) downloads once to your browser, then works privately on your device. Nothing you type is sent to a server. Works best in Chrome or Edge on a laptop.</p>
    <div class="ai-btns"><button class="btn p" data-m="fast">Start AI <span class="hint2">${MODELS.fast[2]}</span></button><button class="btn s" data-m="smart">Smarter <span class="hint2">${MODELS.smart[2]}</span></button></div>
    <div class="ai-prog" id="aiProg" hidden><div class="ai-pb"><i id="aiBar"></i></div><div class="hint" id="aiPt">Starting...</div></div>
   </div>
   <div id="aiMsgs"></div>
  </div>
- <div class="ai-chips" id="aiChips" hidden>${QS.map(q=>`<button>${esc(q)}</button>`).join('')}</div>
- <form class="ai-in" id="aiForm"><input id="aiQ" placeholder="Ask about gold, news, hours..." autocomplete="off" disabled><button id="aiSend" disabled aria-label="Send">&rarr;</button></form>
+ <div class="ai-chips" id="aiChips">${QS.map(q=>`<button>${esc(q)}</button>`).join('')}</div>
+ <form class="ai-in" id="aiForm"><input id="aiQ" placeholder="Ask about gold, news, hours..." autocomplete="off"><button id="aiSend" aria-label="Send">&rarr;</button></form>
  <div class="ai-foot">AI can be wrong. Educational research, not financial advice.</div>
 </div>`;
 document.body.appendChild(ui);
@@ -67,8 +67,25 @@ WEEKLY PLAN (orange = be active, typical hour $19+; beige = good $15-19):
 ${plan}
 ${news}`.slice(0,7000);
 }
-async function ask(q){
-  if(!engine||busy||!q.trim())return;busy=true;$('aiQ').value='';add('me',q);
+
+function instant(i){
+  if(i==0){const t=window.newsToday&&window.newsToday();if(!t)return 'News is still loading, try again in a few seconds.';
+    if(!t.length)return 'No high or medium impact US news today. Gold usually follows the normal hourly pattern (see the weekly plan).';
+    return "**Today's US news:**\n"+t.map(x=>{const g=x.gc;const fav=g?(g.p>=55?'Gold favoured':g.p<=45?'USD favoured':'coin flip'):'no history';
+      return `- **${x.time}** ${x.name}${x.hi?' (high impact)':''}: ${g?`Gold ${g.p}% / USD ${100-g.p}%, ${fav}`:'no history'}${x.actual?` (actual ${x.actual}, ${x.abw==1?'USD stronger':x.abw==2?'USD weaker':'in line'})`:x.future?'':' (released)'}`}).join('\n')+'\n\nChances are for the 30 minutes after each release, from 17 months of history. Not financial advice.'}
+  if(i==1){const r=document.querySelector('#plan .row.today');if(!r)return 'See the weekly plan section above.';
+    const act=[...r.querySelectorAll('.win:not(.g)')].map(x=>x.textContent),good=[...r.querySelectorAll('.win.g')].map(x=>x.textContent),h=[...r.querySelectorAll('.hint')].map(x=>x.textContent).join(' ');
+    return `**Today (${r.querySelector('b').textContent}):**\n- Be active: ${act.join(', ')||'none'}\n- Good: ${good.join(', ')||'none'}${h?'\n'+h:''}\n\nOutside these windows gold usually moves less than $15 an hour.`}
+  if(i==2){const s=window.newsFam&&window.newsFam('NFP');if(!s)return 'Loading...';const p=(a,b)=>b?Math.round(a/b*100)+'%':'-';
+    return `**NFP (US jobs report), last 17 months, 30 min after release:**\n- Typical range: **$${s.rng30}** (one of the biggest news moves)\n- Jobs stronger than forecast (USD stronger): gold fell **${s.b_down} of ${s.b_down+s.b_up}** times\n- Jobs weaker (USD weaker): gold rose **${s.w_up} of ${s.w_up+s.w_dn}** times\n- Small sample, so treat it as a tendency. Not financial advice.`}
+  if(i==3){const c=document.querySelectorAll('#take .card')[4];return (c?'**'+c.querySelector('h3').textContent+'.** '+c.querySelector('p').textContent+'\n\n':'')+'Also avoid the first minutes after big news if you are not ready for $40+ swings, and the Saturday-Sunday market close.'}
+  return null;
+}
+async function ask(q,idx){
+  if(busy||!q.trim())return;
+  if(idx!=null){add('me',q);add('ai',instant(idx));return}
+  if(!engine){add('me',q);$('aiQ').value='';add('ai','For your own questions, press **Start AI** above (first time downloads the model). The quick questions below answer instantly.');$('aiStart').hidden=false;return}
+  busy=true;$('aiQ').value='';add('me',q);
   const out=add('ai','');out.classList.add('typing');
   const sys=`You are Gold Hours AI, the assistant on a gold (XAUUSD) research website built by Narendra Ogety.
 Answer ONLY from the DATA below. Use the user's time zone shown in DATA. Keep answers short (under 120 words), clear, with the numbers from DATA.
@@ -87,6 +104,6 @@ ${context()}`;
   out.classList.remove('typing');busy=false;$('aiQ').focus();
 }
 $('aiForm').onsubmit=e=>{e.preventDefault();ask($('aiQ').value)};
-$('aiChips').querySelectorAll('button').forEach(b=>b.onclick=()=>ask(b.textContent));
+$('aiChips').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>ask(b.textContent,i));
 window.gmAIContext=context;
 })();
