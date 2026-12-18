@@ -58,6 +58,14 @@ tr.click{cursor:pointer} tr.click:hover{background:#fff8f3}
 .tip{position:fixed;pointer-events:none;background:#111;color:#fff;font-size:13px;padding:8px 10px;border-radius:8px;opacity:0;transition:opacity .1s;max-width:280px;z-index:9}
 .biglist .row{display:grid;grid-template-columns:130px 90px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .biglist .row:last-child{border:0}
+.wk{display:grid;grid-template-columns:90px repeat(24,minmax(26px,1fr));gap:3px;min-width:760px}
+.wk .c{height:34px;border-radius:5px}
+.wk .rl{font-weight:600;font-size:14px;align-self:center}
+.wk .hl{font-size:11px;color:#888;text-align:center}
+.plan .row{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.plan .row:last-child{border:0}
+.win{display:inline-block;background:var(--soft);color:#b4470f;font-weight:600;border-radius:99px;padding:3px 10px;margin:2px 6px 2px 0;font-size:14px}
+.win.g{background:#f6f1ea;color:#7a5a3a;font-weight:500}
 footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
 @media(max-width:800px){h1{font-size:30px}.stats{grid-template-columns:repeat(2,1fr)}.take{grid-template-columns:1fr}.months{grid-template-columns:repeat(3,1fr)}.biglist .row{grid-template-columns:1fr}}
 </style>
@@ -75,6 +83,14 @@ footer{padding:36px 0 60px;color:var(--mut);font-size:14px}
   <h2>Key takeaways</h2>
   <p class="lead">What the numbers say, in plain words.</p>
   <div class="take" id="take"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Weekly plan: when to be at the screen</h2>
+  <p class="lead">Every day of the week, every hour (Mountain Time). Darker = gold usually moves more in that hour. Hover a box for the numbers.</p>
+  <div class="card" style="overflow-x:auto"><div id="week"></div>
+  <div class="legend"><span><i style="background:var(--acc)"></i>Be active (big moves likely)</span><span><i style="background:#f7a57a"></i>Good</span><span><i style="background:#ece8e0"></i>Quiet</span><span><i style="background:#fbe4e4"></i>Avoid (thin, wide spreads)</span><span><i style="background:repeating-linear-gradient(45deg,#ddd,#ddd 3px,#fff 3px,#fff 6px)"></i>Market closed</span></div></div>
+  <div class="card" style="margin-top:14px"><h3>Your weekly schedule</h3><div id="plan"></div></div>
 </div></section>
 
 <section><div class="wrap">
@@ -224,6 +240,29 @@ document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{filt=b.da
 function drawTop(){const rows=G.top.filter(r=>filt=='all'||r.kind==filt||(filt=='up'&&r.chg>0)||(filt=='dn'&&r.chg<0));
  $('toptable').innerHTML='<tr><th>Date</th><th>Hour (MT)</th><th>Range</th><th>Move</th><th>Why</th></tr>'+rows.map(r=>`<tr class="click" data-d="${r.td}" data-m="${r.td.slice(0,7)}"><td>${fmtD(r.td)}</td><td>${r.l}</td><td><b>$${r.rng.toFixed(0)}</b></td><td class="${r.chg>=0?'up':'dn'}">${r.chg>=0?'▲':'▼'} $${Math.abs(r.chg).toFixed(0)}</td><td>${r.why}</td></tr>`).join('');
  document.querySelectorAll('#toptable tr.click').forEach(t=>t.onclick=()=>{openMonth(t.dataset.m,false);openDay(t.dataset.d)});}
+// weekly planner
+(function(){
+ const W=G.wk, hl=h=>{const a=h%12||12;return a+(h<12?'a':'p')};
+ const lvl=c=>!c?'closed':c.rng>=19?'act':c.rng>=15?'good':c.rng<10?'avoid':'quiet';
+ const col={act:'var(--acc)',good:'#f7a57a',quiet:'#ece8e0',avoid:'#fbe4e4',closed:'repeating-linear-gradient(45deg,#ddd,#ddd 3px,#fff 3px,#fff 6px)'};
+ const name={act:'Be active',good:'Good',quiet:'Quiet',avoid:'Avoid',closed:'Market closed'};
+ let html='<div class="wk"><div></div>'+[...Array(24).keys()].map(h=>`<div class="hl">${hl(h)}</div>`).join('');
+ W.forEach((d,di)=>{html+=`<div class="rl">${d.name.slice(0,3)}</div>`+d.cells.map((c,h)=>`<div class="c" data-d="${di}" data-h="${h}" style="background:${col[lvl(c)]}"></div>`).join('')});
+ $('week').innerHTML=html+'</div>';
+ document.querySelectorAll('.wk .c').forEach(e=>{const d=W[+e.dataset.d],h=+e.dataset.h,c=d.cells[h];
+  e.addEventListener('mousemove',ev=>showTip(ev,`<b>${d.name} ${hl(h)} to ${hl((h+1)%24)} MT</b><br>${name[lvl(c)]}`+(c?`<br>Typical range: $${c.rng}<br>Chance of a big move: ${c.p}%<br>Closed up: ${c.up}% of the time${d.name=='Sunday'&&h==16?'<br><i>Weekly reopen: gaps</i>':''}`:'')));
+  e.addEventListener('mouseleave',hideTip)});
+ const wins=(cells,test)=>{const out=[];let st=null;for(let h=0;h<=24;h++){const ok=h<24&&test(cells[h]);if(ok&&st===null)st=h;if(!ok&&st!==null){out.push([st,h]);st=null}}return out};
+ const t=x=>{const y=x%24,z=y%12||12;return z+(y<12?' AM':' PM')};
+ const f=w=>t(w[0])+' to '+t(w[1]);
+ $('plan').innerHTML='<div class="plan">'+W.map(d=>{
+  if(d.cells.every(c=>!c))return `<div class="row"><b>${d.name}</b><div class="hint">Market closed. Rest day.</div></div>`;
+  const act=wins(d.cells,c=>c&&c.rng>=19),good=wins(d.cells,c=>c&&c.rng>=15&&c.rng<19);
+  const note=d.name=='Sunday'?'<div class="hint">Market reopens 4 PM MT. The first hour is jumpy because of weekend gaps.</div>':d.name=='Friday'?'<div class="hint">Market closes for the weekend at 3 PM MT.</div>':'';
+  return `<div class="row"><b>${d.name}</b><div>${act.map(w=>`<span class="win">${f(w)}</span>`).join('')}${good.map(w=>`<span class="win g">${f(w)}</span>`).join('')}${note}</div></div>`}).join('')
+  +'</div><p class="hint" style="margin-top:10px">Orange = be active (typical hour $19 or more). Beige = good ($15 to $19). Everything else is quiet.</p>';
+})();
+
 function drawAll(){drawHours();drawNews()}
 drawAll();drawTop();openMonth(months[months.length-1],false);
 addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(drawAll,150)});
