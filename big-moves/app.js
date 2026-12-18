@@ -61,7 +61,7 @@ let ALLZ=[];try{ALLZ=Intl.supportedValuesOf('timeZone')}catch(e){ALLZ=[]}
 C.push(['Other (all time zones)',ALLZ.map(z=>[z.replace(/_/g,' '),z])]);
 
 // ---------- local time engine ----------
-let TZ,TZLABEL,L,M=0,ORDER,P,REOPEN;
+let TZ,TZLABEL,L,M=0,ORDER,P,REOPEN,WEEK,NOW;
 function localize(tz){
   const f=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour:'numeric',minute:'numeric',hour12:false,weekday:'short',year:'numeric',month:'2-digit',day:'2-digit'});
   const W={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
@@ -93,7 +93,7 @@ function bars(svg,items,opt={}){
   for(let k=0;k<=4;k++){const v=max/4*k;el('line',{x1:Lm,x2:W-Rm,y1:y(v),y2:y(v),stroke:'#eee'},svg);el('text',{x:Lm-6,y:y(v)+4,'text-anchor':'end','font-size':11,fill:'#999'},svg,'$'+v.toFixed(0))}
   const ev=opt.every||(W<600?3:(items.length>24?2:1));
   items.forEach((d,i)=>{
-    const r=el('rect',{x:Lm+i*bw+bw*.15,y:y(Math.max(d.v,0)),width:bw*.7,height:Math.max(1,y(0)-y(Math.max(d.v,0))),rx:3,fill:d.c||'var(--acc)',style:'cursor:'+(d.click?'pointer':'default')},svg);
+    const r=el('rect',{x:Lm+i*bw+bw*.15,y:y(Math.max(d.v,0)),width:bw*.7,height:Math.max(1,y(0)-y(Math.max(d.v,0))),rx:3,fill:d.c||'var(--acc)',class:'grow',style:'animation-delay:'+(i*22)+'ms;cursor:'+(d.click?'pointer':'default')},svg);
     r.addEventListener('mousemove',e=>showTip(e,d.tip));r.addEventListener('mouseleave',hideTip);if(d.click)r.addEventListener('click',d.click);
     if(d.mark)el('text',{x:Lm+i*bw+bw/2,y:y(Math.max(d.v,0))-4,'text-anchor':'middle','font-size':11},svg,d.mark);
     if(i%ev==0)el('text',{x:Lm+i*bw+bw/2,y:H-B+16,'text-anchor':'middle','font-size':11,fill:'#777'},svg,d.x);
@@ -120,10 +120,11 @@ function renderAll(){
   const cpiT=exactLocal(G.newsat.find(x=>x[1].startsWith('CPI'))[0]);
   const ups=open.filter(p=>p.h!=REOPEN).map(p=>p.up);
   const blockL=tLabel(b0)+' to '+tLabel(b1+1);
-  $('hero').textContent=`Gold moves most between ${tLabel(b0)} and ${tLabel(b1+1)}, ${TZLABEL} time.`;
+  $('hero').innerHTML=`Gold moves most from<br><span class="hl">${tLabel(b0)} to ${tLabel(b1+1)}</span><small>${TZLABEL} time</small>`;
   $('tzname').textContent=TZLABEL+' time';
   $('r0').textContent=fmtD(G.TD[0]); $('r1').textContent=fmtD(G.TD[G.TD.length-1]);
-  $('stats').innerHTML=[[blockL,'Busiest 3 hours of the day'],['$'+Math.max(...open.map(p=>p.rng)).toFixed(0)+' / hr','Typical range in the busiest hour'],[(fomc.rng/fomc.base).toFixed(1)+'x','Fed decision hour vs a normal day'],[G.TD.length+' days','Trading days analysed']].map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+  const busy=Math.max(...open.map(p=>p.rng));
+  $('stats').innerHTML=[[N,0,'','','Trading hours measured'],[G.TD.length,0,'','','Trading days analysed'],[busy,0,'$','/hr','Typical range, busiest hour'],[fomc.rng/fomc.base,1,'','x','Fed decision hour vs normal']].map(s=>`<div class="stat"><b data-n="${s[0]}" data-d="${s[1]}" data-pre="${s[2]}" data-suf="${s[3]}">${s[2]}${(+s[0]).toLocaleString('en-US',{minimumFractionDigits:s[1],maximumFractionDigits:s[1]})}${s[3]}</b><span>${s[4]}</span></div>`).join('');
   const sh=opensAt('Shanghai');
   const take=[
    [`The main event: ${blockL}`,`US data (${cpiT}), the COMEX gold open and the New York stock open stack up here. These hours average <b>$${Math.min(...[0,1,2].map(k=>open[best.s+k].rng)).toFixed(0)} to $${Math.max(...[0,1,2].map(k=>open[best.s+k].rng)).toFixed(0)}</b> per hour and hold <b>${Math.round(blockBig/allBig*100)}%</b> of all big hours.`],
@@ -133,28 +134,29 @@ function renderAll(){
    [`Avoid ${rangeL(thin.h)}`,`This is the last hour before the daily break. Volume collapses and spreads are the widest of the day (${thin.sp.toFixed(0)} points vs ${tight.sp.toFixed(0)} at ${tLabel(tight.h)}).`],
    ['Weekdays are similar',`Median daily range: ${Object.entries(G.wd).map(([k,v])=>k.slice(0,3)+' $'+v.toFixed(0)).join(', ')}. Wednesday is slightly wilder (Fed days are Wednesdays). The hour matters far more than the day.`]];
   $('take').innerHTML=take.map((t,i)=>`<div class="card"><div class="n">${String(i+1).padStart(2,'0')}</div><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
-  drawHours(); drawNews(); drawWeek(); drawMonths(); drawTop();
+  drawHours(); drawNews(); drawWeek(); drawMonths(); drawTop(); drawLive(); if(window.fxCount)fxCount();
 }
 function drawHours(){
   const items=ORDER.map(h=>{const p=P[h];return{x:shortH(h),v:p.rng,c:colr(p.rng),tip:`<b>${rangeL(h)}</b><br>Typical range: $${p.rng}<br>Big hours: ${p.big}<br>Activity (ticks): ${Math.round(p.tv).toLocaleString()}<br>Spread: ${p.sp} pts<br>Closed up: ${p.up}% of the time`}});
   const svg=$('hourchart'),g=bars(svg,items),W=svg.clientWidth;
   const marks=[['Reopen',REOPEN],['Shanghai',opensAt('Shanghai')],['London',opensAt('London open')],['US news',toL(G.newsat.find(x=>x[1].startsWith('CPI'))[0]).h],['NY open',opensAt('New York stock')]];
+  const nw=nowLocal(),ni=ORDER.indexOf(nw.h);if(ni>=0){const r=svg.querySelectorAll('rect')[ni];if(r){r.setAttribute('stroke','#0f0f0f');r.setAttribute('stroke-width','2')}el('text',{x:g.Lm+ni*g.bw+g.bw/2,y:+svg.getAttribute('height')-2,'text-anchor':'middle','font-size':10,'font-weight':700,fill:'#0f0f0f'},svg,'NOW')}
   const used={};marks.forEach(([n,h])=>{const i=ORDER.indexOf(h);if(i<0)return;if(W<600&&(n=='Reopen'||n=='London'))return;const row=used[i-1]||used[i]?40:26;used[i]=1;el('text',{x:g.Lm+i*g.bw+g.bw/2,y:row,'text-anchor':'middle','font-size':10,fill:'#b4470f','font-weight':600},svg,n)});
 }
 function drawNews(){const svg=$('newschart');svg.innerHTML='';const W=svg.clientWidth||900,rowH=44,Lm=90,max=Math.max(...G.nn.map(n=>n.rng))*1.1,sx=v=>Lm+(W-Lm-(W<600?150:290))*v/max;
  G.nn.forEach((n,i)=>{const y=14+i*rowH;el('text',{x:0,y:y+20,'font-size':14,'font-weight':600},svg,n.n);
-  el('rect',{x:Lm,y:y,width:sx(n.base)-Lm,height:14,rx:3,fill:'#d9d5cc'},svg);el('rect',{x:Lm,y:y+17,width:sx(n.rng)-Lm,height:14,rx:3,fill:'var(--blue)'},svg);
+  el('rect',{x:Lm,y:y,width:sx(n.base)-Lm,height:14,rx:3,fill:'#d9d5cc',class:'growx',style:'animation-delay:'+(i*90)+'ms'},svg);el('rect',{x:Lm,y:y+17,width:sx(n.rng)-Lm,height:14,rx:3,fill:'var(--blue)',class:'growx',style:'animation-delay:'+(i*90+60)+'ms'},svg);
   el('text',{x:sx(n.base)+6,y:y+11,'font-size':12,fill:'#777'},svg,`$${n.base} normal`);
   el('text',{x:sx(n.rng)+6,y:y+28,'font-size':12,fill:'var(--blue)','font-weight':600},svg,`$${n.rng} on news (${(n.rng/n.base).toFixed(1)}x, ${n.cnt} releases)`)});
  svg.setAttribute('height',14+G.nn.length*rowH)}
 function drawWeek(){
   const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-  const cells=names.map((_,wd)=>profile(i=>L[i].wd==wd));
+  const cells=names.map((_,wd)=>profile(i=>L[i].wd==wd));WEEK=cells;NOW=nowLocal();
   const lvl=c=>c.closed||c.n<5?'closed':c.rng>=19?'act':c.rng>=15?'good':c.rng<10?'avoid':'quiet';
   const col={act:'var(--acc)',good:'#f7a57a',quiet:'#ece8e0',avoid:'#fbe4e4',closed:'repeating-linear-gradient(45deg,#ddd,#ddd 3px,#fff 3px,#fff 6px)'};
   const nm={act:'Be active',good:'Good',quiet:'Quiet',avoid:'Avoid',closed:'Market closed'};
   let html='<div class="wk"><div></div>'+[...Array(24).keys()].map(h=>`<div class="hl">${shortH(h)}</div>`).join('');
-  names.forEach((n,di)=>{html+=`<div class="rl">${n.slice(0,3)}</div>`+cells[di].map((c,h)=>`<div class="c" data-d="${di}" data-h="${h}" style="background:${col[lvl(c)]}"></div>`).join('')});
+  names.forEach((n,di)=>{html+=`<div class="rl">${n.slice(0,3)}</div>`+cells[di].map((c,h)=>`<div class="c${NOW&&NOW.wd==di&&NOW.h==h?' now':''}" data-d="${di}" data-h="${h}" style="--i:${di*24+h};background:${col[lvl(c)]}"></div>`).join('')});
   $('week').innerHTML=html+'</div>';
   document.querySelectorAll('.wk .c').forEach(e=>{const di=+e.dataset.d,h=+e.dataset.h,c=cells[di][h];
     e.addEventListener('mousemove',ev=>showTip(ev,`<b>${names[di]} ${rangeL(h)}</b><br>${nm[lvl(c)]}`+(lvl(c)!='closed'?`<br>Typical range: $${c.rng}<br>Chance of a big move: ${c.p}%<br>Closed up: ${c.up}% of the time`:'')));e.addEventListener('mouseleave',hideTip)});
@@ -162,12 +164,12 @@ function drawWeek(){
   const f=w=>tLabel(w[0])+' to '+tLabel(w[1]);
   const firstOpen=cs=>cs.findIndex(c=>lvl(c)!='closed'), lastOpen=cs=>23-[...cs].reverse().findIndex(c=>lvl(c)!='closed');
   $('plan').innerHTML='<div class="plan">'+names.map((n,di)=>{const cs=cells[di];
-    if(cs.every(c=>lvl(c)=='closed'))return `<div class="row"><b>${n}</b><div class="hint">Market closed. Rest day.</div></div>`;
+    if(cs.every(c=>lvl(c)=='closed'))return `<div class="row${NOW&&NOW.wd==di?' today':''}"><b>${n}</b><div class="hint">Market closed. Rest day.</div></div>`;
     const act=wins(cs,c=>c.rng>=19),good=wins(cs,c=>c.rng>=15&&c.rng<19);
     const fo=firstOpen(cs),lo=lastOpen(cs);let note='';
     if(lvl(cs[0])=='closed'&&fo>0)note=`<div class="hint">Market opens ${tLabel(fo)}. The first hour after the weekend is jumpy because of gaps.</div>`;
     else if(lvl(cs[23])=='closed'&&lo<23&&cells[(di+1)%7].every(c=>lvl(c)=='closed'))note=`<div class="hint">Market closes for the weekend at ${tLabel(lo+1)}.</div>`;
-    return `<div class="row"><b>${n}</b><div>${[...act.map(w=>[w,'']),...good.map(w=>[w,' g'])].sort((x,y)=>x[0][0]-y[0][0]).map(([w,c])=>`<span class="win${c}">${f(w)}</span>`).join('')}${(!act.length&&!good.length)?'<span class="hint">Mostly quiet.</span>':''}${note}</div></div>`}).join('')
+    return `<div class="row${NOW&&NOW.wd==di?' today':''}"><b>${n}</b><div>${[...act.map(w=>[w,'']),...good.map(w=>[w,' g'])].sort((x,y)=>x[0][0]-y[0][0]).map(([w,c])=>`<span class="win${c}">${f(w)}</span>`).join('')}${(!act.length&&!good.length)?'<span class="hint">Mostly quiet.</span>':''}${note}</div></div>`}).join('')
     +'</div><p class="hint" style="margin-top:10px">Orange = be active (typical hour $19 or more). Beige = good ($15 to $19). Everything else is quiet.</p>';
 }
 // months / days
@@ -234,7 +236,7 @@ function setTZ(tz,push){
   try{localStorage.setItem('gm_tz',tz)}catch(e){}
   if(push){const u=new URL(location);u.searchParams.set('tz',tz);history.replaceState(null,'',u)}
   const now=new Date().toLocaleTimeString('en-US',{timeZone:tz,hour:'numeric',minute:'2-digit',timeZoneName:'short'});
-  $('tznow').textContent='Now: '+now;
+  $('tznow').textContent='Now '+now;
   localize(tz);renderAll();
 }
 cSel.onchange=()=>{const ci=+cSel.value;fillZones(ci);setTZ(zSel.value,true)};
@@ -245,3 +247,46 @@ if(!start)start=Intl.DateTimeFormat().resolvedOptions().timeZone||'America/New_Y
 try{new Intl.DateTimeFormat('en-US',{timeZone:start})}catch(e){start='America/New_York'}
 setTZ(start,false);
 addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(()=>{drawHours();drawNews()},150)});
+
+// ---------- live "right now" card ----------
+function nowLocal(){if(!TZ)return null;const W={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};const p={};
+  for(const x of new Intl.DateTimeFormat('en-US',{timeZone:TZ,hour:'numeric',hour12:false,weekday:'short'}).formatToParts(new Date(Date.now()-M*60000)))p[x.type]=x.value;
+  return{wd:W[p.weekday],h:+p.hour%24}}
+function drawLive(){
+  const n=nowLocal();if(!n||!WEEK)return;NOW=n;
+  const lv=c=>c.closed||c.n<5?'closed':c.rng>=19?'act':c.rng>=15?'good':c.rng<10?'avoid':'quiet';
+  const nm={act:'Be active',good:'Good',quiet:'Quiet',avoid:'Avoid',closed:'Market closed'};
+  const c=WEEK[n.wd][n.h],l=lv(c);
+  let nx=null;for(let k=1;k<=168;k++){const wd=(n.wd+Math.floor((n.h+k)/24))%7,h=(n.h+k)%24;if(lv(WEEK[wd][h])=='act'){nx={wd,h,k};break}}
+  const dn=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const nxT=nx?(nx.wd==n.wd&&nx.k<24?'today':nx.wd==(n.wd+1)%7&&nx.k<48?'tomorrow':dn[nx.wd])+' at '+tLabel(nx.h):'';
+  const inH=nx&&nx.k<24?`in about ${nx.k} hour${nx.k>1?'s':''}`:'';
+  const head=l=='closed'?'The gold market is closed right now':`This hour gold usually moves <span class="num">$${c.rng.toFixed(0)}</span>`;
+  const today=WEEK[n.wd],mx=Math.max(1,...today.map(y=>y.closed?0:y.rng));
+  const bars=today.map((x,h)=>{const v=lv(x),ht=v=='closed'?4:Math.max(6,x.rng/mx*100);return `<i class="${v=='act'?'a':v=='good'?'g':''}${h==n.h?' now':''}" style="height:${ht}%;animation-delay:${h*30}ms" title="${rangeL(h)}"></i>`}).join('');
+  $('live').innerHTML=`<div class="top"><div><div class="k"><span class="dot"></span>Right now, ${dn[n.wd]} ${rangeL(n.h)}</div><div class="big">${head}<span class="lvl ${l}">${nm[l]}</span></div></div>
+   <div class="nx">${l=='act'?'<b>This is a prime window.</b><br>Big moves are most likely now.':nx?`Next prime window<br><b>${nxT}</b>${inH?' ('+inH+')':''}`:''}</div></div>
+   <div class="spark">${bars}</div><div class="sparkx">${today.map((_,h)=>`<span>${h%3==0?shortH(h):''}</span>`).join('')}</div>
+   <div class="hint" style="margin-top:8px">Typical range for each hour on ${dn[n.wd]}s. Orange = be active.</div>`;
+}
+setInterval(()=>{const n=nowLocal();if(n&&NOW&&(n.h!=NOW.h||n.wd!=NOW.wd)){drawWeek();drawLive();drawHours()}
+  const t=new Date().toLocaleTimeString('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit',timeZoneName:'short'});$('tznow').textContent='Now '+t},30000);
+
+// ---------- effects ----------
+(function(){
+  const prog=$('prog'),nav=$('nav');
+  const onScroll=()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100)+'%';nav.classList.toggle('sc',h.scrollTop>10)};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05,rootMargin:'0px 0px -60px 0px'});
+    document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
+    const links=[...document.querySelectorAll('.links a')];
+    const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+    links.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)so.observe(t)});
+  }else document.querySelectorAll('.reveal').forEach(x=>x.classList.add('in'));
+  let counted=false;
+  window.fxCount=function(){if(reduce||counted)return;counted=true;document.querySelectorAll('.stat b[data-n]').forEach(b=>{const n=+b.dataset.n,d=+b.dataset.d,t0=performance.now(),dur=1400;
+    const f=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);b.textContent=b.dataset.pre+(n*e).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+b.dataset.suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})};
+  fxCount();
+})();
