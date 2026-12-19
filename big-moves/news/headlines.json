@@ -1,11 +1,29 @@
 {
-"updated": "2026-12-19T18:20:18+00:00",
+"updated": "2026-12-19T19:05:01+00:00",
 "items": [
+{
+"t": 1797706496,
+"title": "Byron Donalds cautions interest rates will crimp feds’ ability to help states",
+"src": "Florida Politics",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYU56V0djdDgxV3ZJeTdFWEZHNUNZQUhtaURMRW5McmUtWkd3TGhrSFpOZjZyVDgyU3pZeTFHZ1RPVUVaVUptSXdKdXlIMDJUOTdyblBnSkt0X0VKbVZkZldXMUY3Q2ljTVp4VldYMXNLaUJKS1g2Y0JNekswTlZsRDFWb0tWODktZVZiTHlnbWE2QldwUlRnd2hOSGJwTXg4VXZlYUlSczZBbFpFVnVLdmxtZTRqZ0VPNXFCV3Fn?oc=5",
+"tags": [
+"Fed"
+]
+},
 {
 "t": 1797703220,
 "title": "Tom Selleck-backed gold company to pay $6.1M after SEC says it scared retirees out of stocks and into coins marked up as much as 180%",
-"src": "moneywise.com",
+"src": "Investor Junkie",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUJzNzJMMzlHSE9CRVpBVUtGcGVzUmxLZEt3enhSZUhPaTJwaWh5SDhwZUNvSFJSWDBmQXpMVHlFZjg3Qzk1RkNtQ012S1NtVUNpV2loYkN3LWZLLW9FTnFCODQtSDIyTEVPNHB0STQ4al9rV1JuNjZsTzJjNUp1VDZ0MDFscHJtRFhnbkhjNmE?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"t": 1797701830,
+"title": "Gold, Silver Prices Rebound On December 15; MCX Rates Rise Nearly 1%",
+"src": "BW Businessworld",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2cybEhwUnJ5ek9velpJT1BsYkxuUmNDNjRNSU9ZN2xLaGpEbnpUR1pwRkYteWRWMkJIQ2NReGhJd2NtX2Ftc2gtWWRVV09yRFNRTTdyMzBkZk1UVDd2MUVZYzhBQURFQk5BdVpySl82TFNZZEktNjJjXzRkSU1tV0lwUGZUYjlhYU5MYlB4VXJ3Q1hSS3l6WExaWlZWOFYzQV9kYTVycEY1UUMxQ2c?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -35,6 +53,15 @@
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2RuVXVqVXZvOXZHMG9IeEt5VXh0Rjg4djE5SUUxSEw1TDRZWjg0QVg4ZVRIMGJ1Z281MWlnT3ViREFPQmhCOFFxTDlHZEd4bFE3N29JYmhlMG9USC1SUmliV21hS1RtaGRLQTJJYnFLWnhnV0UtRG90QzJZVGpkNHBfektmb0hjcW9Zb1lubkJ6bnBjMl9tTGRuRWp0TXFXN3k0R2U2c1Y?oc=5",
 "tags": [
 "Fed"
+]
+},
+{
+"t": 1797699175,
+"title": "Gold Rate Today in Bangalore (19 Dec 2026)",
+"src": "Kotak Neo",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
+"tags": [
+"Gold price"
 ]
 },
 {
@@ -101,15 +128,6 @@
 ]
 },
 {
-"t": 1797690480,
-"title": "Gold Rate Today in Bangalore (19 Dec 2026)",
-"src": "Kotak Neo",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "t": 1797685567,
 "title": "Gold price cut to Tk 203,653 per bhori in Bangladesh",
 "src": "bdglobaltimes.com",
@@ -138,18 +156,18 @@
 },
 {
 "t": 1797685200,
-"title": "A cache of Trump gold coins sold for more than twice their value at auction",
-"src": "AL.com",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV01BN09hNE93WkpTWlpiV19LcVVWTHhQMHdodVQ0ZWRKMDFsYjhUb0thS0t3RHQwbnBqX01QZ25jLVdYV2lFM1c5VVJObC1hWnZJbC1iRzM4ZTNvejlnbnJNMDZuRkdfVDlrUUNvOC01YURoUWxNY1BRblV1dUxfbW9nSGQ1clVGajl2VVBYUWFrODR5Sk1XWFU4MFY2WC1QLVdlb0E0SVJhdmdKSzVWeHBR0gHGAUFVX3lxTE56cXRjSU1WWHZYMWFDU0E1ZzZLV3Bob3hqOWtadXpkUjhsVmtGdFJaZU9VWUY2MlVpdW1tVWdteUdsOWJkTTV3Z1lJOWtyak1DS1dUUzgxaUtZWmZfdVZFWHYtb2dfa21kdUVlTXJTcWhfRDNWNExWbUdkN2xZekRrRER2d1hZZ2VndElkUTZ5YWpPcS1SZWJRenhsUmFrZUVpb3JQQnhNa1J0VkdCdTBGZl9QQWFZY1lsSmV6ejZfTlZHem8wUQ?oc=5",
+"title": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns",
+"src": "CoinDesk",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
 "tags": [
 "Gold price"
 ]
 },
 {
 "t": 1797685200,
-"title": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns",
-"src": "CoinDesk",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
+"title": "A cache of Trump gold coins sold for more than twice their value at auction",
+"src": "AL.com",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV01BN09hNE93WkpTWlpiV19LcVVWTHhQMHdodVQ0ZWRKMDFsYjhUb0thS0t3RHQwbnBqX01QZ25jLVdYV2lFM1c5VVJObC1hWnZJbC1iRzM4ZTNvejlnbnJNMDZuRkdfVDlrUUNvOC01YURoUWxNY1BRblV1dUxfbW9nSGQ1clVGajl2VVBYUWFrODR5Sk1XWFU4MFY2WC1QLVdlb0E0SVJhdmdKSzVWeHBR0gHGAUFVX3lxTE56cXRjSU1WWHZYMWFDU0E1ZzZLV3Bob3hqOWtadXpkUjhsVmtGdFJaZU9VWUY2MlVpdW1tVWdteUdsOWJkTTV3Z1lJOWtyak1DS1dUUzgxaUtZWmZfdVZFWHYtb2dfa21kdUVlTXJTcWhfRDNWNExWbUdkN2xZekRrRER2d1hZZ2VndElkUTZ5YWpPcS1SZWJRenhsUmFrZUVpb3JQQnhNa1J0VkdCdTBGZl9QQWFZY1lsSmV6ejZfTlZHem8wUQ?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -178,6 +196,15 @@
 "title": "Gold prices fall by Tk 3,150 per bhori in Bangladesh",
 "src": "Somoy News",
 "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wQy1fSWkyeEdLTHFUQmxYSXZyNzJBRjVkLTI3UzNhdFJTaENHc2JOaUhxd3NHQUYzdWE5cGgzdjNxSk5UTm5FUkVZeGhfbjFRSEhjdDV1dXpyMnpmTXFmU1ZYVzNOU210TTRz?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"t": 1797680235,
+"title": "Infographic: SJC gold bar and ring prices ease on December 19",
+"src": "Nhan Dan Online",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelNMZXZDdDJIOWlZYXBIN01GME5jTmNPUDZWckV5WTdUbGVrMUNaXzBZUFJ0ZmhSeWtFLU41QVR6dC1BaE1za2pTckpCSjdrTHp6NkZROVhyMG40R05nODRqQi04bDVnSVZJRzQ2c3VzNy0wM2RkdTk1eThZaWxIMkdKX05IYTM3bGlMZDZuOG9oVHQ3cU9ldS0yN21vSk0?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -220,13 +247,12 @@
 ]
 },
 {
-"t": 1797677177,
-"title": "Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline?",
+"t": 1797676013,
+"title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets",
 "src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbGhzb01ES3loaXVhRjRONlZ1NE9Nekgyc2JkYWVieEZ2Xzlwcmp0RW54V3YtZnMyQkRybkhBTE9HNmM3SDVCOE1xbGJfandsLUs4b1VRbHloQVptT3ctTDhGQTF6dUtGRy1Wa09ubFQzeFVuVUF1Qktn?oc=5",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1saXJuNGNtZmhOUmtPT1gzZ2hxaGIzSEMtc1lTeFV0Q29EMmMxNFlOSDJVOWc1Z3lmQjhJOE04bF94MElvdkNpMUJjNlIwdWg1TWQ5Ri1PTFVfXzVMWmE3YVMtUTMzUDBOYWZuY0dwRVJLdw?oc=5",
 "tags": [
-"Fed",
-"Gold price"
+"Fed"
 ]
 },
 {
@@ -267,16 +293,6 @@
 ]
 },
 {
-"t": 1797672120,
-"title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QWVPSXNvQ2NYbks3RGdxN2dBbDJTT0NJME5PYmR5eldxMmw1b0F1V21WM1psdmhWYkxyVTBXWnJXS1kyY3loVUlVbWtzdjVFN0xmYWdydk9jUmNQeDU1a1g0SWJMS0N6eE14UWtRVktyUQ?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
 "t": 1797670533,
 "title": "Indian equities, gold, real estate, debt, US markets: Which asset class delivered most consistent returns over 1–20 yrs?",
 "src": "Livemint",
@@ -286,19 +302,19 @@
 ]
 },
 {
-"t": 1797670469,
+"t": 1797670522,
 "title": "Why Is Gold Price Falling Suddenly in India? 5 Major Reasons Behind the November 2026 Gold Market Crash",
 "src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jRk1oRjF2dnA5NFRtZ0dYTjl0dXJzLTRDLUdJN1ZBY3hkZEdua0diZS1jY3ZiYXRyb0FDemUxRFc1c2hFcmN0Vmo5OVI1NjNqZDAybkdERFVQNUlJVXFaU2NjaHpiTHIxYWotREo0T3RJd1k?oc=5",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4UmpVNHptNTdxbl91aHVvb2RQYUJFX1dpZWtTcnJieEg4M0ZGajVydVJOaGRFSTd2RUo2NUZ3LUtGN0VsUjhUSld1NncwaUI1bTQ0bEE3VEtJQjNrQTQzdU5VWUlkaXNZQUNqSUdQYTVkUQ?oc=5",
 "tags": [
 "Gold price"
 ]
 },
 {
-"t": 1797668835,
+"t": 1797668827,
 "title": "Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9",
 "src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVZzNXB3dXVfaWQ2RjdFTGJtcjZmaDBhdzc0alRqdEEwY25mdUVFcGhFX3hBRm1pUzd0Y3BfSnZFcVpodGVJUno5VVEzN25EcDFZdzR6U0EyZmVOSDl6MWw4YVp4MkZaemwtd3NhTDZHQQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95a05XV3o1ZVZHaFZ3REZJaUZySXl2WGhVUVFyVC1TcmVwSzI5LXQ2Tm5kY05JSHl0QlRDTnd5WWZrOHhCUFZLUWoxVDVKNVVtaXBscHFBX0czdXQ1OGo0YlhLUjItRVF3NC1FX0Y4N04?oc=5",
 "tags": [
 "Fed",
 "Geopolitics"
@@ -343,30 +359,11 @@
 ]
 },
 {
-"t": 1797667271,
-"title": "Gold Rate Today: Check 22K, 24K Gold prices in Delhi, Mumbai & Chennai",
-"src": "BusinessLine",
-"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSXBZMTlzUWRrRjV6am9pc0h1c25ya3VYUzdsREVMYmZ2ZVBIbHdkenZTbEJxdVMwaUloZTIzelRYelNIaEh0OWpSa2l1Zl9NUUZDWHdlX1BNeFpWd1JZRkNCNENyQTZaODdNeEdFdVpmT010ZFlJN0RZMjBTU0RzYkhBbWVPMDhoTXJpeUNoN2NoRl95RWE2bV9uLUZqblI2ZUJyZDZQOV9IMXBxcVZBNW83OUlUMFJVTU5icHRJLXFTZThiQThTLVJXOXc4WkREUnNuMUQxSjVjb08waUFUYnl3aVA5R2g4QXZEbDlDNWlnUTU4OC13UlRnTDFnMUc1aTVCcTZVS2FSeHNZcE93NVdhc2thQdIBnAJBVV95cUxOZ1EyeXJhUVNzUk1RV1VLbWlPZW5nc1Z5dnc0STZSeTR3VWh0OVdoVm9rV1lTR19xdnVSTkN0YXhqN08tUEp3Q05lNFppV21hMGNsZmJZZjM2ZzdybTZMUngwNUppT2tDUUlwMlBpckdlS0FqblJDQWgxU1c2SGNrMDZJQXlEREdqRzZnQTZKeEY3NU5iMXF4UTNhZ0N3STJrYmFhdHJvbC1GaGlWZ2NMQ0ZmQmN3NGJfTUhQdGVzRjV3SGp5dnE0MTdEelZ5eHZrLXhpX3NwXzBnQlNQX09XVDJOZ3NxeWUwVkdoQnhyWW5qaWNqM3VOb1l2UDFDa29pYURDWk9FNzBuSUxheHZWbTBGY1VZZ1FtMDhnVA?oc=5",
+"t": 1797667309,
+"title": "Gold prices seen ranging between US$3,660 and US$3,690 next week",
+"src": "Newswav",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUkxUam5ud2VrVzU2WjVZUTk1NTV1bll0WmtTYXZ0czQtUndYbWEzWkltOXg1XzAtM0ZjTnUwZmltaldrUzBEeGJURlpaS1FHX2tHbGhiX2FYbkdmV3htVHBkQXZxVTRTaVZxUVljcVVvZm9jQ19CMUxHcFozcmtsOGU2eUxxZFVTUzdWMXBMZ0o1SDRKQ25jVGJDVzRCQXU1cG13dDBJRnY?oc=5",
 "tags": [
-"Gold price"
-]
-},
-{
-"t": 1797666958,
-"title": "Gold prices slip 0.37%",
-"src": "VnExpress International",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2wzTnJra055SXdWVnFlbW5xTktVLTFLRXBUQW0zMm82dnV5LVFqUnQ0RkpsSk9qZFpvemNkbmF2QVc3X0lqT0haQlg5bkZCcENMZVZybXBPVE1Hd19Mc0txLTlkcWRWSUF6Wl8tNldZbm1FYU01Zi1uWWhVUkdRMDAxcXltVDg?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1797665347,
-"title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TelpER2Jjamhwei1QWTk0UXZRYk93ckpJdk9tbWhhV0hkRUpNaDhXOTFIdzRGaVptbF92b053QW1kci1aRFZIbVdvQy1vSDF0dHRMeHNJRHk1X0NMNzE3a09CemQwY2RQRjFYNFRsUTdWemFFOHJzU054dw?oc=5",
-"tags": [
-"Fed",
 "Gold price"
 ]
 }
