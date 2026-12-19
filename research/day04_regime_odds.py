@@ -15,11 +15,12 @@ Usage: python research/day04_regime_odds.py path/to/XAUUSD_M5.csv
 import sys
 import numpy as np
 import pandas as pd
+TF = sys.argv[2] if len(sys.argv) > 2 else "1h"
 
 df = pd.read_csv(sys.argv[1], sep="\t")
 df.columns = [c.strip("<>").lower() for c in df.columns]
 df["t"] = pd.to_datetime(df["date"] + " " + df["time"], format="%Y.%m.%d %H:%M:%S")
-h = df.set_index("t").resample("1h").agg({"open": "first", "high": "max", "low": "min", "close": "last"}).dropna()
+h = df.set_index("t").resample(TF).agg({"open": "first", "high": "max", "low": "min", "close": "last"}).dropna()
 
 h["e20"] = h["close"].ewm(span=20, adjust=False).mean()
 h["e50"] = h["close"].ewm(span=50, adjust=False).mean()
@@ -30,9 +31,10 @@ dn = (h["close"] < h["e20"]) & (h["e20"] < h["e50"])
 h["regime"] = np.where(up, "UPTREND", np.where(dn, "DOWNTREND", "RANGE"))
 h = h.iloc[60:].copy()
 
+LOOK = {"5min": 48, "15min": 32, "1h": 24}.get(TF, 24)
 H, L, C, A = h["high"].values, h["low"].values, h["close"].values, h["atr"].values
 
-def first_hit(i, look=24):
+def first_hit(i, look=LOOK):
     """+1 if price reaches close+ATR first, -1 if close-ATR first, 0 if neither in `look` hours.
     If both happen inside the same candle we count it as 0 (unknown order)."""
     upl, dnl = C[i] + A[i], C[i] - A[i]
@@ -47,7 +49,7 @@ def first_hit(i, look=24):
     return 0
 
 h["hit"] = [first_hit(i) for i in range(len(h))]
-print(f"H1 candles: {len(h)}  from {h.index[0].date()} to {h.index[-1].date()}   median ATR ${h['atr'].median():.1f}")
+print(f"{TF} candles: {len(h)}  from {h.index[0].date()} to {h.index[-1].date()}   median ATR ${h['atr'].median():.1f}")
 print("\nRegime     share   up-first  down-first  (of candles where one side was hit)")
 for r in ["UPTREND", "DOWNTREND", "RANGE"]:
     z = h[h["regime"] == r]
@@ -63,7 +65,7 @@ for i in cr:
     hit = first_hit(i)
     if hit != 0:
         res.append(hit == d)
-print(f"\nCrossovers: {len(cr)}   whipsaws (re-cross within 10 h): {ws} ({ws/len(cr)*100:.0f}%)")
+print(f"\nCrossovers: {len(cr)}   whipsaws (re-cross within 10 candles): {ws} ({ws/len(cr)*100:.0f}%)")
 print(f"After a crossover, price went 1 ATR in the cross direction first: {np.mean(res)*100:.1f}% (n={len(res)})")
 
 # Pullback idea from the pictures: uptrend + candle low touches EMA20 + closes above it
