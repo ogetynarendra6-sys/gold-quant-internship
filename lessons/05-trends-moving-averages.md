@@ -38,6 +38,10 @@ On H1 candles:
 
 A **crossover** happens when EMA 20 crosses EMA 50. A crossover that reverses again within about 10 hours is a **whipsaw**: a false signal, and it usually happens in a range.
 
+Each rule on real gold H1 data ([`research/day04_rule_pictures.py`](../research/day04_rule_pictures.py)):
+
+![Day 4 rules in pictures](../assets/day04-rule-pictures.png)
+
 ## 4. Real result on our data
 
 Gold H1, Sep 4 to Dec 17 2026 (1,635 hours, from the MT5 M1 export):
