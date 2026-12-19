@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T19:53:51+00:00",
+"updated": "2026-12-19T20:18:22+00:00",
 "items": [
 {
 "t": 1797708749,
@@ -46,17 +46,28 @@
 ]
 },
 {
-"t": 1797703520,
-"title": "The More Gold And Silver Crash, The More I Buy (NYSEARCA:GLD)",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzB0R2N4UTJQQjhQMjRjUEZURHVtOF9DQmM2ZHd3MjI2bTQzRzJtMnk0dEtqMHhkNzdLSFBNVm5SV1ZsbGNaLUlZZjdJeHMtc3pYU2NNVWI1UVhMYlFnQnltcVFsYXQ4NzQ2b2hveEpDSnBsaVZFTEEzUGpuOXo3Um5ueHJsVEJDRmRtVGhCMA?oc=5",
+"t": 1797704436,
+"title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVjVpNU5LNTlLNUtNX2txLU9QYm1CUTN2dWZEdnVXTlR1VzhkYVRDS0Q0dWx5YUxrd3JyVjZKUEZwOVZ3eWxNMl9XcC05Ymp4cnM0cUZrOHNCZUZDNURwMWh0cTg2a1FCN1psVXNDT3hudy1yVW44blMzNlhGeE9wWWRhT3hoTU42a3lCU1liaGxyNHk4MURLdA?oc=5",
 "tags": [
+"Dollar",
+"Geopolitics"
+]
+},
+{
+"t": 1797703610,
+"title": "Gold outlook: XAU/USD struggles to find support as dollar extends rally",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVdvOFRHUDhZd19hMDhDUjZnT1JGbDNobnFlQzI5N3h5cnpOMEw3U1k0TnVBZEdxaEtIWENCaU5ZRGJpd3hkM1p1TEZoVnVHNFZNZ0xITTNjd0Nlalk1WnRQNnRhMFVZZUlfTDlZbUNRWGRJMnN6V2luZDRCV1c0bktibHhpcUg3N2tQbnZiZU9GeTQzRi1MbmFOODktU1lkVGY3eDFxa2c1UF8yZTVBa01fQnRMamNi?oc=5",
+"tags": [
+"Dollar",
 "Gold price"
 ]
 },
 {
 "t": 1797703220,
-"title": "Tom Selleck-backed gold company to pay $6.1M after SEC says it scared retirees out of stocks and into coins marked up as much as 180%",
+"title": "SEC hits Goldco with $6.1M fraud penalty",
 "src": "Investor Junkie",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUJzNzJMMzlHSE9CRVpBVUtGcGVzUmxLZEt3enhSZUhPaTJwaWh5SDhwZUNvSFJSWDBmQXpMVHlFZjg3Qzk1RkNtQ012S1NtVUNpV2loYkN3LWZLLW9FTnFCODQtSDIyTEVPNHB0STQ4al9rV1JuNjZsTzJjNUp1VDZ0MDFscHJtRFhnbkhjNmE?oc=5",
 "tags": [
@@ -181,6 +192,16 @@
 ]
 },
 {
+"t": 1797688500,
+"title": "Iran Quietly Imports 65 Tons of Gold Worth $5.8 Billion to Evade U.S. Sanctions",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83WUZ4WlFJRnRWb01nTGxZbTZSOVZqUmtFN1Y3Ym9MSXRzRzF3VDdKUVdyUk1xUmx2djhzd19BQVpDTWU2cDdaUzMxd25UTFBDcnFKVlktVVpGemxKek5VUzdoSFJiUEdOandtRG9CRHRCMWdYZFE?oc=5",
+"tags": [
+"Geopolitics",
+"Gold price"
+]
+},
+{
 "t": 1797685567,
 "title": "Gold price cut to Tk 203,653 per bhori in Bangladesh",
 "src": "bdglobaltimes.com",
@@ -281,6 +302,15 @@
 ]
 },
 {
+"t": 1797677875,
+"title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets",
+"src": "LiveChennai",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EUUNFNkd1TXV4WHk1bXl0VTNxWVpfTVluak9lb3VqQ0RVdnVscTVZckhsdEFnX3FjMC1yeXk1YnNRM1c1V2tZLU5rNEdjSl92cmZROGNBSWp5WEJKWm8tbC1nR2VtQmxNbkU0MVl2WmNJZw?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
 "t": 1797677700,
 "title": "Gold Posts Second Straight Weekly Loss as Strong Dollar and Hawkish Fed Double Whammy; Experts Turn Cautious on Next Week",
 "src": "BigGo Finance",
@@ -300,12 +330,11 @@
 ]
 },
 {
-"t": 1797677177,
-"title": "Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline?",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbGhzb01ES3loaXVhRjRONlZ1NE9Nekgyc2JkYWVieEZ2Xzlwcmp0RW54V3YtZnMyQkRybkhBTE9HNmM3SDVCOE1xbGJfandsLUs4b1VRbHloQVptT3ctTDhGQTF6dUtGRy1Wa09ubFQzeFVuVUF1Qktn?oc=5",
+"t": 1797674738,
+"title": "Ranked: Switzerland leads gold investment per person in 2025, while India stands 22nd among 28 markets worldwide today",
+"src": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWDh5YWdtWXd4UERXR05aQ200Nk5wUEJ1RDVHRS1CWGowLXhUOFNJYXNYRWluQXpqaUtYWTVTRTVsYjZuZV9XMzRuTExEaWVRVTJsTFdETVBZWk5jcFZvQzVXSm5TaExoMGdjVDZTeVNuM1JvUEd6NGFZT19tYlZrMUphRFJtQkQtUmthSEVMQmwxQ0pmOXl6NThzNDlFZl80QkhOdGQtMXdSNzEtd0RlS3E0djlockxTdG5QZ1NERDRMSDQ5UWJMN29URW5FQW1FamtzdS16S0FDVW4tME9pOUd1VHJpSF94c1hWcTNxd0ttUTQyVFZ3OGI0b9IBgAJBVV95cUxPdnljNnduWTZZOGZZaWVlQ181bTdPZW5GZVRobFdWYjc1TTUyc0gtWXBhbDhnRFN5NDJlVm5OTkxjQXBJZ0xOMUZSa3I4QUxTV215d3NtYWlybEpYWk15N3RQSnJtY3JabVBHYUtzU2hJWHRBcnRPZG02bFliaU9OcDc4eDc5VlozbFZhNlVNam0zdjk5VFJmOUhtTG5YcFd5ckRWNURFX3dzVk1hLVVoR2ZsOHlwR2dabm5yaVJSTVFLQ05Ea1NINV8yY0Y3aWJlOFhxRHpxWndQemJwWC16Z1Y2b0pQcUhsa3BlOVFzZUFoNm1PUGFxSlZ6VGd5OXlD?oc=5",
 "tags": [
-"Fed",
 "Gold price"
 ]
 },
@@ -333,34 +362,6 @@
 "title": "Gold forecast: XAU/USD remains in bearish trend despite bounce",
 "src": "Forex.com",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3VqUGxsc1JKSUxmdXpaZEdYanlDa2pZd3U3RmtNb3NBTlNKQl9BVUhMWFBySmQxTC1NSE5mbGdHOWhuNEM4NGh0TWE4UGRNY01yOE1fVXE1UVRDZ3NhR0l1SWdrZXBWQlpFTl9ZRzh4aWZydTEySTZKY1o1SmcxOWVybEtxak9CVnNPNldFN1NWeTNVQTdYaFBSUWFNSjJxNXpXd21oTk96M1hZ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1797672664,
-"title": "Gold price cut by Tk 3,150 per bhori",
-"src": "The Financial Express",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3M3dXp1dkpoRzZ6TVdFZEFPNXpWTmw5VFFSMmZ4eXNMN2EtRjZIcC02S1BOSHFLSmFHMVhSbzdiUTFFTXdnX0FpX2lQTnZfZ3l4SlA0UWVxaDFTM1lhVmd3WTBEVEluQ0VKLUFXZURrRDlDUnNYakVEZ1g1aWtwXw?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1797672120,
-"title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QWVPSXNvQ2NYbks3RGdxN2dBbDJTT0NJME5PYmR5eldxMmw1b0F1V21WM1psdmhWYkxyVTBXWnJXS1kyY3loVUlVbWtzdjVFN0xmYWdydk9jUmNQeDU1a1g0SWJMS0N6eE14UWtRVktyUQ?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"t": 1797670533,
-"title": "Indian equities, gold, real estate, debt, US markets: Which asset class delivered most consistent returns over 1–20 yrs?",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbFpkaWMzYV9XcXhVeEZuUDlQWFJHeEVzeWZyZVgtVzFUbngtc3dUTUZsSlF4am8xQUJoTVNGRmFpWVFWRVZZWGxNSmJvSHFHekRKSm9KUTdMa3dDcjNoR0lja0R4UWVwMnc2MFVUdUFadjNlTGNwT2c5ZDJpd05CTHQ0LXdPc0sxTjdPLWJUM0pPQ0VWSHRsZEkwRUtlVHNDRkdGbzFRQXB6UUtfMVU4Zm5Kell3aFpMUE5hQ3ZhZHRRNlhxVnh6d2w1NGp3QjZRazAtR2VKZ25FNXhxdVNwSVJZOTgtck9XeGRHaW5VMkFGazBLdDYtbDZOY3lXYmE5RjRXbmJDQ3BIN0lOTXBR0gGUAkFVX3lxTE4ySzNNdUJYemNpOGxoeE1kd3dUdnlwcTgxcjJBdG9hUlE1YURtTjNqY0lqLWtfV1dzNHZrN2t2cFlZZTc1dFAyVGQ4d2d6a0llTkRwNlZReGdMNTNvazRnSUNZWHgtakhrc3d5VmQwRW1zNVpxVjg1V3pXZy1wZG92ZUtiNy12WVpwdDFlbFRjTEZaVFVrc1AyS2pDaWZETlZYaXdSYmJwS1hiOEhoa2JRcGFiM3drMl90a1ZXTV9PMlVabVdvX1VYb3ZMZ3BaMGRRV21hRWE1Mi1PbTRodzUtbmxYeFZ5LWhvdmREeWlONXRBMTZHYU1QS0hTMTlhUV82UElwYS1nY05UeEFEVXhSZk5ZMA?oc=5",
 "tags": [
 "Gold price"
 ]
