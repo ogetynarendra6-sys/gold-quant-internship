@@ -18,14 +18,14 @@ def run(c, sig):
     return pnl.sum() - COST * flips.sum() * 2 / 2 * 1, int(flips.sum())
 blocks = {'2024': load(sys.argv[1]), '2025-26': load(sys.argv[2])}
 rows = []
-for tf, rule in [('15min','15min'), ('1h','1h'), ('D1','1D')]:
+for tf, rule in [('5min','5min'), ('15min','15min'), ('1h','1h'), ('D1','1D')]:
     bars = {k: v.resample(rule).last().dropna() for k, v in blocks.items()}
     cfgs = []
     for kind in ['SMA', 'EMA']:
         for n in [20, 50, 100, 200]:
             cfgs.append((kind, 'price', n))
         if tf != 'D1':
-            for f, s in [(9,21),(10,50),(20,50),(21,55),(50,100),(50,200),(20,200)]:
+            for f, s in [(9,21),(10,50),(20,50),(21,55),(50,100),(50,200),(20,200),(48,240)]:
                 cfgs.append((kind, f, s))
     for kind, f, s in cfgs:
         r = {'tf': tf, 'type': kind, 'rule': f'price>{s}' if f == 'price' else f'{f}/{s}'}
@@ -42,6 +42,6 @@ out = pd.DataFrame(rows)
 for k, c in blocks.items():
     print(k, 'buy&hold $', round(c.iloc[-1] - c.iloc[0]), f'({c.iloc[0]:.0f} -> {c.iloc[-1]:.0f})')
 pd.set_option('display.width', 200)
-for tf in ['15min', '1h', 'D1']:
+for tf in ['5min', '15min', '1h', 'D1']:
     print('\n==', tf); print(out[out.tf == tf].sort_values('total$', ascending=False).to_string(index=False))
 out.to_csv(sys.argv[3], index=False)
