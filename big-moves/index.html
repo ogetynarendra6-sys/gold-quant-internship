@@ -68,6 +68,15 @@ h1 .hl{white-space:nowrap;background:linear-gradient(90deg,var(--acc),var(--acc2
 .live .nx b{color:var(--ink)}
 .lvl{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;vertical-align:4px;margin-left:6px}
 .lvl.act{background:var(--acc);color:#fff}.lvl.good{background:#fde0cd;color:#9a3d0c}.lvl.quiet{background:#eeeae2;color:#555}.lvl.avoid{background:#fbe4e4;color:#b91c1c}.lvl.closed{background:#eee;color:#777}
+/* live best-time-to-buy panel */
+#buytime{margin-top:16px}
+.bt-now{margin:6px 0 0;color:var(--mut);font-size:15px;max-width:520px}
+.bt-list{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+.bt-list li{display:grid;grid-template-columns:170px 1fr auto;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.bt-list li .t{color:var(--mut);font-size:13px}
+.bt-list li .in{color:var(--mut);font-size:12px;white-space:nowrap}
+.bt-list li.buy b{color:var(--up)}.bt-list li.sell b{color:var(--blue)}.bt-list li.avoid b{color:var(--dn)}
+@media(max-width:700px){.bt-list li{grid-template-columns:1fr auto}.bt-list li>span:nth-child(2){grid-column:1/-1;grid-row:2}}
 .spark{display:flex;align-items:flex-end;gap:4px;height:96px;margin-top:18px;position:relative}
 .spark i{flex:1;border-radius:4px 4px 2px 2px;background:#e3ded4;transform-origin:bottom;animation:grow .9s var(--ease) both;position:relative}
 .spark i.a{background:linear-gradient(180deg,var(--acc2),var(--acc))}.spark i.g{background:#f7b38b}
@@ -275,6 +284,7 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
   <p class="sub">Every hour of gold trading from <b id="r0"></b> to <b id="r1"></b>. All times are in <b id="tzname"></b>, daylight saving included. Every big move is tagged with its likely cause: US news, a market opening, or no clear scheduled reason.</p>
   <div class="ctas"><a class="btn p" href="#weekly">See the weekly plan <span class="ar">&rarr;</span></a><a class="btn s" href="#explore">Explore any day</a></div>
   <div class="live" id="live"></div>
+  <div class="live" id="buytime" aria-live="polite"></div>
   <div class="stats" id="stats"></div>
 </div></header>
 
@@ -374,5 +384,6 @@ footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
 <script src="app.js?v=20261218f"></script>
 <script src="news.js?v=20261218j"></script>
 <script src="chat.js?v=20261218l"></script>
+<script src="buytime.js?v=20261220a"></script>
 </body>
 </html>
