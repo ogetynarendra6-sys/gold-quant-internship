@@ -17,6 +17,12 @@ what would have happened? It is a **simulation, not a promise**. Its job is to k
 Data: MT5 5-minute XAUUSD, Jan 2024 to Dec 2024 and Jul 2025 to Dec 2026 (Jan to Jul 2025 is missing).
 Script: `research/day05_backtest_v1.py`. Every trade: `research/day05_backtest_v1_trades.csv`.
 
+## One real trade, step by step
+![One System v1 trade](../assets/day05-one-trade.png)
+
+Sell setup on Sun Jan 7 2024 (Mountain time). Stop distance $7.14 (1H ATR), risk $20 allows 2 oz (0.02 lot, $14.28 risk).
+Target hit about 6 hours later: +$14.27 per oz, +$27.94 after spread. Note the 5m lines crossed back once after entry: real charts are messy, the rules decide, not feelings.
+
 ## Results
 | Period | Trades | Win % | Avg R | Profit factor | Net $ | Max drawdown $ | Worst losing streak |
 |---|---|---|---|---|---|---|---|
