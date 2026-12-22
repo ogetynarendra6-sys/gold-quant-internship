@@ -53,3 +53,23 @@ Target hit about 6 hours later: +$14.27 per oz, +$27.94 after spread. Note the 5
 ## Next steps
 - Export Jan to Jul 2025 M5 from MT5 and run the same script once, without changing any rule (out-of-sample test).
 - Forward test on demo: take every v1 signal for 20 trades and journal each one.
+
+## Update: the out-of-sample test (same night)
+An 8-year M5 export (Dec 2018 to Dec 2026) let us run v1 **unchanged** on data the rules never saw.
+Script: `research/day05_out_of_sample.py`.
+
+| Data | Trades | Win % | Avg R | Profit factor |
+|---|---|---|---|---|
+| SEEN (rules picked here: 2024, Jul 2025 to Dec 2026) | 67 | 47.8 | +0.33 | 1.56 |
+| **UNSEEN (2019 to 2023, Jan to Jul 2025)** | **124** | **40.3** | **+0.11** | **1.11** |
+| All 8 years | 191 | 42.9 | +0.19 | 1.27 |
+
+By year (avg R): 2019 +0.07, 2020 -0.07, 2021 +0.05, 2022 +0.32, 2023 +0.37, 2024 +0.34, 2025 +0.01, 2026 +0.33.
+Jan to Jul 2025 alone: 12 trades, -0.28R.
+
+![System v1 over 8 years](../assets/day05-out-of-sample.png)
+
+**What it means.** The edge shrank by two thirds on unseen data, exactly the in-sample warning above.
++0.11R over 124 trades is not statistically different from zero (t about 0.8). The system was flat
+from 2019 to 2021 and only worked in 2022 to 2024 and 2026. v1 is **not proven**. This is a normal,
+useful result: we learned it cheaply, without real money.
