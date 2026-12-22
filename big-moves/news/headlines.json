@@ -1,11 +1,21 @@
 {
-"updated": "2026-12-21T23:29:55+00:00",
+"updated": "2026-12-22T00:00:47+00:00",
 "items": [
 {
-"t": 1797895221,
+"t": 1797895919,
 "title": "Gold falls to near $3,600 on higher US yields ahead of US PCE inflation data",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHJRdDRYX3dRTEtwbk93WG9TNUJnOWd1bzlhMk5zNURqV2xqdzEtNlh0RTdlX21ENjVkWmFreDMtNlI1V19mal9kUG15c054ckhndjBYdllPcGFJSkVheFJ6X1JGZ3E3VVlvNFd0bTVRUEM1WV9kbHFtYkZmcjJELTlqelRJUWxrRExmVG9RLWNwZU1sVXdPb0Z1dnFUOEdjZ0tOWXlib1JzM3VUMzNJUEZxMk1sSkpGM0E?oc=5",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcGRVVGgyd3hrNGpvNDJwZjZWbGZFNTBNZndWM09XU0pQQjgxSGtyWGs2RC01QmtxaUZBUm02ZkxvS3poRjU2SGVoOWNDNVdEVjIwUkRCaDAydmtlSHhjZDVyRXRqbUZjNUo3UEpzaEdMMTB1LVFyV3YyelkxMVRkMGpRSlJQUjJEc1Z6RzBSbTVGOG1tc0Q3aURyMWRPMFhvU1FNUVRfazQ3XzJXZURzc3RHRXhETUlZak5lTzV5OTJzeXM4TTMwcmpaWHRNSE16QWdLaDlnR3U?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"t": 1797895570,
+"title": "Near $3,600: Gold retreats as US yields rise ahead of US PCE inflation data",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONjBCbkRibkY0ZWtHaEJmRjdkOHdvTXhscm5jWm9EcG1NNUlNdmdtcC14U205bmVYbjRPSXN4TVMzRW5ucEZmVE13YzJBR2Fha0VnaUFYZ1NneWRDTHplekFsLVJmSzJyTGw1ZTdPVXJkUDJoSXRlcHYyLUtvOVVCSDhockFGaTEycDlSNXBIWUVzeThvX0tmMjFfUDVNN0x2cWlGN29lemh4Qk9GZEVZSGNiVm1WOWhQejhBMFNsNDdpZFRFNnRTc3BCczRFV0U2SGpMXzFscHFOdw?oc=5",
 "tags": [
 "Dollar",
 "Inflation"
@@ -98,7 +108,7 @@
 ]
 },
 {
-"t": 1797890674,
+"t": 1797890723,
 "title": "Brazil court rulings divide rare earth developers",
 "src": "Mining.com",
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FeFhrWVpyand4MVdLUlF6aFNkQ1p0MktXajA5YU9nY3BfWndMajNoYUcxY29VZ3lfYjF4MVpiazVmcXZqRVJFYWNIcC02clEySXV3NDUzS2JIZVQ4N1hfSlMzMDBLUWpRZGtCdUxDbWlvb09OV2x5WHdBVmh1QQ?oc=5",
@@ -116,9 +126,9 @@
 },
 {
 "t": 1797890140,
-"title": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project",
+"title": "Barrick’s Fourmile needs drilling to unlock $4.2 billion value",
 "src": "Mining.com",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19ubFljb2tfNi1ackNxSE11TXBVbzIwd1FyUzh1ZkE2c3l5Q1FCakhqYTR3eHZsN3dYcHlEOHQ0dGZzc1RTQVhuQ2hVX2x0VzI1M1ZvN2hvOW83Qm5ITy0ySFZSUkJhc3FzcGcwRFJ3bm9qZVNEd1RFWndfR0NITUtBZFlQTFo5ZjlqQjRfYnJlZlZOY3E0UTgtWk9HaDBT?oc=5",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMHdVM1h4ZWxiRWNPNkFybWljdzUzUHc4THpTUlhqZHBRSUZkai1IMlhpZjYtMFdlVnlwNUtBdXdPcmJzV3ZVNS1QM0g1RWpzeFVjY21UTXZCcS1CRWVFTmJLdTdsajVzVmhXM21GTHJOanU1Q0NBeGVyd0l2YTV1Yl9pX3E5eVVraWJ4NA?oc=5",
 "tags": []
 },
 {
@@ -353,15 +363,6 @@
 "tags": [
 "Dollar",
 "Gold price"
-]
-},
-{
-"t": 1797880649,
-"title": "Mortgage Rates Today: Rates Fall to 7.26% Despite 85% Odds of a January Fed Hike",
-"src": "Coinpaper",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVBMM0F6UkMtUkJNQXZ5TzQ2V1NocjhyeHZKYmVMaDgwWC0xRzc4M2I5X21hOWJKa3lJZ0M2NnVCeXRON3FmS0JhSUZNb0s0SjNvY3hyTjdfc2JSVUItWVM5V3FSa0JmTGhDb1BPVnNWZ2V4OFI4aFBpcGwyOFBVRlFkdERFWkE4dmw3dlBQTkQ4MmxvcFlSTGhqUmZtRzJ4R3hOU3E0QW4?oc=5",
-"tags": [
-"Fed"
 ]
 }
 ]
