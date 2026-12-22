@@ -43,7 +43,7 @@ for t,r in m15.iterrows():
         else: continue
         done.add((r.day,side))
         risk=max(r.atr,wick); stop=r.c-side*risk; tgt=r.c+side*2*risk
-        i0=np.searchsorted(T5,np.datetime64(t),side='right'); i1=np.searchsorted(T5,np.datetime64(t+pd.Timedelta('24h')),side='right')
+        i0=np.searchsorted(T5,t.tz_convert('UTC').tz_localize(None).to_datetime64(),side='right'); i1=np.searchsorted(T5,(t+pd.Timedelta('24h')).tz_convert('UTC').tz_localize(None).to_datetime64(),side='right')
         res=None
         for j in range(i0,i1):
             hitS=(L5[j]<=stop) if side==1 else (H5[j]>=stop); hitT=(H5[j]>=tgt) if side==1 else (L5[j]<=tgt)
