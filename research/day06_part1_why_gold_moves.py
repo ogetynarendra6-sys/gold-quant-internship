@@ -13,6 +13,7 @@ ax.text(T('2020-10-01'),3000,'DOWN 1  (Aug 2020 to Oct 2022)\n\\$2,070 to \\$1,6
 ax.text(T('2023-01-15'),4400,'UP 2  (Nov 2022 to Jan 2026)\n\\$1,620 to about \\$5,590\nCentral banks bought record gold\n(after Russia sanctions 2022).\nFed cut rates 2024-25.\nTariffs and war fear 2025.',fontsize=9.5,bbox=box)
 ax.text(T('2023-02-01'),2950,'DOWN 2  (Jan to Nov 2026)\n\\$5,590 to about \\$3,510\nIran war, oil above \\$100,\ninflation up, Fed HIKES again,\n10-year yield near 5%.',fontsize=9.5,bbox=box)
 ax.annotate('Mar 2020 crash: everyone sold\neverything for cash, even gold',xy=(T('2020-03-15'),1490),xytext=(T('2019-06-01'),1050),arrowprops=dict(arrowstyle='->'),fontsize=9)
+ax.annotate('',xy=(T('2026-05-01'),4300),xytext=(T('2024-08-01'),3250),arrowprops=dict(arrowstyle='->',color='#c0392b',lw=1.8))
 ax.set_ylim(900,6000); ax.set_ylabel('Gold price (\\$ per oz), weekly close')
 ax.xaxis.set_major_locator(md.YearLocator()); ax.xaxis.set_major_formatter(md.DateFormatter('%Y'))
 ax.set_title('Why gold went up and down, 2019 to 2026 (our MT5 data). Green = uptrend, red = downtrend',fontsize=12)
