@@ -73,3 +73,14 @@ Jan to Jul 2025 alone: 12 trades, -0.28R.
 +0.11R over 124 trades is not statistically different from zero (t about 0.8). The system was flat
 from 2019 to 2021 and only worked in 2022 to 2024 and 2026. v1 is **not proven**. This is a normal,
 useful result: we learned it cheaply, without real money.
+
+## Walk-forward check, and a correction
+`research/day05_walk_forward.py` picked settings on 2019-2023 only (120 configs) and tested them on 2024-2026.
+Only 18 of 120 were positive on 2019-2023. The best one there (SMA200 + H1 EMA 10/20 + M5 SMA 20/50) scored
++0.23R on 2019-2023 and -0.01R on 2024-2026: the overfitting trap in action.
+
+**Correction.** v1 also scored well on 2024-2026 (+0.24R), but that is **not** independent proof: v1's MA lengths
+were first chosen on 2024 and Jul 2025 to Dec 2026 data, which is most of that window. The clean evidence for v1
+is still the unseen result above: **+0.11R over 124 trades, not significant.**
+The same contamination applies to the Gold Hours time findings (built on Jul 2025 to Dec 2026 data), so a time
+filter must be tested on **2019 to 2023**, which neither v1 nor Gold Hours has seen.
