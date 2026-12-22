@@ -33,6 +33,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | 2 | [Probability for traders](lessons/03-probability-for-traders.md) | [#003 Expectancy](tickets/ticket-003.md) | 3 / 3 |
 | 3 | [Returns, volatility & position sizing](lessons/04-returns-volatility.md) | [#004 ATR sizing](tickets/ticket-004.md) | in progress |
 | 4 | [Trends vs ranges, moving averages](lessons/05-trends-moving-averages.md) | - | done |
+| 5 | [First full backtest of System v1](lessons/06-first-backtest.md) | - | done |
 
 ## Firm rules
 1. No live trade without risk sign-off.
