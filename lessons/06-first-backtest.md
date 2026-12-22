@@ -84,3 +84,16 @@ were first chosen on 2024 and Jul 2025 to Dec 2026 data, which is most of that w
 is still the unseen result above: **+0.11R over 124 trades, not significant.**
 The same contamination applies to the Gold Hours time findings (built on Jul 2025 to Dec 2026 data), so a time
 filter must be tested on **2019 to 2023**, which neither v1 nor Gold Hours has seen.
+
+## Pre-registered time-filter test (2019 to 2023)
+Rule written and committed before running (`research/day05_time_filter_test.py`, commit f8b084b):
+v1 entries between 6 and 10 AM Mountain time vs all other hours.
+
+| Window | Trades | Avg R | Win % |
+|---|---|---|---|
+| 6 to 10 AM MT | 18 | +0.25 | 44 |
+| Other hours | 94 | +0.13 | 41 |
+
+It passes the written rule, but 18 trades in 5 years is far too few: the difference is well inside luck
+(standard error about 0.34R for 18 trades). Hour-by-hour results jump around randomly.
+**Verdict: not adopted.** Lesson learned: a pre-registered test should also fix a minimum number of trades.
