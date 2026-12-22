@@ -1,0 +1,10 @@
+import pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt, numpy as np
+R=pd.read_csv('research/day06_mtf_dip_results.csv')
+fig,ax=plt.subplots(figsize=(12,6)); y=np.arange(len(R))
+ax.barh(y+0.2,R.last1y_avgR,0.4,color='#b8860b',label='Last 1 year (Dec 2025 to Dec 2026)')
+ax.barh(y-0.2,R.prev7y_avgR,0.4,color='#7f8c8d',label='Previous 7 years (2019 to Dec 2025)')
+ax.set_yticks(y); ax.set_yticklabels(R.variant); ax.axvline(0,color='k',lw=1); ax.invert_yaxis()
+for i,r in R.iterrows(): ax.text(max(r.last1y_avgR,0)+0.005,i+0.2,f'{r.last1y_avgR:+.2f}R ({r.last1y_n} trades; buys {r.buys_avgR:+.2f}, sells {r.sells_avgR:+.2f})',va='center',fontsize=8.5)
+ax.set_xlabel('Average result per trade (R), after $0.30 spread'); ax.set_xlim(-0.12,0.42)
+ax.set_title('1H trend + 15m trend + 5m dip then turn back: profit last year came from SELLS in the 2026 fall;\nthe same rules lost slightly over the previous 7 years',fontsize=11)
+ax.legend(loc='lower right'); plt.tight_layout(); plt.savefig('assets/mtf-dip-test.png',dpi=130)
