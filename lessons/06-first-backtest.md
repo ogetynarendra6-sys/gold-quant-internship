@@ -1,0 +1,49 @@
+# Day 5: First full backtest of System v1
+
+## What a backtest is
+A backtest replays history candle by candle and asks: if I had followed my rules exactly, with real costs,
+what would have happened? It is a **simulation, not a promise**. Its job is to kill bad ideas cheaply.
+
+## The rules tested (System v1)
+| Part | Rule |
+|---|---|
+| Filter | 1H and 15m close both above EMA 200: buys only. Both below: sells only |
+| Setup | 1H SMA 20 crosses SMA 50 in the filter direction |
+| Entry | Within 2 hours, a 5m SMA 15 / EMA 25 cross in the same direction. No cross: skip |
+| Stop / target | Stop = 1 x 1H ATR(14), target = 2 x stop, max hold 24 h |
+| Money | $2,000 account, 1% risk ($20). Lot = risk / (stop x 100), rounded down, minimum 0.01 |
+| Costs | $0.30 per oz spread on every trade. Stop and target in the same 5m candle counts as a loss |
+
+Data: MT5 5-minute XAUUSD, Jan 2024 to Dec 2024 and Jul 2025 to Dec 2026 (Jan to Jul 2025 is missing).
+Script: `research/day05_backtest_v1.py`. Every trade: `research/day05_backtest_v1_trades.csv`.
+
+## Results
+| Period | Trades | Win % | Avg R | Profit factor | Net $ | Max drawdown $ | Worst losing streak |
+|---|---|---|---|---|---|---|---|
+| Jan 2024 to Dec 2024 | 24 | 50.0 | 0.34 | 1.50 | +116 | -86 | 4 |
+| Jul 2025 to Dec 2026 | 43 | 46.5 | 0.33 | 1.46 | +232 | -127 | 6 |
+| All | 67 | 47.8 | 0.33 | 1.47 | +348 | -127 | 6 |
+
+![System v1 equity curve](../assets/day05-backtest-v1.png)
+
+## How to read each number
+- **Avg R**: average result in units of risk. +0.33R means each trade made one third of what it risked, on average.
+  With $20 risk that is about $6.60 per trade.
+- **Profit factor**: total won / total lost. Above 1 makes money; 1.47 is decent, not spectacular.
+- **Max drawdown**: the deepest fall from a high point. Here -$127, about 6% of the account.
+- **Losing streak**: 6 losses in a row happened. Expect it again, so size so that it does not hurt you.
+- **Both periods look alike** (0.34R and 0.33R). Consistency matters more than a big total.
+
+## The honest warnings
+1. **This is in-sample.** We chose the moving average numbers by testing them on this same data.
+   Good results on the data used to pick the rules are expected, even for a weak idea.
+2. **The true test is data the rules have never seen**: the missing Jan to Jul 2025 file, and
+   forward testing on the demo account.
+3. **Few trades.** 67 trades is a small sample; one bad month can change the picture.
+4. **Minimum lot**: when the stop is wider than $20, 0.01 lot already risks more than 1%.
+   About 10% of trades risked over $25.
+5. Spread and slippage on a live account can be worse than $0.30 around news.
+
+## Next steps
+- Export Jan to Jul 2025 M5 from MT5 and run the same script once, without changing any rule (out-of-sample test).
+- Forward test on demo: take every v1 signal for 20 trades and journal each one.
