@@ -1,15 +1,15 @@
 // The chart: candles from Lightweight Charts plus one drawing layer for zones, profile, order heatmap and the predicted path.
 window.GoldChart = function (box, tzOf) {
-  const L = window.LightweightCharts, UP = '#15803d', DN = '#c81e1e', INK = '#0f0f0f';
+  const L = window.LightweightCharts, UP = '#15803d', DN = '#c81e1e', INK = '#0b1b33';
   const fmt = (o) => (t) => new Date((t - off) * 1000).toLocaleString('en-US', { timeZone: tzOf(), ...o });
   // The chart library thinks in UTC, so candles are shifted by today's offset to put day breaks at local midnight.
   let off = 0; const setOff = () => { const d = new Date(); d.setSeconds(0, 0); off = Math.round((Date.parse(d.toLocaleString('en-US', { timeZone: tzOf() }) + ' UTC') - d) / 1000); }; setOff();
   const hm = fmt({ hour: 'numeric', minute: '2-digit' }), md = fmt({ month: 'short', day: 'numeric' }), full = fmt({ weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   const chart = L.createChart(box, {
-    autoSize: true, layout: { background: { color: '#ffffff' }, textColor: '#66635d', fontFamily: 'Inter, system-ui, sans-serif', fontSize: 12, panes: { separatorColor: '#e9e6df' } },
-    grid: { vertLines: { color: '#f5f3ee' }, horzLines: { color: '#f5f3ee' } }, crosshair: { mode: 0 },
-    rightPriceScale: { borderColor: '#e9e6df', scaleMargins: { top: 0.08, bottom: 0.08 } },
-    timeScale: { borderColor: '#e9e6df', timeVisible: true, secondsVisible: false, tickMarkFormatter: (t, type) => (type < 3 ? md(t) : hm(t)) },
+    autoSize: true, layout: { background: { color: '#ffffff' }, textColor: '#5a6779', fontFamily: '"Schibsted Grotesk", system-ui, sans-serif', fontSize: 12, panes: { separatorColor: '#e3e8ee' } },
+    grid: { vertLines: { color: '#f1f4f8' }, horzLines: { color: '#f1f4f8' } }, crosshair: { mode: 0 },
+    rightPriceScale: { borderColor: '#e3e8ee', scaleMargins: { top: 0.08, bottom: 0.08 } },
+    timeScale: { borderColor: '#e3e8ee', timeVisible: true, secondsVisible: false, tickMarkFormatter: (t, type) => (type < 3 ? md(t) : hm(t)) },
     localization: { timeFormatter: full, priceFormatter: (p) => p.toFixed(1) },
     handleScroll: { vertTouchDrag: false },
   });
@@ -26,7 +26,7 @@ window.GoldChart = function (box, tzOf) {
 
   function draw(target, layer) {
     target.useMediaCoordinateSpace(({ context: g, mediaSize: { width: W, height: H } }) => {
-      g.font = '600 11px Inter, system-ui, sans-serif'; g.textBaseline = 'middle'; const used = [];
+      g.font = '600 12px "Schibsted Grotesk", system-ui, sans-serif'; g.textBaseline = 'middle'; const used = [[0, H - 14, 52], [0, H - 32, 52]]; // the chart maker's logo sits in the bottom left corner
       const label = (text, x, y, color, align = 'left') => {
         const w = g.measureText(text).width + 10; if (align === 'right') x -= w; x = Math.max(2, Math.min(W - w - 2, x)); y = Math.max(9, Math.min(H - 9, y));
         const hit = () => used.some((u) => x < u[0] + u[2] && x + w > u[0] && Math.abs(y - u[1]) < 17), y0 = y; if (hit()) { y = y0 + 18; if (hit()) { y = y0 - 17; if (hit()) return; } } // a label far from its line would mislead, so it is left out
@@ -39,13 +39,14 @@ window.GoldChart = function (box, tzOf) {
         if (s.k === 'zone') { const a = Y(s.hi), b = Y(s.lo); if (a == null) continue; const x = Math.max(0, X(s.t) || 0); g.fillStyle = rgba(s.color, 0.13); g.fillRect(x, a, W - x, Math.max(3, b - a)); }
         else if (s.k === 'line') { const y = Y(s.p); if (y == null) continue; const x = s.t == null ? 0 : Math.max(0, X(s.t) || 0); g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash || []); g.beginPath(); g.moveTo(x, y); g.lineTo(W, y); g.stroke(); g.setLineDash([]); if (s.text) label1(s.text, s.right ? W - 4 : Math.max(x, 4), y, s.right ? 'right' : 'left'); }
         else if (s.k === 'seg') { const x0 = X(s.t0), x1 = X(s.t1), y0 = Y(s.p0), y1 = Y(s.p1); if (x0 == null || y0 == null || y1 == null) continue; g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash || []); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.setLineDash([]); }
-        else if (s.k === 'vline') { const x = X(s.t); if (x == null || x < 0 || x > W) continue; g.strokeStyle = '#b9b4a8'; g.lineWidth = 1; g.setLineDash([3, 4]); g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); g.setLineDash([]); label(s.text, x + 3, H - 12, '#66635d'); }
+        else if (s.k === 'vline') { const x = X(s.t); if (x == null || x < 0 || x > W) continue; g.strokeStyle = '#a9b4c2'; g.lineWidth = 1; g.setLineDash([3, 4]); g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); g.setLineDash([]); label(s.text, x + 3, 12, '#5a6779'); }
         else if (s.k === 'mark') { const x = X(s.t), y = Y(s.p); if (x == null || y == null) continue; const d = s.up ? 1 : -1, y0 = y + d * 7; g.fillStyle = s.color; g.beginPath(); g.moveTo(x, y0); g.lineTo(x - 5, y0 + d * 8); g.lineTo(x + 5, y0 + d * 8); g.fill(); if (s.text) label(s.text, x - g.measureText(s.text).width / 2 - 5, y0 + d * 18, INK); }
         else if (s.k === 'bars') { const top = Math.max(...s.rows.map((r) => r.v)) || 1, x = s.left ? 0 : Math.max(0, X(s.t) || 0), w = s.width * W; for (const r of s.rows) { const a = Y(r.p + s.step / 2), b = Y(r.p - s.step / 2); if (a == null || b == null) continue; g.fillStyle = r.color; g.fillRect(x, a, Math.max(1, r.v / top * w), Math.max(1, b - a - 1)); } }
         else if (s.k === 'heat') { const x = X(s.t) || 0; for (const r of s.rows) { const a = Y(r.p + s.step / 2), b = Y(r.p - s.step / 2); if (a == null || b == null) continue; g.fillStyle = rgba(r.color, 0.06 + 0.8 * r.v); g.fillRect(x, a, W - x, Math.max(2, b - a - 1)); } }
-        else if (s.k === 'cone') { const pts = (q, f) => s.t.map((t, i) => [X(t), Y(s.p0 + f * s.a * q * Math.sqrt(i / (s.t.length - 1)))]); for (const [q, al] of [[s.p80, 0.1], [s.p50, 0.14]]) { const u = pts(q, 1), d = pts(q, -1).reverse(); g.fillStyle = `rgba(242,101,34,${al})`; g.beginPath(); [...u, ...d].forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.fill(); }  if (s.text) { const n = s.t.length - 1; label(s.text, X(s.t[n]) - 4, Y(s.p0 + s.a * s.p80) - 9, '#8a3a0c', 'right'); } }
+        else if (s.k === 'cone') { const pts = (q, f) => s.t.map((t, i) => [X(t), Y(s.p0 + f * s.a * q * Math.sqrt(i / (s.t.length - 1)))]); for (const [q, al] of [[s.p80, 0.1], [s.p50, 0.14]]) { const u = pts(q, 1), d = pts(q, -1).reverse(); g.fillStyle = `rgba(224,150,0,${al})`; g.beginPath(); [...u, ...d].forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.fill(); } }
         else if (s.k === 'arrow') { const P = s.pts.map((p) => [X(p[0]), Y(p[1])]); if (P.some((p) => p[0] == null || p[1] == null)) continue; g.strokeStyle = g.fillStyle = s.color; g.lineWidth = s.w; g.lineJoin = 'round'; g.setLineDash(s.dash || []); g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke(); g.setLineDash([]); const [x1, y1] = P[P.length - 1], [x0, y0] = P[P.length - 2], an = Math.atan2(y1 - y0, x1 - x0), z = 5 + s.w * 2.4; g.beginPath(); g.moveTo(x1 + Math.cos(an) * z * 0.6, y1 + Math.sin(an) * z * 0.6); g.lineTo(x1 + Math.cos(an + 2.5) * z, y1 + Math.sin(an + 2.5) * z); g.lineTo(x1 + Math.cos(an - 2.5) * z, y1 + Math.sin(an - 2.5) * z); g.fill(); if (s.text) label(s.text, x1 + 4, y1 + (y1 > y0 ? 16 : -16), INK, 'right'); }
       }
+      if (layer) for (const s of shapes) if (s.k === 'cone' && s.text) label(s.text, X(s.t[s.t.length - 1]) - 4, Y(s.p0 + s.a * s.p80) - 9, '#7a5200', 'right');
     });
   }
   const view = (layer, z) => ({ zOrder: () => z, renderer: () => ({ draw: (t) => draw(t, layer) }) });
