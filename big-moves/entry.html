@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Hours: news entry check</title>
+<meta name="description" content="A step by step check for one gold entry, two minutes after a big US number. With practice on 71 past releases. For study only.">
+<meta name="theme-color" content="#f7bb0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=20261223h"><link rel="stylesheet" href="entry.css?v=20261223h">
+</head>
+<body>
+<header class="ehead"><div class="w">
+  <nav><a class="b" href="index.html">Gold Hours</a><a href="index.html#chart-now">Chart</a><a href="index.html#news">Today's news</a><a href="details.html">Research</a></nav>
+  <h1>Wait for the number, then two minutes</h1>
+  <p id="next">Finding the next big US number.</p>
+</div></header>
+<main>
+<section class="chart"><div class="w">
+  <div class="top"><h2 id="what">Entry check</h2><div class="seg" id="mode" role="group" aria-label="Mode"><button data-m="live" aria-pressed="true">Live</button><button data-m="past" aria-pressed="false">Practice</button></div></div>
+  <div class="prac" id="prac" hidden><label for="ev">Past release</label><select id="ev"></select><button id="play" class="go">Play</button></div>
+  <div class="grid">
+    <div><div id="chart"></div><p class="cap" id="cap">One minute candles.</p></div>
+    <div class="card">
+      <p class="ask" id="ask">1. What came out, against the forecast?</p>
+      <div class="opts" id="opts" role="group" aria-label="The number against the forecast"><button data-d="-1">Stronger</button><button data-d="1">Softer</button><button data-d="0">Mixed or same</button></div>
+      <ol class="checks" id="checks"></ol>
+      <div class="verdict" id="verdict" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+<section class="news"><div class="w two">
+  <div><h2>Before you enter</h2><ol>
+    <li>Is a big number due? Only CPI, PPI, PCE, jobs or retail sales. If not, there is no entry here.</li>
+    <li>Close or protect open trades 10 minutes before. Orders near the price thin out by about 40% in the first minute.</li>
+    <li>Stronger number: gold usually falls. Softer number: gold usually rises. Mixed: leave it.</li>
+    <li>Do nothing for two minutes. Entering at one minute lost money in the test.</li>
+    <li>Four checks pass: enter with a $10 stop and a $20 target. One fails: no trade. After three minutes it is too late.</li></ol></div>
+  <div><h2>What the test says</h2><table><tbody id="proof"></tbody></table><p class="small">April 2025 to December 2026, 71 releases, $0.50 cost. Prices before December 18, 2025 come from a gold token. The two-minute rule was chosen on the later months, then checked on April to November 2025. The dollar check was added after seeing all the data. The sample is small, so treat it as a demo rule, not a proven one.</p></div>
+</div></section>
+</main>
+<footer><div class="w">For study on a demo account, not trading advice. Live prices come from a gold perpetual and can differ from your broker by a few dollars, so use the distances. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
+<script src="vendor/lightweight-charts-5.4.0.js"></script>
+<script src="news.js?v=20261223h"></script>
+<script src="entry.js?v=20261223h"></script>
+</body>
+</html>
