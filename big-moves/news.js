@@ -116,8 +116,9 @@ window.newsToday=function(){
   const ev=WK.events.map(e=>({...e,d:new Date(e.date),f:fam(e.title)})).filter(e=>key(e.d)==today);
   const groups=[];ev.forEach(e=>{const g=groups.find(g=>g.f&&g.f==e.f&&g.d.getTime()==e.d.getTime());if(g)g.items.push(e);else groups.push({f:e.f,d:e.d,items:[e]})});
   return groups.sort((a,b)=>a.d-b.d).map(g=>{const main=g.items.find(x=>x.actual&&x.abw)||g.items.find(x=>x.actual)||g.items[0];const gc=g.f?goldChance(g.f,main.abw,!!main.actual):null;
-    return{time:g.d.toLocaleTimeString('en-US',{timeZone:tzz,hour:'numeric',minute:'2-digit'}),name:g.f||g.items[0].title,hi:g.items.some(x=>x.impact=='High'),gc,actual:main.actual,abw:main.abw,future:g.d>new Date()}});
+    return{ts:g.d.getTime(),fam:g.f,time:g.d.toLocaleTimeString('en-US',{timeZone:tzz,hour:'numeric',minute:'2-digit'}),name:g.f||g.items[0].title,hi:g.items.some(x=>x.impact=='High'),gc,actual:main.actual,abw:main.abw,future:g.d>new Date()}});
 };
+window.newsHeadlines=()=>HL&&HL.items?{updated:HL.updated,items:HL.items}:null;
 window.newsFam=f=>ST&&ST.stats[f];
 window.drawNewsLive=()=>{drawCal();drawHL()};
 load();setInterval(load,5*60000);setInterval(()=>drawCal(),60000);
