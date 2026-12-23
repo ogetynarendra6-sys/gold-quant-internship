@@ -120,10 +120,11 @@ window.newsWeek=function(){
       gc:g.f?goldChance(g.f,main.abw,!!main.actual):null,forecast:main.forecast,previous:main.previous,actual:main.actual,abw:main.abw,future:g.d>new Date()}});
 };
 window.newsToday=function(){const w=window.newsWeek();if(!w)return null;const key=x=>new Date(x).toLocaleDateString('en-US',{timeZone:tz()});return w.filter(x=>key(x.ts)==key(Date.now()))};
-// Headlines about things that move the US dollar: the Fed, yields, inflation, jobs, trade and oil. One per source.
-const USD=['Fed','Dollar','Inflation','Jobs','Trade','Oil'];
+// US news only: the headline must be about the US economy, the Fed or the dollar, and must not be about another country, a fund or a coin. One per source.
+const US=/\bU\.?S\.?\b|\bUSD\b|America|\bFed\b|Federal Reserve|FOMC|Treasur(y|ies) (yield|rate)|Treasuries|Trump|greenback|\bDXY\b|\bdollar\b|\bPCE\b|payrolls|jobless claims/i;
+const NOT=/\b(UK|Britain|British|sterling|pound|euro|eurozone|ECB|German\w*|France|French|Europe\w*|Japan\w*|yen|BOJ|India\w*|rupee|RBI|Austral\w*|RBA|Canad\w*|New Zealand|Swiss|Turk\w*|Pakistan\w*|Philippin\w*|peso|Brazil\w*|Mexic\w*|Korea\w*|Malaysia\w*|ringgit|Vietnam\w*|Indonesia\w*|Thai\w*|Nigeria\w*|South Africa\w*|Argentin\w*|yuan|ETFs?|NYSEARCA|shares|mortgages?|Bitcoin|crypto|silver)\b/i;
 window.newsHeadlines=()=>{if(!HL||!HL.items)return null;const seen=new Set();
-  return{updated:HL.updated,items:HL.items.filter(h=>h.usd!==false&&h.tags.some(t=>USD.includes(t))&&!seen.has(h.src)&&seen.add(h.src))}};
+  return{updated:HL.updated,items:HL.items.filter(h=>h.usd!==false&&US.test(h.title)&&!NOT.test(h.title)&&!NOT.test(h.src)&&!seen.has(h.src)&&seen.add(h.src))}};
 window.newsFam=f=>ST&&ST.stats[f];
 window.drawNewsLive=()=>{drawCal();drawHL()};
 load();setInterval(load,5*60000);setInterval(()=>drawCal(),60000);

@@ -40,17 +40,19 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 
 ## Live page
 
-[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) shows how far gold may move today, one side at a time (buy, sell or wait), the live chart with every indicator beside it, live updates, news that moves the US dollar (sized in dollars of gold), the entry checks and a scoreboard. The older hour-by-hour study is on `big-moves/research.html`.
+[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) opens on the live chart, one side at a time (buy, sell or wait) with every indicator one click away. Below it, the news impact section shows what the latest US release did to gold and the dollar, whether the move is still there, and which prices decide what comes next. Then live updates, the US news calendar, the entry checks and a scoreboard. The older hour-by-hour study is on `big-moves/research.html`.
 
 | File | Job |
 |---|---|
 | `big-moves/feed.js` | Free live data in the visitor's browser: gold perpetual on Hyperliquid, with a PAX Gold backup |
 | `big-moves/engine.js` | All the analysis. The page, the recorder and the tests run this same file |
 | `big-moves/overlay.js`, `live.js` | Chart drawings and page text |
+| `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
 | `scripts/update_calls.js` | Runs with the news refresh. Saves each call before its result, then scores it (`big-moves/news/calls.json`) |
 | `research/day08_*` | The engine over past 5-minute bars, and the weekday history |
 | `research/day09_session_calls.js` | Past-year test of the three calls a day |
 | `research/day10_one_side_test.js` | Past-year test of the one side the page shows between opens |
+| `research/day11_after_news.py` | Past year: what gold did in the hours after a US release |
 | `research/day09_range_and_impact.py` | Size of the day, size of each news release. Writes `big-moves/live-stats.json` |
 
 **Test results:**
