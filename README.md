@@ -40,7 +40,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 
 ## Live page
 
-[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) shows, from top to bottom: how far gold may move today, the buy or sell call made at the last market open, news that moves the US dollar (sized in dollars of gold), the live chart, the entry checks and a scoreboard. Other reads are under Details. The older hour-by-hour study is on `big-moves/research.html`.
+[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) shows how far gold may move today, one side at a time (buy, sell or wait), the live chart with every indicator beside it, live updates, news that moves the US dollar (sized in dollars of gold), the entry checks and a scoreboard. The older hour-by-hour study is on `big-moves/research.html`.
 
 | File | Job |
 |---|---|
@@ -50,10 +50,12 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `scripts/update_calls.js` | Runs with the news refresh. Saves each call before its result, then scores it (`big-moves/news/calls.json`) |
 | `research/day08_*` | The engine over past 5-minute bars, and the weekday history |
 | `research/day09_session_calls.js` | Past-year test of the three calls a day |
+| `research/day10_one_side_test.js` | Past-year test of the one side the page shows between opens |
 | `research/day09_range_and_impact.py` | Size of the day, size of each news release. Writes `big-moves/live-stats.json` |
 
 **Test results:**
 - Buy or sell call at the Asia, London and US open (Dec 2025 to Dec 2026): right 247 of 520 times, 47.5% (95% range 43.2% to 51.8%). No edge.
+- One side at a time, all day: right 434 of 919 times after 4 hours, 47.2% (margin 3.2%). It changes about once a day. No edge.
 - Entry checks on the side of the call: 335 setups, +0.024R each, margin of error 0.15R. Not proven.
 - Size of the day: the forecast made at the open held on 80% of 505 days it had never seen.
 

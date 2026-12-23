@@ -21,9 +21,10 @@
 
   // ---------- state ----------
   const chart = window.GoldChart($('chart'), () => tz), feed = window.GoldFeed(onFeed);
-  let R = null, book = null, tf = 'm15', layer = 'main', lastBar = 0, stats = null, drawn = '', zoomed = '', log = null, call = null, made = {}, rng = null;
+  let R = null, book = null, tf = 'm15', layer = 'main', lastBar = 0, stats = null, drawn = '', zoomed = '', log = null, call = null, memo = {}, events = [], rng = null;
+  let on = new Set((store.get('gm_on') || (window.innerWidth < 600 ? 'sr' : 'sr,liq,lev')).split(',').filter(Boolean));   // indicators drawn on the chart
   const LAYERS = [
-    ['main', 'Main map', 'The call made at the last market open, and the levels that matter now.'],
+    ['main', 'Main map', 'One side at a time: where it points, and where it ends.'],
     ['pa', 'Price action', 'What the candles are doing: highs, lows, the trend lines and the channel.'],
     ['sr', 'Support & resistance', 'Prices where gold turned at least twice before.'],
     ['liq', 'Liquidity', 'Where stop orders probably sit. Price often runs there first, then turns.'],
@@ -37,8 +38,8 @@
   function onFeed(kind) {
     status();
     if (!feed.ok) { if (kind === 'error') msg('The live gold feed did not answer. It retries every minute.'); return; }
-    if (kind === 'book') { if (R && Date.now() - (onFeed.b || 0) > 2000) { onFeed.b = Date.now(); book = E.bookRead(feed.book, price()); if (layer === 'heat') { draw(false); read(); } buttons(); } return; }
-    if (kind === 'status') { if (!feed.book && book) { book = null; buttons(); if (layer === 'heat') { draw(false); read(); } } if (R) head(); return; }
+    if (kind === 'book') { if (R && Date.now() - (onFeed.b || 0) > 2000) { onFeed.b = Date.now(); book = E.bookRead(feed.book, price()); if (on.has('heat')) draw(false); if (layer === 'heat') read(); buttons(); } return; }
+    if (kind === 'status') { if (!feed.book && book) { book = null; buttons(); if (on.has('heat')) draw(false); if (layer === 'heat') read(); } if (R) head(); return; }
     if (kind === 'error') return;
     const closed = feed.m5.filter((b) => b.t + 300 <= nowS()), c = closed[closed.length - 1];
     if (closed.length < 1000) return msg('Not enough history from the feed yet. It retries every minute.');
@@ -57,16 +58,12 @@
     s.lastElementChild.textContent = !open ? `Market closed, opens ${at(nextOpen(), { weekday: 'short' })}` : f ? (feed.source === 'main' ? 'Live' : 'Live, backup feed') : feed.ok ? 'Delayed, reconnecting' : 'Connecting';
   }
 
-  // ---------- the session call: made at the Asia, London and US open, then held ----------
+  // ---------- one side at a time: starts at an open or on a clear read, ends at its own level ----------
   const week = () => (window.newsWeek && window.newsWeek()) || [];
   function findCall(closed) {
-    const n = nowS(), d = E.goldDay(n), T = E.callTimes(d), k = T.filter((x) => x[1] <= n).pop(); call = null;
-    if (!k || !E.isOpen(n)) return;
-    const [s, t] = k, next = T.find((x) => x[1] > n), until = next ? next[1] : E.dayClose(n);
-    if (!made[t]) { const x = E.callAt(feed.m5, feed.h1, t, true); if (!x) return; made[t] = x; }  // worked out here from the same candles the recorder uses
-    const saved = log && log.calls.find((x) => x.t === t);
-    call = { ...made[t], ...(saved || {}), s, until, next, saved: !!saved };
-    call.cut = E.cutAt(call, closed.concat(feed.m5.slice(-1)), until); call.on = call.cut ? 0 : call.dir;                // on = the side that still holds
+    const n = nowS(); call = null; events = []; if (!E.isOpen(n)) return;
+    const X = E.track(closed.concat(feed.m5.slice(-1)), feed.h1, n, memo); events = X.events;
+    if (X.side) call = { ...X.side, s: X.side.from || 'Live read', read: X.side.r.read, on: X.side.dir };
   }
   const side1 = () => (call ? call.on : 0), nextCall = () => { for (let d = E.goldDay(nowS()), g = 0; g < 8; d++, g++) { const x = E.callTimes(d).find((y) => y[1] > nowS()); if (x) return x; } };
   const callName = (d) => (d > 0 ? 'Buy side' : d < 0 ? 'Sell side' : 'No clear side');
@@ -87,23 +84,37 @@
       $('rng').textContent = 'About ' + D0(rng.mid); $('mBand').style.left = pc(rng.lo); $('mBand').style.width = pc(rng.hi - rng.lo); $('mUsed').style.width = pc(rng.used); $('mMid').style.left = pc(rng.mid);
       $('rngSub').innerHTML = `${D0(rng.used)} done so far, black bar. On at least 8 of 10 past days the full day ended inside ${D0(rng.lo)} to ${D0(rng.hi)}.${rng.big ? ' Big US news today, so the forecast is wider.' : ''}`;
     } else { $('rng').textContent = '...'; $('rngSub').textContent = ''; }
-    // the call
-    const nx = nextCall(), nt = nx ? `Next call: ${nx[0]} open, ${at(nx[1], nx[1] - nowS() > 64800 ? { weekday: 'short' } : {})}.` : '';
-    $('leanT').textContent = call ? `${call.s} open call, made ${at(call.t)}` : 'Session call';
-    if (!call) { $('lean').textContent = 'No call yet'; $('leanSub').textContent = nt; }
-    else if (!call.dir) { $('lean').textContent = 'No clear side'; $('leanSub').textContent = `The reads disagreed at the open. ${nt}`; }
-    else {
-      const up = call.dir > 0, c = up ? 'up' : 'dn';
-      $('lean').innerHTML = call.cut ? '<span class="nu" style="font-size:inherit">Call ended</span>' : `<span class="${c}" style="font-size:inherit">${up ? '▲' : '▼'} ${callName(call.dir)}</span>`;
-      $('leanSub').textContent = call.cut ? `It was ${callName(call.dir).toLowerCase()} from ${M(call.c)}. Price touched ${M(call.wrong)} at ${at(call.cut)}, so it no longer holds. ${nt}` : `From ${M(call.c)}. Ends if price touches ${M(call.wrong)}. ${nt}`;
-    }
+    // the side
+    const nx = nextCall(), nt = nx ? `Next check at an open: ${nx[0]}, ${at(nx[1], nx[1] - nowS() > 64800 ? { weekday: 'short' } : {})}.` : '', gain = call ? (p - call.c) * call.dir : 0;
+    $('leanT').textContent = call ? `Side now, since ${at(call.t)}` : 'Side now';
+    $('lean').innerHTML = !open ? 'Closed' : call ? `<span class="${call.dir > 0 ? 'up' : 'dn'}" style="font-size:inherit">${call.dir > 0 ? '▲' : '▼'} ${callName(call.dir)}</span>` : 'Wait';
+    $('leanSub').textContent = call ? `From ${M(call.c)}, now ${gain >= 0 ? D0(gain) + ' in favour' : D0(-gain) + ' against'}. Ends at ${M(call.wrong)}.` : open ? `The indicators do not agree on one side. ${nt}` : nt;
+    plan(p, open);
     if (stats) { const T = stats.calls, b = '<b style="display:inline;font-size:inherit;letter-spacing:0">'; $('honest').innerHTML = `${b}Study only.</b> In the past-year test the buy or sell call was right ${b}${T.ok} of ${T.n}</b> times (${T.hit}%), no better than a coin flip. The size of the move is the part that tested well.`; }
+  }
+  function plan(p, open) {
+    const up = R.up, dn = R.down;
+    $('plan').className = 'plan ' + (call ? (call.dir > 0 ? 'up' : 'dn') : '');
+    $('plan').innerHTML = !open ? '<b>Market closed.</b> The map returns when gold opens.' : call
+      ? `<b>${call.dir > 0 ? '▲ Buy side' : '▼ Sell side'}.</b> Next level ${M((call.dir > 0 ? up : dn).p)}, then ${M((call.dir > 0 ? up : dn).next)}. The side ends if price touches ${M(call.wrong)}.`
+      : `<b>Wait.</b> Price is between ${M(dn.p)} and ${M(up.p)}. Above ${M(up.p)} the next level is ${M(up.next)}. Below ${M(dn.p)} it is ${M(dn.next)}.`;
+  }
+  function updates() {
+    const L = [], find = (t, kind, dir) => L.find((x) => x.t === t && x.kind === kind && (dir == null || x.dir === dir));
+    for (const e of events) { const x = e.kind === 'level' && find(e.t, 'level', e.dir); if (x) x.text = x.text.replace(/\.$/, '') + ' and ' + e.text.replace(/^Closed (above|below) /, ''); else L.push({ ...e }); }
+    for (const x of week()) {
+      const t = x.ts / 1000, m = t <= nowS() && R && E.goldDay(t) === E.goldDay(nowS()) ? moved(t) : null, y = m && find(t, 'news');
+      if (y) y.text = `${plainName(x)}, ${y.text}`; else if (m) L.push({ t, dir: Math.abs(m.net) < 0.5 ? 0 : Math.sign(m.net), kind: 'news', text: `${plainName(x)} released. Gold moved ${D0(m.size)} high to low${m.done ? ' in 30 minutes' : ' so far'}.` });
+    }
+    L.sort((a, b) => b.t - a.t || (b.kind === 'side') - (a.kind === 'side'));
+    const row = (e) => `<li class="${e.kind}"><time>${at(e.t)}</time><i class="${cls(e.dir)}">${sign(e.dir)}</i><span>${esc(e.text)}</span></li>`, html = !E.isOpen(nowS()) ? '<li class="none">The market is closed.</li>' : !L.length ? '<li class="none">Nothing important yet today.</li>' : L.slice(0, 9).map(row).join('') + (L.length > 9 ? `<li class="none"><details class="fold"><summary>Earlier today (${L.length - 9})</summary><ul class="feed">${L.slice(9).map(row).join('')}</ul></details></li>` : '');
+    if (updates.last !== html) { const o = $('feed').querySelector('details'), was = o && o.open; $('feed').innerHTML = updates.last = html; if (was && $('feed').querySelector('details')) $('feed').querySelector('details').open = true; }
   }
   function why() {
     const names = Object.fromEntries(LAYERS.map((l) => [l[0], l[1]])), Q = (call && call.read) || R, key = [];
     for (const w in E.WEIGHT) { const x = Q.tf.m15[w], r = x.why.find((q) => q[0] && Math.sign(q[0]) === Math.sign(x.dir)); if (r && Math.abs(x.dir) > 0.1) key.push([w, x.dir, r[1]]); }
     key.sort((a, b) => Math.abs(b[1]) * E.WEIGHT[b[0]] - Math.abs(a[1]) * E.WEIGHT[a[0]]);
-    $('whyBody').innerHTML = `<p class="hint">${call ? `What the chart showed at ${at(call.t)}, when the call was made.` : 'What the chart shows now.'}</p><ul class="parts">${key.slice(0, 4).map((k) => `<li><span class="${cls(k[1])}">${sign(k[1])}</span> <strong>${names[k[0]]}:</strong> ${esc(k[2])}</li>`).join('')}</ul>
+    $('whyBody').innerHTML = `<p class="hint">${call ? `What the chart showed at ${at(call.t)}, when this side started.` : 'What the chart shows now.'}</p><ul class="parts">${key.slice(0, 4).map((k) => `<li><span class="${cls(k[1])}">${sign(k[1])}</span> <strong>${names[k[0]]}:</strong> ${esc(k[2])}</li>`).join('')}</ul>
       <div class="grid-scroll"><table class="mx"><tr><th>Read</th>${Object.values(E.TF).map((t) => `<th>${t.name}</th>`).join('')}</tr>${Object.keys(E.WEIGHT).map((w) => `<tr><td>${names[w]}</td>${Object.keys(E.TF).map((k) => { const d = Q.tf[k][w].dir; return `<td class="${cls(d)}">${sign(d)} ${word(d)}</td>`; }).join('')}</tr>`).join('')}</table></div>`;
   }
 
@@ -113,79 +124,83 @@
   function liveTick() { const b = viewBars(), x = b[b.length - 1]; if (x.t !== chart.lastT) return draw(true); chart.tick(x); }
   function draw(reset) {
     const bars = viewBars(), last = bars[bars.length - 1], fut = futureTimes(last.t), q = R.tf[tf], a = q.atr, a15 = R.tf.m15.atr, c = R.c, mv = stats ? stats.test.move : { p50: 1.58, p80: 3.3 }, dir = side1();
-    const key = tf + layer; if (reset || drawn !== key) { chart.data(bars, fut, E.TF[tf].sec); chart.lastT = last.t; }
+    const has = (k) => on.has(k), nearest = (L, f, n) => [1, -1].flatMap((d) => L.filter((x) => (f(x) - c) * d > 0).sort((x, y) => Math.abs(f(x) - c) - Math.abs(f(y) - c)).slice(0, n));
+    const key = tf + [...on].sort(); if (reset || drawn !== key) { chart.data(bars, fut, E.TF[tf].sec); chart.lastT = last.t; }
     const S = [], lines = [], add = (k, o) => S.push({ k, ...o }), UP = chart.UP, DN = chart.DN, near = (p, m = 9) => Math.abs(p - c) < m * a; let range = [c, c]; const see = (...p) => { range = [Math.min(range[0], ...p), Math.max(range[1], ...p)]; };
+    // two reads at almost the same price share one line and one label
+    const level = (o) => { const x = S.find((y) => y.k === 'line' && Math.abs(y.p - o.p) < 0.35 * a); if (x) { if (!x.text.includes(o.text)) x.text = o.text.replace(/ \$[\d,.]+/, '') + ' + ' + x.text[0].toLowerCase() + x.text.slice(1); } else add('line', o); };
     // session opens still to come (and today's past ones on 5m and 15m)
-    if (layer === 'main' && tf !== 'h1') for (const o of opens(E.goldDay(last.t))) if (o.t > last.t - 14 * 3600 && o.t <= fut[fut.length - 1] && o.chart) add('vline', { t: o.t, text: o.chart });
-    if (layer === 'main') {
-      add('cone', { back: 1, t: [last.t, ...fut], p0: c, a: a15, p50: mv.p50, p80: mv.p80 }); see(c - mv.p80 * a15, c + mv.p80 * a15);
-      const z = R.tf[tf].sr; if (z.sup && near(z.sup.mid)) add('zone', { back: 1, lo: z.sup.lo, hi: z.sup.hi, t: z.sup.t, color: UP, text: 'Support ' + M(z.sup.mid) }); if (z.res && near(z.res.mid)) add('zone', { back: 1, lo: z.res.lo, hi: z.res.hi, t: z.res.t, color: DN, text: 'Resistance ' + M(z.res.mid) });
-      if (call && call.dir && !call.cut && near(call.wrong, 14)) { add('line', { p: call.wrong, color: chart.INK, w: 2, t: call.t, text: 'Call ends at ' + M(call.wrong), right: 1 }); see(call.wrong); }
-      add('line', { p: R.up.p, color: UP, dash: [6, 4], t: bars[Math.max(0, bars.length - 24)].t, text: 'Breaks up above ' + M(R.up.p) }); add('line', { p: R.down.p, color: DN, dash: [6, 4], t: bars[Math.max(0, bars.length - 24)].t, text: 'Breaks down below ' + M(R.down.p) }); see(R.up.p, R.down.p);
-      const lim = mv.p80 * a15, end = fut[fut.length - 1], mid = fut[Math.floor(fut.length * 0.4)], cap = (p) => c + Math.max(-lim, Math.min(lim, p - c));
-      if (dir) { const b = dir > 0 ? R.up : R.down, col = dir > 0 ? UP : DN; add('arrow', { pts: [[last.t, c], [mid, cap(b.p)], [end, cap(b.next)]], color: col, w: 3, text: 'Predicted route' }); }
-      else { add('arrow', { pts: [[last.t, c], [mid, cap(R.up.p)]], color: UP, w: 1.5, dash: [5, 4] }); add('arrow', { pts: [[last.t, c], [mid, cap(R.down.p)]], color: DN, w: 1.5, dash: [5, 4] }); }
-    }
-    if (layer === 'pa') {
+    if (tf !== 'h1') for (const o of opens(E.goldDay(last.t))) if (o.t > last.t - 14 * 3600 && o.t <= fut[fut.length - 1] && o.chart) add('vline', { t: o.t, text: o.chart });
+    add('cone', { back: 1, t: [last.t, ...fut], p0: c, a: a15, p50: mv.p50, p80: mv.p80, text: 'Usual 4-hour reach' }); see(c - mv.p80 * a15, c + mv.p80 * a15);
+    const from = bars[Math.max(0, bars.length - 24)].t, lim = mv.p80 * a15, end = fut[fut.length - 1], mid = fut[Math.floor(fut.length * 0.4)], cap = (p) => c + Math.max(-lim, Math.min(lim, p - c));
+    if (dir) { // one side: one arrow, the next level, and where it ends
+      const b = dir > 0 ? R.up : R.down, col = dir > 0 ? UP : DN;
+      add('line', { p: b.p, color: col, dash: [6, 4], t: from, text: 'Next level ' + M(b.p) }); see(b.p);
+      if (near(call.wrong, 14)) { add('line', { p: call.wrong, color: chart.INK, w: 2, t: call.t, text: `${callName(dir)} ends at ${M(call.wrong)}`, right: 1 }); see(call.wrong); }
+      add('arrow', { pts: [[last.t, c], [mid, cap(b.p)], [end, cap(b.next)]], color: col, w: 3.5, text: callName(dir) });
+    } else { add('line', { p: R.up.p, color: UP, dash: [6, 4], t: from, text: 'Break up level ' + M(R.up.p) }); add('line', { p: R.down.p, color: DN, dash: [6, 4], t: from, text: 'Break down level ' + M(R.down.p) }); see(R.up.p, R.down.p); }
+    if (has('pa')) {
       const off = q.bars.length, ser = (v) => q.bars.map((b, i) => ({ time: b.t, value: v[i] })).slice(tf === 'h1' ? 60 : 60 - off).filter((x) => x.value);
       lines.push({ name: 'EMA 200', color: '#0f0f0f', data: ser(q.pa.e200) }, { name: 'EMA 25', color: '#f26522', data: ser(q.pa.e25) }, { name: 'SMMA 15', color: '#2563eb', data: ser(q.pa.s15) });
       const h = q.pa.channel; for (const [d, dash] of [[h.up, null], [-h.dn, null], [(h.up - h.dn) / 2, [6, 5]]]) add('seg', { t0: h.t0, t1: h.t1, p0: h.mid0 + d, p1: h.mid1 + d, color: '#66635d', dash });
       see(h.mid1 + h.up, h.mid1 - h.dn);
     }
-    if (layer === 'sr') for (const z of q.sr.zones) if (near(z.mid, 12)) { add('zone', { back: 1, lo: z.lo, hi: z.hi, t: z.t, color: z.mid < c ? UP : DN, text: `${z.mid < c ? 'Support' : 'Resistance'} ${M(z.mid)}, ${z.n} touches` }); if (near(z.mid, 5)) see(z.lo, z.hi); }
-    if (layer === 'liq') {
-      for (const side of [1, -1]) q.liq.pools.filter((x) => x.side === side && near(x.p, 14)).sort((x, y) => Math.abs(x.p - c) - Math.abs(y.p - c)).slice(0, 4).forEach((x) => { add('line', { p: x.p, t: x.t, color: side > 0 ? DN : UP, dash: [2, 3], w: 1 + Math.min(2, x.n - 1), text: `Stops ${side > 0 ? 'above' : 'below'} ${M(x.p)}${x.n > 1 ? ' (equal ' + (side > 0 ? 'highs' : 'lows') + ')' : ''}` }); if (near(x.p, 7)) see(x.p); });
+    if (has('sr')) for (const z of nearest(q.sr.zones, (z) => z.mid, 1)) if (near(z.mid, 12)) { add('zone', { back: 1, lo: z.lo, hi: z.hi, t: z.t, color: z.mid < c ? UP : DN, text: `${z.mid < c ? 'Support' : 'Resistance'} ${M(z.mid)}, ${z.n} touches` }); if (near(z.mid, 5)) see(z.lo, z.hi); }
+    if (has('liq')) {
+      for (const side of [1, -1]) q.liq.pools.filter((x) => x.side === side && near(x.p, 14)).sort((x, y) => Math.abs(x.p - c) - Math.abs(y.p - c)).slice(0, 1).forEach((x) => { level({ p: x.p, t: x.t, color: side > 0 ? DN : UP, dash: [2, 3], w: 1 + Math.min(2, x.n - 1), text: `Stops ${side > 0 ? 'above' : 'below'} ${M(x.p)}${x.n > 1 ? ' (equal ' + (side > 0 ? 'highs' : 'lows') + ')' : ''}` }); if (near(x.p, 7)) see(x.p); });
       if (q.liq.sweep) add('mark', { t: q.liq.sweep.t, p: q.liq.sweep.x, up: q.liq.sweep.side < 0, color: '#f26522', text: 'Stops taken' });
     }
-    if (layer === 'lev') for (const [i, l] of merged(R.K.list, a).entries()) if (near(l.p, 14)) { add('line', { p: l.p, color: l.k === 'R' ? '#b9b4a8' : '#0f0f0f', w: 1, dash: l.k === 'R' ? [2, 4] : null, text: `${l.name} ${M(l.p)}`, right: i % 2 }); if (near(l.p, 6)) see(l.p); }
-    if (layer === 'vol') {
+    if (has('lev')) for (const [i, l] of nearest(merged(R.K.list, a), (l) => l.p, 2).entries()) if (near(l.p, 14)) { level({ p: l.p, color: l.k === 'R' ? '#b9b4a8' : '#0f0f0f', w: 1, dash: l.k === 'R' ? [2, 4] : null, text: `${l.name} ${M(l.p)}`, right: 1 }); if (near(l.p, 6)) see(l.p); }
+    if (has('vol')) {
       const v = q.vol; add('bars', { back: 1, left: 1, width: 0.3, step: v.step, rows: v.bins.map((b) => ({ p: b.p, v: b.v, color: b.p >= v.val && b.p <= v.vah ? 'rgba(242,101,34,.38)' : 'rgba(102,99,93,.2)' })) });
       add('line', { p: v.poc, color: '#f26522', w: 2, text: 'Most traded ' + M(v.poc), right: 1 }); add('line', { p: v.vah, color: '#66635d', dash: [5, 4], text: 'Busy area top ' + M(v.vah), right: 1 }); add('line', { p: v.val, color: '#66635d', dash: [5, 4], text: 'Busy area bottom ' + M(v.val), right: 1 }); see(v.vah, v.val);
     }
-    if (layer === 'delta') {
+    if (has('delta')) {
       lines.push({ name: 'Delta', bars: true, pane: 1, color: UP, data: bars.slice(-300).map((b) => { const d = E.barDelta(b); return { time: b.t, value: d, color: d >= 0 ? UP : DN }; }) });
       for (const g of q.delta.aggr.slice(-10)) { const b = bars.find((x) => x.t === g.t); if (b) add('mark', { t: g.t, p: g.side > 0 ? b.l : b.h, up: g.side > 0, color: g.side > 0 ? UP : DN }); }
     }
-    if (layer === 'heat' && feed.book) {
+    if (has('heat') && feed.book) {
       const rows = [], top = Math.max(...feed.book.bids.concat(feed.book.asks).map((x) => x.s)) || 1; for (const [l, col] of [[feed.book.bids, UP], [feed.book.asks, DN]]) for (const x of l) rows.push({ p: x.p, v: x.s / top, color: col });
       add('heat', { back: 1, t: bars[Math.max(0, bars.length - 14)].t, step: 1, rows }); if (book && book.wallBid) add('line', { p: book.wallBid.p, color: UP, t: last.t, text: 'Buy wall ' + M(book.wallBid.p), right: 1 }); if (book && book.wallAsk) add('line', { p: book.wallAsk.p, color: DN, t: last.t, text: 'Sell wall ' + M(book.wallAsk.p), right: 1 });
       see(...rows.map((r) => r.p));
     }
     if (reset || drawn !== key) { chart.lines(lines); if (zoomed !== tf) { zoomed = tf; chart.zoom(window.innerWidth < 600 ? (tf === 'm5' ? 110 : 75) : tf === 'h1' ? 120 : 150); } }
     chart.shapes(S, range); drawn = key;
-    $('cTitle').textContent = layer === 'main' ? (dir ? `${call.s} open call: ${callName(dir).toLowerCase()}, held until ${at(call.until)}` : 'No call holds now, watch the two break levels') : LAYERS.find((l) => l[0] === layer)[1];
+    $('cTitle').textContent = dir ? `Gold, ${E.TF[tf].name}: ${callName(dir).toLowerCase()}` : `Gold, ${E.TF[tf].name}: wait`;
   }
   function merged(list, a) { const out = []; for (const l of [...list].sort((x, y) => x.p - y.p)) { const m = out[out.length - 1]; if (m && l.p - m.p < 0.12 * a) { m.name += ' + ' + l.name.toLowerCase(); if (l.k !== 'R') m.k = l.k; } else out.push({ ...l }); } return out; }
   chart.hover((b) => { $('ohlc').textContent = b && b.open != null ? `O ${b.open.toFixed(1)}  H ${b.high.toFixed(1)}  L ${b.low.toFixed(1)}  C ${b.close.toFixed(1)}` : ''; });
 
   function buttons() {
     document.querySelectorAll('#tfs button').forEach((b) => { const on = b.dataset.tf === tf; b.className = on ? 'on' : ''; b.setAttribute('aria-pressed', on); });
-    $('layers').innerHTML = LAYERS.map(([k, n]) => { const d = k === 'main' ? side1() : (get(tf, k) || { dir: 0 }).dir; return `<button data-l="${k}" class="${k === layer ? 'on' : ''}" aria-pressed="${k === layer}">${esc(n)}<i class="${cls(d)}" title="${word(d)}">${sign(d)}</i></button>`; }).join('');
+    const rows = LAYERS.slice(1).map(([k, n]) => [k, n, get(tf, k)]), up = rows.filter((x) => x[2] && x[2].dir > 0.1).length, dn = rows.filter((x) => x[2] && x[2].dir < -0.1).length;
+    $('boardT').textContent = `Indicators now, ${E.TF[tf].name}`; $('boardS').innerHTML = `<span class="up">▲ ${up} bullish</span>, <span class="dn">▼ ${dn} bearish</span>, ${rows.length - up - dn} neutral. Click one to show or hide it.`;
+    const f = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.l;
+    $('layers').innerHTML = rows.map(([k, n, x]) => { const d = x ? x.dir : 0, w = x && (x.why.find((q) => q[0] && Math.sign(q[0]) === Math.sign(d)) || x.why[0]); return `<button data-l="${k}" class="${on.has(k) ? 'on' : ''}" aria-pressed="${on.has(k)}"><u></u><b>${esc(n)}</b><i class="${cls(d)}">${sign(d)} ${word(d)}</i><span>${esc(w ? w[1] : E.isOpen(nowS()) ? 'Waiting for the live order book.' : 'Shown only while gold is open.')}</span></button>`; }).join('');
+    if (f && $('layers').querySelector(`[data-l="${f}"]`)) $('layers').querySelector(`[data-l="${f}"]`).focus({ preventScroll: true });
   }
   function read() {
     const [k, name, about] = LAYERS.find((l) => l[0] === layer), dir = side1(); let tag = '', list = [], d = 0;
     if (k === 'main') {
       d = dir; const mv = (stats ? stats.test.move : { p50: 1.58, p80: 3.3 }), a = R.tf.m15.atr;
-      if (dir) list.push([dir, `Main route: ${dir > 0 ? 'up' : 'down'} to ${M((dir > 0 ? R.up : R.down).p)} (${(dir > 0 ? R.up : R.down).name}), then ${M((dir > 0 ? R.up : R.down).next)}.`], [-dir, `The call ends if price touches ${M(call.wrong)}.`]);
-      else list.push([1, `Next breakout up: above ${M(R.up.p)} (${R.up.name}).`], [-1, `Next breakout down: below ${M(R.down.p)} (${R.down.name}).`]);
       if (rng && E.isOpen(nowS())) list.push([0, `A usual day would reach about ${M(Math.max(rng.high, rng.low + rng.mid))} if today's low (${M(rng.low)}) holds, or about ${M(Math.min(rng.low, rng.high - rng.mid))} if today's high (${M(rng.high)}) holds.`]);
       list.push([0, `Shaded area: half of past 4-hour moves stayed within ${M(mv.p50 * a)} of the start, and 8 of 10 within ${M(mv.p80 * a)}.`]);
     } else {
       const x = get(tf, k); if (!x) { $('read').innerHTML = `<h3>${esc(name)}</h3><p class="hint">${esc(about)}</p><p>${E.isOpen(nowS()) ? 'Waiting for the live order book.' : 'The order book is shown only while the gold market is open.'}</p>`; return; }
       d = x.dir; list = x.why; const s = Math.abs(d) <= 0.1 || !dir ? 'nu' : Math.sign(d) === dir ? 'yes' : 'no';
-      tag = `<span class="tag">${s === 'yes' ? 'Supports the main map' : s === 'no' ? 'Against the main map' : dir ? 'Neutral to the main map' : 'No call holds now'}</span>`;
+      tag = `<span class="tag">${s === 'yes' ? 'Agrees with the side now' : s === 'no' ? 'Against the side now' : dir ? 'Neutral' : 'No side now'}</span>`;
     }
     const T = stats && stats.test.layers[k] ? `<p class="hint" style="margin-top:8px">Tested alone on the past year (${E.TF[tf].name}): right ${stats.test.layers[k][tf]}% of the time over the next 4 hours.</p>` : '';
     $('read').innerHTML = `<h3>${esc(name)} <span class="tag ${cls(d)}">${sign(d)} ${k === 'main' && !d ? 'No side' : word(d)}${k === 'main' ? '' : ', ' + E.TF[tf].name}</span>${tag}</h3><p class="hint">${esc(about)}</p><ul>${list.map((w) => `<li class="${cls(w[0])}">${esc(w[1])}</li>`).join('')}</ul>${T}`;
   }
   $('tfs').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { tf = b.dataset.tf; buttons(); draw(true); read(); } };
-  $('layers').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { layer = b.dataset.l; buttons(); draw(true); read(); $('layers').querySelector(`[data-l="${layer}"]`).focus({ preventScroll: true }); } };
+  $('layers').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { const k = b.dataset.l; if (on.has(k)) on.delete(k); else on.add(k); layer = on.has(k) ? k : 'main'; store.set('gm_on', [...on].join(',') || ','); buttons(); draw(true); read(); } };
 
   // ---------- the five checks ----------
   function steps() {
     const s = R.setup, big = week().find((x) => (x.hi || (impact(x) && impact(x).x >= 1.4)) && x.ts / 1000 > nowS() - 900 && x.ts / 1000 < nowS() + 1800), open = E.isOpen(nowS());
     const L = [{ ok: !big && open, name: 'News: is it safe to look?', text: !open ? 'The market is closed.' : big ? `${plainName(big)} at ${big.time}. Wait until 15 minutes after it.` : 'No big US release in the next 30 minutes.' },
-      { ok: !!side1() && s.bias === side1(), name: 'Call and 1 hour agree', text: !side1() ? 'No session call holds now, so there is no side to trade.' : s.bias === side1() ? `Both are on the ${callName(side1()).toLowerCase()}.` : `The call is ${callName(side1()).toLowerCase()}, but the 1-hour chart ${s.bias ? 'leans the other way' : 'has no clear direction'}.` }, ...s.steps.slice(1)];
+      { ok: !!side1() && s.bias === side1(), name: 'Side and 1 hour agree', text: !side1() ? 'There is no side now, so wait.' : s.bias === side1() ? `Both are on the ${callName(side1()).toLowerCase()}.` : `The side now is ${callName(side1()).toLowerCase()}, but the 1-hour chart ${s.bias ? 'leans the other way' : 'has no clear direction'}.` }, ...s.steps.slice(1)];
     let stop = false; $('steps').innerHTML = L.map((x, i) => { const c = stop ? 'later' : x.ok ? 'ok' : 'now'; if (!x.ok) stop = true; return `<li class="${c}"><i>${c === 'ok' ? '✓' : i + 1}</i><div><b>${esc(x.name)}</b><span>${esc(x.text)}</span></div></li>`; }).join('');
     const T = stats && stats.calls.setup, ready = L.every((x) => x.ok);
     $('idea').innerHTML = `<div class="idea">${ready ? `<b>Study example, ${s.dir > 0 ? 'buy' : 'sell'}:</b> entry ${M(s.entry)}, stop ${M(s.stop)}, target ${M(s.target)} (2 times the risk).` : 'No entry now. When all checks pass, an example entry, stop and target appears here.'}${T ? `<br><span class="hint">Past year: ${T.n} setups on the side of the call, ${T.win}% won, average ${T.avgR > 0 ? '+' : ''}${T.avgR} times the risk after cost. The margin of error is ±${T.err}, so an edge is not proven.</span>` : ''}</div>`;
@@ -209,11 +224,12 @@
       const T = stats.calls, G = stats.range;
       $('trust').innerHTML = `<p><b>Size of the day:</b> fitted on 2019 to 2024, then checked on ${G.days} later days. The forecast made at the open held on ${G.held}% of them. The hourly update held on ${G.heldHours}%.${G.big > 1 ? ` On Fed, jobs and CPI days it is raised by ${Math.round((G.big - 1) * 100)}%, measured on only ${G.bigDays} days.` : ''}</p>
         <p><b>Buy or sell call:</b> ${T.n} calls from ${T.start} to ${T.end}, right ${T.ok} times (${T.hit}%, likely range ${T.lo}% to ${T.hi}%). Right means price was on the called side 4 hours after the open. Always saying sell was right ${T.sell} times, always buy ${T.buy}.</p>
+        ${stats.side ? `<p><b>Side between opens:</b> the page keeps one side until its end level is touched. Over ${stats.side.days} past days it changed about ${stats.side.changesPerDay === 1 ? 'once' : stats.side.changesPerDay + ' times'} a day and was right ${stats.side.ok} of ${stats.side.sides} times after 4 hours (${stats.side.hit}%). That is not an edge.</p>` : ''}
         <p><b>News impact:</b> median 30-minute high to low move after each release over the past year, as a percent of price, shown at today's price. Most kinds have only 5 to 20 past releases.</p>
         <p><b>Price:</b> candles, trades and orders come from a gold perpetual contract on Hyperliquid, which trades close to spot gold but not exactly at it. Your MT5 price can differ by a few dollars.</p>
         <p><b>Volume, delta and heatmap:</b> spot gold has no single exchange, so nobody can show its full volume. These show one market only. Delta is estimated from candle shape until this page has watched the trades itself.</p>`;
     }
-    news(n); board();
+    news(n); board(); if (R) updates();
   }
 
   // ---------- news: only what moves the dollar, sized in dollars of gold ----------
@@ -268,7 +284,7 @@
   // ---------- chat box ----------
   const plain = (id) => $(id).innerText.replace(/\n{2,}/g, '\n').trim();
   window.liveChat = {
-    questions: ['Why this call?', 'What should I check first?', 'Where is the next breakout?', 'What dollar news is today?'],
+    questions: ['Why this side?', 'What should I check first?', 'Where is the next breakout?', 'What dollar news is today?'],
     answer(i) {
       if (!R) return 'The live chart is still loading. Try again in a few seconds.';
       if (i === 0) { why(); return `**${plain('lean')}**\n` + [...document.querySelectorAll('#whyBody .parts:first-child li')].map((l) => '- ' + l.textContent.trim()).join('\n') + '\n\nStudy only, not financial advice.'; }
@@ -276,12 +292,12 @@
       if (i === 2) return `- Up: above **${M(R.up.p)}** (${R.up.name})\n- Down: below **${M(R.down.p)}** (${R.down.name})`;
       return plain('events');
     },
-    context() { return R ? `PAGE: live gold chart. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}).\nPRICE ${M(price())}. ${plain('leanT')}: ${plain('lean')}. ${plain('leanSub')}\nMOVE TODAY: ${plain('rng')}. ${plain('rngSub')}\nBREAKOUTS: up ${M(R.up.p)}, down ${M(R.down.p)}.\nREADS NOW (15 min):\n${Object.keys(E.WEIGHT).map((w) => w + ': ' + R.tf.m15[w].why.map((x) => x[1]).join(' ')).join('\n')}\nCHECKS:\n${plain('steps')}\nNEWS:\n${plain('events')}\nHEADLINES:\n${plain('heads')}\nSCOREBOARD:\n${plain('score')}` : 'The live chart is still loading.'; },
+    context() { return R ? `PAGE: live gold chart. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}).\nPRICE ${M(price())}. ${plain('leanT')}: ${plain('lean')}. ${plain('leanSub')}\nMOVE TODAY: ${plain('rng')}. ${plain('rngSub')}\nBREAKOUTS: up ${M(R.up.p)}, down ${M(R.down.p)}.\nREADS NOW (15 min):\n${Object.keys(E.WEIGHT).map((w) => w + ': ' + R.tf.m15[w].why.map((x) => x[1]).join(' ')).join('\n')}\nCHECKS:\n${plain('steps')}\nNEWS:\n${plain('events')}\nHEADLINES:\n${plain('heads')}\nTODAY'S UPDATES:\n${plain('feed')}\nSCOREBOARD:\n${plain('score')}` : 'The live chart is still loading.'; },
   };
 
   function render() { if (!R) return; msg(''); head(); why(); buttons(); draw(true); read(); steps(); }
   const again = () => { if (R) { const c = feed.m5.filter((b) => b.t + 300 <= nowS()); findCall(c); findRange(E.hours(c, feed.h1, c[c.length - 1].t + 300)); } };
-  fetch('live-stats.json?v=20261223b').then((r) => r.json()).then((j) => { stats = j; again(); render(); side(); }).catch(() => {});
+  fetch('live-stats.json?v=20261223c').then((r) => r.json()).then((j) => { stats = j; again(); render(); side(); }).catch(() => {});
   const calls = () => fetch('news/calls.json?t=' + Math.floor(Date.now() / 300000)).then((r) => r.json()).then((j) => { log = j; again(); render(); side(); }).catch(() => {}); calls(); setInterval(calls, 600000);
   side(); const refresh = () => { status(); if (R) again(); side(); if (R) { head(); why(); steps(); } };
   setInterval(refresh, 15000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); // the news files load after this script

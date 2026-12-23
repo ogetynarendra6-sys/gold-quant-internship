@@ -16,7 +16,7 @@ if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="live.css?v=20261223b">
+<link rel="stylesheet" href="live.css?v=20261223c">
 </head>
 <body>
 <header class="nav"><div class="wrap navin">
@@ -31,15 +31,9 @@ if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(
     <div class="v-price"><small>Gold now</small><b id="price">...</b><span id="chg"></span></div>
     <div class="v-range"><small>How far gold may move today (high to low)</small><b id="rng">...</b>
       <div class="meter" id="meter" hidden><i id="mBand"></i><i id="mUsed"></i><i id="mMid"></i></div><span id="rngSub"></span></div>
-    <div class="v-lean"><small id="leanT">Session call</small><b id="lean">Reading the chart</b><span id="leanSub"></span></div>
+    <div class="v-lean"><small id="leanT">Side now</small><b id="lean">Reading the chart</b><span id="leanSub"></span></div>
     <p class="honest" id="honest"></p>
-    <details class="why" id="why"><summary>Why this call?</summary><div id="whyBody"></div></details>
-  </section>
-
-  <section class="card"><h2>News that moves the US dollar</h2>
-    <p class="hint">Bars show how far gold usually travels, high to low, in the 30 minutes after the news. Size only, not direction.</p>
-    <div class="two inner"><div><h3>US releases</h3><div id="events"></div></div>
-    <div><h3>Dollar headlines</h3><div id="heads"></div><button class="ai-read" id="aiRead">Ask AI: what do these mean for the dollar and gold?</button><div id="aiOut" class="ai-out" hidden></div></div></div>
+    <details class="why" id="why"><summary>Why?</summary><div id="whyBody"></div></details>
   </section>
 
   <section class="card chart">
@@ -48,10 +42,22 @@ if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(
       <div class="c-title" id="cTitle"></div>
       <div class="ohlc" id="ohlc"></div>
     </div>
-    <div class="c-box"><div id="chart"></div><div class="c-msg" id="cMsg">Loading live gold candles...</div></div>
+    <div class="plan" id="plan" aria-live="polite"></div>
+    <div class="c-grid">
+      <div class="c-box"><div id="chart"></div><div class="c-msg" id="cMsg">Loading live gold candles...</div></div>
+      <div class="board"><h3 id="boardT">Indicators now</h3><p class="hint" id="boardS"></p><div id="layers" role="group" aria-label="Show or hide indicators on the chart"></div></div>
+    </div>
     <div class="read" id="read" aria-live="polite"></div>
-    <details class="fold" id="reads"><summary>Details: show other reads on the chart</summary><div class="layers" id="layers" role="group" aria-label="What to show on the chart"></div></details>
   </section>
+
+  <div class="two">
+    <section class="card"><h2>Live updates</h2><p class="hint">What happened today, newest first. New lines appear by themselves.</p><ul class="feed" id="feed"></ul></section>
+    <section class="card"><h2>News that moves the US dollar</h2>
+      <p class="hint">Bars show how far gold usually travels, high to low, in the 30 minutes after the news. Size only, not direction.</p>
+      <div id="events"></div>
+      <h3 class="gap">Dollar headlines</h3><div id="heads"></div><button class="ai-read" id="aiRead">Ask AI: what do these mean for the dollar and gold?</button><div id="aiOut" class="ai-out" hidden></div>
+    </section>
+  </div>
 
   <div class="two">
     <section class="card"><h2>Check before an entry</h2><p class="hint">Go in this order. If a step fails, stop and wait.</p><ol class="steps" id="steps"></ol><div id="idea"></div></section>
@@ -68,11 +74,11 @@ if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(
 </main>
 <footer class="wrap">Built by Narendra Ogety. A prediction for study only, not financial advice and never a guarantee. <a href="research.html">More research</a> · <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship">Code</a> · Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView Lightweight Charts</a></footer>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
-<script src="engine.js?v=20261223b"></script>
-<script src="feed.js?v=20261223b"></script>
-<script src="overlay.js?v=20261223b"></script>
-<script src="live.js?v=20261223b"></script>
-<script src="news.js?v=20261223b"></script>
-<script src="chat.js?v=20261223b"></script>
+<script src="engine.js?v=20261223c"></script>
+<script src="feed.js?v=20261223c"></script>
+<script src="overlay.js?v=20261223c"></script>
+<script src="live.js?v=20261223c"></script>
+<script src="news.js?v=20261223c"></script>
+<script src="chat.js?v=20261223c"></script>
 </body>
 </html>
