@@ -71,7 +71,7 @@
       odds = E.chance(nowS(), R.score, stats.week, newsToday().map((x) => ({ p: x.gc.p }))); const u = Math.round(odds.p * 100), open = E.isOpen(nowS());
       $('oddsT').textContent = open ? `Chance gold closes today higher than now (${at(E.dayClose(nowS()))})` : 'Chance for today'; $('odds').hidden = !open;
       $('odds').innerHTML = `<div class="u" style="flex:${u}">▲ Up ${u}%</div><div class="d" style="flex:${100 - u}">▼ Down ${100 - u}%</div>`;
-      $('oddsSub').textContent = !open ? 'The market is closed. This returns when it opens.' : Math.abs(u - 50) < 5 ? 'Close to a coin flip.' : 'A small tilt, not a sure thing.';
+      $('oddsSub').textContent = !open ? 'The market is closed. This returns when it opens.' : dir && Math.abs(u - 50) > 1 && Math.sign(u - 50) !== dir ? 'Mixed picture: history and news lean ' + (u > 50 ? 'up' : 'down') + ', the chart leans ' + (dir > 0 ? 'up.' : 'down.') : Math.abs(u - 50) < 5 ? 'Close to a coin flip.' : 'A small tilt, not a sure thing.';
       const T = stats.test; $('honest').innerHTML = `<b style="display:inline;font-size:inherit;letter-spacing:0">Study only.</b> On the past year, this chart lean got the next 4 hours right <b style="display:inline;font-size:inherit;letter-spacing:0">${T.hit}%</b> of the time. That is a coin flip, so use it to learn the reasons, not to trade on it.`;
     }
   }
@@ -98,7 +98,7 @@
     if (layer === 'main') {
       add('cone', { back: 1, t: [last.t, ...fut], p0: c, a: a15, p50: mv.p50, p80: mv.p80 }); see(c - mv.p80 * a15, c + mv.p80 * a15);
       const z = R.tf[tf].sr; if (z.sup && near(z.sup.mid)) add('zone', { back: 1, lo: z.sup.lo, hi: z.sup.hi, t: z.sup.t, color: UP, text: 'Support ' + M(z.sup.mid) }); if (z.res && near(z.res.mid)) add('zone', { back: 1, lo: z.res.lo, hi: z.res.hi, t: z.res.t, color: DN, text: 'Resistance ' + M(z.res.mid) });
-      add('line', { p: R.up.p, color: UP, dash: [6, 4], t: bars[Math.max(0, bars.length - 24)].t, text: 'Breaks up above ' + M(R.up.p), right: 1 }); add('line', { p: R.down.p, color: DN, dash: [6, 4], t: bars[Math.max(0, bars.length - 24)].t, text: 'Breaks down below ' + M(R.down.p), right: 1 }); see(R.up.p, R.down.p);
+      add('line', { p: R.up.p, color: UP, dash: [6, 4], t: bars[Math.max(0, bars.length - 24)].t, text: 'Breaks up above ' + M(R.up.p) }); add('line', { p: R.down.p, color: DN, dash: [6, 4], t: bars[Math.max(0, bars.length - 24)].t, text: 'Breaks down below ' + M(R.down.p) }); see(R.up.p, R.down.p);
       const lim = mv.p80 * a15, end = fut[fut.length - 1], mid = fut[Math.floor(fut.length * 0.4)], cap = (p) => c + Math.max(-lim, Math.min(lim, p - c));
       if (dir) { const b = dir > 0 ? R.up : R.down, col = dir > 0 ? UP : DN; add('arrow', { pts: [[last.t, c], [mid, cap(b.p)], [end, cap(b.next)]], color: col, w: 3, text: 'Predicted route' }); }
       else { add('arrow', { pts: [[last.t, c], [mid, cap(R.up.p)]], color: UP, w: 1.5, dash: [5, 4] }); add('arrow', { pts: [[last.t, c], [mid, cap(R.down.p)]], color: DN, w: 1.5, dash: [5, 4] }); }
