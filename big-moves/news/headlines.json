@@ -1,6 +1,46 @@
 {
-"updated": "2026-12-23T18:48:18+00:00",
+"updated": "2026-12-23T19:22:58+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798052175,
+"title": "US new home sales hit four-year low amid mortgage rate spike",
+"src": "Al Jazeera",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0dCcFgxcWNUeTJRRDBJN1E4U1pSa0E3T2pOcnVwSTFITzlVR1dBeFc5N0VmdFNjV0g0U1hReHc2MW5kcXZnQjV6TFpqR1pERHBWekF5LUFON2Q5dklsTDlDaU91WExDUW81X3JhRFFVdnhkRFNIWjBLTjJiX2pZYWYxN3MwS0w1T09JNFhDX003dkFPUmNTeml3NGlCTS1DLW5sTkczZmI?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798051534,
+"title": "Gold Futures 32% Off Peak as Fed Hike Odds Hit 85%",
+"src": "JournalArta",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkdJVFRwVDAwWjRpTnJSUDNST1MwUVhmdk95UmRQVDVfT0NDQ2txRG1nRVU4UXZVQ3o3S283MFJQMFdYS1FUbkdsZkJCRFJwTE9BcjhCY2c4a2xGT0x0OGxtVmdoNEQwZTBQLXFoSF9GMTVPaWt1aDQ3LW9lTVhnek5CVFhuT1RGMzJRaEpjakp0cWtXNjUtSG1vTUpGZVdIZExxeGhKM1RGdw?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798049977,
+"title": "Gold price extends decline as US data bolsters rate hike bets",
+"src": "Mining.com.au",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KVXNpUDYwRzV1cHdIczN2YnNvUC1BVWRKb3FCSW53a0pNcXR4NWtRbHhnRDF2bTNzY3hwUVZKUWhOODdiOFpvalppRW5zUWtkSlBKUUhNODdnUUVqcnBVXzljdVJvQjB4elBMcXlUdU0?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798049589,
+"title": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
+"src": "investingLive",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWpvZlN3SkNxNVZ4Tk5TaUg1QlNtSWpiTEpobHNWcDRzVGlLaDNGTHFId3p3eV9GY25BbkdDOXN6cldidHBSc01LcUEwU2RvcjF1RHV2ZFN2NWk1dGdkeDkxNkp4ZXo0VGMwTVpmcjVka1JzWnNubDd2VzZSLTBNZnZQYVRBZ0lkR1hUVVNadFhOY1Nad1h2dUJ2UHJNc2ktUmc?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": false,
 "t": 1798049242,
@@ -80,6 +120,17 @@
 "src": "The New Indian Express",
 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzdzZ21Kd2FWdHVMeUt2RGtzc3pOc0FWbWNjVjFScVRyVGMxU2JhVXRzRlBfMU9tdUcwYk5tRDVXOVUzekRrS2dTUkVVWktaeG84Q3l3bUhlZE56RG1IVFA5Z3lGNURtTFhKOUFDV0dRb1BWYWpMVGpwZmx4dGo1bTF5RnR1NWF1M3RtcXJEYjJyUzhMeUZvS3pLNlhQTnlmNUI1NHd4N3RqQ21wSVJrYjdaN0xlVEx5TWdOdzdfN1BmM09SLW800gHUAUFVX3lxTE11TmR5QUg5VC1qa3dXQ1kyd3FNLWtaMXpsdm9lcFVid1hGeGQ3VkR3a25CV1JfNU1IemV1dG43YzAtc3NYTGRKX0NBS1MtQTFkY05WMUo3akF1d0E4TElveEFraVZxUDBPY1JmZFFMQ05NbXdzeXlGN3VEdmlVRE1VQ1dadzZSZFU4Q1VvZ3RHd0tCeVhabTRfYm5DNHl2Wm5DcHRQUFkxSTdWel9qR0x1d04tVnhkcVRQMXVOMUxwemhLaFIxYW5BcF9UWXhDQU5TYUx5?oc=5",
 "tags": []
+},
+{
+"usd": true,
+"t": 1798040031,
+"title": "Treasuries hit pause before PCE, with 10-year yield near 5.02%",
+"src": "Digg",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpdmRIZGx2M2FIbHdGb1M2UXBDSTljc2M4VUVjMmVMNzlueHVZcXdxcWhMbUIwU3VEM0RnOHJvLTZ2NGJiQVRkbnc4anZqbWd2dVE?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
 },
 {
 "usd": true,
@@ -300,17 +351,6 @@
 },
 {
 "usd": true,
-"t": 1798035367,
-"title": "Treasuries hit pause before PCE, with 10-year yield near 5.02%",
-"src": "Digg",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpdmRIZGx2M2FIbHdGb1M2UXBDSTljc2M4VUVjMmVMNzlueHVZcXdxcWhMbUIwU3VEM0RnOHJvLTZ2NGJiQVRkbnc4anZqbWd2dVE?oc=5",
-"tags": [
-"Dollar",
-"Inflation"
-]
-},
-{
-"usd": true,
 "t": 1798035255,
 "title": "Gold Faces Early 2027 Fed Rate Pressure Before Wall Street Banks like UBS and Société Générale See a $5,000 Rebound",
 "src": "TipRanks",
@@ -342,39 +382,6 @@
 ]
 },
 {
-"usd": true,
-"t": 1798034924,
-"title": "Could Rising Treasury Yields and a Firm Dollar Keep Pressuring Gold and SPDR Gold Shares (NYSEARCA:GLD)?",
-"src": "Kalkine",
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmRjVDBNbk5hamxiaUNhbW9ja0F1dlNDNE5tcmNpZUFidXNBVnhlZlpUX1VQNm9qS1Z3aEJpS2JDS3dZY1JydmFRYzB1a2RTUEd6V0Z1N0R2UHgtVzJoZnpTdVloSl8yZFZKOWVUZkJFSjNGZXNZTFc5dzF6dFF3Q0J4Nm5zQ25DbTFUSUFpSHJMV2lFUWRLaWdKQVFVd21WbnZkLXpZQXExeExjblBEdHVHZ2czOGg0LV8ydUExLVpGcjZZdEZ0VEc3ZmdjenhLbW55UHdGUQ?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798034700,
-"title": "Bitcoin Slips Below $47,000 as Sticky November PCE Inflation Keeps Fed on Rate-Hike Track",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XdkxKSkVqbEtSZlJwOExlM3lTRnl0SHZ4YzRvNFNkZ0pSaUhvZVNfTXdqVjNiMkdDMm9tWFYtNExEVUZaXy0xX2N5TjRMeFp0OHNHbW1XVFZzWFI1NkRBZ3JfcTV5R3R4cjFnM2ZNQ2pVNlhvUGc?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798034592,
-"title": "Treasury yields edge up as the Fed's preferred inflation gauge runs hotter than expected",
-"src": "Quartz",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1Z3ZEcHJFQ1dCdzRJZmd1ak83Y2laZ3lMcUxXUWJEQVRIbEwyZkJHNVN4bGJiVTZVRWQ2VDl1dkdXcDRsMjg2dWV6eS00V2JqRmplY1hFa1FOcWVET084YVlkajFyQUdEZWdlZFNFZXBSWnFFOUE?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
 "usd": false,
 "t": 1798033095,
 "title": "Prices Outside Food and Energy Were 3.4% Higher in November Than a Year Earlier",
@@ -396,16 +403,6 @@
 "title": "XAUUSD|Gold|Price:3577.860|Chg%:-22.090",
 "src": "TradingKey",
 "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXYUYtXzJ5MUQ3Q0dqanZ1VjhZcGk2emdzU2hITXhDZl84NmVweXpqeXJlcE1aNXJveVZBdks1TXctbTcyMU1iUzdSdWpmUmRpb3RSUGNQTDU1S3dXVmFKNQ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798030796,
-"title": "Gold Prices Face 2026 Losses as Analysts Forecast 2027 Recovery",
-"src": "cwibc.co.id",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWdXQ5bDBqcnpEWXBQdDN1bGY5ak82THp4eHo0ckt2N0hxTjlYYUJLRDJLYThRZkFDMlZ0aEdmSmJ1TVVLQW1wbXgyTEZselJRaTJpZzV4MDc2eml4NDk0Wmc4Q2swbVE?oc=5",
 "tags": [
 "Gold price"
 ]
