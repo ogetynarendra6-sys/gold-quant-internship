@@ -3,387 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When does gold actually move? XAUUSD hour-by-hour map</title>
-<meta name="description" content="17 months of 5-minute gold (XAUUSD) data: which hours move most, which news matters, and why each big move happened.">
-<meta property="og:title" content="When does gold actually move? An hour-by-hour map of XAUUSD">
-<meta property="og:description" content="Gold moves most 8 to 11 AM New York time. Fed decision hours move 5x normal. Click any day to see what moved and why.">
+<title>Gold live: buy or sell, and why</title>
+<meta name="description" content="Live 15-minute gold chart with a buy or sell lean, the predicted path, and the reason behind it. For study only.">
+<meta property="og:title" content="Gold live: buy or sell, and why">
+<meta property="og:description" content="Live gold candles, the predicted path, today's news and market opens. Click any read to see the reason.">
 <meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbfaf7">
+<script>
+// Old links such as #method or #top30 now live on the research page.
+if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(location.hash))location.replace('research.html'+location.search+location.hash);
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0f0f0f;--mut:#6b6b6b;--line:#e9e6df;--bg:#fbfaf7;--acc:#f26522;--acc2:#f59e0b;--up:#16a34a;--dn:#dc2626;--blue:#2563eb;--soft:#fff3eb;--card:#fff;--ease:cubic-bezier(.2,.8,.2,1)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:120px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-.num,.stat b,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
-/* progress + nav */
-#prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:20}
-.nav{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.82);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
-.nav.sc{border-color:var(--line);box-shadow:0 1px 12px rgba(0,0,0,.04)}
-.navin{display:flex;align-items:center;gap:22px;height:58px}
-.brand{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.logo{width:24px;height:24px;border-radius:7px;background:linear-gradient(135deg,#fbbf24,var(--acc));box-shadow:inset 0 -2px 0 rgba(0,0,0,.15)}
-.links{display:flex;gap:4px;font-size:14px}
-.links a{text-decoration:none;color:var(--mut);padding:6px 10px;border-radius:8px;transition:.2s}
-.links a:hover{color:var(--ink);background:#f1eee8}
-.links a.on{color:var(--ink);background:#efebe3;font-weight:600}
-.navcta{margin-left:auto;font-size:14px;font-weight:600;text-decoration:none;background:var(--ink);color:#fff;padding:8px 14px;border-radius:9px;transition:.2s}
-.navcta:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.tzbar{border-top:1px solid var(--line)}
-.tzin{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-.tzl{font-size:13px;color:var(--mut);font-weight:600}
-.tzbar select{font:inherit;font-size:14px;padding:6px 30px 6px 10px;border:1px solid var(--line);border-radius:9px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center;-webkit-appearance:none;appearance:none;max-width:260px;cursor:pointer;transition:border-color .2s}
-.tzbar select:hover,.tzbar select:focus{border-color:var(--acc);outline:none}
-.tznow{font-size:13px;color:var(--mut);margin-left:auto;display:flex;align-items:center;gap:7px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--up);box-shadow:0 0 0 0 rgba(22,163,74,.5);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
-/* hero */
-.hero{position:relative;padding:84px 0 40px;text-align:center;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ece8df 1px,transparent 1px),linear-gradient(90deg,#ece8df 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%);z-index:-2}
-.hero:after{content:"";position:absolute;width:720px;height:420px;left:50%;top:-140px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(245,158,11,.28),rgba(242,101,34,.10),transparent);filter:blur(10px);z-index:-1;animation:glow 8s ease-in-out infinite alternate}
-@keyframes glow{to{transform:translateX(-46%) scale(1.08)}}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#7a4a1f;background:#fff;border:1px solid #f3d9c4;padding:5px 12px 5px 6px;border-radius:99px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
-.eyebrow .b{background:var(--acc);color:#fff;border-radius:99px;padding:1px 8px;font-size:11px;letter-spacing:.04em}
-h1{font-size:60px;line-height:1.04;margin:22px auto 18px;letter-spacing:-.035em;font-weight:800;max-width:880px}
-h1 small{display:block;font-size:20px;font-weight:600;letter-spacing:0;color:var(--mut);margin-top:14px;font-family:"JetBrains Mono",monospace}
-h1 .hl{white-space:nowrap;background:linear-gradient(90deg,var(--acc),var(--acc2),var(--acc));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-@keyframes shine{to{background-position:200% center}}
-.sub{color:var(--mut);font-size:19px;max-width:680px;margin:0 auto}
-.ctas{display:flex;gap:12px;justify-content:center;margin:30px 0 0;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:15px;padding:12px 20px;border-radius:11px;text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s}
-.btn.p{background:var(--ink);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.16)}
-.btn.s{background:#fff;border:1px solid var(--line)}
-.btn:hover{transform:translateY(-2px)} .btn.p:hover{box-shadow:0 12px 30px rgba(0,0,0,.22)}
-.btn .ar{transition:transform .2s} .btn:hover .ar{transform:translateX(3px)}
-/* live card */
-.live{max-width:820px;margin:46px auto 0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px 16px;box-shadow:0 30px 60px -30px rgba(60,30,0,.25),0 2px 6px rgba(0,0,0,.03);position:relative}
-.live .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-.live .k{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--mut);display:flex;align-items:center;gap:8px}
-.live .big{font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:4px}
-.live .nx{font-size:14px;color:var(--mut);text-align:right}
-.live .nx b{color:var(--ink)}
-.lvl{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;vertical-align:4px;margin-left:6px}
-.lvl.act{background:var(--acc);color:#fff}.lvl.good{background:#fde0cd;color:#9a3d0c}.lvl.quiet{background:#eeeae2;color:#555}.lvl.avoid{background:#fbe4e4;color:#b91c1c}.lvl.closed{background:#eee;color:#777}
-/* live best-time-to-buy panel */
-#buytime{margin-top:16px}
-.bt-now{margin:6px 0 0;color:var(--mut);font-size:15px;max-width:520px}
-.bt-list{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
-.bt-list li{display:grid;grid-template-columns:170px 1fr auto;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
-.bt-list li .t{color:var(--mut);font-size:13px}
-.bt-list li .in{color:var(--mut);font-size:12px;white-space:nowrap}
-.bt-list li.buy b{color:var(--up)}.bt-list li.sell b{color:var(--blue)}.bt-list li.avoid b{color:var(--dn)}
-@media(max-width:700px){.bt-list li{grid-template-columns:1fr auto}.bt-list li>span:nth-child(2){grid-column:1/-1;grid-row:2}}
-.spark{display:flex;align-items:flex-end;gap:4px;height:96px;margin-top:18px;position:relative}
-.spark i{flex:1;border-radius:4px 4px 2px 2px;background:#e3ded4;transform-origin:bottom;animation:grow .9s var(--ease) both;position:relative}
-.spark i.a{background:linear-gradient(180deg,var(--acc2),var(--acc))}.spark i.g{background:#f7b38b}
-.spark i.now{outline:2px solid var(--ink);outline-offset:2px}
-.spark i.now:after{content:"Now";position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:10px;font-weight:700;font-style:normal;background:var(--ink);color:#fff;padding:1px 5px;border-radius:4px}
-.sparkx{display:flex;gap:4px;font-size:10px;color:#999;margin-top:6px}.sparkx span{flex:1;text-align:center}
-/* stats strip */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:56px auto 0;max-width:980px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stat{padding:22px 18px;text-align:center;border-right:1px solid var(--line)}
-.stat:last-child{border:0}
-.stat b{display:block;font-size:34px;letter-spacing:-.03em;font-weight:700}
-.stat span{color:var(--mut);font-size:13px}
-/* sections */
-section{padding:88px 0;position:relative}
-section+section{border-top:1px solid var(--line)}
-.kicker{font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.04em;margin-bottom:10px;display:flex;align-items:center;gap:10px}
-.kicker:before{content:"";width:22px;height:2px;background:var(--acc);border-radius:2px}
-h2{font-size:38px;line-height:1.12;margin:0 0 12px;letter-spacing:-.03em;font-weight:800;max-width:760px}
-h3{font-size:18px;margin:0 0 8px;letter-spacing:-.01em}
-.lead{color:var(--mut);margin:0 0 30px;font-size:17px;max-width:700px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:box-shadow .3s,border-color .3s,transform .3s var(--ease)}
-.take{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.take .card{position:relative;overflow:hidden}
-.take .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(60,30,0,.25);border-color:#f3d2bb}
-.take .card:before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .5s var(--ease)}
-.take .card:hover:before{width:100%}
-.take .card p{margin:0;color:#3a3a3a;font-size:15px}
-.take .card .n{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;color:var(--acc);margin-bottom:10px}
-svg text{font-family:inherit}
-.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:12px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.months{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-.mcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;transition:.2s var(--ease)}
-.mcard:hover{border-color:var(--acc);transform:translateY(-3px);box-shadow:0 10px 24px -14px rgba(242,101,34,.5)}
-.mcard.on{border-color:var(--acc);box-shadow:0 0 0 3px var(--soft)}
-.mcard .mn{font-weight:700}
-.mcard .mm{font-size:12px;color:var(--mut)}
-.heat{height:6px;border-radius:3px;margin-top:8px;background:var(--line);overflow:hidden}
-.heat div{height:100%;background:linear-gradient(90deg,var(--acc2),var(--acc));transform-origin:left;animation:growx 1s var(--ease) both}
-.panel{margin-top:22px}
-.panel>.card{animation:fadeup .5s var(--ease) both}
-.ins{background:var(--soft);border-radius:12px;padding:14px 16px;margin:14px 0}
-.ins p{margin:4px 0}
-.hint{color:var(--mut);font-size:13px}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
-tr.click{cursor:pointer;transition:background .15s} tr.click:hover{background:#fff6ef}
-.pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:#f1efe9;color:#444;white-space:nowrap}
-.pill.news{background:#e8efff;color:var(--blue)} .pill.open{background:#fff3eb;color:#b4470f} .pill.none{background:#f1efe9;color:#555}
-.up{color:var(--up)} .dn{color:var(--dn)}
-.filters{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
-.filters button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer;transition:.2s}
-.filters button:hover{border-color:#bbb}
-.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.tip{position:fixed;pointer-events:none;background:rgba(15,15,15,.94);color:#fff;font-size:13px;padding:9px 11px;border-radius:10px;opacity:0;transition:opacity .12s;max-width:280px;z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.biglist .row{display:grid;grid-template-columns:170px 90px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.biglist .row:last-child{border:0}
-.wk{display:grid;grid-template-columns:90px repeat(24,minmax(26px,1fr));gap:3px;min-width:760px}
-.wk .c{height:34px;border-radius:6px;animation:pop .45s var(--ease) both;animation-delay:calc(var(--i)*3ms);transition:transform .15s}
-.wk .c:hover{transform:scale(1.18);box-shadow:0 4px 12px rgba(0,0,0,.18);z-index:2;position:relative}
-.wk .c.now{outline:2.5px solid var(--ink);outline-offset:1px}
-.wk .rl{font-weight:600;font-size:14px;align-self:center}
-.wk .hl{font-size:11px;color:#888;text-align:center}
-.plan .row{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
-.plan .row:last-child{border:0}
-.plan .row.today b:after{content:"Today";font-size:10px;font-weight:700;background:var(--ink);color:#fff;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px}
-.win{display:inline-block;background:var(--soft);color:#b4470f;font-weight:600;border-radius:99px;padding:3px 10px;margin:2px 6px 2px 0;font-size:14px}
-.win.g{background:#f6f1ea;color:#7a5a3a;font-weight:500}
-/* svg bar animation */
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .8s var(--ease) both}
-.growx{transform-box:fill-box;transform-origin:left;animation:growx .9s var(--ease) both}
-@keyframes grow{from{transform:scaleY(0)}}
-@keyframes growx{from{transform:scaleX(0)}}
-@keyframes pop{from{opacity:0;transform:scale(.6)}}
-@keyframes fadeup{from{opacity:0;transform:translateY(14px)}}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.reveal.in{opacity:1;transform:none}
-.reveal:not(.in) .grow,.reveal:not(.in) .growx,.reveal:not(.in) .wk .c,.reveal:not(.in) .heat div{animation-play-state:paused}
-/* live news */
-.nl{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}
-.rule{background:linear-gradient(135deg,#fff7f0,#fff);border:1px solid #f3d9c4;border-radius:14px;padding:16px 18px;margin:0 0 22px;color:#3a3a3a;font-size:15px}
-.ev{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px;background:#fff;transition:box-shadow .2s,transform .2s var(--ease);animation:fadeup .5s var(--ease) both}
-.ev:hover{box-shadow:0 12px 28px -18px rgba(60,30,0,.35);transform:translateY(-2px)}
-.ev.hi{border-left:3px solid var(--acc)}
-.ev.next{box-shadow:0 0 0 3px var(--soft);border-color:#f3c3a0}
-.ev.live{border-color:var(--up);box-shadow:0 0 0 3px rgba(22,163,74,.12)}
-.ev-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.ev-t{font-size:13px;color:var(--mut);font-weight:600}
-.cd{color:var(--acc);margin-left:6px}
-.ev.live .cd{color:var(--up)}
-.ev-n{font-weight:700;margin-top:2px;line-height:1.35}
-.imp{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px}.imp.h{background:var(--dn)}.imp.m{background:var(--acc2)}
-.fam{font-size:11px;font-weight:700;background:#f1eee8;border-radius:99px;padding:3px 9px;white-space:nowrap}
-.ev-d{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#555;margin:8px 0}
-.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
-.g-c{background:#faf8f4;border-radius:10px;padding:8px 10px;font-size:12px}
-.g-c span{color:var(--mut);display:block}.g-c b{display:block;font-size:15px}.g-c em{font-style:normal;color:#888;font-size:11px}
-.g-c.dn b{color:var(--dn)}.g-c.up b{color:var(--up)}
-.g-row{font-size:13px;color:#444;background:#faf8f4;border-radius:10px;padding:8px 10px}
-.verdict{border-radius:10px;padding:9px 12px;font-size:14px;margin:6px 0}
-.verdict.dn{background:#fdeaea;color:#7f1d1d}.verdict.up{background:#e8f6ec;color:#14532d}.verdict.n{background:#f1eee8;color:#444}
-.past{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mut);margin-top:8px}
-.donebox summary{cursor:pointer;color:var(--mut);font-size:14px;margin:6px 0 10px}
-.hl-i{display:block;text-decoration:none;padding:11px 4px;border-bottom:1px solid var(--line);transition:background .15s,padding .2s}
-.hl-i:hover{background:#fff6ef;padding-left:10px}
-.hl-m{font-size:12px;color:var(--mut)}
-.tg{font-size:10px;font-weight:700;background:#f1eee8;border-radius:99px;padding:1px 7px;margin-left:6px}
-.hl-t{font-weight:600;font-size:14px;line-height:1.4;margin-top:2px}
-@media(max-width:900px){.nl{grid-template-columns:1fr}}
-@media(max-width:700px){.g-grid{grid-template-columns:1fr 1fr}.g-grid .g-c:last-child{grid-column:span 2}}
-.pbs{background:#faf8f4;border-radius:12px;padding:10px 12px;margin-top:6px}
-.pb-h{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);font-weight:600;margin-bottom:6px}
-.pb{display:grid;grid-template-columns:130px 1fr 120px;gap:10px;align-items:center;padding:5px 6px;border-radius:8px}
-.pb.on{background:#fff;box-shadow:0 0 0 2px var(--ink)}
-.pb-l b{display:block;font-size:13px}.pb-l em{font-style:normal;font-size:11px;color:#888}
-.pb-bar{display:flex;height:24px;border-radius:7px;overflow:hidden;font-size:11px;font-weight:700;color:#fff}
-.pb-u{background:var(--up);display:flex;align-items:center;justify-content:center;transform-origin:left;animation:growx .8s var(--ease) both}
-.pb-d{background:var(--dn);display:flex;align-items:center;justify-content:center}
-.pb-n{font-size:11px;color:var(--mut)}.sm{background:#fff3cd;color:#8a6d00;border-radius:4px;padding:0 4px;font-weight:600}
-@media(max-width:700px){.pb{grid-template-columns:1fr;gap:4px}}
-.dayh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:16px 0 8px}
-.sr{display:grid;grid-template-columns:92px 1fr 300px;gap:14px;align-items:center}
-.sr-t b{display:block;font-size:15px}.sr-t .cd{margin:0;font-size:12px;font-weight:600}
-.sr-n{font-weight:700;line-height:1.35}.act{display:block;font-weight:500;font-size:12px;color:var(--mut)}
-.vs{display:flex;height:28px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:700;color:#fff}
-.vs-g{background:linear-gradient(90deg,#f59e0b,#d97706);display:flex;align-items:center;padding-left:9px;white-space:nowrap;transform-origin:left;animation:growx .8s var(--ease) both}
-.vs-u{background:#2563eb;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;white-space:nowrap}
-.w{display:inline-block;font-size:12px;margin-top:5px}.w.g{color:#b45309}.w.u{color:#1d4ed8}.w.n{color:var(--mut)}
-.more summary{cursor:pointer;font-size:12px;color:var(--mut);margin-top:8px}
-@media(max-width:700px){.sr{grid-template-columns:70px 1fr}.sr-p{grid-column:1/-1}}
-/* ask ai */
-[hidden]{display:none!important}
-#ai{position:fixed;right:20px;bottom:20px;z-index:40;font-size:14px}
-.ai-fab{display:flex;align-items:center;gap:8px;border:0;border-radius:99px;padding:12px 18px;background:var(--ink);color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .2s var(--ease)}
-.ai-fab:hover{transform:translateY(-2px) scale(1.03)}
-.ai-spark{width:16px;height:16px;border-radius:50%;background:conic-gradient(from 0deg,#fbbf24,var(--acc),#fbbf24);animation:spin 3s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.ai-panel{position:absolute;right:0;bottom:62px;width:390px;max-width:calc(100vw - 24px);height:580px;max-height:calc(100vh - 110px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -20px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(12px) scale(.98);pointer-events:none;transition:.25s var(--ease)}
-#ai.open .ai-panel{opacity:1;transform:none;pointer-events:auto}
-.ai-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,#fff7f0,#fff)}
-.ai-head small{display:block;color:var(--mut);font-size:12px}
-.ai-x{border:0;background:none;font-size:24px;cursor:pointer;color:var(--mut)}
-.ai-body{flex:1;overflow-y:auto;padding:14px 16px}
-.ai-start p{margin:0 0 10px}.ai-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-.ai-btns .btn{padding:9px 14px;font-size:14px;flex-direction:column;gap:0}.hint2{font-size:11px;font-weight:500;opacity:.75}
-.ai-prog{margin-top:12px}.ai-pb{height:6px;background:var(--line);border-radius:3px;overflow:hidden}.ai-pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc2),var(--acc));transition:width .3s}
-.msg{margin:8px 0;padding:10px 12px;border-radius:14px;line-height:1.5;max-width:92%;animation:fadeup .3s var(--ease)}
-.msg.me{background:var(--ink);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
-.msg.ai{background:#f6f3ee;border-bottom-left-radius:4px}
-.msg.typing:after{content:"";display:inline-block;width:6px;height:14px;background:var(--acc);margin-left:3px;vertical-align:-2px;animation:blink 1s infinite}
-@keyframes blink{50%{opacity:0}}
-.ai-chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 8px}
-.ai-chips button{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 10px;font:inherit;font-size:12px;cursor:pointer}
-.ai-chips button:hover{border-color:var(--acc)}
-.ai-in{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
-.ai-in input{flex:1;font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px 12px;outline:none}.ai-in input:focus{border-color:var(--acc)}
-.ai-in button{border:0;background:var(--acc);color:#fff;border-radius:10px;width:42px;font-size:18px;cursor:pointer}.ai-in button:disabled,.ai-in input:disabled{opacity:.5}
-.ai-foot{font-size:11px;color:#999;text-align:center;padding:0 0 8px}
-@media(max-width:700px){#ai{right:12px;bottom:12px}.ai-panel{height:70vh}}
-/* faq + cta */
-.faq{max-width:760px}
-.faq details{border-bottom:1px solid var(--line);padding:4px 0}
-.faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:17px;padding:16px 0;display:flex;justify-content:space-between;gap:12px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";font-size:22px;line-height:1;color:var(--mut);transition:transform .3s var(--ease)}
-.faq details[open] summary:after{transform:rotate(45deg)}
-.faq details p{margin:0 0 16px;color:#444;animation:fadeup .4s var(--ease)}
-.method p{margin:0 0 12px;color:#333}
-.final{background:#0f0f0f;color:#fff;border-radius:24px;padding:64px 40px;text-align:center;position:relative;overflow:hidden}
-.final:before{content:"";position:absolute;width:600px;height:600px;left:50%;top:-320px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(242,101,34,.45),transparent);animation:glow 8s ease-in-out infinite alternate}
-.final>*{position:relative}
-.final h2{color:#fff;margin:0 auto 12px}
-.final p{color:#bdbdbd;max-width:580px;margin:0 auto 28px;font-size:17px}
-.final .btn.p{background:#fff;color:#0f0f0f}
-.final .btn.s{background:transparent;color:#fff;border-color:#444}
-footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
-@media(max-width:900px){.links{display:none}.take{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){h1{font-size:38px}h2{font-size:28px}.sub{font-size:17px}.hero{padding-top:56px}section{padding:60px 0}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat b{font-size:26px}.take{grid-template-columns:1fr}.months{grid-template-columns:repeat(3,1fr)}.biglist .row{grid-template-columns:1fr}.live .nx{text-align:left}.spark{height:70px;gap:2px}.sparkx span:nth-child(odd){visibility:hidden}.navcta{display:none}.tzl,.tznow{display:none}.tzin{flex-wrap:nowrap}.tzbar select{flex:1;min-width:0;font-size:13px}.navin{height:50px}.eyebrow{font-size:12px}h1 small{font-size:15px}.final{padding:44px 22px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="live.css?v=20261223a">
 </head>
 <body>
-<div id="prog"></div>
-<div class="tip" id="tip"></div>
-<div class="nav" id="nav">
-  <div class="wrap navin">
-    <a class="brand" href="#top"><span class="logo"></span>Gold Hours</a>
-    <nav class="links">
-      <a href="#live-news">Live news</a><a href="#weekly">Weekly plan</a><a href="#map">24-hour map</a><a href="#news">News</a><a href="#explore">Explore</a><a href="#top30">Top 30</a><a href="#method">Method</a>
-    </nav>
-    <a class="navcta" href="https://github.com/ogetynarendra6-sys/gold-quant-internship">GitHub</a>
-  </div>
-  <div class="tzbar"><div class="wrap tzin">
-    <span class="tzl">Show all times in</span>
-    <select id="country" aria-label="Country"></select>
-    <select id="zone" aria-label="Time zone"></select>
-    <span class="tznow"><span class="dot"></span><span id="tznow"></span></span>
-  </div></div>
-</div>
-
-<header class="hero" id="top"><div class="wrap">
-  <span class="eyebrow"><span class="b">RESEARCH</span>XAUUSD, every hour measured</span>
-  <h1 id="hero"></h1>
-  <p class="sub">Every hour of gold trading from <b id="r0"></b> to <b id="r1"></b>. All times are in <b id="tzname"></b>, daylight saving included. Every big move is tagged with its likely cause: US news, a market opening, or no clear scheduled reason.</p>
-  <div class="ctas"><a class="btn p" href="#weekly">See the weekly plan <span class="ar">&rarr;</span></a><a class="btn s" href="#explore">Explore any day</a></div>
-  <div class="live" id="live"></div>
-  <div class="live" id="buytime" aria-live="polite"></div>
-  <div class="stats" id="stats"></div>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="./"><span class="logo"></span>Gold Hours</a>
+  <span class="status" id="status"><i></i><span>Connecting</span></span>
+  <label class="zone"><span>Times in</span><select id="zone" aria-label="Time zone"></select></label>
+  <a class="more" href="research.html">More research</a>
 </div></header>
 
-<section id="live-news" class="reveal"><div class="wrap">
-  <div class="kicker">Live  News that moves gold</div>
-  <h2>Today's news: who is more likely to win, gold or the dollar?</h2>
-  <p class="lead">Every high and medium impact US release this week, in your time zone. The bar is my estimate of who wins the 30 minutes after the news: <b style="color:#b45309">Gold</b> (gold price up) or <b style="color:#1d4ed8">USD</b> (gold price down). Before the release it uses history for that news; once the actual is out it updates to that result. Click Details for the numbers.</p>
-  <div class="rule" id="nrule"></div>
-  <div class="nl">
-    <div><h3>US economic calendar</h3><div id="ncal"></div></div>
-    <div class="card" style="padding:16px 18px"><h3>Gold and dollar headlines</h3><div id="nhl"></div></div>
+<main class="wrap">
+  <section class="verdict" id="verdict" aria-live="polite">
+    <div class="v-price"><small>Gold now</small><b id="price">...</b><span id="chg"></span></div>
+    <div class="v-lean"><small>Chart lean</small><b id="lean">Reading the chart</b><span id="leanSub"></span></div>
+    <div class="v-odds"><small id="oddsT">Chance gold closes today higher than now</small>
+      <div class="odds" id="odds"></div><span id="oddsSub"></span></div>
+    <p class="honest" id="honest"></p>
+    <details class="why" id="why"><summary>Why?</summary><div id="whyBody"></div></details>
+  </section>
+
+  <section class="card chart">
+    <div class="c-top">
+      <div class="seg" id="tfs" role="group" aria-label="Timeframe"><button data-tf="h1">1H</button><button data-tf="m15">15m</button><button data-tf="m5">5m</button></div>
+      <div class="c-title" id="cTitle"></div>
+      <div class="ohlc" id="ohlc"></div>
+    </div>
+    <div class="c-box"><div id="chart"></div><div class="c-msg" id="cMsg">Loading live gold candles...</div></div>
+    <div class="layers" id="layers" role="group" aria-label="What to show on the chart"></div>
+    <div class="read" id="read" aria-live="polite"></div>
+  </section>
+
+  <div class="two">
+    <section class="card"><h2>Check in this order</h2><p class="hint">Direction from 1H, confirm on 15m, enter only on 5m. If a step fails, stop and wait.</p><ol class="steps" id="steps"></ol><div id="idea"></div></section>
+    <div class="stack">
+      <section class="card"><h2>Market opens</h2><ul class="opens" id="opens"></ul></section>
+      <section class="card"><h2 id="dayT">Today in the past</h2><div id="day"></div></section>
+    </div>
   </div>
-  <p class="hint" style="margin-top:14px">"Better for USD" follows Forex Factory: higher jobs, inflation or growth than forecast, or lower unemployment. Gold reaction = price change in the 30 minutes after the release, from 5-minute MT5 data. History shows tendencies, not certainty.</p>
-</div></section>
 
-<section id="takeaways" class="reveal"><div class="wrap">
-  <div class="kicker">01  Key takeaways</div>
-  <h2>Six things the numbers say.</h2>
-  <p class="lead">Plain-word findings from every hour of the last 17 months.</p>
-  <div class="take" id="take"></div>
-</div></section>
+  <section class="card"><h2>Gold news</h2>
+    <div class="two inner"><div><h3>US releases today</h3><div id="events"></div></div>
+    <div><h3>Headlines</h3><div id="heads"></div><button class="ai-read" id="aiRead">Ask AI: are these good or bad for gold?</button><div id="aiOut" class="ai-out" hidden></div></div></div>
+  </section>
 
-<section id="weekly" class="reveal"><div class="wrap">
-  <div class="kicker">02  Weekly plan</div>
-  <h2>When to be at the screen, every day of the week.</h2>
-  <p class="lead">Every day, every hour, in your chosen time zone. Darker means gold usually moves more in that hour. The outlined box is right now. Hover a box for the numbers.</p>
-  <div class="card" style="overflow-x:auto"><div id="week"></div>
-  <div class="legend"><span><i style="background:var(--acc)"></i>Be active (big moves likely)</span><span><i style="background:#f7a57a"></i>Good</span><span><i style="background:#ece8e0"></i>Quiet</span><span><i style="background:#fbe4e4"></i>Avoid (thin, wide spreads)</span><span><i style="background:repeating-linear-gradient(45deg,#ddd,#ddd 3px,#fff 3px,#fff 6px)"></i>Market closed</span></div></div>
-  <div class="card" style="margin-top:16px"><h3>Your weekly schedule</h3><div id="plan"></div></div>
-</div></section>
-
-<section id="map" class="reveal"><div class="wrap">
-  <div class="kicker">03  The 24-hour map</div>
-  <h2>How far gold travels in each hour.</h2>
-  <p class="lead">Typical (median) price range of gold in each hour, in dollars. The day starts when the market reopens after its daily break. Hover a bar for details.</p>
-  <div class="card"><svg id="hourchart" width="100%" height="300"></svg>
-  <div class="legend"><span><i style="background:var(--acc)"></i>Very active</span><span><i style="background:#f7a57a"></i>Active</span><span><i style="background:#d9d5cc"></i>Quiet</span></div></div>
-</div></section>
-
-<section id="news" class="reveal"><div class="wrap">
-  <div class="kicker">04  News vs a normal day</div>
-  <h2>Which US releases actually move gold.</h2>
-  <p class="lead">Range of the hour when the news came out, versus the same hour on days without that news.</p>
-  <div class="card"><svg id="newschart" width="100%" height="260"></svg></div>
-</div></section>
-
-<section id="explore" class="reveal"><div class="wrap">
-  <div class="kicker">05  Explore</div>
-  <h2>Open any month, then any day.</h2>
-  <p class="lead">Click a month, then click a day to see what happened hour by hour, and why. The orange bar shows how wild the month was.</p>
-  <div class="months" id="months"></div>
-  <div class="panel" id="mpanel"></div>
-  <div class="panel" id="dpanel"></div>
-</div></section>
-
-<section id="top30" class="reveal"><div class="wrap">
-  <div class="kicker">06  The 30 biggest hours</div>
-  <h2>The hours that mattered most.</h2>
-  <p class="lead">Filter by cause or direction. Click a row to open that day.</p>
-  <div class="filters" id="filters"></div>
-  <div class="card" style="padding:6px 16px;overflow-x:auto"><table id="toptable"></table></div>
-</div></section>
-
-<section id="method" class="reveal"><div class="wrap">
-  <div class="kicker">07  Method</div>
-  <h2>How this was measured.</h2>
-  <div class="card method">
-  <p><b>Data:</b> XAUUSD 5-minute bars exported from MetaTrader 5 (MetaQuotes demo server). Broker server time was converted to universal time, then to the time zone you pick above, with daylight-saving changes handled for every region.</p>
-  <p><b>Trading day:</b> a trading day runs from the market reopen (6 PM New York) to the daily break (5 PM New York the next day) and is named by the day it closes.</p>
-  <p><b>Big hour:</b> an hour whose high-to-low range is at least 2.5x the median hourly range of the previous ~20 trading days. This adjusts for gold getting calmer or wilder over time. <b>Big 15-min candle:</b> at least 4x the recent median.</p>
-  <p><b>News:</b> US scheduled releases from official calendars (BLS for jobs/NFP, CPI, PPI, JOLTS; Federal Reserve for FOMC). A move is tagged "news" if a release fell within 15 minutes before or during that hour. Releases during the Oct-Nov 2025 government shutdown use their actual delayed dates.</p>
-  <p><b>Session opens:</b> Shanghai gold, Tokyo, London, COMEX gold (New York), New York stocks, London PM gold fix, and the daily reopen.</p>
-  <p style="margin:0"><b>Limits:</b> unscheduled headlines (tariffs, wars, central-bank buying, speeches) are not in the calendar, so they show as "no clear scheduled reason". Spread is in MT5 points (8 points = $0.08). One broker's demo feed; other brokers will differ slightly. Big movement means big opportunity <i>and</i> big risk, not a direction.</p>
-  </div>
-</div></section>
-
-<section id="faq" class="reveal"><div class="wrap">
-  <div class="kicker">08  Questions</div>
-  <h2>Common questions.</h2>
-  <div class="faq">
-    <details><summary>Does this tell me when to buy or sell?</summary><p>No. It shows when gold usually moves a lot, not which way. In almost every hour gold closed up about half the time. Use it to choose when to be at the screen and how wide your stop needs to be.</p></details>
-    <details><summary>Why do the times change when I pick another country?</summary><p>All data is stored in universal time. The page converts every hour, chart and sentence to the zone you pick, including daylight-saving changes. Your choice is remembered and saved in the link, so you can share it.</p></details>
-    <details><summary>Where does the data come from?</summary><p>5-minute XAUUSD bars from MetaTrader 5, plus official US release calendars (BLS and the Federal Reserve) for news days.</p></details>
-    <details><summary>How should I use the weekly plan?</summary><p>Be ready in the orange windows, keep position size smaller around Fed and jobs-report hours, and avoid the thin hour before the daily break when spreads are widest.</p></details>
-  </div>
-</div></section>
-
-<section style="border:0;padding-top:20px"><div class="wrap">
-  <div class="final reveal">
-    <h2>Built in public, one lesson at a time.</h2>
-    <p>This map is part of my self-directed gold quant trading program: data, Python research and an MT5 trading bot, all on GitHub.</p>
-    <div class="ctas"><a class="btn p" href="https://github.com/ogetynarendra6-sys/gold-quant-internship">View the project <span class="ar">&rarr;</span></a><a class="btn s" href="#top">Back to top</a></div>
-  </div>
-</div></section>
-<footer><div class="wrap">Built by Narendra Ogety. Data through Dec 17, 2026. Educational research, not financial advice.</div></footer>
-<script src="data.js?v=20261218e"></script>
-<script src="app.js?v=20261218f"></script>
-<script src="news.js?v=20261218j"></script>
-<script src="chat.js?v=20261218l"></script>
-<script src="buytime.js?v=20261220a"></script>
+  <section class="card about"><h2>How far can you trust this?</h2><div id="trust"></div></section>
+</main>
+<footer class="wrap">Built by Narendra Ogety. A prediction for study only, not financial advice and never a guarantee. <a href="research.html">More research</a> · <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship">Code</a> · Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView Lightweight Charts</a></footer>
+<script src="vendor/lightweight-charts-5.4.0.js"></script>
+<script src="engine.js?v=20261223a"></script>
+<script src="feed.js?v=20261223a"></script>
+<script src="overlay.js?v=20261223a"></script>
+<script src="live.js?v=20261223a"></script>
+<script src="news.js?v=20261223a"></script>
+<script src="chat.js?v=20261223a"></script>
 </body>
 </html>

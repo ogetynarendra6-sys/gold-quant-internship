@@ -281,7 +281,7 @@ setInterval(()=>{const n=nowLocal();if(n&&NOW&&(n.h!=NOW.h||n.wd!=NOW.wd)){drawW
   if('IntersectionObserver' in window){
     const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05,rootMargin:'0px 0px -60px 0px'});
     document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
-    const links=[...document.querySelectorAll('.links a')];
+    const links=[...document.querySelectorAll('.links a[href^="#"]')];
     const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
     links.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)so.observe(t)});
   }else document.querySelectorAll('.reveal').forEach(x=>x.classList.add('in'));

@@ -36,6 +36,21 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | 5 | [First full backtest of System v1](lessons/06-first-backtest.md) | - | done |
 | 6-7 | [Hands-on Class 1-2 notebook (Colab)](handson/Gold_MA_Backtest_Class1-2.ipynb) | - | done |
 | 7 | [128 textbook rules tested on 8 years of gold](lessons/07-book-rules-tournament.md) | - | done |
+| 8 | [Live chart with a tested lean](#live-page) | - | done |
+
+## Live page
+
+[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) shows live gold candles (1H, 15m, 5m), a buy or sell lean, the predicted route and the reason behind it. The older hour-by-hour study is on `big-moves/research.html`.
+
+| File | Job |
+|---|---|
+| `big-moves/feed.js` | Free live data in the visitor's browser: gold perpetual on Hyperliquid, with a PAX Gold backup |
+| `big-moves/engine.js` | All the analysis. The page and the test run this same file |
+| `big-moves/overlay.js`, `live.js` | Chart drawings and page text |
+| `research/day08_live_read_test.js` | Runs the engine over past 5-minute bars |
+| `research/day08_live_stats.py` | Writes `big-moves/live-stats.json` (weekday history and test results) |
+
+**Test result (Jan to Dec 2026):** the lean was right 50.4% of the time over the next 4 hours (95% range 47.9% to 52.8%), which is a coin flip. The five-check setup made +0.035R per trade, with a margin of error of 0.128R over 449 trades. No edge is proven, and the page says so.
 
 ## Firm rules
 1. No live trade without risk sign-off.

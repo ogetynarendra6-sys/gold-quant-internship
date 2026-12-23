@@ -5,7 +5,8 @@
 const WORKER='https://gold-hours-ai.ogetynarendra6.workers.dev';
 const WEBLLM=new URL('vendor/web-llm-0.2.89.js',location.href).href;
 const MODELS={fast:['Qwen3.5-2B-q4f16_1-MLC','Qwen3.5-2B-q4f32_1-MLC','about 1.3 GB'],smart:['Qwen3.5-4B-q4f16_1-MLC','Qwen3.5-4B-q4f32_1-MLC','about 2.6 GB']};
-const QS=['What news is today and who is favoured, gold or USD?','When should I be at the screen today?','What happens to gold after NFP?','Which hours should I avoid?'];
+const LIVE=window.liveChat||null; // set by live.js on the live chart page
+const QS=LIVE?LIVE.questions:['What news is today and who is favoured, gold or USD?','When should I be at the screen today?','What happens to gold after NFP?','Which hours should I avoid?'];
 let engine=null,busy=false,hist=[];
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
@@ -21,7 +22,7 @@ ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class=
    <div class="ai-btns"><button class="btn p" data-m="fast">Start AI <span class="hint2">${MODELS.fast[2]}</span></button><button class="btn s" data-m="smart">Smarter <span class="hint2">${MODELS.smart[2]}</span></button></div>
    <div class="ai-prog" id="aiProg" hidden><div class="ai-pb"><i id="aiBar"></i></div><div class="hint" id="aiPt">Starting...</div></div>
   </div>
-  <div id="aiMsgs"><div class="msg ai">Hi! Ask me anything. For gold hours and today's US news I use this page's live data; for everything else I answer like a normal AI assistant.</div></div>
+  <div id="aiMsgs"><div class="msg ai">Hi! Ask me anything. ${LIVE?'For the gold chart':'For gold hours'} and today\'s US news I use this page\'s live data; for everything else I answer like a normal AI assistant.</div></div>
  </div>
  <div class="ai-chips" id="aiChips">${QS.map(q=>`<button>${esc(q)}</button>`).join('')}</div>
  <form class="ai-in" id="aiForm"><input id="aiQ" placeholder="Ask about gold, news, hours..." autocomplete="off"><button id="aiSend" aria-label="Send">&rarr;</button></form>
@@ -53,6 +54,7 @@ ui.querySelectorAll('.ai-btns button').forEach(b=>b.onclick=()=>start(b.dataset.
 function add(who,text){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=who=='ai'?md(text):esc(text);$('aiMsgs').appendChild(d);$('aiBody').scrollTop=1e9;return d}
 
 function context(){
+  if(LIVE)return LIVE.context().slice(0,7000);
   const tz=window.GM_TZ||'';const sel=document.getElementById('zone');const zl=sel&&sel.selectedOptions[0]?sel.selectedOptions[0].text:tz;
   const now=new Date().toLocaleString('en-US',{timeZone:tz||undefined,weekday:'long',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
   const txt=id=>{const e=document.getElementById(id);return e?e.innerText.replace(/\n{2,}/g,'\n').trim():''};
@@ -71,6 +73,7 @@ ${news}`.slice(0,7000);
 }
 
 function instant(i){
+  if(LIVE)return LIVE.answer(i);
   if(i==0){const t=window.newsToday&&window.newsToday();if(!t)return 'News is still loading, try again in a few seconds.';
     if(!t.length)return 'No high or medium impact US news today. Gold usually follows the normal hourly pattern (see the weekly plan).';
     return "**Today's US news:**\n"+t.map(x=>{const g=x.gc;const fav=g?(g.p>=55?'Gold favoured':g.p<=45?'USD favoured':'coin flip'):'no history';
