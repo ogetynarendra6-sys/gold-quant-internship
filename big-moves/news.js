@@ -6,7 +6,7 @@ const FAM=[['ADP','ADP '],['NFP','Non-Farm Employment Change'],['NFP','Unemploym
  ['Retail Sales','Retail Sales'],['ISM Manufacturing','ISM Manufacturing'],['ISM Services','ISM Services'],['JOLTS','JOLTS'],['Jobless Claims','Unemployment Claims'],
  ['GDP','GDP'],['PCE','PCE'],['FOMC','Federal Funds Rate'],['FOMC','FOMC'],['UoM Sentiment','UoM'],['Flash PMI','Flash'],['Philly Fed','Philly'],['Empire State','Empire'],
  ['Durable Goods','Durable'],['Consumer Confidence','CB Consumer'],['Home Sales','Home Sales'],['Employment Cost','Employment Cost'],['Richmond Fed','Richmond']];
-const fam=t=>{for(const [f,k] of FAM)if(t.includes(k))return f;return null};
+const fam=t=>{if(/Speaks|Testifies|Speech/.test(t))return 'Fed speech';for(const [f,k] of FAM)if(t.includes(k))return f;return null};
 const tz=()=>window.GM_TZ||Intl.DateTimeFormat().resolvedOptions().timeZone;
 const fmtT=d=>d.toLocaleString('en-US',{timeZone:tz(),weekday:'short',hour:'numeric',minute:'2-digit'});
 const ago=s=>{const m=Math.round((Date.now()/1000-s)/60);return m<60?m+'m ago':m<1440?Math.round(m/60)+'h ago':Math.round(m/1440)+'d ago'};
@@ -111,14 +111,19 @@ window.newsContext=function(){
   if(HL&&HL.items){out.push('LATEST HEADLINES:');HL.items.slice(0,6).forEach(h=>out.push(`- (${ago(h.t)}, ${h.src}) ${h.title}`))}
   return out.join('\n');
 };
-window.newsToday=function(){
-  if(!WK||!WK.events)return null;const tzz=tz(),key=x=>x.toLocaleDateString('en-US',{timeZone:tzz}),today=key(new Date());
-  const ev=WK.events.map(e=>({...e,d:new Date(e.date),f:fam(e.title)})).filter(e=>key(e.d)==today);
-  const groups=[];ev.forEach(e=>{const g=groups.find(g=>g.f&&g.f==e.f&&g.d.getTime()==e.d.getTime());if(g)g.items.push(e);else groups.push({f:e.f,d:e.d,items:[e]})});
-  return groups.sort((a,b)=>a.d-b.d).map(g=>{const main=g.items.find(x=>x.actual&&x.abw)||g.items.find(x=>x.actual)||g.items[0];const gc=g.f?goldChance(g.f,main.abw,!!main.actual):null;
-    return{ts:g.d.getTime(),fam:g.f,time:g.d.toLocaleTimeString('en-US',{timeZone:tzz,hour:'numeric',minute:'2-digit'}),name:g.f||g.items[0].title,hi:g.items.some(x=>x.impact=='High'),gc,actual:main.actual,abw:main.abw,future:g.d>new Date()}});
+// This week's releases, grouped by time and kind, for the live page
+window.newsWeek=function(){
+  if(!WK||!WK.events)return null;const groups=[];
+  WK.events.map(e=>({...e,d:new Date(e.date),f:fam(e.title)})).forEach(e=>{const g=groups.find(g=>g.f&&g.f==e.f&&g.d.getTime()==e.d.getTime());if(g)g.items.push(e);else groups.push({f:e.f,d:e.d,items:[e]})});
+  return groups.sort((a,b)=>a.d-b.d).map(g=>{const main=g.items.find(x=>x.actual&&x.abw)||g.items.find(x=>x.actual)||g.items[0];
+    return{ts:g.d.getTime(),fam:g.f,time:g.d.toLocaleTimeString('en-US',{timeZone:tz(),hour:'numeric',minute:'2-digit'}),name:g.f&&g.f!='Fed speech'?g.f:g.items[0].title,hi:g.items.some(x=>x.impact=='High'),big:g.items.map(x=>x.title),
+      gc:g.f?goldChance(g.f,main.abw,!!main.actual):null,forecast:main.forecast,previous:main.previous,actual:main.actual,abw:main.abw,future:g.d>new Date()}});
 };
-window.newsHeadlines=()=>HL&&HL.items?{updated:HL.updated,items:HL.items}:null;
+window.newsToday=function(){const w=window.newsWeek();if(!w)return null;const key=x=>new Date(x).toLocaleDateString('en-US',{timeZone:tz()});return w.filter(x=>key(x.ts)==key(Date.now()))};
+// Headlines about things that move the US dollar: the Fed, yields, inflation, jobs, trade and oil. One per source.
+const USD=['Fed','Dollar','Inflation','Jobs','Trade','Oil'];
+window.newsHeadlines=()=>{if(!HL||!HL.items)return null;const seen=new Set();
+  return{updated:HL.updated,items:HL.items.filter(h=>h.usd!==false&&h.tags.some(t=>USD.includes(t))&&!seen.has(h.src)&&seen.add(h.src))}};
 window.newsFam=f=>ST&&ST.stats[f];
 window.drawNewsLive=()=>{drawCal();drawHL()};
 load();setInterval(load,5*60000);setInterval(()=>drawCal(),60000);
