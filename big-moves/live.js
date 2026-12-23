@@ -258,7 +258,7 @@
     $('heads').innerHTML = !H ? '<p class="hint">Loading headlines.</p>' : !H.items.length ? '<p class="hint">No US headlines in the last day.</p>' : H.items.slice(0, 5).map((h) => { const a = Math.round((n - h.t) / 60), m = px ? moved(h.t) : null; return `<a class="hl" href="${/^https:\/\//.test(h.link) ? esc(h.link) : '#'}" target="_blank" rel="noopener noreferrer">${esc(h.title)}<small>${esc(h.src)}, ${a < 60 ? a + ' min' : Math.round(a / 60) + 'h'} ago${m && m.done ? `. Gold in the next 30 min: ${netOf(m)}` : ''}</small></a>`; }).join('') + '<p class="hint gap">Gold can move for other reasons at the same time.</p>';
   }
 
-  const newsImpact = () => impactView.render({ m5: feed.m5, week: week(), now: nowS(), open: E.isOpen(nowS()), at, esc, name: plainName, size: (x) => (impact(x) ? impact(x).x : 0), usual: (x) => (impact(x) ? impact(x).m30 / 100 * price() : null), after: stats && stats.after, up: R.up, down: R.down });
+  const newsImpact = () => impactView.render({ m5: feed.m5, week: week(), now: nowS(), open: E.isOpen(nowS()), at, esc, name: plainName, size: (x) => (impact(x) ? impact(x).x : 0), usual: (x) => (impact(x) ? impact(x).m30 / 100 * price() : null), after: stats && stats.after, dir: stats && stats.dir, up: R.up, down: R.down });
 
   // ---------- scoreboard: every call, right or wrong ----------
   function board() {
@@ -286,7 +286,7 @@
   // ---------- chat box ----------
   const plain = (id) => $(id).innerText.replace(/\n{2,}/g, '\n').trim();
   window.liveChat = {
-    questions: ['Why this side?', 'What should I check first?', 'What did the news do to gold?', 'What dollar news is today?'],
+    questions: ['Why this side?', 'What should I check first?', 'Is the news pushing gold up or down?', 'What dollar news is today?'],
     answer(i) {
       if (!R) return 'The live chart is still loading. Try again in a few seconds.';
       if (i === 0) { why(); return `**${plain('lean')}**\n` + [...document.querySelectorAll('#whyBody .parts:first-child li')].map((l) => '- ' + l.textContent.trim()).join('\n') + '\n\nStudy only, not financial advice.'; }
@@ -299,7 +299,7 @@
 
   function render() { if (!R) return; msg(''); head(); why(); buttons(); draw(true); read(); steps(); }
   const again = () => { if (R) { const c = feed.m5.filter((b) => b.t + 300 <= nowS()); findCall(c); findRange(E.hours(c, feed.h1, c[c.length - 1].t + 300)); } };
-  fetch('live-stats.json?v=20261223d').then((r) => r.json()).then((j) => { stats = j; again(); render(); side(); }).catch(() => {});
+  fetch('live-stats.json?v=20261223f').then((r) => r.json()).then((j) => { stats = j; again(); render(); side(); }).catch(() => {});
   const calls = () => fetch('news/calls.json?t=' + Math.floor(Date.now() / 300000)).then((r) => r.json()).then((j) => { log = j; again(); render(); side(); }).catch(() => {}); calls(); setInterval(calls, 600000);
   side(); const refresh = () => { status(); if (R) again(); side(); if (R) { head(); why(); steps(); } };
   setInterval(refresh, 15000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); // the news files load after this script

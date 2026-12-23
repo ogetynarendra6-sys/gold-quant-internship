@@ -16,20 +16,20 @@ if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="live.css?v=20261223d">
+<link rel="stylesheet" href="live.css?v=20261223f">
 </head>
 <body>
 <header class="nav"><div class="wrap navin">
   <a class="brand" href="./"><span class="logo"></span>Gold Hours</a>
   <span class="status" id="status"><i></i><span>Connecting</span></span>
-  <nav class="links"><a href="#impact">News impact</a><a href="#today">Today</a><a href="#proof">Track record</a><a href="research.html">Research</a></nav>
+  <nav class="links"><a href="#answer">News today</a><a href="#impact">News impact</a><a href="#today">Today</a><a href="#proof">Track record</a><a href="research.html">Research</a></nav>
   <label class="zone"><span>Times in</span><select id="zone" aria-label="Time zone"></select></label>
 </div></header>
 
 <main>
   <section class="hero"><div class="wrap">
     <div class="h-top">
-      <div class="h-say"><h1 id="lean">Reading the gold chart</h1><p id="plan" aria-live="polite">Live candles, one side at a time, and the reason behind it.</p></div>
+      <div class="h-say"><h1 id="lean">Reading the gold chart</h1><p id="plan" aria-live="polite">Live candles, one side at a time, and the reason behind it.</p><a class="news-line" id="newsLine" href="#answer">US news today</a></div>
       <div class="h-price"><b id="price">...</b><span id="chg"></span></div>
     </div>
     <div class="stage">
@@ -43,6 +43,13 @@ if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(
       <div><h2>Day size: <span id="rng">...</span></h2><div class="meter" id="meter" hidden><i id="mBand"></i><i id="mUsed"></i><i id="mMid"></i></div><p id="rngSub"></p></div>
       <div><h2>Study only</h2><p id="honest"></p></div>
     </div>
+  </div></section>
+
+  <section class="answer" id="answer"><div class="wrap">
+    <h2 class="big">Today's high-impact US news: gold up or down?</h2>
+    <ul class="ans" id="ansList" aria-live="polite"><li class="none">Loading today's US news.</li></ul>
+    <div class="rec" id="ansRec"></div>
+    <p class="hint">Only US news marked red on Forex Factory, 8 AM to 5 PM New York time. Tap a release for the reasons. Before the news the arrow is a possibility worked out from those reasons, not a confirmation. After the news it shows which way the number pushed gold. For study, not trading advice.</p>
   </div></section>
 
   <section class="impact" id="impact"><div class="wrap">
@@ -85,12 +92,13 @@ if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(
 </main>
 <footer><div class="wrap">Built by Narendra Ogety. A prediction for study only, not financial advice and never a guarantee. <a href="research.html">More research</a> · <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship">Code</a> · Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView Lightweight Charts</a></div></footer>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
-<script src="engine.js?v=20261223d"></script>
-<script src="feed.js?v=20261223d"></script>
-<script src="overlay.js?v=20261223d"></script>
-<script src="impact.js?v=20261223d"></script>
-<script src="live.js?v=20261223d"></script>
-<script src="news.js?v=20261223d"></script>
-<script src="chat.js?v=20261223d"></script>
+<script src="engine.js?v=20261223f"></script>
+<script src="feed.js?v=20261223f"></script>
+<script src="overlay.js?v=20261223f"></script>
+<script src="newscall.js?v=20261223f"></script>
+<script src="impact.js?v=20261223f"></script>
+<script src="live.js?v=20261223f"></script>
+<script src="news.js?v=20261223f"></script>
+<script src="chat.js?v=20261223f"></script>
 </body>
 </html>

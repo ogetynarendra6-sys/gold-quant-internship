@@ -1,0 +1,57 @@
+[
+ {
+  "t": 1798032600,
+  "sum": "The monthly number matched the forecast, so there was no surprise to lift gold. Inflation over the year is still high and yields rose, which fits gold falling.",
+  "facts": [
+   {
+    "d": 1,
+    "text": "Core PCE prices rose 0.2% in November, as forecast, after 0.3% in October. Prices grew more slowly.",
+    "src": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
+    "at": 1798032660
+   },
+   {
+    "d": 1,
+    "text": "Buyers looking for safety kept supporting gold.",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830",
+    "day": "Dec 23"
+   },
+   {
+    "d": -1,
+    "text": "Core PCE is 3.4% higher than a year ago, well above the Fed's 2% goal.",
+    "src": "Quartz",
+    "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326",
+    "day": "Dec 23"
+   },
+   {
+    "d": -1,
+    "text": "The core price index inside the GDP report was 2.6%, above the 2.5% expected.",
+    "src": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
+    "at": 1798032660
+   },
+   {
+    "d": -1,
+    "text": "The 10-year US Treasury yield rose to 5.02%. Gold pays no interest, so higher yields hurt it.",
+    "src": "Quartz",
+    "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326",
+    "day": "Dec 23"
+   },
+   {
+    "d": -1,
+    "text": "The Fed raised rates on December 9 and expects about half a point more next year.",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830",
+    "day": "Dec 23"
+   },
+   {
+    "d": 0,
+    "text": "The US economy grew 4.3% in the third quarter, exactly as forecast.",
+    "src": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
+    "at": 1798032660
+   }
+  ]
+ }
+]

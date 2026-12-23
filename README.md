@@ -48,16 +48,23 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `big-moves/engine.js` | All the analysis. The page, the recorder and the tests run this same file |
 | `big-moves/overlay.js`, `live.js` | Chart drawings and page text |
 | `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
+| `big-moves/newscall.js` | The call before each US release: signs for and against gold, one answer, and what is learned after the result |
+| `scripts/update_newscalls.js` | Runs with the news refresh. Collects dated facts before each high-impact release, locks the call one hour before, reviews it after (`big-moves/news/news-calls.json`) |
+| `big-moves/news/notes.json` | Research notes written by hand after a release, each fact with its source |
 | `scripts/update_calls.js` | Runs with the news refresh. Saves each call before its result, then scores it (`big-moves/news/calls.json`) |
 | `research/day08_*` | The engine over past 5-minute bars, and the weekday history |
 | `research/day09_session_calls.js` | Past-year test of the three calls a day |
 | `research/day10_one_side_test.js` | Past-year test of the one side the page shows between opens |
 | `research/day11_after_news.py` | Past year: what gold did in the hours after a US release |
+| `research/day12_news_direction.py` | Past year: did the number and the first 5 minutes tell gold's direction |
+| `research/day13_news_call_test.js` | Past test of the call before the news. `--seed` writes its starting memory |
 | `research/day09_range_and_impact.py` | Size of the day, size of each news release. Writes `big-moves/live-stats.json` |
 
 **Test results:**
 - Buy or sell call at the Asia, London and US open (Dec 2025 to Dec 2026): right 247 of 520 times, 47.5% (95% range 43.2% to 51.8%). No edge.
 - One side at a time, all day: right 434 of 919 times after 4 hours, 47.2% (margin 3.2%). It changes about once a day. No edge.
+- Call before the news: right 111 of 228 times (48.7%), 64 of 128 on high-impact news. A coin flip, and the page says so.
+- After jobs, CPI and PPI: the number against the forecast gave gold's direction 33 of 39 times at 30 minutes and 24 of 30 at one hour. For other releases it was close to a coin flip.
 - Entry checks on the side of the call: 335 setups, +0.024R each, margin of error 0.15R. Not proven.
 - Size of the day: the forecast made at the open held on 80% of 505 days it had never seen.
 
