@@ -299,7 +299,7 @@
 
   function render() { if (!R) return; msg(''); head(); why(); buttons(); draw(true); read(); steps(); }
   const again = () => { if (R) { const c = feed.m5.filter((b) => b.t + 300 <= nowS()); findCall(c); findRange(E.hours(c, feed.h1, c[c.length - 1].t + 300)); } };
-  fetch('live-stats.json?v=20261223f').then((r) => r.json()).then((j) => { stats = j; again(); render(); side(); }).catch(() => {});
+  fetch('live-stats.json?v=20261223g').then((r) => r.json()).then((j) => { stats = j; again(); render(); side(); }).catch(() => {});
   const calls = () => fetch('news/calls.json?t=' + Math.floor(Date.now() / 300000)).then((r) => r.json()).then((j) => { log = j; again(); render(); side(); }).catch(() => {}); calls(); setInterval(calls, 600000);
   side(); const refresh = () => { status(); if (R) again(); side(); if (R) { head(); why(); steps(); } };
   setInterval(refresh, 15000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); // the news files load after this script
