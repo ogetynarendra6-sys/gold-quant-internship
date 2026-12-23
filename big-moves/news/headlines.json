@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-23T18:04:49+00:00",
+"updated": "2026-12-23T18:48:18+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798049242,
+"title": "Wall Street drifts in its last full day of trading this week",
+"src": "WHEC.com",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXBndk9lX1MyYmFtcG1hTzdLV1lTN2pibjctZUJfamFvMEU0ZU5UT2t0XzlOemNWN0lnQUJ6c3VLYmk2bFRKcmRJbWRsUlN1azZVN0ZCWnhmbURnTFFjczdRTUl1a3k1VzM2NkYxRVI4SnR1cnQ2bm5DNEJFaHVkdk1VUFEyU0hZM0lFbHFpYXZwT2kwUWZFSDdR?oc=5",
+"tags": []
+},
 {
 "usd": true,
 "t": 1798046210,
@@ -34,12 +42,25 @@
 ]
 },
 {
-"usd": false,
-"t": 1798043308,
-"title": "Wall Street drifts in its last full day of trading this week",
-"src": "The Edwardsville Intelligencer",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWJlLW1vSmxUQ28yYWIyWHNYdmtEUnQ4SGowTGtib2RDTmhRU1U4aGk0Z2hFd1BjQzQya015NGlXaXJhd2ZwelJ2a1BQdlZEOGJfZEZqa1B0NElZY01wREtFT0FwMVJOZVJLTEFjS21jdkxLemM3VmctY21QbGV0R3lma3VYMDJRTTdIN1ctNWVMMGlLSEZMbmlLNDc5MHhxc0FBYnZfdjdSQVdkd0FwNzVvWQ?oc=5",
-"tags": []
+"usd": true,
+"t": 1798044138,
+"title": "Gold falls as US rate-hike bets persist despite soft inflation data",
+"src": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+"tags": [
+"Inflation",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798042500,
+"title": "Five-Year US Treasury Yields Climb 20 Basis Points in a Week",
+"src": "Investorideas.com",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTlqMkpxVnRxd0dKdmZ4eThYVjFhYXdQdUx4bWt6ZXlIYjZLSHZ1Yk91UHdIWmJlSVhVdmJQbFNqblUtcUl2QnBjLWtKZUNqQjhkRjlVNVNZbUNEYU9HdldFSHM1dHVuZ00yRXEtcHQyYXBXZ0VfbjluNi0zd2M5WUtwb1BwejdoN0M1QnVzc2p3aVRvTUNwVGhROGsxTWF1SG5fZ2hHRHg?oc=5",
+"tags": [
+"Dollar"
+]
 },
 {
 "usd": true,
@@ -205,13 +226,12 @@
 },
 {
 "usd": true,
-"t": 1798036988,
-"title": "Gold drops as US data bolsters case for Fed rate hikes",
-"src": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+"t": 1798036980,
+"title": "The US Dollar Stays Near a 21-Month High as Rate Expectations Shift",
+"src": "kalkine.ca",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmNWWjdvWnRzaXVOSHR1UnpMZ1l6M0QyM3FHbnNXZ3Fsbm1CX1ZyWTlnQklVa0ZZeUFpcnAzQ21kOTA4R0xVVlhKUWZBdjdzeXk1YmN0MXRtT19vQ1R3bW5HZXlDVTBwdWRGYTFHVUVwTk01N2VkdXBpdm14MUxBR1ZqZFRyOFRrSEdmVC1yd3dFbVdmVTZiTnluNlFreTlaSWprSjBxY0s?oc=5",
 "tags": [
-"Fed",
-"Gold price"
+"Dollar"
 ]
 },
 {
@@ -352,27 +372,6 @@
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798034566,
-"title": "How the 10-Year Treasury Yield Drives Mortgage Rates in 2027",
-"src": "Norada Real Estate Investments",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVXFQS1pUZ2pKUEp3WktDMmp0R0lmQU1aaERVemJERFQ1YjlKYi1uakVOWkJCYlhqN2RRYS1PaGNxck5ONXJaSGRRX0k1QzhGSnFRZkZXbldDbUZUeWlCRnhJUi0xVDBwRjFVb0ZiY29ObGQ1V3VvYmR2R2RrY1ZrUnRLZEVvemtqLV9FRW00SndhbHJYcnpZTG1BMHl1VFR4?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798034497,
-"title": "Gold forecast: XAU/USD undermined by US dollar strength",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVpEcVhiaWJUbUxJaDRIX1RQdFZmVzVRSGQ3R2x1TGlDSW5xaVVvTnhwRnEzVmo0czBrS2NYcExqWmZ3OU5RMWJGRklNdUljbkpTTXN3NGo1SElLQmVUQkotdy1nalJkSEVZaHJlZ3YweERINUp0VHoxVFJkdU1fUHJKZ1htNm9UTjhMRl9sVUw4RXhtZ09BOGJHUlN3M0ZzNjJR?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
 ]
 },
 {
