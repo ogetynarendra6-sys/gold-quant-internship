@@ -1,6 +1,52 @@
 {
-"updated": "2026-12-23T07:54:30+00:00",
+"updated": "2026-12-23T08:42:49+00:00",
 "items": [
+{
+"t": 1798015080,
+"title": "Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data",
+"src": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"t": 1798015021,
+"title": "Gold, silver prices today: Bullion cautious ahead of US PCE data, Fed rate hike fears",
+"src": "The Financial Express",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS16cjFQRUF6NTF5TktBdDBlZUp2NTlyMkVJb3dIWDByV29NQXBhdUVYUXIybVQ2TThxOFRNeTdxUUpjdzBWYnUtWEFWdFg2SnM1ZmtfaEktTGNRdkwzU21tNXR5a3NJME5QZG5fOU4wSEVmVUlTQkd4SGhvWFJDZXpscFJZdy12WVo1TDRJblo0UUJjclQ5YVlfU242dTRZVlVlU1FyWi1xMm1OSTUtMVFrc2pFenZIdEN0eTlRcHNXSE5sdnUwUHNGUFBtTDFxdTh1amJSTnJPQdIB4AFBVV95cUxNQjJtS0Y1eDU0cWc5SjdfX2VHcVJPRl8xMFdQU2lydzZoNnFjOE9KUGFyLUhiZUN2WmQzdGl2MFNNdHk4eHRXT2F2V1MzNTV1cTVzOVM1YjU2RWF6blBPX1RpSW1IcHRTcmdERVFuNVF6YjRJa3lmMXJnR2t2TmpPRE5kR09HeWJCMXFuaGx4cEpEWmJqWDZoY2hBQzNURFRFRVlNSkEzRUxzZGNoZDBuc09wX2hLVUVnSmR2Sm1JZ1RUNmlBOXRDQXlVcl9XVFZIdldOa3pOODdlZHN5X0hpQQ?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
+},
+{
+"t": 1798012642,
+"title": "What to Expect from Gold in 2027",
+"src": "Morningstar",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9obGR0dWc2dnM5VXZ0Q0g2c05Tek92eFJDUmltLThjTnVYbHBTaWpLN3dQaXhMV0ZCUUhIVENTcjYxVE5QQmtXUTFFQ1ZrTDhTa2FGamJRS21UbHlMU3l0MFFackRQMjN6Q0JzcmdwVzhIdzJV?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"t": 1798012615,
+"title": "Gold Fields Stock: My New Position Ahead Of Gold's Next Bull Run (GFI)",
+"src": "Seeking Alpha",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2g0Y09rQlpEUjdIM0tkTkt2UG5UNmo1dUZPeWJTVF9hWl95Mm91SjFNaUlXLUVyU1ZERWhCa1M4cF9RLU9zYWNMTEhjYk5KSXJGdXFRb0NFY1FxSFBheFY2a1BzSzhZaFhHN0trUk9vYjktcEYxVVZIMEZSM1dsaEh2VV9QQ09YalpzalNLUFQtSTdBWC1HZ0FURG1Odw?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"t": 1798011745,
+"title": "Gold and Silver Price Forecast: Sellers Target Key Support Zones",
+"src": "FXEmpire",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUx5ejROQkZFRW0ybkl2M0FHczFEMDlHM24ycURmOF90ZXlQNXpYTmRWMzUzSm81YWJNMHZudnZLMzAwSURCY1pid1o4c2NFSG9QNk9MNnNQRnVlVHlxU3o4Y0VRQW83ak1sRXhDQWRVWU9Sam8wWWlmTWZvOVBPYmRyTXpBcmgweW9xM1JkREVmYXR0Q0FaS283a2p1NUFRNVBUeTV6UU5hd3daYW5WWnp3MHE?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "t": 1798011638,
 "title": "US Dollar Near 21-Month High Ahead of US Inflation Report",
@@ -32,10 +78,39 @@
 ]
 },
 {
+"t": 1798011007,
+"title": "Yuan edges higher against dollar ahead of US inflation data; China-US chip tensions in focus",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRkc1ZUxmRmcyczg1dGdzN2hyRTNFcGRRSGhtbHktUUI4ZklHY2Ytc3lnY0tCNWVQcmw5bnNBS1JfWUFEUElqcXhLNldRaXBaNXpBMXRqVWMweG9Eb0tJSnllMmJFNDltQ1JmOEhTa2g5bzdmZFFKMVdVRWR4TDJONGsxVHpaSTBHeGU4VTB0NGxlRmpwc3AzX3ZJSW5oY002d2trVWJHQngyMWNKRnNMOVUwS05kVkxOa051OXd6R3p3MndfazA4cTMxWXVCYTVYdTFxSjRrUU0tVlU0endPSkt2MHd4WUVFQUF6NW8xc3p5Z1RmT1RDaVlyaTnSAYICQVVfeXFMUFFwUWt6UEN6RWZsYjlYTnB6aVZuTEZGekhzbUFZc1lGSHRMQ0pPT0JPUnpzNGt4RHJtVmdWR3RQYkg3MG9hMC0xM3BXWGRDOGpfVDY5WnB0VTNlaFYxZmN5a2E4VHkxSTFyQjlaQ0hydGZQMkNzb0o2djJCaXBlLVdIX3haTk1Fb3daSmp2cXN6cHN3R3pwNGtzT29SVUlobzZQTE1kZkVTby1xRnhHRmFmV3QybDc1dzRrQ3VFZDZzbFFSTG1tVGprWjM1ZWhWaEVQOUFlTnU0RjZ6SGljbUFJTFVKS0pvNFl0OTAwSnV0NkVyOE5Qc3hLb05rLTJBSGhn?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"t": 1798010394,
+"title": "Gold faces a difficult year-end as hawkish Fed limits upside near $3,700",
+"src": "Business Standard",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVVlONDd6V2c3eEVwN0xoeFlBTEM4ck9hS1JXUlJONHdlTWR5dFRnTVpmM0NudE9JdlhYTjVTZ00wU2Q4QlhCVXlRMS1fU2s4OW04bUk5Sk1ZZU5BYko0ei00ZnpoMm1Ld09ESXZYVmJ1ZEhieDI2R2twNkMyY0h5Y1E1dWZ6UV9wU3htX1BCMUVvajlFdUlXMUY0SFc5SVBvVnRXRDdrNFAzUGpQbXNhUHh1ZGZHaUFkdTNLc1p4aXAwb0g1ZkZtNHBaQVlRcnViUHNCQ9IB2gFBVV95cUxOUHF1NnlkMC1JZjdLcXNRejZhdkFkR1hSMmdwaWtmMGlOM0FwbFNkaUxUWlczRXVRWWwzRFJOTTFIN3hVcmYxZ1FxX3o4bUNMd0pvT1lQUnFRT1ZGQi13U1hDdUNDVzMtQjFVUy1lXzBaZU0ydkU3a09RTnE3WC12QTVUaEh6Yzczc1dKMElBNi1Mb3g3X1F5V01MYkxLeEpYTGQ4WjdjaHVudEJ2R2FGU3ZsaEV0TnJ5Rnp2WkdhWng5UkQ2VENEd20xbkRHc3lNQlVpRUpuQXZBdw?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
 "t": 1798010320,
 "title": "Gold price may hit $5,000, copper $15,000: What brokerages expect from commodities in 2027",
 "src": "CNBC TV18",
 "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSV9DWlJMZVcxZnN5Sk1EemdMYks1QUFocUZ1aTVDZV81MEo5UV80WDcyM3NhOVI2X0ZtZ1paZ0NlX3NfcFJuN2JTSVRtWHQ5dmM1TU5kRkVOWU55T0pDbmplRU1oVEFHSnlnd1N0RjRzc1BGeHdlMUFjN3NGME9tUWVZYjJhVVBSdXMzM01iOVhnSzFtcmxUNlhBQVNQbVNRYUlMd0hvcC1hZ2V6WHoyWGMxUDl3SmRBMlZUWXNPRmZyOHVDTk1INzktNDRIamxUMHVB0gHYAUFVX3lxTE42dUlDV2JPSm4wRkhyWk9nRkthOTVqcF9ORkt3dFlyeU5uS19VUkRJLThqMVh1MVpIaThUam9Yekl5ZV9RdTctOVVWYy1tVWtzU2tpNmcwNnd0ZlJSVWY4WFVWbzlDWHhDYjVQclhEaFYtNktXTmh4eTJzUU9FUEJJY1NLTmpRZ0NQa3ZXT2REXzdvdlFKWExtVm1zeXJmUlUtY0ZiTEQySWhFWk9KeWVDVHhJdXI1V25LdXk1UUQ4Ukd3d3Z6a21pbHhTOG5hcXhDeGVzY3gzNg?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"t": 1798010291,
+"title": "Gold Rate Today in India, 23 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+"src": "Kotak Neo",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -70,10 +145,10 @@
 ]
 },
 {
-"t": 1798008451,
-"title": "Gold Rate Today in India, 23 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-"src": "Kotak Neo",
-"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+"t": 1798009473,
+"title": "Economists assess gold’s 2027 outlook: limited upside and downside, with U.S. equities and the Federal Reserve serving as key variables!",
+"src": "Moomoo",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0FUcEZzbFRzazlnUmdyYXFIbnFmc0JoNmhzUkNyX252dk9hV2kxWFhxTmR5STJCdWg5SGRaZ2k4Vkgtb09vRWJ0dFlSRVJRSnRqUnpMdEozcHF3bjFUSE1wbnowcVdDQW16VGEyM0xFWUUyTzg5b2ZZeWwzUmx1WjZESlAyTTFDTmtvOUhmaUtCS0JoTVBzd1p1MTl4UDZvejh0czM2V3dVcmVFOFE?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -118,12 +193,30 @@
 ]
 },
 {
+"t": 1798006987,
+"title": "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge",
+"src": "CryptoRank",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUdNY1A4RGxlSHM0cWRJVTJJRVF1NHUzOWY3UExnV1VnWTg2cHptYjB1R3Z2M1JSS3lweUcycEx3LUlsZVRCa0VlbF9ObkxzZ2EtUVBpOFpxRGo0STJOSGlKcXhRRGM2MHFHZzRRSTBXWUNHVjBvMWxockRxYnFkRHExRVhQUHp6MGlObnF0Uk1TRW1kNkdkanREVjd1RW11cEE?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "t": 1798006531,
 "title": "Gold Risks Retesting Year's Low of $3,400 Mark Ahead of US November PCE Data",
 "src": "TradingKey",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmhUSXcwQ3F6ME52bXR5VTRxdGRXSGRUX3JLYmdJbVhJQ1ZDN3pReUpQMGJjYmwwVVdmaENNS2doYlExNnZ1LXBGd1U4R2xUaFV0NmhzT0htRVp0bGRfNTFqbGtmX3J2NVF5dWt3SlZnQmdQOGdpVUxLQ19pRXIwVHA3emR5cGxoMThObVAtOWVhZW9CbFIxN3I2ZXFVeUJ4VWhj?oc=5",
 "tags": [
 "Inflation",
+"Gold price"
+]
+},
+{
+"t": 1798006200,
+"title": "Gold (XAU/USD) Price Forecast: Deeper Correction Puts Major Support in Focus",
+"src": "FXEmpire",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGRVSXB3Y1JWLWpnZDdhdnotUlZ5Y3NEN2tVdDAwMnE3VkRzSGJ1NTVVYWItNWp1UWFWTVFrcTlJNzdSWG93U1o1QkhHeWlZVWo3YlB0a053N2VTdl8yRE9naUJpTnlkVlFtelktT2JENVhxcWhic1NZZ3J6ODBEYnI3RnotWnc2TTRNVUIzajh5TnlCcjh3M1FvaHBrczl0SFVQaUVxSVVVQTBSd2FrUkNxS05XUjk2SVpVbXcxWXVwdw?oc=5",
+"tags": [
 "Gold price"
 ]
 },
@@ -175,21 +268,21 @@
 ]
 },
 {
+"t": 1798004651,
+"title": "Gold on track for biggest annual decline since 2013",
+"src": "Latest news from Azerbaijan",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wZm9jUHlscTB5dFdTdTFlV0h6bjNDZ3JhM3N5Zm5WdzA4T0FGazJtVUtjQkVobGlPRUZPRTJKNVlyME82S1g2MENqTzlaaVU2U0hYejNOM29xNE1XNTBpLXFmX0JDaGpaVmlmS1hNZnZvMGRrWUdURGJfalI?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "t": 1798004510,
 "title": "Indian Rupee slides further as oil prices and bond yields climb",
 "src": "www.tmgm.com",
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOanc4ZGlQQ2UzQjdvVDFFRnhESFdUc2dOaUFTcDlOWVhvM3BKSk1WSVlyQy1qSXBXUjhzZmhpWjgwN0FLbEUzRm1VV1NDMlJKVEptMDlqelQwTDZjTGhnZW9aWHBuTkdaVDJNWUVzNEhXTV9NRzg3ejhVeFp6WkVFaXRPLWhuRjRXdS1hQTVWS3hDR2NYYnpMRXJhLUotRDV5VXVRQzJjMkRfZXQxU2lLWmQzRGZWYzJVZWxfalY2dHQ2TXI4RlZ0SzdEc3U?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"t": 1798004400,
-"title": "Gold price rises by Rs 500 per tola, silver declines",
-"src": "myRepublica",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVZLWXp4cURzYWdDekRKUlU3TVMyRHZiZE15OTlPYy1sM0N3UVhjcG04UDBHM3ZRVm1fVXpJbHhsaFRYaXhMdVVOcnBUMG9jV3hqWkVIYl9LeEQzOHE4RlplTUEzTjNIODIyTnF2WXpaSXFvaXpCV0w5NnJpVk42WjBtY1J4a0lrdnd0dTdCOVZ4aVpWR1RoNjlvdXZSZzViMXhFQnQtdjZ6QW1KX2FJ?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
@@ -249,15 +342,6 @@
 ]
 },
 {
-"t": 1798002797,
-"title": "Gold (XAU/USD) Price Forecast: Deeper Correction Puts Major Support in Focus",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGRVSXB3Y1JWLWpnZDdhdnotUlZ5Y3NEN2tVdDAwMnE3VkRzSGJ1NTVVYWItNWp1UWFWTVFrcTlJNzdSWG93U1o1QkhHeWlZVWo3YlB0a053N2VTdl8yRE9naUJpTnlkVlFtelktT2JENVhxcWhic1NZZ3J6ODBEYnI3RnotWnc2TTRNVUIzajh5TnlCcjh3M1FvaHBrczl0SFVQaUVxSVVVQTBSd2FrUkNxS05XUjk2SVpVbXcxWXVwdw?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "t": 1798002588,
 "title": "Gold Rate Today In Patna, December 23: Check 24K, 22K And 18K Gold Prices In Bihar Cities",
 "src": "NDTV Profit",
@@ -270,7 +354,7 @@
 "t": 1798002212,
 "title": "Gold Rate Today, December 23: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
 "src": "The Indian Express",
-"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbTRSWDhCZTBKNDBIeDh3TnBZbDI5cXBzZkN4UDNsOXdqZ0kySFlJNF82N0xHNWtLS3F2bFlrNWc0SUhoOUJ5MjRPRVZHVVZIRVhmbXNnV3ZFNE1QaThZWXFjaHE1b0lKRDZiTWFOZC02cXZYUlRCaWJNb1U2SkJfUTVsQkdMNkU0SVdWRHloWlE2ZlhxTTlaTnhwN004b1d6bFFDdV9SLXhlR3phUzdXbkdFUTh5aGZmZmNSNmgwd3FYak1MeXJRMHRfeGZ6TU54dVloQTZ1eXZWeU9VMFVSUnNwQ0R0ZUhGRTZEeHFXQXJ2dmo3R1E?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbTRSWDhCZTBKNDBIeDh3TnBZbDI5cXBzZkN4UDNsOXdqZ0kySFlJNF82N0xHNWtLS3F2bFlrNWc0SUhoOUJ5MjRPRVZHVVZIRVhmbXNnV3ZFNE1QaThZWXFjaHE1b0lKRDZiTWFOZC02cXZYUlRCaWJNb1U2SkJfUTVsQkdMNkU0SVdWRHloWlE2ZlhxTTlaTnhwN004b1d6bFFDdV9SLXhlR3phUzdXbkdFUTh5aGZmZmNSNmgwd3FYak1MeXJRMHRfeGZ6TU54dVloQTZ1eXZWeU9VMFVSUnNwQ0R0ZUhGRTZEeHFXQXJ2dmo3R1HSAfwBQVVfeXFMUGo1aGpGUnh5LXZLUGFjZDRidFRhbHk0U3VvNHJNdUpkSFBIakNhODBUYXRMRHBFdHoxYURHWjZTTEMyUnYxUUh6RHpSdHlMbGs2THhVUE5wQ1UybjJ1NHVqLVZPa0NVTGVFSkg3Z0k4c0F2QzNsejlLSy16am5RZjFDT2xUdVJ0all4TVI2NjlKNmxmeXpoT0FaYlhCblU1MnN2N2NBVlh0R2tBOEZ6NjgxZ2twVE80ZE5uTHFjbE1sY0YyWkEzLTBpLTIwQUQwcjlNZ0VYQjZFdk9yYmc5QTZ4QjJyaFdtUWR0T29nZ2xPeGtOS2xBcFptRnF6?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -289,88 +373,6 @@
 "title": "Gold rate today (December 23, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar",
 "src": "The Economic Times",
 "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOMzB3OHJLQ19PcVpTeGFmNzhhRXRPYkNXZ0lGTkNjOVZyVVFSN3R3cjdOTnhEVkhkemNzcGd0UE5HTDVwUGRJbk8tQXlnSmd4U1JXdEYzN3pXYnNTWU9SY0JFVTZVb2xHdWN4bU9PZlliRWRIS19tMzdKRl9LaU55c3pQb01MVXBHQjM3ZzNBQVNyejRGN1pSbmZCeWo4cjM1MWd2OFJudDg1WmtPNDJuOHFCRXJCQmtqemRGT21Ha2w3UFlmR2F0bDFkdHlnUU41ZUgycmVaQXluUnV0bmg4S1FNMWhZS0xXamlqTTNFVUFCdHlpV3ZHRmtIcmkwdXZtMV9XVS04b0RSUGRKeENvQm1XdU5CRFJidFp3UkNwTV9hUWVuRV9sSGlYRVYwREQ2U3dBUVN5NE9fbDRxWXJ5eXN30gHHAkFVX3lxTFBSbEx6NkJncFFpampoWUZ3Zno0RC1GRU9aVGdfWmpBRUd6UzRQM3ZMX3laM0IxRXNCQndrLXhIWTA0eHR0Rk02SXB3bmRKQWV0QzljS2xVZzUxeTdVbkR0SERwQ2NYREJSazlGVEYyUXFCSm9tTHlYcDhxM19xOWJiWThlYnVaLS1GX1ZWMGlrbkFwR1JUZmljZFFnT2x5NS1zaEdyOVJOZlpPNjlLdlkyRGNHV1p5b19MR29WWTc4M1AzeXdkQ1piVUc3YlJBNVFEaUk3VjExRUdReHhjdUFHYTNqWjMyU2JJODUzYzItaVFKdC1MeTB5eDM2anF0eW5hVVI1aW4tQUlRNUVqM1dVR3YtNjdFbnNhS1FMR1FlekZRUDVQYmRvNjZ4Q1IxZDVBU2tTVHV6Um5SeVZCc3lza2JIOHBTdw?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1798001385,
-"title": "Gold Price: First USD 5,000, Then a New All-Time High? Expert Recommends Mining Stocks! Barrick Mining, Pan American Silver, Newmont and Desert Gold",
-"src": "Stockhouse",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmNHQjlNZkNWLVNWTktUSEpBamZKSHVadjgtRlk1al9QRVo5dVduUG1WaDY4bEFHQzRneVlrWGxMWWJ2cVZ1dDVlYmpBR3JiTXFiLVYyQkJlVkk3Vjl2Z0U5N0tjc1RrY0xRS1hDdlpabHZ6eElIQWF5R1lyWVVqbzZMNlZaVktQakYxaktTdjFyeFFSYnBoZ0FTdFpvRWJrQVdTeTJiVFUtaHVkNW50QlEyeG1FcFpmSFJvRUJqbWNITHgwX1BReA?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1798001225,
-"title": "Gold and Silver Price Forecast: Sellers Target Key Support Zones",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUx5ejROQkZFRW0ybkl2M0FHczFEMDlHM24ycURmOF90ZXlQNXpYTmRWMzUzSm81YWJNMHZudnZLMzAwSURCY1pid1o4c2NFSG9QNk9MNnNQRnVlVHlxU3o4Y0VRQW83ak1sRXhDQWRVWU9Sam8wWWlmTWZvOVBPYmRyTXpBcmgweW9xM1JkREVmYXR0Q0FaS283a2p1NUFRNVBUeTV6UU5hd3daYW5WWnp3MHE?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1798001160,
-"title": "Gold holds ground as markets await U.S. inflation data",
-"src": "CNBC",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
-"tags": [
-"Inflation",
-"Gold price"
-]
-},
-{
-"t": 1798000838,
-"title": "Gold price in India: Rates on December 23",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2lianVFcW1oX2NrZzRKR1ViaVMwanRYZm1WQ0lHcFhVZ0hJNEE5MnRIbGtLekN3YjczbTc1OF9Ya09EMTI2ak1NZS1MS1BTYW1kSjl0MTlmangtemM3OE9WQmNfbXNjM09FUDBSdnFRWDNDZi03WEd2UkFkYmllSnYxdW5xQ1pJcTE0QzlkM2hUY3JuMmwtVDluV0NoclNEMUV5Q3Fn?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1798000716,
-"title": "Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdms5TnZDZXBNcmtfdGxtLXFBd29Cd3BmNEkzZmJlZUljNW5KZDYtZG5vS21oMHdueGdsbVVNTklGMERHV1l1aTJDUV9uSW9ocnlSSHAwSVVYbGg3RHZVZ0ozSGJsR01aNUltRzdJamFWenZ0dEk2WHhNRTBpUV85ZnQzNUNfbmhsaW93VVRnQTUySk1EM2JhYUNTUHZIdmRIeE13bG9kejh1cWMzNHFoT1NHZi1JcVJVMDRqbm8yTGp4SFZ2c1NQdWkzX3gzby1SVnYtS253bjgtWmNFMkRUdnhvN2lYMVhPakE3ZGVXcDhiWHVYSWNFNm1hVlh4TmJxMXhISjQ2ZDZndzY3YlU00gGUAkFVX3lxTE9KZ3YzeWNGZjRaVVlnSzVYYVRMTkxaSW5TNVEwZXV5aU5FOWhVN2R0bzNacHFrRlN0akFYRGhfa1NhV0Q0Y0xEbGRTMVZwaWhZNldxbWhPaDc2U0hnaFpZWEF2cjZFNk1IdE1sSHJSR0pHNEE1VjZGem9Tc2dxZUVucWlmYU1Jdl9JdDQ5ZlNxb2NjcVBEcGhucVB6clFWTjY1cDE1S1dDRGdoMUNNaFBRUHZBV3JqR2ZHSS05VVl3dzdNZHFzbGRoTS1kVldycWhNTmNDV2hwU0JZSHRfU1JSODBYSFkwWkRqTXBvTGxyVEV6UkZfMnlNOUUzM1ppeXBiYy1BamtOTDlOQ2NWQjNudTZYMQ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1798000675,
-"title": "Gold loses ground in global markets – the metal could end the year with its worst performance since 2013",
-"src": "Українські Національні Новини (УНН)",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQblFOMmY1YnpEZTB0aXlVandQbVRlQTR2cWtHa0txMHVRbHpQYU1qQlBBN0hrSURCekp0SzlFV24wQmUtU1pleE9EdzNqaTVJZWtFSTVPamV5TW10RjVMQ0tlUHJlUkdHUFlLcXFuTktwcEFMSGJWeWFFZy1UMmJHeWY5UkZTRXFRdjF5ZzVmVjZjUXA4Um1KSDAxSlA0SmpQSkhHc2FYaHJPTFEwWnI4RWdlNjFDTUZVZnFOd3IwZ2g5RFHSAcIBQVVfeXFMTlJuSkRJbDdwX09LZWZhMFpRNV82U1QxZ1VhNUs2eGR6cko2cVY5YmQySTRTTDdsM3JGZG1NaENQbGVSNHZfOHMybkFlTEdRNFdEaFdCSzhGVGlsTkRvc0N4TElhRjROUjBxNktJR0ZIbWJOc0k1dU5vSjBSSm5XaDBGNE9rSy04WDFEM29vbDhGR3RiYVBVc1NGbnMtblN3a05rWGRWa0p5QnJpbjliMFY2aldaRHFNemVFbzRTVGFwNmc?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1798000236,
-"title": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
-"src": "The New Indian Express",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQU9ibkJ2X083X05odGwtdFRKbllza3pPQUV5VTJHQVJQRWx5aF9ZcUJJVm52VlZSYnNZMmJITjFWWTRobDNlM3Z5eUQyS2JCQ0ZLb29JeS0wRVhOVmQ1ZWsyX0pzQ2RNZXFuQTRNbXZ3UnZ5N2ZRdVpoOUJkdFdia1Q4RDBicWI4clBRV1hveWZTamtGRUFERWdGN0NUZm4wZVAwLXN6N1dOQzVQLVNPOWYwUTVaZ9IBwwFBVV95cUxNSDNsclgxQ3M0YjYtZ3RvQ054dGZ1LXUydHRyYU1vbWwwYTdCSERoN3YxVTNwMEpEbjZVbFVqLXhaZjNjZmRSUkZIRUF2TlQ3SnhhUzZzV3liN0xwcWVvZ21YOEljem9YdHBUTmtHQ1dsV3o4TnU2bFA2SHNIc0cwYk9YNWZrZ3ZqeUxxS0VvQVlzTzRnTkxVbERkU1NTVk10cXgzd2NYSmtBeS1HdzB6RlJTUHc5cW0xMW5NemMxUGYxZE0?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"t": 1797999749,
-"title": "UBS Adjusts Laopu Gold's Price Target to HK$350",
-"src": "www.marketscreener.com",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNi1IZTN6cHUxQ0cySXQ3dkhCZnk0X3RLMlF0aGsxblgtMGo0N1RYZm1NWWxNZ0pJWVgxcmZpLVRtdkVHdDFITVg4MXlXM3JWV2RFMWRzTDVRMkNmN1NXdW5IeUlUU3FSVlBhVUliYWpzZmozd2d1d0RXSUZLcDdWZ1hac3c3czBGckt4cS1zNWYwQWdSY2RTT1FCdkx6bEdDeWc?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"t": 1797999540,
-"title": "His Late Mother Paid About $7,679 for 30 Gold Krugerrands in 2001. Her 61-Year-Old Son Found Them in Her Sewing Box Worth $109,730, and the Gain From Her Lifetime Will Never Be Taxed",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQaFpWaXdjWjNfc3JGTXV0cXNDaDRXaEp5aDdEUFBaV3NqeW45RVo5aWd1U005dUs1eklhdHA4M1dKSUYxbEt4bnNvX3Y2M3Nkck5QN3hXeGY1ZlIyblgwS0w0S1I3cHRTRkxUbmpZdmc0XzdaeXRZT2RvTWJJeWR6UjZlTVhmWDVxRG9kZVpuUmVvemRsb0dCNlZtTjhzMldRQjBSQjByQUNmamd3VUlIcU1TZ0hrZF9xWmlyWDNFT1FYejI1bmVYZVZwR3BULWR6LUxtbTdPMG1VM1hRR2tOMnV6elRWelVYSm5hdDhJOERwci1QR1hkbGxZWWtpTzU1a3hLUV9OUEpDeFA1a1FYcEFIM0M3cTk4YW9vZzFhbkRKNm1PUVNMMC10TkpSQjFid2p6amZsRXZpOXh1SGx2QXZyaXNPWGJVcWk4?oc=5",
 "tags": [
 "Gold price"
 ]
