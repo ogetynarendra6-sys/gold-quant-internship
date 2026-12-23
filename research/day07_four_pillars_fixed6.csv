@@ -1,0 +1,7 @@
+level,tf,design_n,design_win%,design_R,later_n,later_win%,later_R,verdict
+prevday,5m,194,32.0,-0.042,178,24.7,-0.172,fail
+prevday,15m,159,35.8,0.056,111,30.6,0.07,PASS
+asia,5m,429,30.8,-0.095,375,29.3,0.013,fail
+asia,15m,360,33.3,-0.008,261,31.4,0.064,fail
+round50,5m,236,28.8,-0.082,355,25.1,-0.07,fail
+round50,15m,185,29.7,-0.02,210,28.1,0.041,fail
