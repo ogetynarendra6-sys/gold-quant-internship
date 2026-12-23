@@ -49,7 +49,7 @@
     put('t', `Main map <small>(1H) (15m) (5m)</small>`);
     $('ans').className = 'ans ' + (open && go ? (a.side > 0 ? 'buy' : 'sell') : open && a.state === 'ready' ? 'ready' : '');
     put('ans', `<strong>${open ? { enter: a.side > 0 ? '▲ BUY' : '▼ SELL', ready: 'GET READY' }[a.state] || 'WAIT' : 'CLOSED'}</strong><span>${open ? (go ? '1H, 15m and 5m agree. Always place the stop. Demo account only.' : esc(a.next)) : `Opens ${at(nextOpen(), { weekday: 'long' })}.`}</span>` + (go && open ? `<dl><div><dt>Entry</dt><dd>${p1(a.trade.entry)}</dd></div><div><dt>Stop, ${p1(a.trade.risk)} away</dt><dd>${p1(a.trade.stop)}</dd></div><div><dt>Target, ${p1(a.trade.risk * 2)} away</dt><dd>${p1(a.trade.target)}</dd></div></dl>` : ''));
-    put('steps', `<li><b>1H</b>${tag(a.h1, a.h1 > 0 ? 'Look for buys only' : 'Look for sells only')}<span>Price is ${a.h1 > 0 ? 'above' : 'below'} the blue 1H line at ${M(a.line)}.</span></li>`
+    put('steps', `<li><b>1H</b>${tag(a.h1, a.h1 > 0 ? 'Look for buys only' : 'Look for sells only')}<span>Price is ${a.h1 > 0 ? 'above' : 'below'} the 1H 200 average, ${M(a.line)}.</span></li>`
       + `<li><b>15m</b>${tag(a.lead, a.lead ? `${a.count} of 4 point ${a.lead > 0 ? 'up' : 'down'}` : 'No side yet')}<span class="four">${K.map((k, i) => `<em class="${cl(a.four[i])}">${ar(a.four[i])} ${k}</em>`).join('')}</span></li>`
       + `<li><b>5m</b>${a.trade ? tag(a.side, go ? 'Entry is on' : 'Already started') : a.ready ? tag(a.ready, `Close ${a.ready > 0 ? 'above' : 'below'} ${p1(a.trigger)}`) : '<strong>No entry yet</strong>'}<span>${a.trade ? `Entry ${p1(a.trade.entry)}, stop ${p1(a.trade.stop)}, target ${p1(a.trade.target)}.` : a.ready ? 'That close is the entry.' : 'Opens only when 1H and 15m agree.'}</span></li>`);
     const d = map.dollar(), D = d == null ? 0 : Math.abs(d) < 0.03 ? 0 : Math.sign(d), w = book, B = w ? (Math.abs(w.ratio) < 0.1 ? 0 : Math.sign(w.ratio)) : 0, n = bigNews(), done = a.done.slice(-5);
@@ -66,7 +66,8 @@
     if (a.trade) { const x = a.trade; add('zone', { back: 1, lo: Math.min(x.entry, x.target), hi: Math.max(x.entry, x.target), t: x.t, color: UP }); add('zone', { back: 1, lo: Math.min(x.entry, x.stop), hi: Math.max(x.entry, x.stop), t: x.t, color: DN });
       for (const [p, color, text] of [[x.entry, '#0b1b33', '(5m) Entry'], [x.stop, DN, 'Stop'], [x.target, UP, 'Target']]) { add('line', { p, t: x.t, color, w: 2.5, right: 1, text: `${text} ${P1(p)}` }); seen.push(p); } }
     else if (a.trigger) { add('line', { p: a.trigger, color: a.side > 0 ? UP : DN, w: 2.5, right: 1, text: `(5m) ${a.side > 0 ? 'Buy above' : 'Sell below'} ${P1(a.trigger)}` }); seen.push(a.trigger); }
-    if (Math.abs(a.line - c) < reach * 0.7) seen.push(a.line);
+    if (Math.abs(a.line - c) < reach) { add('line', { p: a.line, color: '#1553e0', w: 2, dash: [10, 6], text: `(1H) 200 average ${M(a.line)}` }); seen.push(a.line); }
+    const B = ema(feed.m5, 200), blue = B[B.length - 1]; if (Math.abs(blue - c) < reach * 3) seen.push(blue); // the thick blue 200 line stays in view
     const d = a.side || a.h1, end = a.trade ? a.trade.target : c + d * (o.now.stop || 10) * (a.ready ? 2 : 1.2); seen.push(end, c - d * 5);
     return { S, range: [Math.min(...seen), Math.max(...seen)], d, end, strong: !!a.trade, text: a.trade ? (a.side > 0 ? 'Buy' : 'Sell') : a.ready ? `(1H) (15m) ${a.ready > 0 ? 'up' : 'down'}, wait for (5m)` : `(1H) ${d > 0 ? 'up' : 'down'}, wait` };
   }
@@ -90,10 +91,6 @@
     chart.data(V, fut, sec); chart.lastT = last.t;
     const ser = (x) => x.slice(off).map((y, i) => ({ time: V[i].t, value: y })), lines = [{ name: '', color: '#1553e0', w: 4, data: ser(ema(B, 200)) }, { name: '', color: '#ff7b72', data: ser(ema(B, 25)) }, { name: '', color: '#5fd08c', data: ser(smma(B, 15)) }];
     if (on.has('delta')) lines.push({ name: 'Delta', bars: true, pane: 1, color: UP, data: V.slice(-300).map((b) => { const d = E.barDelta(b); return { time: b.t, value: d, color: d >= 0 ? UP : DN }; }) });
-    if (mapOn) { // the blue line is the 200 average of the 1H chart, stepped onto the 5m candles
-      const H = E.hours(feed.m5.filter((b) => b.t + 300 <= nowS()), feed.h1, last.t + 300), h = window.MapRule.ema(H.map((b) => b.c), 2 / 201); let j = -1;
-      lines[0].data = V.map((b) => { while (j + 1 < H.length && H[j + 1].t + 3600 <= b.t + 300) j++; return { time: b.t, value: h[Math.max(0, j)] }; });
-    }
     chart.lines(lines); if (zoomed !== tf) { zoomed = tf; chart.zoom(innerWidth < 600 ? 64 : 130); }
     const X = mapOn ? mapShapes(V, c) : null; keep = X ? { ...X, T: [last.t, ...fut.slice(0, 36)] } : { S, range: [lo, hi], T: [last.t, ...fut] }; const me = ++run, t0 = performance.now();
     if (!animate || still || document.hidden) arrow(1); else { busyUntil = t0 + 700; const step = (n) => { if (me !== run) return; const u = Math.min(1, (n - t0) / 650); arrow(1 - (1 - u) ** 3); if (u < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
@@ -111,7 +108,7 @@
     for (const b of $('tf').children) b.setAttribute('aria-pressed', b.dataset.k === tf);
   }
   $('pick').onclick = (e) => { const b = e.target.closest('button'); if (!b || !R) return; const k = b.dataset.k; if (!k) on.clear(); else if (on.has(k)) on.delete(k); else on.add(k); mode(!on.size); };
-  function mode(x) { mapOn = x; if (x) tf = 'm5'; $('map').hidden = !x; $('tf').hidden = x; $('ma').textContent = x ? '200 average (1H)' : 'MA 200'; shown = ''; if (x) panel(); else draw(true); }
+  function mode(x) { mapOn = x; if (x) tf = 'm5'; $('map').hidden = !x; $('tf').hidden = x; shown = ''; if (x) panel(); else draw(true); }
   $('more').onclick = () => { const x = $('pick').hidden; $('pick').hidden = !x; $('more').setAttribute('aria-expanded', x); if (!x && !mapOn) { on.clear(); mode(true); } };
   $('tf').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { tf = b.dataset.k; draw(true); } };
 
@@ -141,6 +138,6 @@
   }
   $('ns').onclick = (e) => { const b = e.target.closest('button'); if (b) { pickedNews = +b.dataset.t; news(); const f = $('ns').querySelector(`[data-t="${pickedNews}"]`); if (f) f.focus({ preventScroll: true }); } };
 
-  fetch('live-stats.json?v=20261223m').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
+  fetch('live-stats.json?v=20261223n').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
   const refresh = () => { status(); hero(); news(); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
 })();
