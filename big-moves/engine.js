@@ -268,18 +268,27 @@
     return { up: pick(1), down: pick(-1) };
   }
 
-  // Chance that gold closes today above the price now. Three parts, added as log-odds:
-  // 1. past days with the same weekday, from this hour to the close (pulled toward all weekdays, the samples are small)
-  // 2. the chart score. Its weight is about half of the best fit on past data, because the fit did not hold on new data
-  // 3. today's US releases, from the reaction table. Capped, because 17 months is a small sample
-  const CHART_WEIGHT = 0.1, NEWS_WEIGHT = 0.35, NEWS_CAP = 0.25, PULL = 400;
-  const logit = (p) => Math.log(p / (1 - p)), inv = (x) => 1 / (1 + Math.exp(-x));
-  function chance(now, score, week, news) {
-    const wd = goldWeekday(now), k = clamp(Math.floor((now - dayStart(goldDay(now))) / 3600), 0, 22);
-    let U = 0, N = 0; for (const w in week) { const h = week[w].hours[k]; if (h) { U += h[0]; N += h[1]; } }
-    const all = N ? U / N : 0.5, own = (week[wd] && week[wd].hours[k]) || [0, 0], base = (own[0] + PULL * all) / (own[1] + PULL);
-    const nw = clamp(sum(news, (x) => NEWS_WEIGHT * logit(clamp(x.p / 100, 0.05, 0.95))), -NEWS_CAP, NEWS_CAP);
-    return { p: inv(logit(base) + CHART_WEIGHT * score + nw), base, chart: inv(logit(base) + CHART_WEIGHT * score) - base, news: inv(logit(base) + nw) - base, n: own[1], up: own[0], wd };
+  // ---------- how far may gold move today? ----------
+  // m = live-stats.json "range", fitted in research/day09_range_and_impact.py. bars: 1-hour bars with at least 22 full days.
+  // All sizes are high to low in percent of the day's open. The forecast at the open uses past days only; after that
+  // it also uses how much of the day's range is already done. big = a Fed decision, jobs report or CPI today.
+  const isBig = (title) => /Non-Farm|\bCPI\b|Federal Funds Rate/.test(title);
+  function days(bars) {
+    const D = []; for (const b of bars) { const d = goldDay(b.t); let x = D[D.length - 1]; if (!x || x.day !== d) D.push(x = { day: d, o: b.o, h: b.h, l: b.l, n: 0 }); x.h = Math.max(x.h, b.h); x.l = Math.min(x.l, b.l); x.n++; }
+    return D;
+  }
+  function dayForecast(m, bars, day, big) {
+    const L = days(bars).filter((x) => x.day < day && x.n >= 18).slice(-22).map((x) => Math.log((x.h - x.l) / x.o * 100)); if (L.length < 15) return null;
+    const avg = (a) => sum(a, (x) => x) / a.length, wd = (day + 4) % 7, x = [1, L[L.length - 1], avg(L.slice(-5)), avg(L), ...[2, 3, 4, 5].map((w) => +(w === wd))];
+    const f = sum(x.map((v, i) => v * m.b[i]), (v) => v) + (big ? Math.log(m.big) : 0);
+    return { f, mid: Math.exp(f), lo: Math.exp(f + m.q[0]), hi: Math.exp(f + m.q[1]) };
+  }
+  function dayRange(m, bars, today, now, big) {
+    const day = goldDay(now), F = dayForecast(m, bars, day, big); if (!F || !today) return F && { ...F, used: 0 };
+    const k = Math.min(20, Math.floor((now - dayStart(day)) / 3600) - 1), used = (today.h - today.l) / today.o * 100;
+    if (k < 0 || !(used > 0)) return { ...F, mid: Math.max(F.mid, used), lo: Math.max(F.lo, used), hi: Math.max(F.hi, used), used };
+    const z = F.f - Math.log(used), e = m.hours[k].map((c) => used * Math.exp(Math.max(0, c[0] + c[1] * z + c[2] * Math.max(z, 0))));
+    return { f: F.f, lo: e[0], mid: Math.max(e[0], e[1]), hi: Math.max(e[1], e[2]), used };
   }
 
   // The five checks, top timeframe first. Entry is only ever on the 5-minute chart.
@@ -303,5 +312,28 @@
     return { dir: side, bias: dir, steps: S, passed: S.findIndex((x) => !x.ok) < 0 ? 5 : S.findIndex((x) => !x.ok), ready, entry: c, stop: c - side * risk, target: c + side * RULE.rr * risk };
   }
 
-  return { analyze, chance, resample, ema, smma, atr, barDelta, bookRead, goldDay, goldWeekday, dayStart, dayClose, sessions, isOpen, nyOffset, WEIGHT, TF, RULE, money };
+  // ---------- three calls a day: Asia, London and US open ----------
+  // A call uses only bars that closed before the open, and candle-shape delta, so the page and the
+  // recorder (scripts/update_calls.js) get the same answer from the same public candles.
+  const LEAN = 0.15, HOLD = 4 * 3600;
+  function callTimes(day) { const s = sessions(day); return isOpen(s.start + 60) ? [['Asia', s.asia[0]], ['London', s.london[0]], ['US', s.usStocks]].filter((x) => x[1] + HOLD <= s.close) : []; }
+  // Older 1-hour bars from the feed, then hours built from our own 5-minute bars. Closed bars only.
+  function hours(m5, h1, end) {
+    const own = resample(m5, 3600);
+    return own.length < 2 ? [] : h1.filter((b) => b.t < own[1].t).concat(own.slice(1)).filter((b) => b.t + 3600 <= end || !isOpen(end));
+  }
+  function callAt(m5, h1, t, full) {
+    const B = m5.filter((b) => b.t + 300 <= t).map((b) => ({ t: b.t, o: b.o, h: b.h, l: b.l, c: b.c, v: b.v })), H = hours(B, h1, t);
+    if (B.length < 1101 || H.length < 210 || t - B[B.length - 1].t > 1800) return null;
+    const r = analyze(B.slice(-1101), H), dir = Math.abs(r.score) < LEAN ? 0 : Math.sign(r.score), a = dir < 0 ? r.down : r.up, b = dir < 0 ? r.up : r.down;
+    // The level that ends the call sits at least two average 15-minute candles away, so normal noise does not end it.
+    const far = 2 * r.tf.m15.atr, side = dir || 1, wrong = [b.p, b.next].find((p) => side * (r.c - p) >= far) || r.c - side * far;
+    return { t, dir, score: +r.score.toFixed(3), c: r.c, target: +a.p.toFixed(1), wrong: +wrong.toFixed(1), ...(full ? { read: r } : {}) };
+  }
+  // Right or wrong: is price on the called side 4 hours after the open?
+  function scoreCall(k, m5) { const z = m5.find((b) => b.t + 300 === k.t + HOLD); return z ? z.c : null; }
+  // When did price first touch the level that ends the call? null if it has not.
+  function cutAt(k, m5, until) { const hit = k.dir && m5.find((b) => b.t >= k.t && b.t < until && (k.dir > 0 ? b.l <= k.wrong : b.h >= k.wrong)); return hit ? hit.t : null; }
+
+  return { callTimes, callAt, scoreCall, cutAt, hours, LEAN, HOLD, isBig, days, dayForecast, dayRange, analyze, resample, ema, smma, atr, barDelta, bookRead, goldDay, goldWeekday, dayStart, dayClose, sessions, isOpen, nyOffset, WEIGHT, TF, RULE, money };
 });

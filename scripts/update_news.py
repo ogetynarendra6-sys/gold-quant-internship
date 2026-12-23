@@ -44,7 +44,8 @@ try:
     ff = json.loads(get('https://nfs.faireconomy.media/ff_calendar_thisweek.json'))
     events = [dict(title=e['title'], date=e['date'], impact=e['impact'], forecast=e.get('forecast', ''),
                    previous=e.get('previous', ''))
-              for e in ff if e.get('country') == 'USD' and e.get('impact') in ('High', 'Medium')]
+              for e in ff if e.get('country') == 'USD'
+              and (e.get('impact') in ('High', 'Medium') or re.search(r'FOMC|Fed Chair|President .*Speaks', e['title']))]
 except Exception as ex:
     print('FF feed failed:', ex)
     events = old.get('events', [])
@@ -127,11 +128,17 @@ if pending and time.time() - bls_try > 25 * 60:
 save('week.json', {'updated': NOW.isoformat(timespec='seconds'), 'bls_try': bls_try, 'events': events})
 
 # ---------------- 3. Headlines (Google News RSS) ----------------
-TAGS = [('Fed', r'\bFed\b|FOMC|Powell|rate cut|rate hike|interest rate'), ('Dollar', r'dollar|DXY|greenback|Treasury yield|yields'),
-        ('Inflation', r'inflation|CPI|PPI|PCE'), ('Jobs', r'payroll|jobs report|NFP|unemployment|jobless'),
-        ('Central banks', r'central bank|PBOC|reserve buying|RBI'), ('Geopolitics', r'war|tariff|sanction|Iran|Israel|Russia|Ukraine|China|geopolit'),
-        ('Gold price', r'gold|XAU|bullion')]
-QUERIES = ['gold price OR XAUUSD OR bullion when:1d', 'Federal Reserve OR "US dollar" OR Treasury yields when:1d']
+TAGS = [('Fed', r'\bFed\b|Federal Reserve|FOMC|Powell|Warsh|rate (cut|hike)s?|interest rates?'), ('Dollar', r'dollar|\bDXY\b|greenback|Treasur(y|ys|ies)|\byields?\b'),
+        ('Inflation', r'inflation|\bCPI\b|\bPPI\b|\bPCE\b'), ('Jobs', r'payrolls?|jobs report|\bNFP\b|unemployment|jobless'),
+        ('Trade', r'tariffs?|sanctions?|trade (war|deal|talks)'), ('Oil', r'\boil\b|crude|OPEC'),
+        ('Central banks', r'central bank|PBOC|reserve buying|\bRBI\b'), ('Geopolitics', r'\bwar\b|Iran|Israel|Russia|Ukraine|China|geopolit'),
+        ('Gold price', r'gold|\bXAU|bullion')]
+USD_TAGS = {'Fed', 'Dollar', 'Inflation', 'Jobs', 'Trade', 'Oil'}
+# A headline about another country counts only when it also names the US side.
+US = r"\bU\.?S\.?\b|\bUSD\b|America|\bFed\b|Federal Reserve|FOMC|Treasur|Trump|greenback|\bDXY\b"
+ABROAD = (r'\b(UK|Britain|British|sterling|pound|euro|eurozone|ECB|German\w*|France|French|Europe\w*|Japan\w*|yen|BOJ|India\w*|rupee|RBI|Austral\w*|RBA|Canad\w*|loonie|'
+          r'New Zealand|kiwi|RBNZ|Swiss|franc|SNB|Turk\w*|lira|Pakistan\w*|Philippin\w*|peso|Brazil\w*|Mexic\w*|Korea\w*|won|Uzbek\w*|Nigeria\w*|naira|South Africa\w*|rand|Argentin\w*|yuan)\b')
+QUERIES = ['"US dollar" OR "Federal Reserve" OR Treasury yields when:1d', 'US inflation OR US jobs report OR tariffs OR oil price when:1d', 'gold price dollar OR Fed OR yields when:1d']
 items, seen = [], set()
 for q in QUERIES:
     url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': q, 'hl': 'en-US', 'gl': 'US', 'ceid': 'US:en'})
@@ -153,8 +160,11 @@ for q in QUERIES:
             ts = parsedate_to_datetime(it.findtext('pubDate')).astimezone(dt.timezone.utc)
         except Exception:
             continue
-        tags = [t for t, rx in TAGS if re.search(rx, title, re.I)][:2]
-        items.append(dict(t=int(ts.timestamp()), title=title, src=src, link=it.findtext('link'), tags=tags))
+        tags = [t for t, rx in TAGS if re.search(rx, title, re.I)]
+        usd = bool(USD_TAGS & set(tags)) and not (re.search(ABROAD, title, re.I) and not re.search(US, title))
+        tags = tags[:2]
+        items.append(dict(usd=usd, t=int(ts.timestamp()), title=title, src=src, link=it.findtext('link'), tags=tags))
 items.sort(key=lambda x: -x['t'])
 if items:
-    save('headlines.json', {'updated': NOW.isoformat(timespec='seconds'), 'items': items[:40]})
+    keep = [x for x in items if x['usd']][:30] + [x for x in items if not x['usd']][:10]  # the live page shows only the first kind
+    save('headlines.json', {'updated': NOW.isoformat(timespec='seconds'), 'items': sorted(keep, key=lambda x: -x['t'])})

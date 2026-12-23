@@ -40,17 +40,24 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 
 ## Live page
 
-[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) shows live gold candles (1H, 15m, 5m), a buy or sell lean, the predicted route and the reason behind it. The older hour-by-hour study is on `big-moves/research.html`.
+[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) shows, from top to bottom: how far gold may move today, the buy or sell call made at the last market open, news that moves the US dollar (sized in dollars of gold), the live chart, the entry checks and a scoreboard. Other reads are under Details. The older hour-by-hour study is on `big-moves/research.html`.
 
 | File | Job |
 |---|---|
 | `big-moves/feed.js` | Free live data in the visitor's browser: gold perpetual on Hyperliquid, with a PAX Gold backup |
-| `big-moves/engine.js` | All the analysis. The page and the test run this same file |
+| `big-moves/engine.js` | All the analysis. The page, the recorder and the tests run this same file |
 | `big-moves/overlay.js`, `live.js` | Chart drawings and page text |
-| `research/day08_live_read_test.js` | Runs the engine over past 5-minute bars |
-| `research/day08_live_stats.py` | Writes `big-moves/live-stats.json` (weekday history and test results) |
+| `scripts/update_calls.js` | Runs with the news refresh. Saves each call before its result, then scores it (`big-moves/news/calls.json`) |
+| `research/day08_*` | The engine over past 5-minute bars, and the weekday history |
+| `research/day09_session_calls.js` | Past-year test of the three calls a day |
+| `research/day09_range_and_impact.py` | Size of the day, size of each news release. Writes `big-moves/live-stats.json` |
 
-**Test result (Jan to Dec 2026):** the lean was right 50.4% of the time over the next 4 hours (95% range 47.9% to 52.8%), which is a coin flip. The five-check setup made +0.035R per trade, with a margin of error of 0.128R over 449 trades. No edge is proven, and the page says so.
+**Test results:**
+- Buy or sell call at the Asia, London and US open (Dec 2025 to Dec 2026): right 247 of 520 times, 47.5% (95% range 43.2% to 51.8%). No edge.
+- Entry checks on the side of the call: 335 setups, +0.024R each, margin of error 0.15R. Not proven.
+- Size of the day: the forecast made at the open held on 80% of 505 days it had never seen.
+
+**Rule:** after 200 calls saved in advance, the call must be right at least 57% of the time and beat always saying one side. If not, it comes off the page.
 
 ## Firm rules
 1. No live trade without risk sign-off.
