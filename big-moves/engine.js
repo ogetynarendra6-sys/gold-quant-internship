@@ -335,5 +335,35 @@
   // When did price first touch the level that ends the call? null if it has not.
   function cutAt(k, m5, until) { const hit = k.dir && m5.find((b) => b.t >= k.t && b.t < until && (k.dir > 0 ? b.l <= k.wrong : b.h >= k.wrong)); return hit ? hit.t : null; }
 
-  return { callTimes, callAt, scoreCall, cutAt, hours, LEAN, HOLD, isBig, days, dayForecast, dayRange, analyze, resample, ema, smma, atr, barDelta, bookRead, goldDay, goldWeekday, dayStart, dayClose, sessions, isOpen, nyOffset, WEIGHT, TF, RULE, money };
+  // ---------- one side at a time, all day ----------
+  // Starts from the call at each open. Between opens the side ends when price touches its "wrong" level, and a new side
+  // starts only on a clear read (NEW), checked at each closed 15-minute candle, so it does not flip on noise.
+  // Every change is written down, so the page can show what happened and when. memo keeps finished reads between calls.
+  const NEW = 0.3, ALERT = { PDH: "yesterday's high", PDL: "yesterday's low", AH: 'the Asia high', AL: 'the Asia low', LH: 'the London high', LL: 'the London low', R: 'the round number' };
+  function track(m5, h1, now, memo = {}) {
+    const day = goldDay(now), T = callTimes(day), ev = [], B = m5.filter((b) => b.t >= dayStart(day)); let S = null, i = 0, seenSweep = null, prev = null;
+    const add = (t, dir, kind, text) => ev.push({ t, dir, kind, text });
+    const londonDone = sessions(day).london[1], step = 900, first = Math.ceil((dayStart(day) + 1) / step) * step;
+    for (let t = first; t <= now; t += step) {
+      for (; i < B.length && B[i].t + 300 <= t; i++) if (S && (S.dir > 0 ? B[i].l <= S.wrong : B[i].h >= S.wrong)) { add(B[i].t + 300, 0, 'end', `${S.dir > 0 ? 'Buy' : 'Sell'} side ended. Price touched ${money(S.wrong)}.`); S = null; }
+      const r = memo[t] || (memo[t] = callAt(m5, h1, t, true)); if (!r) continue;
+      const open = T.find((x) => x[1] === t), q = r.read, a = q.tf.m15.atr, c = r.c, name = open && open[0] + ' open';
+      if (open ? r.dir : Math.abs(r.score) >= NEW && (!S || Math.sign(r.score) !== S.dir)) {
+        const dir = r.dir, same = S && S.dir === dir; S = { dir, t, c, wrong: r.wrong, from: name || null, r };
+        add(t, dir, 'side', `${name ? name + ': ' + (dir > 0 ? 'buy' : 'sell') : dir > 0 ? 'Buy' : 'Sell'} side${same ? ' again' : ''} from ${money(c)}. It ends at ${money(r.wrong)}.`);
+      }
+      // a 15-minute close through a level that traders watch
+      if (prev) for (const l of prev.list) {
+        if (l.live || !ALERT[l.k] || (/^L[HL]$/.test(l.k) && t - step < londonDone)) continue; const up = prev.c <= l.p && c > l.p + 0.1 * a, dn = prev.c >= l.p && c < l.p - 0.1 * a;
+        if ((up || dn) && !ev.some((e) => e.key === l.k + l.p && t - e.t < 2 * 3600)) { add(t, up ? 1 : -1, 'level', `Closed ${up ? 'above' : 'below'} ${ALERT[l.k]} (${money(l.p)}).`); ev[ev.length - 1].key = l.k + l.p; }
+      }
+      const w = q.tf.m15.liq.sweep; if (w && w.t !== seenSweep) { if (w.t + step > t - step) add(t, -w.side, 'sweep', `Stops ${w.side > 0 ? 'above' : 'below'} ${money(w.p)} were taken, then price came back.`); seenSweep = w.t; }
+      const L = q.tf.m15.bars[q.tf.m15.bars.length - 1]; if (L.t + step === t && Math.abs(L.c - L.o) > 1.8 * a) add(t, Math.sign(L.c - L.o), 'move', `Fast move ${L.c > L.o ? 'up' : 'down'}: ${money(Math.abs(L.c - L.o))} in 15 minutes.`);
+      prev = { c, list: q.K.list };
+    }
+    for (; i < B.length; i++) if (S && (S.dir > 0 ? B[i].l <= S.wrong : B[i].h >= S.wrong)) { add(Math.min(now, B[i].t + 300), 0, 'end', `${S.dir > 0 ? 'Buy' : 'Sell'} side ended. Price touched ${money(S.wrong)}.`); S = null; }
+    return { side: S, events: ev };
+  }
+
+  return { track, callTimes, callAt, scoreCall, cutAt, hours, LEAN, HOLD, isBig, days, dayForecast, dayRange, analyze, resample, ema, smma, atr, barDelta, bookRead, goldDay, goldWeekday, dayStart, dayClose, sessions, isOpen, nyOffset, WEIGHT, TF, RULE, money };
 });
