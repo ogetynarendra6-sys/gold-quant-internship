@@ -1,7 +1,7 @@
 // Live USD calendar + gold headlines + historical reaction guide
 (function(){
 const $=id=>document.getElementById(id);
-let ST=null,WK=null,HL=null;
+let ST=null,WK=null,HL=null,NC=null,NN=null;
 const FAM=[['ADP','ADP '],['NFP','Non-Farm Employment Change'],['NFP','Unemployment Rate'],['NFP','Average Hourly Earnings'],['CPI','CPI'],['PPI','PPI'],
  ['Retail Sales','Retail Sales'],['ISM Manufacturing','ISM Manufacturing'],['ISM Services','ISM Services'],['JOLTS','JOLTS'],['Jobless Claims','Unemployment Claims'],
  ['GDP','GDP'],['PCE','PCE'],['FOMC','Federal Funds Rate'],['FOMC','FOMC'],['UoM Sentiment','UoM'],['Flash PMI','Flash'],['Philly Fed','Philly'],['Empire State','Empire'],
@@ -89,8 +89,8 @@ function drawRule(){
 async function load(){
   const v='?t='+Math.floor(Date.now()/60000);
   const j=u=>fetch(u+v).then(r=>r.ok?r.json():null).catch(()=>null);
-  [ST,WK,HL]=await Promise.all([ST?Promise.resolve(ST):j('news/stats.json'),j('news/week.json'),j('news/headlines.json')]);
-  drawRule();drawCal();drawHL();
+  let k,n;[ST,WK,HL,k,n]=await Promise.all([ST?Promise.resolve(ST):j('news/stats.json'),j('news/week.json'),j('news/headlines.json'),j('news/news-calls.json'),j('news/notes.json')]);NC=k||NC;NN=n||NN;
+  fill();drawRule();drawCal();drawHL();
 }
 window.newsContext=function(){
   const out=[];
@@ -116,7 +116,8 @@ window.newsWeek=function(){
   if(!WK||!WK.events)return null;const groups=[];
   WK.events.map(e=>({...e,d:new Date(e.date),f:fam(e.title)})).forEach(e=>{const g=groups.find(g=>g.f&&g.f==e.f&&g.d.getTime()==e.d.getTime());if(g)g.items.push(e);else groups.push({f:e.f,d:e.d,items:[e]})});
   return groups.sort((a,b)=>a.d-b.d).map(g=>{const main=g.items.find(x=>x.actual&&x.abw)||g.items.find(x=>x.actual)||g.items[0];
-    return{ts:g.d.getTime(),fam:g.f,time:g.d.toLocaleTimeString('en-US',{timeZone:tz(),hour:'numeric',minute:'2-digit'}),name:g.f&&g.f!='Fed speech'?g.f:g.items[0].title,hi:g.items.some(x=>x.impact=='High'),big:g.items.map(x=>x.title),
+    return{ts:g.d.getTime(),fam:g.f,time:g.d.toLocaleTimeString('en-US',{timeZone:tz(),hour:'numeric',minute:'2-digit'}),name:g.f&&g.f!='Fed speech'?g.f:g.items[0].title,hi:g.items.some(x=>x.impact=='High'),items:g.items.map(x=>({title:x.title,forecast:x.forecast,previous:x.previous,actual:x.actual})),
+      score:g.items.every(x=>x.actual)?g.items.reduce((s,x)=>s+(x.abw==1?1:x.abw==2?-1:0),0):null,big:g.items.map(x=>x.title),
       gc:g.f?goldChance(g.f,main.abw,!!main.actual):null,forecast:main.forecast,previous:main.previous,actual:main.actual,abw:main.abw,future:g.d>new Date()}});
 };
 window.newsToday=function(){const w=window.newsWeek();if(!w)return null;const key=x=>new Date(x).toLocaleDateString('en-US',{timeZone:tz()});return w.filter(x=>key(x.ts)==key(Date.now()))};
@@ -125,7 +126,24 @@ const US=/\bU\.?S\.?\b|\bUSD\b|America|\bFed\b|Federal Reserve|FOMC|Treasur(y|ie
 const NOT=/\b(UK|Britain|British|sterling|pound|euro|eurozone|ECB|German\w*|France|French|Europe\w*|Japan\w*|yen|BOJ|India\w*|rupee|RBI|Austral\w*|RBA|Canad\w*|New Zealand|Swiss|Turk\w*|Pakistan\w*|Philippin\w*|peso|Brazil\w*|Mexic\w*|Korea\w*|Malaysia\w*|ringgit|Vietnam\w*|Indonesia\w*|Thai\w*|Nigeria\w*|South Africa\w*|Argentin\w*|yuan|ETFs?|NYSEARCA|shares|mortgages?|Bitcoin|crypto|silver)\b/i;
 window.newsHeadlines=()=>{if(!HL||!HL.items)return null;const seen=new Set();
   return{updated:HL.updated,items:HL.items.filter(h=>h.usd!==false&&US.test(h.title)&&!NOT.test(h.title)&&!NOT.test(h.src)&&!seen.has(h.src)&&seen.add(h.src))}};
+// Final calls before each high-impact release (scripts/update_newscalls.js), and research notes written by hand
+window.newsCalls=()=>NC;window.newsNotes=()=>NN;
 window.newsFam=f=>ST&&ST.stats[f];
 window.drawNewsLive=()=>{drawCal();drawHL()};
-load();setInterval(load,5*60000);setInterval(()=>drawCal(),60000);
+// Jobs, CPI and PPI results straight from the US Bureau of Labor Statistics, so the page does not wait for the 30-minute refresh.
+// Same sums as scripts/update_news.py. The free service allows 25 questions a day per visitor, so it asks at a few set minutes only.
+const BLS={'Non-Farm Employment Change':['CES0000000001','diff',1],'Unemployment Rate':['LNS14000000','level',-1],'Average Hourly Earnings m/m':['CES0500000003','mom',1],'CPI m/m':['CUSR0000SA0','mom',1],'Core CPI m/m':['CUSR0000SA0L1E','mom',1],'CPI y/y':['CUUR0000SA0','yoy',1],'Core CPI y/y':['CUUR0000SA0L1E','yoy',1],'PPI m/m':['WPSFD4','mom',1],'Core PPI m/m':['WPSFD49104','mom',1]};
+const got={};let asked={};try{asked=JSON.parse(localStorage.getItem('gm_bls')||'{}')}catch(e){}
+function blsValue(points,how,when){ // null until the month this release is about is there
+  const p=points.filter(x=>/^M(0\d|1[0-2])$/.test(x.period)).sort((a,b)=>b.year-a.year||(b.period>a.period?1:-1)),d=new Date(when),want=d.getUTCFullYear()*12+d.getUTCMonth()-1;
+  if(p.length<13||+p[0].year*12+ +p[0].period.slice(1)-1!==want)return null;const v=p.map(x=>+x.value);
+  if(how=='diff')return Math.round(v[0]-v[1])+'K';if(how=='level')return v[0].toFixed(1)+'%';return ((v[0]/v[how=='mom'?1:12]-1)*100).toFixed(1)+'%'}
+function fill(){if(WK&&WK.events)WK.events.forEach(e=>{const a=got[e.title+e.date];if(!a||e.actual)return;const n=s=>{const m=String(s||'').match(/-?\d+(\.\d+)?/);return m?+m[0]:null},x=n(a),f=n(e.forecast);e.actual=a;e.abw=f==null||Math.abs(x-f)<1e-9?0:(x>f)==(BLS[e.title][2]>0)?1:2})}
+async function results(){
+  if(!WK||!WK.events||document.hidden)return;const now=Date.now(),L=WK.events.filter(e=>BLS[e.title]&&!e.actual&&!got[e.title+e.date]&&now>Date.parse(e.date)+75e3&&now<Date.parse(e.date)+4*3600e3);if(!L.length)return;
+  const k=L[0].date,n=asked[k]||0,due=[75,240,600,1500,5400][n];if(due==null||now<Date.parse(k)+due*1000)return;
+  asked={[k]:n+1};try{localStorage.setItem('gm_bls',JSON.stringify(asked))}catch(e){}
+  await Promise.all(L.filter(e=>e.date==k).map(async e=>{try{const r=await(await fetch('https://api.bls.gov/publicAPI/v1/timeseries/data/'+BLS[e.title][0])).json(),v=blsValue(r.Results.series[0].data,BLS[e.title][1],e.date);if(v)got[e.title+e.date]=v}catch(x){}}));fill()}
+window.blsValue=blsValue;
+load();setInterval(load,5*60000);setInterval(results,20000);setInterval(()=>drawCal(),60000);
 })();

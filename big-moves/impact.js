@@ -4,7 +4,7 @@
 window.NewsImpact = function () {
   const E = window.GoldEngine, NS = 'http://www.w3.org/2000/svg', M = E.money, D0 = (x) => '$' + Math.round(Math.abs(x)).toLocaleString('en-US');
   const HL = 'https://api.hyperliquid.xyz/info', FX = { eur: ['xyz:EUR', 'EURUSD', -0.576], gbp: ['xyz:GBP', 'GBPUSD', -0.119], jpy: ['xyz:JPY', null, 0.136] };
-  const raw = {}; let picked = null, last = null, busy = false, cur = null;
+  const raw = {}; let told = '', picked = null, last = null, busy = false, cur = null;
   const $ = (id) => document.getElementById(id), GOLD = '#b87a00', USD = '#1f5eff', INK = '#0b1b33', MUT = '#5a6779', GRID = '#e3e8ee', UP = '#15803d', DN = '#c81e1e';
   const dirOf = (x, flat) => (Math.abs(x) < flat ? 0 : Math.sign(x)), arrow = (d) => (d > 0 ? '▲' : d < 0 ? '▼' : '•'), tone = (d) => (d > 0 ? 'up' : d < 0 ? 'dn' : 'nu'), pct = (x) => (x > 0 ? '+' : x < 0 ? '-' : '') + Math.abs(x).toFixed(2) + '%';
 
@@ -89,11 +89,78 @@ window.NewsImpact = function () {
     svg.append(el('circle', { cx: xn, cy: Y(p), r: 5, fill: GOLD, stroke: '#fff', 'stroke-width': 2 }), text(xn - 8, Y(p) - 10, `Now ${M(p)}`, { 'text-anchor': 'end', fill: INK, 'font-weight': 700, ...halo }), ...times(x0, x1, X, H - 6, c, w)); box.replaceChildren(svg);
   }
 
+  // ---------- the simple answer: does this news push gold up or down? ----------
+  // Before: the final call that scripts/update_newscalls.js saved from the facts for and against. After: the number and the first 5 minutes together.
+  function verdict(c, t, X) {
+    const D = c.dir || { fam: {}, usd: {} }, lead = X.find((x) => D.fam[x.fam] && D.fam[x.fam].arrow), F = lead && D.fam[lead.fam], of = (a) => `${a[0]} of ${a[1]}`, names = join([...new Set(X.map((x) => short(c.name(x))))]);
+    const V = { t, names, d: 0, X }, want = F && lead.score ? -Math.sign(lead.score) : 0, jobs = lead && lead.fam === 'NFP';
+    if (c.now < t) {
+      V.when = 'before';
+      if (F) V.ways = [[-1, jobs ? 'More jobs and pay than forecast' : 'Higher than forecast'], [1, jobs ? 'Fewer jobs and less pay' : 'Lower than forecast']];
+      const k = callAt(t); V.d = k ? k.d : 0; V.p = k && k.p; V.title = !k ? 'Call on its way' : k.d ? (k.d > 0 ? 'Leans up' : 'Leans down') : 'No lean';
+      V.why = !k ? 'The facts are being collected. The call appears with the next refresh, about every 30 minutes.' : k.d ? `Most likely ${k.d > 0 ? 'up' : 'down'}, about ${k.p}%. Low confidence.` : 'The facts for and against cancel out.';
+      return V;
+    }
+    const t5 = t - (t % 300), i = c.m5.findIndex((b) => b.t === t5), B = i > 0 && c.m5[i - 1].c, usd = B && dollar(t5 - 3600, t5, t5 - 300), u = usd && usd[usd.length - 1].t === t5 ? usd[usd.length - 1].v : null;
+    if (c.now < t5 + 300) { V.when = 'first'; V.d = want; V.title = want ? null : 'Wait for the first 5 minutes'; V.why = want ? 'From the number. The price check comes when the first 5 minutes are finished.' : `The answer comes at ${c.at(t5 + 300)}.`; return V; }
+    V.when = 'after'; if (!B) { V.title = 'No live price for that time'; V.why = ''; return V; }
+    const g = c.m5[i].c - B, G = Math.sign(g), U = u == null ? 0 : dirOf(u, 0.03), strong = Math.abs(u) >= 0.1, k = D.usd[strong ? 'strong' : 'some'], moved = `In the first 5 minutes gold went ${G > 0 ? 'up' : G < 0 ? 'down' : 'nowhere'}${G ? ' ' + D0(g) : ''}${u == null ? '' : ` and the dollar ${U ? (U > 0 ? 'rose ' : 'fell ') + Math.abs(u).toFixed(2) + '%' : 'barely moved'}`}.`;
+    if (want) { V.d = want === G ? want : 0; V.why = V.d ? `The number was ${lead.score > 0 ? 'stronger' : 'weaker'} for the dollar than forecast. ${moved} Past year: right ${of(F.h1)} times after an hour.` : `The number pointed ${want > 0 ? 'up' : 'down'}, but gold did not follow. ${moved}`; }
+    else if (U && G === -U) { V.d = G; V.why = `${moved} ${k ? `Past year, after a dollar move like this gold was still on that side an hour later ${of(k.h1)} times.` : ''}`; }
+    else V.why = `${moved} ${U && G ? 'They did not go opposite ways, so the news gave no clear push.' : 'That is too small to call.'}`;
+    if (!V.d) V.title = 'No clear direction';
+    const end = Math.min(t + 8 * 3600, E.dayClose(t)), after = c.m5.filter((b) => b.t >= t5 && b.t < end), net = after[after.length - 1].c - B, over = c.now >= end; V.net = net;
+    V.now = `${over ? `By ${c.at(end)}` : 'Now'} gold is ${Math.abs(net) < 0.5 ? 'at its price' : `${D0(net)} ${net > 0 ? 'above' : 'below'} its price`} before the news${V.d && Math.abs(net) >= 0.5 && Math.sign(net) !== V.d ? ', so that push is gone' : ''}.`;
+    return V;
+  }
+  const said = (V) => V.title || (V.d > 0 ? 'Gold up' : 'Gold down');
+  const NC = window.NewsCall, book = () => (window.newsCalls && window.newsCalls()) || null, callAt = (t) => { const b = book(); return b && b.calls.find((k) => k.t === t); }, openRows = new Set();
+  const noteAt = (t) => { const n = window.newsNotes && window.newsNotes(); return n && n.find((k) => k.t === t); };
+  function result(c, k) { // was the call right? gold 30 minutes after the release, live if the recorder has not written it yet
+    if (k.out) return k.out; const i = c.m5.findIndex((b) => b.t === k.t), z = c.m5.find((b) => b.t === k.t + NC.JUDGE - 300); if (i < 1 || !z || c.now < k.t + NC.JUDGE) return null;
+    const move = z.c - c.m5[i - 1].c; return { move, ok: k.d ? k.d === Math.sign(move) : null, live: true };
+  }
+  const verdictWord = (o) => (o.ok == null ? 'no lean to judge' : o.ok ? 'right' : 'wrong');
+  function fact(c, f, learn) { // one reason, with where it comes from and when
+    const w = f.k ? NC.weight(learn[f.k]) : null, r = f.k && learn[f.k], when = f.at ? c.at(f.at, { month: 'short', day: 'numeric' }) : f.day || '', src = f.url && /^https:\/\//.test(f.url) ? `<a href="${c.esc(f.url)}" target="_blank" rel="noopener noreferrer">${c.esc(f.src)}</a>` : c.esc(f.src);
+    return `<li>${f.k ? `<b>${NC.NAMES[f.k]}.</b> ` : ''}${c.esc(f.text)}<small>${src}${when ? `, ${when}` : ''}${r && r[1] ? `. Right ${r[0]} of ${r[1]} times so far${w ? '' : ', so it does not count'}` : ''}</small></li>`;
+  }
+  function dossier(c, v, k) { // everything behind one release
+    const b = book(), learn = (b && b.learn) || {}, n = noteAt(v.t), side = (L, d) => L.filter((f) => f.d === d).map((f) => fact(c, f, learn)).join('') || '<li class="nil">Nothing found.</li>', flat = (L) => { const z = L.filter((f) => !f.d); return z.length ? `<h4>Takes no side</h4><ul>${z.map((f) => fact(c, f, learn)).join('')}</ul>` : ''; };
+    const cols = (L) => `<div class="pc"><div class="pro"><h4>For gold up</h4><ul>${side(L, 1)}</ul></div><div class="con"><h4>For gold down</h4><ul>${side(L, -1)}</ul></div></div>${flat(L)}`, x = v.X.reduce((a, q) => (c.size(q) > c.size(a) ? q : a)), us = c.usual(x), out = k && result(c, k), used = k ? k.signs.filter((s) => s.v && s.w) : [];
+    const list = (L) => join(L.map((s) => NC.NAMES[s.k].toLowerCase())), yes = used.filter((s) => s.v === k.d), no = used.filter((s) => s.v !== k.d);
+    return `${k ? `<h3>Before the news</h3>${cols(k.facts)}
+      <div class="fin"><h4>Final call: ${k.d ? `<span class="${tone(k.d)}">${arrow(k.d)} gold ${k.d > 0 ? 'up' : 'down'}</span>, about ${k.p}% likely` : 'no lean'}</h4><p>${k.d ? `Decided by ${list(yes)}${no.length ? `, against ${list(no)}` : ''}. Each sign counts by how often it was right before. Facts without a record are background.` : 'No sign with a good enough record points clearly to one side.'} ${us ? `Usual size of the move: about ${D0(us)} in 30 minutes, either way.` : ''}</p>
+      <p class="hint">${k.late ? 'Worked out after the news, using only prices and forecasts from before it. It is not counted in the record.' : `Saved ${c.at(k.saved, { month: 'short', day: 'numeric' })}. It is locked one hour before the news.`}</p></div>` : `<p>${v.when === 'before' ? v.why : 'No call was saved for this release.'}${us ? ` Usual size of the move: about ${D0(us)} in 30 minutes, either way.` : ''}</p>`}
+      ${v.ways ? `<h4>When the number comes out</h4><p class="a-ways">${v.ways.map((w) => `<span>${w[1]}: <b class="${tone(w[0])}">${arrow(w[0])} gold ${w[0] > 0 ? 'up' : 'down'}</b></span>`).join('')}</p>` : ''}
+      ${v.when === 'after' ? `<h3>After the news</h3>${n ? `<p>${c.esc(n.sum)}</p>${cols(n.facts)}` : ''}` : ''}
+      ${out ? `<div class="fin"><h4>Review: the call was ${verdictWord(out)}</h4><p>${out.live ? `Gold went ${out.move > 0 ? 'up' : 'down'} ${D0(out.move)} in the 30 minutes after the news. The full review follows with the next refresh.` : `${c.esc(out.why)}</p><p><b>What it learned.</b> ${c.esc(out.learned)}`}</p></div>` : ''}`;
+  }
+  function record(c) { // the scoreboard of the calls, and what each sign has learned
+    const b = book(); if (!b) return ''; const J = b.calls.filter((k) => !k.late && k.d && k.out), R = b.test.red || [b.test.ok, b.test.n], old = b.calls.filter((k) => k.out && E.goldDay(k.t) !== E.goldDay(c.now)).slice(-6).reverse();
+    return `<p><b>Calls saved before the news: ${J.length ? `${J.filter((k) => k.out.ok).length} right of ${J.length}` : 'none finished yet'}.</b> Past test of the same method on high-impact news: ${R[0]} right of ${R[1]}, ${Math.abs(R[0] / R[1] - 0.5) < 0.05 ? 'the same as a coin flip' : `${Math.round(R[0] / R[1] * 100)}%`}. Use the reasons, not the arrow alone.</p>
+      <details data-k="learn"${openRows.has('learn') ? ' open' : ''}><summary>What it has learned so far</summary><p>After every US release each sign is marked right or wrong. A sign counts only while it is right more often than wrong, so one bad call changes little.</p><ul class="lrn">${Object.entries(NC.NAMES).filter(([k]) => b.learn[k]).map(([k, n]) => `<li><span>${n}</span><b>${b.learn[k][0]} of ${b.learn[k][1]}</b><em>${NC.weight(b.learn[k]) ? 'counts' : 'does not count'}</em></li>`).join('')}</ul>
+      ${old.length ? `<h4>Earlier calls</h4><ul>${old.map((k) => `<li>${c.at(k.t, { month: 'short', day: 'numeric' })}, ${c.esc(join(k.names))}: ${k.d ? `gold ${k.d > 0 ? 'up' : 'down'}, <b>${verdictWord(k.out)}</b>` : 'no lean'}${k.late ? ' (not counted)' : ''}. ${c.esc(k.out.why)}</li>`).join('')}</ul>` : ''}</details>`;
+  }
+  function answers(c) {
+    const ny = (t) => new Date(t * 1000).toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }) * 1, day = (t) => new Date(t * 1000).toLocaleDateString('en-US', { timeZone: 'America/New_York' }), T = new Map(), red = c.week.filter((x) => x.hi && ny(x.ts / 1000) >= 8 && ny(x.ts / 1000) < 17);
+    for (const x of red) { const t = x.ts / 1000; if (day(t) !== day(c.now)) continue; if (!T.has(t)) T.set(t, []); T.get(t).push(x); }
+    const V = [...T].sort((a, b) => a[0] - b[0]).map(([t, X]) => verdict(c, t, X)), next = red.find((x) => x.future && day(x.ts / 1000) !== day(c.now)), done = V.filter((v) => v.when !== 'before'), size = (v) => Math.max(...v.X.map(c.size));
+    const top = done.length ? done.reduce((a, b) => (size(b) >= size(a) ? b : a)) : V[0], soon = V.find((v) => v.when === 'before'), box = $('ansList'), had = box.contains(document.activeElement) && document.activeElement.closest('[data-k]');
+    html('ansList', V.length ? V.map((v) => { const k = callAt(v.t), out = k && v.when !== 'before' && result(c, k); return `<li><details data-k="${v.t}"${openRows.has(String(v.t)) ? ' open' : ''}><summary class="${v.d ? tone(v.d) : 'none'}${v.when === 'before' ? ' lean' : ''}"><div class="a-w"><b>${c.at(v.t)}</b><span>${c.esc(v.names)}</span>${v.X.flatMap((x) => x.items || []).filter((x) => x.forecast || x.actual).slice(0, 4).map((x) => `<small>${c.esc(x.title)}: ${x.actual ? `<b>${c.esc(x.actual)}</b>, ` : ''}forecast ${c.esc(x.forecast || 'none')}${x.previous ? `, last ${c.esc(x.previous)}` : ''}</small>`).join('')}</div>
+      <div class="a-v">${v.d ? `<i class="${tone(v.d)}">${arrow(v.d)}</i>` : ''}<strong>${said(v)}</strong></div>
+      <div class="a-r"><p>${v.why}</p>${v.now ? `<p><b>${v.now}</b></p>` : ''}${out ? `<p>Our call before the news: ${k.d ? `gold ${k.d > 0 ? 'up' : 'down'}, <b>${verdictWord(out)}</b>` : 'no lean'}${k.late ? ', not counted' : ''}.</p>` : ''}<span class="a-m">Reasons for and against</span></div></summary><div class="a-d">${dossier(c, v, k)}</div></details></li>`; }).join('') : `<li><div class="a-n"><strong>No high-impact US news today</strong><p>${next ? `Next: ${c.esc(c.name(next))}, ${c.at(next.ts / 1000, { weekday: 'long' })}.` : 'Nothing more on this week\'s calendar.'}</p></div></li>`);
+    html('ansRec', record(c)); if (had && !box.contains(document.activeElement)) { const e = box.querySelector(`[data-k="${had.dataset.k}"] > summary`); if (e) e.focus({ preventScroll: true }); }
+    html('newsLine', !top ? 'High-impact US news today: none' : `US news today: ${top.when === 'before' ? `${c.esc(top.names)} at ${c.at(top.t)}${top.d ? `, <b class="${tone(top.d)}">${arrow(top.d)} leaning ${top.d > 0 ? 'up' : 'down'}</b>, low confidence` : ''}` : top.d ? `<b class="${tone(top.d)}">${arrow(top.d)} ${said(top).toLowerCase()}</b> after ${c.esc(top.names)}` : `<b>${said(top).toLowerCase()}</b> after ${c.esc(top.names)}`}${soon && soon !== top ? `, next ${c.esc(soon.names)} at ${c.at(soon.t)}` : ''}`);
+    return V.map((v) => { const k = callAt(v.t), n = noteAt(v.t); return `${c.at(v.t)} ${v.names}: ${said(v)}. ${v.ways ? v.ways.map((w) => `${w[1]}: gold ${w[0] > 0 ? 'up' : 'down'}. `).join('') : ''}${v.why} ${v.now || ''}${k ? ` Call before the news: ${k.d ? `gold ${k.d > 0 ? 'up' : 'down'}, ${k.p}%, low confidence` : 'no lean'}. Reasons: ${k.facts.concat(v.when === 'after' && n ? n.facts : []).map((f) => `${f.d > 0 ? 'for up' : f.d < 0 ? 'for down' : 'no side'}: ${f.k ? NC.NAMES[f.k] + '. ' : ''}${f.text}`).join(' ')}` : ''}`; }).join('\n') || 'No high-impact US news today.';
+  }
+  $('answer').addEventListener('toggle', (e) => { const k = e.target.dataset && e.target.dataset.k; if (k) openRows[e.target.open ? 'add' : 'delete'](k); }, true);
+
   function big(d, len, col) { const h = 26 + 38 * Math.min(1, len), y0 = d > 0 ? 70 - (70 - h) / 2 : (70 - h) / 2, y1 = d > 0 ? y0 - h : y0 + h, k = d > 0 ? 1 : -1; return d ? `<svg width="44" height="70" viewBox="0 0 44 70" aria-hidden="true"><path d="M22 ${y0}V${y1 + k * 6}M8 ${y1 + k * 16}L22 ${y1 + k * 2}L36 ${y1 + k * 16}" fill="none" stroke="${col}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></svg>` : `<svg width="44" height="70" viewBox="0 0 44 70" aria-hidden="true"><path d="M6 35H38" stroke="${col}" stroke-width="7" stroke-linecap="round"/></svg>`; }
   const html = (id, h) => { const e = $(id); if (e._h !== h) e.innerHTML = e._h = h; };
 
   function render(c) {
-    last = c; const L = releases(c), g = choose(L), m = g && measure(c, g); cur = m;
+    last = c; told = answers(c); const L = releases(c), g = choose(L), m = g && measure(c, g); cur = m;
     const next = c.week.find((x) => x.future && x.fam && x.fam !== 'Fed speech');
     html('imPick', L.length > 1 ? L.slice(0, 5).reverse().map((x) => `<button data-t="${x.t}" aria-pressed="${g && x.t === g.t}">${c.esc(x.names.map(short).join(' + '))}<small>${c.at(x.t, { weekday: 'short' })}</small></button>`).join('') : '');
     $('imBody').hidden = !m;
@@ -135,5 +202,5 @@ window.NewsImpact = function () {
   $('imPick').onclick = (e) => { const b = e.target.closest('button'); if (b && last) { picked = +b.dataset.t; render(last); const n = $('imPick').querySelector(`[data-t="${picked}"]`); if (n) n.focus({ preventScroll: true }); } };
   let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => last && render(last), 150); });
   load(); setInterval(load, 45000); document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
-  return { render, summary: () => (cur ? ['imT', 'imS', 'imState', 'nextS'].map((i) => $(i).innerText.replace(/\n+/g, ' ')).join('\n') : $('imT').textContent + '. ' + $('imS').textContent) };
+  return { render, summary: () => told + '\n' + (cur ? ['imT', 'imS', 'imState', 'nextS'].map((i) => $(i).innerText.replace(/\n+/g, ' ')).join('\n') : $('imT').textContent + '. ' + $('imS').textContent) };
 };
