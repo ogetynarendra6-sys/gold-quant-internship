@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Hours research: every read, news and test</title>
+<meta name="description" content="Live gold chart with one side at a time and the reason behind it, plus what US news did to gold and the dollar. For study only.">
+<meta property="og:title" content="Gold live: buy or sell, and why">
+<meta property="og:description" content="Live gold candles, the predicted path, today's news and market opens. Click any read to see the reason.">
+<meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<script>
+// Old links such as #method or #top30 now live on the research page.
+if(/^#(live-news|takeaways|weekly|map|news|explore|top30|method|faq|top)$/.test(location.hash))location.replace('research.html'+location.search+location.hash);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="live.css?v=20261223g">
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="./"><span class="logo"></span>Gold Hours</a>
+  <span class="status" id="status"><i></i><span>Connecting</span></span>
+  <nav class="links"><a href="./">Home</a><a href="#answer">News today</a><a href="#impact">News impact</a><a href="#today">Today</a><a href="#proof">Track record</a><a href="research.html">Older study</a></nav>
+  <label class="zone"><span>Times in</span><select id="zone" aria-label="Time zone"></select></label>
+</div></header>
+
+<main>
+  <section class="hero"><div class="wrap">
+    <div class="h-top">
+      <div class="h-say"><h1 id="lean">Reading the gold chart</h1><p class="hint">The home page arrow shows this moment. The side here is slower and changes about once a day.</p><p id="plan" aria-live="polite">Live candles, one side at a time, and the reason behind it.</p><a class="news-line" id="newsLine" href="#answer">US news today</a></div>
+      <div class="h-price"><b id="price">...</b><span id="chg"></span></div>
+    </div>
+    <div class="stage">
+      <div class="tools"><div id="layers" role="group" aria-label="What to show on the chart"></div><div class="seg" id="tfs" role="group" aria-label="Timeframe"><button data-tf="h1">1H</button><button data-tf="m15">15m</button><button data-tf="m5">5m</button></div></div>
+      <div class="c-top"><span class="c-title" id="cTitle"></span><span id="boardS"></span><span class="ohlc" id="ohlc"></span></div>
+      <div class="c-box"><div id="chart"></div><div class="c-msg" id="cMsg">Loading live gold candles...</div></div>
+      <div class="read" id="read" aria-live="polite"></div>
+    </div>
+    <div class="facts">
+      <div><h2 id="leanT">Side now</h2><p id="leanSub"></p><details class="why" id="why"><summary>Why this side?</summary><div id="whyBody"></div></details></div>
+      <div><h2>Day size: <span id="rng">...</span></h2><div class="meter" id="meter" hidden><i id="mBand"></i><i id="mUsed"></i><i id="mMid"></i></div><p id="rngSub"></p></div>
+      <div><h2>Study only</h2><p id="honest"></p></div>
+    </div>
+  </div></section>
+
+  <section class="answer" id="answer"><div class="wrap">
+    <h2 class="big">Today's high-impact US news: gold up or down?</h2>
+    <ul class="ans" id="ansList" aria-live="polite"><li class="none">Loading today's US news.</li></ul>
+    <div class="rec" id="ansRec"></div>
+    <p class="hint">Only US news marked red on Forex Factory, 8 AM to 5 PM New York time. Tap a release for the reasons. Before the news the arrow is a possibility worked out from those reasons, not a confirmation. After the news it shows which way the number pushed gold. For study, not trading advice.</p>
+  </div></section>
+
+  <section class="impact" id="impact"><div class="wrap">
+    <div class="im-top"><div><h2 class="big" id="imT">Loading the latest US news</h2><p class="lede" id="imS"></p></div><div class="pick" id="imPick" role="group" aria-label="Choose a release"></div></div>
+    <div id="imBody" hidden>
+      <div class="im-row"><div class="tiles" id="imTiles"></div><div class="state" id="imState"></div></div>
+      <div class="im-main">
+        <div class="panel"><h3>Dollar and gold, before and after the news</h3><div class="duo"><div id="duo"></div><div class="tip" id="duoTip" hidden></div></div><div class="pace" id="imPace"></div></div>
+        <div class="panel"><h3 id="nextT">What can happen next</h3><div id="nextMap"></div><div id="nextS"></div></div>
+      </div>
+      <div class="im-foot"><p class="hint">The dollar here is the euro, pound and yen against the dollar, weighted like the dollar index, because free feeds have no live index. Other events can move gold at the same time, so this shows what happened after the news, not proof of the cause.</p></div>
+    </div>
+  </div></section>
+
+  <div class="wrap rest" id="today">
+  <div class="two">
+    <div class="stack">
+      <section class="card"><h2>Live updates</h2><p class="hint">What happened today, newest first. New lines appear by themselves.</p><ul class="feed" id="feed"></ul></section>
+      <section class="card"><h2>Market opens</h2><ul class="opens" id="opens"></ul></section>
+    </div>
+    <section class="card"><h2>US news calendar</h2>
+      <p class="hint">Bars show how far gold usually travels, high to low, in the 30 minutes after the news. Size only, not direction.</p>
+      <div id="events"></div>
+      <h3 class="gap">US headlines</h3><div id="heads"></div><button class="ai-read" id="aiRead">Ask AI: what do these mean for the dollar and gold?</button><div id="aiOut" class="ai-out" hidden></div>
+    </section>
+  </div>
+
+  <div class="two">
+    <section class="card"><h2>Check before an entry</h2><p class="hint">Go in this order. If a step fails, stop and wait.</p><ol class="steps" id="steps"></ol><div id="idea"></div></section>
+    <div class="stack">
+      <section class="card" id="proof"><h2>Scoreboard</h2><div id="score"></div></section>
+    </div>
+  </div>
+
+  <details class="card fold"><summary>Details: this weekday in the past, and how far to trust this page</summary>
+    <h3 id="dayT">Today in the past</h3><div id="day"></div>
+    <h3>How far can you trust this?</h3><div class="about" id="trust"></div>
+  </details>
+  </div>
+</main>
+<footer><div class="wrap">Built by Narendra Ogety. A prediction for study only, not financial advice and never a guarantee. <a href="research.html">More research</a> · <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship">Code</a> · Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView Lightweight Charts</a></div></footer>
+<script src="vendor/lightweight-charts-5.4.0.js"></script>
+<script src="engine.js?v=20261223g"></script>
+<script src="feed.js?v=20261223g"></script>
+<script src="overlay.js?v=20261223g"></script>
+<script src="newscall.js?v=20261223g"></script>
+<script src="impact.js?v=20261223g"></script>
+<script src="live.js?v=20261223g"></script>
+<script src="news.js?v=20261223g"></script>
+<script src="chat.js?v=20261223g"></script>
+</body>
+</html>

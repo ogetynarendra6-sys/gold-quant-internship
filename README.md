@@ -40,13 +40,15 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 
 ## Live page
 
-[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) opens on the live chart, one side at a time (buy, sell or wait) with every indicator one click away. Below it, the news impact section shows what the latest US release did to gold and the dollar, whether the move is still there, and which prices decide what comes next. Then live updates, the US news calendar, the entry checks and a scoreboard. The older hour-by-hour study is on `big-moves/research.html`.
+[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) is one simple page: which way gold leans now, the live chart with one arrow (all indicators together, or the ones you click), and a yes or no on today's US news. Everything else (reasons, news impact, calendar, entry checks, scoreboard) is on `big-moves/details.html`. The older hour-by-hour study is on `big-moves/research.html`.
 
 | File | Job |
 |---|---|
 | `big-moves/feed.js` | Free live data in the visitor's browser: gold perpetual on Hyperliquid, with a PAX Gold backup |
 | `big-moves/engine.js` | All the analysis. The page, the recorder and the tests run this same file |
-| `big-moves/overlay.js`, `live.js` | Chart drawings and page text |
+| `big-moves/home.js`, `ribbon.js`, `home.css` | The home page: arrow, news answer and the moving picture on top |
+| `big-moves/overlay.js` | Chart drawings, used by both pages |
+| `big-moves/live.js` | Text of the details page |
 | `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
 | `big-moves/newscall.js` | The call before each US release: signs for and against gold, one answer, and what is learned after the result |
 | `scripts/update_newscalls.js` | Runs with the news refresh. Collects dated facts before each high-impact release, locks the call one hour before, reviews it after (`big-moves/news/news-calls.json`) |
