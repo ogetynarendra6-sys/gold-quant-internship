@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gold Hours: where is gold going now?</title>
-<meta name="description" content="Live gold chart with one arrow, and one yes or no answer about today's US news. For study only.">
+<meta name="description" content="One live gold map: 1H trend, 15m setup, 5m entry, one arrow. For study only.">
 <meta property="og:title" content="Gold Hours: where is gold going now?">
-<meta property="og:description" content="Live gold chart with one arrow, and one yes or no answer about today's US news.">
+<meta property="og:description" content="One live gold map: 1H trend, 15m setup, 5m entry, one arrow.">
 <meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7bb0c">
@@ -17,29 +17,33 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=20261223g">
+<link rel="stylesheet" href="home.css?v=20261223m">
 </head>
 <body>
 <header class="hero"><canvas id="rib" aria-hidden="true"></canvas><div class="w">
-  <nav><b>Gold Hours</b><a href="#chart-now">Chart</a><a href="#news">Today's news</a><a href="entry.html">News entry</a><a href="details.html">Research</a><span class="live" id="live"><i></i><span>Connecting</span></span></nav>
-  <div class="say"><h1 id="h">Where is gold going?</h1><p id="s">Reading the live price.</p><a class="go" href="#chart-now">See the chart</a></div>
+  <nav><b>Gold Hours</b><a href="#chart-now">Main map</a><a href="#news">Today's news</a><a href="details.html">Research</a><span class="live" id="live"><i></i><span>Connecting</span></span></nav>
+  <div class="say"><h1 id="h">Where is gold going?</h1><p id="s">Reading the live price.</p><a class="go" href="#chart-now">See the map</a></div>
 </div></header>
 <main>
 <section class="chart" id="chart-now"><div class="w">
-  <div class="top"><h2 id="t" aria-live="polite">Live gold chart</h2><div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="h1">1H</button><button data-k="m15" aria-pressed="true">15m</button><button data-k="m5">5m</button></div></div>
-  <div class="pick" id="pick" role="group" aria-label="Indicators"></div>
+  <div class="top"><h2 id="t" >Main map <small>(1H) (15m) (5m)</small></h2><div class="seg" id="tf" role="group" aria-label="Timeframe" hidden><button data-k="h1">1H</button><button data-k="m15" aria-pressed="true">15m</button><button data-k="m5">5m</button></div></div>
+  <div id="map"><div class="ans" id="ans" aria-live="polite"><strong>WAIT</strong><span>Reading 1H, 15m and 5m.</span></div><ol class="steps" id="steps"></ol></div>
   <div id="chart"><div class="msg" id="msg">Loading live gold candles...</div></div>
-  <div class="key"><span><i style="background:#1553e0;height:6px"></i>MA 200</span><span><i style="background:#ff7b72"></i>MA 25</span><span><i style="background:#5fd08c"></i>Smoothed MA 15</span></div>
+  <div class="key"><span><i style="background:#1553e0;height:6px"></i><span id="ma">200 average (1H)</span></span><span><i style="background:#ff7b72"></i>MA 25</span><span><i style="background:#5fd08c"></i>Smoothed MA 15</span><button id="more" aria-expanded="false" aria-controls="pick">Look at one indicator</button></div>
+  <div class="pick" id="pick" role="group" aria-label="Indicators" hidden></div>
+  <ul class="mood" id="mood"></ul>
 </div></section>
 <section class="news" id="news"><div class="w"><div class="nt"><h2 id="nt">Today's news</h2><div class="seg" id="ns" role="group" aria-label="Choose a release" hidden></div></div><div class="q" id="q"></div></div></section>
 </main>
-<footer><div class="w">For study, not trading advice. In past tests these arrows were right about half the time. <a href="details.html">See the research</a>. Built by Narendra Ogety. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
+<footer><div class="w">For study on a demo account, not trading advice. In past tests about 4 of 10 Main map signals reached the target before the stop. The target is twice the stop, so that is a small gain, and it is not proven. <a href="details.html">See the research</a>. Built by Narendra Ogety. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
-<script src="engine.js?v=20261223g"></script>
-<script src="feed.js?v=20261223g"></script>
-<script src="overlay.js?v=20261223g"></script>
-<script src="news.js?v=20261223g"></script>
-<script src="ribbon.js?v=20261223g"></script>
-<script src="home.js?v=20261223g"></script>
+<script src="engine.js?v=20261223m"></script>
+<script src="feed.js?v=20261223m"></script>
+<script src="overlay.js?v=20261223m"></script>
+<script src="news.js?v=20261223m"></script>
+<script src="maprule.js?v=20261223m"></script>
+<script src="mainmap.js?v=20261223m"></script>
+<script src="ribbon.js?v=20261223m"></script>
+<script src="home.js?v=20261223m"></script>
 </body>
 </html>
