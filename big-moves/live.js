@@ -22,7 +22,7 @@
   // ---------- state ----------
   const chart = window.GoldChart($('chart'), () => tz), impactView = window.NewsImpact(), feed = window.GoldFeed(onFeed);
   let R = null, book = null, tf = 'm15', layer = 'main', lastBar = 0, stats = null, drawn = '', zoomed = '', log = null, call = null, memo = {}, events = [], rng = null;
-  let on = new Set((store.get('gm_on') || '').split(',').filter(Boolean));   // indicators drawn on the chart
+  let on = new Set((store.get('gm_layers') || '').split(',').filter(Boolean));   // indicators drawn on the chart
   const LAYERS = [
     ['main', 'Main map', 'One side at a time: where it points, and where it ends.'],
     ['pa', 'Price action', 'What the candles are doing: highs, lows, the trend lines and the channel.'],
@@ -194,7 +194,7 @@
     $('read').innerHTML = `<h3>${esc(name)} <span class="tag ${cls(d)}">${sign(d)} ${k === 'main' && !d ? 'No side' : word(d)}${k === 'main' ? '' : ', ' + E.TF[tf].name}</span>${tag}</h3><p class="hint">${esc(about)}</p><ul>${list.map((w) => `<li class="${cls(w[0])}">${esc(w[1])}</li>`).join('')}</ul>${T}`;
   }
   $('tfs').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { tf = b.dataset.tf; buttons(); draw(true); read(); } };
-  $('layers').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { const k = b.dataset.l; if (k === 'main') on.clear(); else if (on.has(k)) on.delete(k); else on.add(k); layer = on.has(k) ? k : [...on].pop() || 'main'; store.set('gm_on', [...on].join(',') || ','); buttons(); draw(true); read(); } };
+  $('layers').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { const k = b.dataset.l; if (k === 'main') on.clear(); else if (on.has(k)) on.delete(k); else on.add(k); layer = on.has(k) ? k : [...on].pop() || 'main'; store.set('gm_layers', [...on].join(',') || ','); buttons(); draw(true); read(); } };
 
   // ---------- the five checks ----------
   function steps() {

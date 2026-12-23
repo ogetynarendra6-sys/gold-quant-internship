@@ -95,6 +95,7 @@ h1{font-size:clamp(30px,3.7vw,50px)}.h-say p{margin-top:8px;font-size:17px;color
 .ai-in{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}.ai-in input{flex:1;min-width:0;font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px 12px}.ai-in button{border:0;background:var(--acc);color:#fff;border-radius:10px;width:42px;font-size:18px}
 .ai-foot{font-size:11px;color:var(--mut);text-align:center;padding-bottom:8px}
 footer{background:var(--ink);color:#c4cedb;font-size:14px;padding:36px 0 96px;margin-top:24px}footer a{color:#fff}
+@media(min-width:641px) and (max-width:1300px){#layers{flex-wrap:wrap}#layers button{padding:8px 11px}}
 @media(max-width:1000px){.im-row,.im-main,.two{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr}.links{display:none}.zone{margin-left:auto}}
 @media(max-width:640px){.wrap{padding:0 16px}.navin{gap:12px;min-height:54px}.zone span,.brand{font-size:16px}.zone>span{display:none}.zone select{max-width:112px}.status{font-size:13px;line-height:1.2}
 .hero{padding:16px 0 36px}.h-top{flex-direction:column-reverse;align-items:stretch;gap:8px;margin-bottom:12px}.h-price{text-align:left;display:flex;gap:12px;align-items:center}.h-say p{font-size:15px;margin-top:5px}
