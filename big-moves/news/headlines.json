@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-24T19:16:27+00:00",
+"updated": "2026-12-24T20:02:38+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798140941,
+"title": "U.S. plans $45B in LNG sales to Europe after Russian ban kicks in - FT",
+"src": "Seeking Alpha",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnVGOEU4R0RibU0zT3VWZG13b0ZNWmFXN2VFdnJFZDk3ZUdlU0JJbEliV3lFUGlOZndveEt1TlRfOU54bXlDejBlWHFxOXZxcmlmaEJwMW54Z3dyUUV2YjVCTnFReVhuMTNrMTZyR21LUGNzN0RrTS13OUIyMmgxZVBhSExLM1JQYXJQSGU0UkZPaXA2d2pJRGU5UkRkTUFObzBGT2ZGOHc?oc=5",
+"tags": [
+"Geopolitics"
+]
+},
 {
 "usd": true,
 "t": 1798139657,
@@ -9,6 +19,17 @@
 "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVh4dmYxLWw3MEhscldLSThjRFlaNHYwWFJoMkRITFNyaTdENE1MOUVBaDYxMkY1UWlxelVadFZEaVFWNWpLaUh2czZpeEl4QU56aTNEU01jOXgxT0NBekR0cXF6dW1kdFZPb1JUdlZXOWoxYWRwcGp2SlYyaFQ3dXYyRUx3NGJuaTZabzFBYVJQZjA0X3FSY0Fn?oc=5",
 "tags": [
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798138601,
+"title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+"src": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+"tags": [
+"Fed",
+"Inflation"
 ]
 },
 {
@@ -43,6 +64,22 @@
 },
 {
 "usd": false,
+"t": 1798134835,
+"title": "GBP/USD Price Forecast — GBPUSD (1.2819) 1.2950 Upside Target on 0.51% Rally and 83% BoE Hike Odds",
+"src": "TradingNEWS",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGd6eV9IcjlsUlFWQ3dQUFJLMnNYZWlwbDA1UXpJLXdMWnROUGVVRjhmX1ljRmRRU3l0ZmxubFFPb2dCdUl3Nk1TZmVhTzBKVi1yOXdyR3BvR05hekppY2FkeVdJcEFacXdEaW9KRG5iTHJqS0NOOUF0elQ2Y1liZUZxMEhCU0ZnVEN4YnB2SnpwWkJZa3l1cWY4YlNfYjJBUVg5WVdFM2JRNW9WNWs5Q3hBN2ttWXpIYTBCa1VYeGs0QVRrbjZLRjhLLXZMMHIyNkdQbC1zLWtJMEtiYVVR?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798133640,
+"title": "Price Increases Kept Pressure on U.S. Consumers in November",
+"src": "The New York Times",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUks2MUdwS1hjR093eUFUNDFLdnNmZmtiT0FmZ1ZfaWltS05NVWtvRm9tZk1tQlc3M0ZrcUVRSEEtTEUzZEZLLW4xeFVRRndrSmhtZEc4d1M0VmlqaE5wbndQLWJTa3lDUC02VmZ4aFJ4OV9TdGNBal9CVTZ2TjJsSzhDU3ZRR0dTVTJlY1F3?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798132933,
 "title": "Freddie Mac data shows mortgage rates stayed above 7% for 13 weeks",
 "src": "qz.com",
@@ -59,6 +96,14 @@
 "Dollar",
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798132057,
+"title": "Mortgage Rates Today: 30-Year Rate Rises to 7.21%, Up From 7.15% Last Week and 6.18% a Year Ago",
+"src": "Around Prague",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHFNdzgtTVlMYkt5dXFPWUk0am1vNVJadFNUVlpZU3JMR0toMFJCNUZhanF6Uy1ncWtLS0stWEg1VDZ2QUtndzNkOGhoMEFRTlBpbktteVdEZERxMUxURHlCLVREZjlnVnVMZmFrNkFWMW1JMGVXWlRpblBrMXZSM09MMDhVQ01JbXhxcWlHZmF5ajNlU3BiaElxblhJckVSWlJDMGg4VzM0WEprbnlBZk5fVzU?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -88,6 +133,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798130766,
+"title": "Games made a record $201.6B, yet an Xbox now costs $799.99: inside the TalkEsport Gaming Report 2026",
+"src": "TalkEsport",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16OUtWQ3p5aTBLMXg1b1VOZTdSeVJYZVBGZmQ4akxQTmF4NFIzWHBhc0N0SG5vYl9KdWpxUXJDd0ktR1pWZmRScC1vUExzdFlmOWRHRU9Sa0tVQWpkT2xPaGZHSDVGUmFwalNrWGpZeHFvaGxs?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798130723,
 "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions.",
@@ -108,32 +161,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798130507,
-"title": "Gold price heads for third straight weekly loss",
-"src": "Mining.com.au",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16S3c2dFUxMzUxYThZVFJiRUpxSE9ZV2luem1MdXl6SmxNcTlLTTF3c0k4ZUxpaG9fVVJJeVE2LUl0UVh5N0dscHphTUVuQ1JnRWRFVWZVdWYzT0w0blY4Rg?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798130370,
-"title": "Mortgage Rate Predictions for 2029 and 2030: What Forecasters Expect",
-"src": "Norada Real Estate Investments",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXdmTUZWUUszWFFJNjM5eUtLaWlKRk51djVwQkxfd2djZnlXaEE2VWw4dW9jV2g3Tm42Z3ZQRlh4OU1HMTBaaTYzWkx1ZmZNcW5vSW5FanFVT2lkMTVyY0Flc2tZOVpBd00zb0wwN25YNmNvQ3dfYm9Cc2c0NlhNMGdJUTdFWjQxd2RqNE9OTm1HdlV0eDJTM08yd3kwMHlpbWZDTVZ6Um1sUQ?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798130130,
-"title": "Mortgage rates today: 30-year and 15-year conventional rates jump ahead of Christmas",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQREM1cm1vQ2JzdzI3VWE5dzNoaFlTY0NBRXpNNFFFU2VZUUs1dFR5aVNTTjJiTjhybFVsY19ZcXgtUm4wcDh4RFZMdjFkb2tUbk05YlJVcy1HeEQ0YzJSTjc3SGJFdjlVdExwRktyNnRxelZwb0FJY3pncXBELTM0bDUzTHVSN2V6ZktEcjdIdl9xcjd1eEFBY2lkdUg2Z1JtcWFaVmZsTW1fTUpTMFdBbGhOb250Z21QYlF0N2NTN3luMXhLSmdxMmVPcVQzV3ROZ0pKVXM1QWc4M0JLMnNxVXVRZG5jRk3SAewBQVVfeXFMTlVab2pUYk5iUDdDWXFORkxZT1pLclBNYmdOVUhHSmZSblg5ZDhnc1FCaVYxTDBESzNuZTVHNElJX2FBbVJfYTJCa3hyNWhUQm1JaWFsOUQ1aFhRRWxQYWdKYndIR0lqZGJaRUhJdFNrSG9aSnpMblBqdjI4d2pYWXlrVVdkakZNRE5XblFDbmh4eHhxWXYtT3F0M24xWHkxT3JWdzR5c2xkMk9IczViN3dSM01iZzRSTk9lLUM0cjRHS0V3T2t3em45LW5HekNqcGdINnlCT2lHR0czN3lyaGg1VDRuSFR1aHhqZXo?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798130007,
 "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
@@ -142,25 +169,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798128480,
-"title": "UTHY: Is It Just Me, Or Is It Getting Hot In Here? (UTHY)",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckE5UjNjaDVkQmh2X2k5cl9XOUVSWEI4YWhjR1R4ci1VMjRZUzJXSkRBbG84M0pLWVhDbmlYY3ZYRnM2V2hJc0FxQ2JiUXVZQlNOWV93YUlrODVrWFhRVmlINjk1dzZNbVdjdjg1LTQ0WUQ5Um1vWE1Nd2FMaDc4MkFKYURqLUtiWnNmVU5DMmF5dw?oc=5",
-"tags": []
-},
-{
-"usd": true,
-"t": 1798127751,
-"title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-"src": "Bloomberg.com",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-"tags": [
-"Fed",
-"Inflation"
 ]
 },
 {
@@ -174,12 +182,15 @@
 ]
 },
 {
-"usd": false,
-"t": 1798126388,
-"title": "Americans’ Relationship With Gas Prices Is Complicated",
-"src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3ZzdEdSeFJabzJyMFRXWVQwUmJoa3MzWnl2SzdnN3A0anZ3MTdHQ0JZUUVaRE5vTUVPRW16Y1ROSzZoa3ZhSTRqejV3V0hkN2c2RzhyMzBwN01CcmV2WUZBdDZjMjZNUEp2M0g1SnRvRzRNVXg2YXdVNFhHcUFhUWpLel95VE13bGFIZA?oc=5",
-"tags": []
+"usd": true,
+"t": 1798126620,
+"title": "Gold Rises as Dollar Eases",
+"src": "Baystreet.ca",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVQ0NBT1NXZmVnZmdtREw0QlJrN2tDRk9vd28zdmstVjZSenZQQnNLZzc5NjVybGZFeHF1SktSMkgzQUFRUFhFN09ianE0WU5KdnRMOEpGWU5KekllZlBkVEVXRkhrZjNqNkJlZ0NBc0E5Z9IBdkFVX3lxTE9iUi16Tk1yLUVNR202aVR0cHpyd0VXWGo1VDNkaUFZbFBLYkN2eXNJLUlkdmV1MzRCTlp3cWk1Ylh6R281WmIzQjlzLVlGT3NuUEhUZ09IcWtEaG82Z2RzT3BlQ251YXpCZFF1WXBxWWZ0NnZwT3c?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
 },
 {
 "usd": true,
@@ -387,20 +398,9 @@
 "usd": true,
 "t": 1798119491,
 "title": "Treasury Yields Steady in Pre-Christmas Trade - Update",
-"src": "www.marketscreener.com",
-"link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMEs5X1IzQ0hiYXExekM0R2VFbmp1OTlCZng5MkhaTEV1cXVTQlViSFVpd3psY0tnSnlRWWg4NWE2VHpCdDRGVEZXUTlYNmsxcXpOUUEzNzh1QTJ6YjMyOWNCRXlWeS0zNXJuYnlWazRZcWxyYUs4cXA0QzdydmhwR0syeWZsZk55eE5qMXh3eTZEZmtNY2JPcEJKVDhaS210Wnp2X3lIR2oyREYtSGlEUjhsNVJIS01KREVsN0xQRjFvQjc2RFBZUV9oNG9tVllYR3dwbjh5Y0xDN1FrQzM1LTNhdTI4UFpwOG4zQUxBZC1JOUxJSHRJZmlZbnJvaDQxX2lfNlZrTExQZXVPS1Z6YkYyRVE2UTlZc2Z6TXln?oc=5",
+"src": "marketscreener.com",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUJxd3dyeUhOb1VvWjBPdVBaQTEyUXdrSkNKS3ZQX2tRMGZKcmhhcTRpemZaQVE2WHFOa0ZJNFF0eklpMVRaZWlyV0lsQ1lMdC1KZVNyUmR3ek93YWQ3cjlPSHIzdW5rQlVvcU94R3BzR1ZUdWRnWDJMaG5kdUdQdWFZdkFPSld4ckpQc2tON1A3ODN2LU55YmtMT2xBZ3RHRjloeWNEM0k?oc=5",
 "tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798119000,
-"title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-"src": "bfsi.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVliOFNPX2txWTQ1N1ZnOERKSWNGRnBpN3NtY3JLbmNvbm92TnE4UGN1LVZDT3RfYlk1aVl6OFlDNDh6WWw2cWpFQUpaQi1VSGZRekVkdDdzOGMxVHFZN2VtdWFtWU83ZkxPcG9zSjFLRHJWWlE0S1k3YkU4MnJlSnM2SmlvWUZ4b3dvbVNpVUpZMzhZeTlKZTBiR2psSTJ6ZXEyTF92VGRjZ0dtZy00eWFvNUd0bjg20gG-AUFVX3lxTE9peExfdVNteEhhOWVOWV9iZmxyMmpjQktPb1hSdl9Ra1lya1ZkbHFBc2xnbTBHLTJiLUNZbmdiSnoyX3B2TGllNjQwX05oalNISElrYmptcHRDZG9QV3RHU1ZIaFNOVVJaZWNodHFaVzJtUUF4dDZkUDREY2ZEMUZ5c3dPa1BmMi1YODhRR1RfazRGZ21ISnhYbVdjenRkVXpjZmdBNDFuN3FZbDZDakx1UGVxenQyeWhiQnVxSkE?oc=5",
-"tags": [
-"Fed",
 "Dollar"
 ]
 }
