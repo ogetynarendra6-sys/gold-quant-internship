@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gold prediction against the market | Gold Hours</title>
-<meta name="description" content="Our gold prediction on the left, the real market on the right, for any day. See what was right, what was wrong and what the model learned. For study only.">
+<meta name="description" content="The gold candles we imagined on the left, the real ones on the right, for any day. What we thought, what happened and what was learned. For study only.">
 <meta property="og:title" content="Gold prediction against the market">
 <meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
 <meta name="theme-color" content="#f7bb0c">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="home.css?v=20261224i">
-<link rel="stylesheet" href="predict.css?v=20261224i">
+<link rel="stylesheet" href="predict.css?v=20261224k">
 </head>
 <body>
 <header class="hero slim"><div class="w">
@@ -25,30 +25,34 @@
     <div class="seg" id="quick" role="group" aria-label="Quick dates"><button data-n="1">Latest day</button><button data-n="5">5 days</button><button data-n="22">1 month</button></div>
     <div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="h1">1H</button><button data-k="m15">15m</button><button data-k="m5">5m</button></div>
   </div>
-  <div class="score" id="score" aria-live="polite"></div>
+  <div class="chips" id="chips" role="group" aria-label="Period"></div>
+  <div class="pick" id="pick" role="group" aria-label="Indicators on the chart"></div>
   <div class="two">
-    <figure><figcaption><b>Our prediction</b><span>Box: where price should stay. Arrow: the side.</span></figcaption><div class="ch" id="left"></div></figure>
-    <figure><figcaption><b>The market</b><label class="ck"><input type="checkbox" id="lay" checked> Show our boxes</label></figcaption><div class="ch" id="right"><div class="msg" id="msg">Loading.</div></div></figure>
+    <figure><figcaption><b>What I imagined</b><span id="capL"></span></figcaption><div class="ch" id="left"><div class="lg" id="lgl"></div></div></figure>
+    <figure><figcaption><b>The market</b><span id="capR"></span></figcaption><div class="ch" id="right"><div class="lg" id="lgr"></div><div class="msg" id="msg">Loading.</div></div></figure>
   </div>
-  <p class="key"><i class="k up"></i>Arrow was right<i class="k dn"></i>Arrow was wrong<i class="k op"></i>Still running<span id="zone"></span></p>
+  <p class="key"><i class="k pale"></i>Imagined candles<i class="k solid"></i>Real candles<i class="k box"></i>Where price should stay</p>
 </section>
 <section id="detail"></section>
+<section id="whole"></section>
+<section id="works"></section>
 <section id="record"></section>
 <section class="how"><h2>How it thinks and learns</h2>
   <ol>
-    <li><b>It reads the chart.</b> Price action, support and resistance, liquidity and levels, each on 1H, 15m and 5m. The MA 25, SMMA 15 and 200 average count inside price action.</li>
-    <li><b>It adds them up.</b> Every reading points up or down and has its own weight. The total gives the arrow. The usual move at that hour gives the box.</li>
-    <li><b>It saves the answer first.</b> Soon after every 4 hours begin, the prediction is written to GitHub. It is judged from that moment and never changed after.</li>
-    <li><b>It learns after the close.</b> Readings that pointed the right way count a little more the next day, wrong ones a little less. If price broke the boxes, the next boxes get wider. Nobody sets this by hand.</li>
+    <li><b>It reads the chart.</b> Price action, support and resistance, liquidity and levels, each on 1H, 15m and 5m.</li>
+    <li><b>It imagines the candles.</b> The four readings give the side. The candles come from the earlier period that looked most alike and ended on that side. The usual move at that hour gives the range.</li>
+    <li><b>It saves the answer first.</b> Soon after every 4 hours begin, the prediction is written to GitHub. The result is only added later.</li>
+    <li><b>It learns after the close.</b> Readings that pointed the right way count a little more the next day, wrong ones a little less. If price left the range, the next range gets wider. Nobody sets this by hand.</li>
   </ol>
-  <p class="say2" style="margin-top:22px">The final arrow on the live map still uses the starting weights, so the two arrows can differ.</p>
+  <p class="say2 mt">Predictions saved before this page had candles got theirs later, from the same saved readings. I also tested three stronger learning methods on eight years and then on 2026. They were right 49% to 50% of the time, so I did not use them.</p>
 </section>
 </main>
-<footer><div class="w">For study on a demo account, not trading advice. Do not enter a trade from the arrow. <a href="./">Live map</a>. <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship/commits/main/big-moves/predict">Every saved prediction on GitHub</a>. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
+<footer><div class="w">For study on a demo account, not trading advice. Do not enter a trade from this page. <a href="./">Live map</a>. <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship/commits/main/big-moves/predict">Every saved prediction on GitHub</a>. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
 <script src="engine.js?v=20261224g"></script>
 <script src="feed.js?v=20261224g"></script>
-<script src="overlay.js?v=20261224i"></script>
-<script src="predict.js?v=20261224i"></script>
+<script src="overlay.js?v=20261224k"></script>
+<script src="marks.js?v=20261224k"></script>
+<script src="predict.js?v=20261224k"></script>
 </body>
 </html>

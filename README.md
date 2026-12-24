@@ -52,7 +52,8 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
 | `big-moves/newscall.js` | The call before each US release: signs for and against gold, one answer, and what is learned after the result |
 | `scripts/update_newscalls.js` | Runs with the news refresh. Collects dated facts before each high-impact release, locks the call one hour before, reviews it after (`big-moves/news/news-calls.json`) |
-| `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: saved predictions beside the real market for any dates, what was right, and what the model learned |
+| `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: the candles we imagined beside the real ones with the four indicators, a summary of every 4 hours, and which of the four works |
+| `big-moves/marks.js` | What the four indicators see on one timeframe, shared by the live map and the Prediction page |
 | `scripts/predict.js` | Runs with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the weights and the box size (`big-moves/predict/`). `--seed` rebuilds the past days |
 | `big-moves/predict/notes.json` | Reasons for a day's move written by hand, by date, each with its source |
 | `big-moves/news/notes.json` | Research notes written by hand after a release, each fact with its source |

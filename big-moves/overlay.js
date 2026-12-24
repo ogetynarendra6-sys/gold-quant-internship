@@ -1,5 +1,5 @@
 // The chart: candles from Lightweight Charts plus one drawing layer for zones, profile, order heatmap and the predicted path.
-window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and stronger marks, for the home page. 'ghost': the same, with the candles left out (the prediction side)
+window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and stronger marks, for the home page
   const L = window.LightweightCharts, UP = '#15803d', DN = '#c81e1e', INK = '#0b1b33';
   const T = solid ? { up: '#1f9d69', dn: '#e0454a', upFill: '#1f9d69', vline: '#53617a' } : { up: UP, dn: DN, upFill: '#fff', vline: '#a9b4c2' };
   const fmt = (o) => (t) => new Date((t - off) * 1000).toLocaleString('en-US', { timeZone: tzOf(), ...o });
@@ -14,8 +14,8 @@ window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and st
     localization: { timeFormatter: full, priceFormatter: (p) => p.toFixed(1) },
     handleScroll: { vertTouchDrag: false },
   });
-  const GH = solid === 'ghost' && { upColor: '#0000', borderUpColor: '#0000', wickUpColor: '#0000', downColor: '#0000', borderDownColor: '#0000', wickDownColor: '#0000', priceLineVisible: false, lastValueVisible: false };
-  const candles = chart.addSeries(L.CandlestickSeries, { upColor: T.upFill, borderUpColor: T.up, wickUpColor: T.up, downColor: T.dn, borderDownColor: T.dn, wickDownColor: T.dn, priceLineColor: INK, autoscaleInfoProvider: (orig) => { const r = orig(); if (r && r.priceRange && fit) { r.priceRange.minValue = Math.min(r.priceRange.minValue, fit[0]); r.priceRange.maxValue = Math.max(r.priceRange.maxValue, fit[1]); } return r; }, ...GH });
+  const pale = { true: { color: '#c3e8d6', borderColor: '#4fb387', wickColor: '#4fb387' }, false: { color: '#f8cfd0', borderColor: '#e67f83', wickColor: '#e67f83' } }; // g: a candle that is imagined, not real
+  const candles = chart.addSeries(L.CandlestickSeries, { upColor: T.upFill, borderUpColor: T.up, wickUpColor: T.up, downColor: T.dn, borderDownColor: T.dn, wickDownColor: T.dn, priceLineColor: INK, autoscaleInfoProvider: (orig) => { const r = orig(); if (r && r.priceRange && fit) { r.priceRange.minValue = Math.min(r.priceRange.minValue, fit[0]); r.priceRange.maxValue = Math.max(r.priceRange.maxValue, fit[1]); } return r; } });
   let shapes = [], fit = null, times = [], sec = 900, extra = [], redraw = () => {};
 
   const X = (t) => { // any time to a pixel: snaps to its candle, clamps to the left edge
@@ -61,8 +61,8 @@ window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and st
 
   let onHover = () => {}; chart.subscribeCrosshairMove((p) => onHover(p.seriesData && p.seriesData.get(candles)));
   return {
-    // bars: candles to show. future: empty times to the right for the predicted path.
-    data(bars, future, s) { sec = s; times = bars.map((b) => b.t).concat(future); candles.setData(bars.map((b) => ({ time: b.t + off, open: b.o, high: b.h, low: b.l, close: b.c })).concat(future.map((t) => ({ time: t + off })))); },
+    // bars: candles to show, a bar with only t is a gap. future: empty times to the right for the predicted path.
+    data(bars, future, s) { sec = s; times = bars.map((b) => b.t).concat(future); candles.setData(bars.map((b) => (b.c == null ? { time: b.t + off } : { time: b.t + off, open: b.o, high: b.h, low: b.l, close: b.c, ...(b.g ? pale[b.c >= b.o] : {}) })).concat(future.map((t) => ({ time: t + off })))); },
     tick(b) { if (times.includes(b.t)) candles.update({ time: b.t + off, open: b.o, high: b.h, low: b.l, close: b.c }, true); },
     shapes(list, range) { shapes = list; fit = range; redraw(); },
     lines(list) { // moving averages and the delta pane
