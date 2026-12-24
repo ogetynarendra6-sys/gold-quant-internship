@@ -17,7 +17,7 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=20261224i">
+<link rel="stylesheet" href="home.css?v=20261224n">
 <link rel="stylesheet" href="chat.css?v=20261224h">
 </head>
 <body>
@@ -27,6 +27,7 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </div></header>
 <main>
 <section class="chart" id="chart-now"><div class="w">
+  <div class="hrs" id="hrs" aria-label="Usual move in each hour"></div>
   <div class="top"><h2 id="t">Live gold map</h2><div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="h1">1H</button><button data-k="m15">15m</button><button data-k="m5" aria-pressed="true">5m</button></div></div>
   <div class="pick" id="pick" role="group" aria-label="Indicators on the chart"></div>
   <div id="chart"><div class="lg" id="lg"></div><div class="msg" id="msg">Loading live gold candles...</div></div>
@@ -49,7 +50,8 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 <script src="sessionrule.js?v=20261224g"></script>
 <script src="daymap.js?v=20261224g"></script>
 <script src="ribbon.js?v=20261224g"></script>
-<script src="home.js?v=20261224m"></script>
+<script src="home.js?v=20261224n"></script>
+<script src="hours.js?v=20261224n"></script>
 <script src="chat.js?v=20261224h"></script>
 </body>
 </html>
