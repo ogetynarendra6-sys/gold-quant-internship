@@ -14,7 +14,7 @@
   window.EntryRule = { RULE, decide };
 
   // ---------- chart ----------
-  const LC = window.LightweightCharts, tz = () => { try { return localStorage.getItem('gm_tz') || undefined; } catch (e) { return undefined; } };
+  const LC = window.LightweightCharts, tz = () => { try { return localStorage.getItem('gm_zone') || undefined; } catch (e) { return undefined; } };
   const clock = (t, o) => new Date(t * 1000).toLocaleString('en-US', { timeZone: tz(), hour: 'numeric', minute: '2-digit', ...o });
   const chart = LC.createChart($('chart'), { autoSize: true, layout: { textColor: '#0b1b33', background: { color: '#fff' }, fontFamily: 'Schibsted Grotesk', attributionLogo: true }, grid: { vertLines: { color: '#f1f4f7' }, horzLines: { color: '#f1f4f7' } }, timeScale: { timeVisible: true, tickMarkFormatter: (t) => clock(t) }, localization: { timeFormatter: (t) => clock(t) }, rightPriceScale: { borderVisible: false } });
   const S = chart.addSeries(LC.CandlestickSeries, { upColor: '#0c7a3d', downColor: '#c81e1e', wickUpColor: '#0c7a3d', wickDownColor: '#c81e1e', borderVisible: false, priceLineVisible: false }), marks = LC.createSeriesMarkers(S, []); let lines = [];
