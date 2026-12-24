@@ -34,7 +34,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | 3 | [Returns, volatility & position sizing](lessons/04-returns-volatility.md) | [#004 ATR sizing](tickets/ticket-004.md) | in progress |
 | 4 | [Trends vs ranges, moving averages](lessons/05-trends-moving-averages.md) | - | done |
 | 5 | [First full backtest of System v1](lessons/06-first-backtest.md) | - | done |
-| 6-7 | [Hands-on Class 1-2 notebook (Colab)](handson/Gold_MA_Backtest_Class1-2.ipynb) | - | done |
+| 6-7 | [Hands-on Class 1-3 notebook (Colab)](handson/Gold_MA_Backtest_Class1-3.ipynb) | - | done |
 | 7 | [128 textbook rules tested on 8 years of gold](lessons/07-book-rules-tournament.md) | - | done |
 | 8 | [Live chart with a tested lean](#live-page) | - | done |
 
