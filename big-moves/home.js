@@ -70,21 +70,22 @@
   function mapShapes(V, c) { // the box, the entry, the stop and the target, and where each part of the day starts
     const a = answer(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [c], w = a.w, b = a.eve.box, n = nowS();
     for (const [t, text] of [[w.asia, 'Asia'], [w.asia + 10800, 'Asia ends'], [w.us, 'US'], [w.us + 10800, 'US ends']]) if (t < n + (innerWidth < 600 ? 6600 : 13800)) add('vline', { t, text }); // later than that is off the chart
-    if (b && n < w.asia + 21600) { add('zone', { back: 1, lo: b.lo, hi: b.hi, t: w.asia, t1: w.asia + 10800, color: '#c98f00', text: innerWidth < 600 ? '' : `Box ${M(b.lo)} to ${M(b.hi)}` }); seen.push(b.lo, b.hi); }
+    if (b && n < w.asia + 21600) { add('zone', { back: 1, lo: b.lo, hi: b.hi, t: w.asia, t1: w.asia + 10800, color: '#c98f00', text: innerWidth < 600 || tf !== 'm5' ? '' : `Box ${M(b.lo)} to ${M(b.hi)}` }); seen.push(b.lo, b.hi); }
     if (a.trade) { const x = a.trade; add('zone', { back: 1, lo: Math.min(x.entry, x.target), hi: Math.max(x.entry, x.target), t: x.t, color: UP }); add('zone', { back: 1, lo: Math.min(x.entry, x.stop), hi: Math.max(x.entry, x.stop), t: x.t, color: DN });
       for (const [p, color, text] of [[x.entry, '#0b1b33', 'Entry'], [x.stop, DN, 'Stop'], [x.target, UP, 'Target']]) { add('line', { p, t: x.t, color, w: 2.5, right: 1, text: `${text} ${P1(p)}` }); seen.push(p); } }
     else if (a.trigger) { add('line', { p: a.trigger, color: a.side > 0 ? UP : DN, w: 2.5, right: 1, text: `${a.side > 0 ? 'Buy above' : 'Sell below'} ${P1(a.trigger)}` }); seen.push(a.trigger); }
     if (a.us) for (const [p, text] of [[a.us.hi, '12 hour high'], [a.us.lo, '12 hour low']]) if (Math.abs(p - c) < 80) { add('line', { p, color: FLAT, w: 1.5, dash: [6, 5], text: `${text} ${M(p)}` }); seen.push(p); }
-    const L = ema(feed.m5, 200), blue = L[L.length - 1], u = R.tf.m15.atr; if (Math.abs(blue - c) < u * 9) seen.push(blue); // the thick blue 200 line stays in view
+    const L = ema(bars(), 200), blue = L[L.length - 1], u = R.tf.m15.atr; if (Math.abs(blue - c) < u * 9) seen.push(blue); // the thick blue 200 line stays in view
     const d = a.side, end = a.trade ? a.trade.target : c + d * u * 1.5; seen.push(end, c - u, c + u);
     return { S, range: [Math.min(...seen), Math.max(...seen)], d, end, strong: a.state === 'enter', text: a.trade ? (a.state === 'enter' ? (d > 0 ? 'Buy' : 'Sell') : 'Too late to enter') : a.state === 'ready' ? `Wait for the close ${d > 0 ? 'above' : 'below'}` : `Lean ${d > 0 ? 'up' : 'down'}, watch only` };
   }
 
   // ---------- chart ----------
-  const bars = () => (tf === 'm5' ? feed.m5 : tf === 'm15' ? E.resample(feed.m5, 900) : (() => { const own = E.resample(feed.m5, 3600); return feed.h1.filter((b) => b.t < own[1].t).concat(own.slice(1)); })());
+  const bars = (k = tf) => (k === 'm5' ? feed.m5 : k === 'm15' ? E.resample(feed.m5, 900) : (() => { const own = E.resample(feed.m5, 3600); return feed.h1.filter((b) => b.t < own[1].t).concat(own.slice(1)); })());
   const ema = (B, n) => { let e = B[0].c; return B.map((b) => (e += 2 / (n + 1) * (b.c - e))); }, smma = (B, n) => { let e = B[0].c; return B.map((b) => (e += (b.c - e) / n)); };
+  const TFN = { h1: '1H', m15: '15m', m5: '5m' }, side200 = (k) => { if (k === 'h1') return trend(); const L = ema(bars(k), 200); return Math.sign(price() - L[L.length - 1]); }; // which side of the blue 200 line
   function draw(animate) {
-    const B = bars(), V = B.slice(-420), off = B.length - V.length, sec = E.TF[tf].sec, last = V[V.length - 1], fut = []; for (let t = last.t + sec, g = 0; fut.length < Math.max(6, (mapOn && innerWidth < 600 ? 7200 : 14400) / sec) && g < 1200; t += sec, g++) if (E.isOpen(t)) fut.push(t);
+    const B = bars(), V = B.slice(-420), off = B.length - V.length, sec = E.TF[tf].sec, last = V[V.length - 1], fut = []; for (let t = last.t + sec, g = 0; fut.length < Math.max(6, (tf === 'h1' ? 43200 : mapOn && innerWidth < 600 ? 7200 : 14400) / sec) && g < 1200; t += sec, g++) if (E.isOpen(t)) fut.push(t);
     const q = R.tf[tf], a = q.atr, c = price(), S = [], add = (k, o) => S.push({ k, ...o }); let lo = c - 3 * a, hi = c + 3 * a; const see = (...p) => { lo = Math.min(lo, ...p); hi = Math.max(hi, ...p); };
     const near = (L, f) => [1, -1].map((d) => L.filter((x) => (f(x) - c) * d > 0.15 * a).sort((x, y) => Math.abs(f(x) - c) - Math.abs(f(y) - c))[0]).filter((x) => x && Math.abs(f(x) - c) < 14 * a); // the closest one above and below, nothing else
     if (on.has('sr')) for (const z of near(q.sr.zones, (z) => z.mid)) { add('zone', { back: 1, lo: z.lo, hi: z.hi, t: z.t, color: z.mid < c ? UP : DN, text: `${z.mid < c ? 'Support' : 'Resistance'} ${M(z.mid)}` }); see(z.lo, z.hi); }
@@ -99,8 +100,8 @@
     chart.data(V, fut, sec); chart.lastT = last.t;
     const ser = (x) => x.slice(off).map((y, i) => ({ time: V[i].t, value: y })), lines = [{ name: '', color: '#1553e0', w: 4, data: ser(ema(B, 200)) }, { name: '', color: '#ff7b72', data: ser(ema(B, 25)) }, { name: '', color: '#5fd08c', data: ser(smma(B, 15)) }];
     if (on.has('delta')) lines.push({ name: 'Delta', bars: true, pane: 1, color: UP, data: V.slice(-300).map((b) => { const d = E.barDelta(b); return { time: b.t, value: d, color: d >= 0 ? UP : DN }; }) });
-    chart.lines(lines); if (zoomed !== tf) { zoomed = tf; chart.zoom(innerWidth < 600 ? 64 : 130); }
-    const X = mapOn ? mapShapes(V, c) : null; keep = X ? { ...X, T: [last.t, ...fut.slice(0, 36)] } : { S, range: [lo, hi], T: [last.t, ...fut] }; const me = ++run, t0 = performance.now();
+    chart.lines(lines); if (zoomed !== tf) { zoomed = tf; chart.zoom((innerWidth < 600 ? 64 : 130) * (tf === 'h1' ? 0.65 : 1)); }
+    const X = mapOn ? mapShapes(V, c) : null; keep = X ? { ...X, T: [last.t, ...fut.slice(0, tf === 'h1' ? 7 : 36)] } : { S, range: [lo, hi], T: [last.t, ...fut] }; const me = ++run, t0 = performance.now();
     if (!animate || still || document.hidden) arrow(1); else { busyUntil = t0 + 700; const step = (n) => { if (me !== run) return; const u = Math.min(1, (n - t0) / 650); arrow(1 - (1 - u) ** 3); if (u < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
     buttons();
   }
@@ -114,10 +115,10 @@
     put('t', mapOn ? 'Main map' : `${esc(names)}: <span class="${cl(v.d)}">${ar(v.d)} ${v.d > 0 ? 'up' : v.d < 0 ? 'down' : 'sideways'}</span>`);
     put('pick', `<button data-k="" aria-pressed="${mapOn}">Main map</button>` + Object.keys(NAME).map((k) => { const d = read([k]).d, no = k === 'heat' && !book; return `<button data-k="${k}" aria-pressed="${on.has(k)}"${no ? ' disabled title="Waiting for live orders"' : ''}>${esc(NAME[k])}<i class="${cl(d)}">${ar(d)}</i></button>`; }).join(''));
     if (f && !$('pick').contains(document.activeElement)) { const b = $('pick').querySelector(`[data-k="${f.dataset.k}"]`); if (b) b.focus({ preventScroll: true }); }
-    for (const b of $('tf').children) b.setAttribute('aria-pressed', b.dataset.k === tf);
+    for (const b of $('tf').children) { const k = b.dataset.k, d = side200(k), t = `${TFN[k]}<i class="${cl(d)}">${ar(d)}</i>`; b.setAttribute('aria-pressed', k === tf); b.title = `${TFN[k]} trend ${d > 0 ? 'up' : 'down'}: price is ${d > 0 ? 'above' : 'below'} its blue 200 line`; if (b._h !== t) b.innerHTML = b._h = t; }
   }
   $('pick').onclick = (e) => { const b = e.target.closest('button'); if (!b || !R) return; const k = b.dataset.k; if (!k) on.clear(); else if (on.has(k)) on.delete(k); else on.add(k); mode(!on.size); };
-  function mode(x) { mapOn = x; if (x) tf = 'm5'; $('map').hidden = !x; $('tf').hidden = x; shown = ''; if (x) panel(); else draw(true); }
+  function mode(x) { mapOn = x; $('map').hidden = !x; shown = ''; if (x) panel(); else draw(true); }
   $('more').onclick = () => { const x = $('pick').hidden; $('pick').hidden = !x; $('more').setAttribute('aria-expanded', x); if (!x && !mapOn) { on.clear(); mode(true); } };
   $('tf').onclick = (e) => { const b = e.target.closest('button'); if (b && R) { tf = b.dataset.k; draw(true); } };
 
@@ -147,6 +148,18 @@
   }
   $('ns').onclick = (e) => { const b = e.target.closest('button'); if (b) { pickedNews = +b.dataset.t; news(); const f = $('ns').querySelector(`[data-t="${pickedNews}"]`); if (f) f.focus({ preventScroll: true }); } };
 
-  fetch('live-stats.json?v=20261224b').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
+  // ---------- Ask AI (chat.js): what the page knows right now ----------
+  const text = (id) => $(id).innerText.replace(/\s*\n\s*/g, '\n').trim(), trends = () => ['h1', 'm15', 'm5'].map((k) => `${TFN[k]} ${side200(k) > 0 ? 'up' : 'down'}`).join(', '), loading = 'The live prices are still loading. Try again in a few seconds.';
+  const calendar = () => { const W = (window.newsWeek && window.newsWeek()) || [], L = W.filter((x) => x.hi && x.ts / 1000 > nowS() - 43200).map((x) => `- ${at(x.ts / 1000, { weekday: 'short' })}: ${plain(x)}`); return L.length ? L.join('\n') : 'No big US news left this week.'; };
+  window.liveChat = {
+    questions: ['What should I do now?', 'How often is this wrong?', 'What do 1H, 15m and 5m say?', 'What big US news is coming?'],
+    answer(i) {
+      if (!R) return loading; const a = answer(), open = E.isOpen(nowS());
+      return i === 0 ? `**${open ? a.title : 'Gold is closed'}.** ${open ? a.text : closedText()}\n\nStudy only, on a demo account.` : i === 1 ? text('odds') : i === 2 ? `Trend by the blue 200 line: **${trends()}**.\n\nThe trend alone is not an entry. The only entry comes in the Asia hours, on the 5m chart.` : calendar();
+    },
+    context() { return R ? `PAGE: Main map, live gold. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTREND (side of the 200 average): ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
+  };
+
+  fetch('live-stats.json?v=20261224c').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
   const refresh = () => { status(); hero(); news(); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
 })();
