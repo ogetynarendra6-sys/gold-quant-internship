@@ -1,6 +1,55 @@
 {
-"updated": "2026-12-24T00:38:40+00:00",
+"updated": "2026-12-24T01:51:13+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798074859,
+"title": "Gold subdued as US inflation data fuels Fed rate hike bets",
+"src": "The Edge Malaysia",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUzhSOUlMdnAtSnhfWTdEUVNUWldPR1V3SGVnNFNzTkxqbDYtaXd1Rk1QRlZ2UUw4Zk1RcmhZd1E3TTcwUjZSaTRjMGJxNnFB?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798074101,
+"title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
+"src": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZTBjanZZSllrUzE5eEZrNjJLNFBiN2FwVE5JX09WN3MxRm5BVVdmM1pWYmh4YTlZMmZPUGlWeVpaRTRhZVpUekdITXIzR0Z1cjNDVlBkX0g0UUx3N3NYdmQxeWhJbV83N2g4TnczWkhEMmpyM1JuN2dESEhLX0tiV3p1aXQzUmVCNGNKM2paU2ZoUWdkaDYtdTZ3eEM1WVQ4YkVJYThRaUhTZGNJYnBUT3Z6UDNKazlMWUpF0gHOAUFVX3lxTFBQZ2JPSXF2ZjdUR29CWlhXSUpuTFhjaW9ZTkQ4TnJBalFCd0tja1A5UUZJMzU1QkcxLVl4c20zN0hhcENxTVlkME40ZTlUUGd0bHJvMGF3R2lJVWkxXzFoMklxUTlUUVlWeVpzd2FaV1hRS2xYalR1WE1uOWpnVkFEY0N3aXZja0xJVnh0b3RzYlRfb1BfRXBmSnJsUDRYV3M0VS1Ralg4VGg5WUd4cDhHc0FadzdDbm1rb01UZjhBWkdFa0g5YkV5ZVZIckx3?oc=5",
+"tags": [
+"Inflation"
+]
+},
+{
+"usd": false,
+"t": 1798073682,
+"title": "Asian currencies weaken amid the rise of the USD.",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QQnlUdzU5NjQ4aFVIUF9VY05wZ2JMVzRudnBqdC1MU3B6MnVWNjM3ZFBxcWRPWm1VSTBFZkxjcmFhYnA2c0g1N1lRTExDcl9PLUgwaUVJRmFyQzZjVFBaeXVwRzBhUjlReVhMNkFGWnliTWZBMVU0NTB4YXE?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798071412,
+"title": "Is a 5.6% Yield Enough for Realty Income When the 10-Year Treasury Pays 5.0%?",
+"src": "TIKR.com",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemdRYzhXVXRoOG82ZGJfLXA3dXBFNHpmV0RGQzdhOExYOGhyUEM4dklHVktyVjVOVGg0M25QUC1EQzNuREN0TU5mVThabHBKSnExcENDbmlYc1ZTU1dsUDZkT1VxT2xDZ3NXWl94aUhhMjJCeGFXOW5UemhZSGZWQWxld25Wa1BhN2RXdlNLaUNObkVPNjJCWXhCa3JWRFdkZXc?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798071049,
+"title": "Gold prices today, December 24th: Breaking through a sensitive threshold, gold becomes unpredictable.",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYnhid1RFb3FhR3J3c05SY3RjOGVzZ0ZCa2l2eEV2QVdPRFFhQnB2Q0IyZ09laWhrNTlqOXdtdG1DdmxLZzl1eEFFNXVXUE9aTnVPMVhjMFgtVk9yM3Y0QlVEWkdyMnZJT2cwM1NFdDVzeU9fb2VZZ0s1bGhRUWd0TFBSckgxNUdqcE5LVXkxbUJ6bndQalln?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798070858,
@@ -22,6 +71,22 @@
 "Fed",
 "Inflation"
 ]
+},
+{
+"usd": false,
+"t": 1798070559,
+"title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+"src": "Stocktwits",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQalBjdDUtZVVNUDk4cFZqYTVBeXZXN0F0TFQ5dm5JaFYxZXV0R0tqZjFFM2d6UkxDX0liNmZzZ2RPQ1pzTXZrbWtYSnM0Y3U0LUlzbHNvWGJyRzFMRHMyX08wWnJzQTRqNDNsaGxnOE9hSTI1TEVoNUlYUlVqVVZnSXJjR1lWVEpRTjRudFBCTFdnaXlkekhPaFB1Nl9jTGxkaFcwem9JTFBsZExyTWRSdEd2djB5Xy03djdEWmtYckdMZWJXbUNCaEpEM2JVRGlWckpaZm4zRGVJbGVLZ0x6ekpLeC14TjU0Zm15QWV3?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798070400,
+"title": "Silver Price Canada Today | Live Silver Price in CAD",
+"src": "Kitco",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MZDRUVzg4QjdZWjNaT29QYlRYZWFTNjdBZjBSRy1jZ3ZtSW1EVXBzMk0zOE55ZGtCam1JZ3RkbnJFaWY1OHVmRk9xVVgzVEJoZEZZOVFEMA?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -65,16 +130,6 @@
 },
 {
 "usd": true,
-"t": 1798067700,
-"title": "Is a 5.6% Yield Enough for Realty Income When the 10-Year Treasury Pays 5.0%?",
-"src": "TIKR.com",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFZXYnB4V0sta3BPSnJKQVhFSlY5eGdnVTdwTW5yWUhsUnRHVElueVBZVTNqOHJyN0FQRk03Z21zZmVhWGxuV2RZSFgwRl9QLWh1ZGtVak9qMEh2YzR4M0N0d3dqdURYZFpkamF1ZGtsemVvRl9GRmZ5SmFZdzhLaTJjeVFLZ3QxelpPUUZLVjdsMzNzczZWMnUzaUU4amRWSmRSTWdvS3I3bi1Dam5UMzRxWQ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798067640,
 "title": "Gold Edges Higher as Fed Rate Hike Bets Persist",
 "src": "cwibc.co.id",
@@ -83,6 +138,14 @@
 "Fed",
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798066894,
+"title": "US stocks rise in their last full day of trading for the week",
+"src": "WHDH",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjFGMkFVTWlBUkZ4ODQzUFg5Sk9LU3lfMC04S3hUbTNVQ0hsX2lkMFpGQ25uVXNKNWtnYW5FQlJETV94QU81RFQ3R2RfOXpPcEVvVlhhVmFJR2lKbko1SmgxTXplWVJZSlFDZjVSSFhXQlZEVWkyZndEQ2lVWkVfcEl2XzZJUTBIMmdpOQ?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -114,6 +177,14 @@
 "tags": [
 "Dollar"
 ]
+},
+{
+"usd": false,
+"t": 1798061844,
+"title": "Americans’ Relationship With Gas Prices Is Complicated",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3ZzdEdSeFJabzJyMFRXWVQwUmJoa3MzWnl2SzdnN3A0anZ3MTdHQ0JZUUVaRE5vTUVPRW16Y1ROSzZoa3ZhSTRqejV3V0hkN2c2RzhyMzBwN01CcmV2WUZBdDZjMjZNUEp2M0g1SnRvRzRNVXg2YXdVNFhHcUFhUWpLel95VE13bGFIZA?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -217,14 +288,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798056858,
-"title": "Wall Street drifts higher in its last full day of trading this week",
-"src": "WHEC.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT290UjlWR1haUlMyS0ZPSDZMbUpvTjBPSDBZblc2V1N4bHRXellqcTR5UEFQd2c1U19lRHc4ejFGcmFwcTVuUGF0MU91a21kVzlKc3ZSUTFWZ1JoRDVlUVN0bl9wWU9oMU5xVHFXYlRpZHNuQlJOS3lidjlzSUtzc3Fna3ZUVUFacktjSVVfUUk1b0FJVkNNX0pvTGxmZlpRS2hJ?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798055889,
 "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
@@ -269,14 +332,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798052517,
-"title": "US new home sales hit four-year low amid mortgage rate spike",
-"src": "Al Jazeera",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0dCcFgxcWNUeTJRRDBJN1E4U1pSa0E3T2pOcnVwSTFITzlVR1dBeFc5N0VmdFNjV0g0U1hReHc2MW5kcXZnQjV6TFpqR1pERHBWekF5LUFON2Q5dklsTDlDaU91WExDUW81X3JhRFFVdnhkRFNIWjBLTjJiX2pZYWYxN3MwS0w1T09JNFhDX003dkFPUmNTeml3NGlCTS1DLW5sTkczZmLSAa4BQVVfeXFMTnUxWURlQkNaN01vSnp1Rjl0VkFSRHA0MGtGb2ZwSjlUU0FTMVA1YnlpbjJKR2JGXzlmOGluZHFWdHhmaXU4VkhadWVwSG96RldnZTZ3QXBzbm4tU1JYZTVlOVNqeWVKQXFJY3dNVkxNY29IcUJRNXFqWWlkblVPWUxCSEx5VHk1SFNqQmtTSHlpa3g3V1pqQ0pQdTJ5eG5VU1RlOE1xd05qMndfSXVR?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798052284,
 "title": "Mortgage Rates Get Little Lift as 10-Year Treasury Yield Inches Up | Today, December 23, 2026",
@@ -306,16 +361,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798049911,
-"title": "India cuts back bulk of treasury bill sale",
-"src": "cfo.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWR6eXJTRFRLWC1STmpUWGo3NzMwbVdWcVBoTHZGdWxNS2JnNFVYeldqS0ZnenFaVE42aXJjVkhYR3FkNTFIUHpMYnNEbGJmWnNOLXRCNllMRlpwUVB4amRyOXk0aVhzbkstaHg1WElObjZhX2J6c3lMUVhOWlg1SHhaVVB1OWZNMU9hWVlUQXFSUXRZdFU2ZjFWMGY4TEMxX1BCWVdPRmvSAa4BQVVfeXFMTUNZSnNBeElJeUNNRFIwSktkeHczSFJOWHpnS1pGdlhCVzhFQmRlSzNncS1WYzdvMEJteXpZb2pPMWFQVW9hQ1VPQzQ1cGhmb2ExNEpra0Q5VGN1blZNS2FjY2ZQdndJcW5FSVE5TzdkYVY1V0tySGg4aE13TnJJLXJWVTdoRF9oeWRVa0prcWJkRmhIZWFoNGQwQjBzazJ4em9VOVN4cGVvNGxhcW9R?oc=5",
-"tags": [
-"Dollar"
 ]
 },
 {
@@ -350,14 +395,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798043580,
-"title": "Wall Street drifts in its last full day of trading this week",
-"src": "The Korea Times",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmc0Y1l4VzhSWXRoc0pJOC1ZQ09ZdktmTm1jUUJuRHZCdUtMckM1MDlZZzFNcGFpUDctS1FQMTQtM0pheXBUMVJyTkFOc25vMnZzMWlyc2VWWDVrdnRzYUVNbmJnSlRDOXFxczRLMjNnUXNFX1J0WUk1c2R3UWdvcTl2dmtsVmM2a3NKaUlTNlNIYWtKNFNjeDlvQlpkSThtdUZWUFY5ONIBrAFBVV95cUxNak00RHlySW1aS0lhYVM3cjFBVDAwNm9CYWt0d3lBc3RGMzI0ZUZGT2dETkp1SXJaeW5aRFUtdlBrdjZDR1F0andHcHVrd0pUbEtMSTFIX0w2ZEtFaTU1OC1NWFRpY0lMS1VsMEg3VVFrMkt0V0hLbzgxMHQwQmFmWFEtbDBjSUdJUVVyZkllZ05fYVlfZXJTSnlJQ24tX1VzSlVjMWtKb3llM0xy?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798042500,
 "title": "Five-Year US Treasury Yields Climb 20 Basis Points in a Week",
@@ -365,46 +402,6 @@
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTlqMkpxVnRxd0dKdmZ4eThYVjFhYXdQdUx4bWt6ZXlIYjZLSHZ1Yk91UHdIWmJlSVhVdmJQbFNqblUtcUl2QnBjLWtKZUNqQjhkRjlVNVNZbUNEYU9HdldFSHM1dHVuZ00yRXEtcHQyYXBXZ0VfbjluNi0zd2M5WUtwb1BwejdoN0M1QnVzc2p3aVRvTUNwVGhROGsxTWF1SG5fZ2hHRHg?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798042140,
-"title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-"src": "Pittsburgh Post-Gazette",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1lBT1djay1RLTRudUpQWUVHeXZjVWM5bHlNMkJPTHo5T1NLWllDdERRRGdmWUZXWnM1Z2xXQ1RYc1dVQVlEbzk1bi1BNE42TDJVUWQ3QTVwR1ZjcVhzbkZ0MjRaWS1OZG9BNGpvdm5LWnJlS3pzOGp4R3FqZkRyYUgyZVlVd1lESmhvMTFfTUlMQmliWFFzUG1MMkdKNmRjNmgyOVpPbGRVTFU?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798041532,
-"title": "Gold forecast: XAU/USD undermined by US dollar strength",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798040209,
-"title": "Wall Street drifts in quiet, mixed trading in its last full day of the week",
-"src": "The New Indian Express",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzdzZ21Kd2FWdHVMeUt2RGtzc3pOc0FWbWNjVjFScVRyVGMxU2JhVXRzRlBfMU9tdUcwYk5tRDVXOVUzekRrS2dTUkVVWktaeG84Q3l3bUhlZE56RG1IVFA5Z3lGNURtTFhKOUFDV0dRb1BWYWpMVGpwZmx4dGo1bTF5RnR1NWF1M3RtcXJEYjJyUzhMeUZvS3pLNlhQTnlmNUI1NHd4N3RqQ21wSVJrYjdaN0xlVEx5TWdOdzdfN1BmM09SLW800gHUAUFVX3lxTE11TmR5QUg5VC1qa3dXQ1kyd3FNLWtaMXpsdm9lcFVid1hGeGQ3VkR3a25CV1JfNU1IemV1dG43YzAtc3NYTGRKX0NBS1MtQTFkY05WMUo3akF1d0E4TElveEFraVZxUDBPY1JmZFFMQ05NbXdzeXlGN3VEdmlVRE1VQ1dadzZSZFU4Q1VvZ3RHd0tCeVhabTRfYm5DNHl2Wm5DcHRQUFkxSTdWel9qR0x1d04tVnhkcVRQMXVOMUxwemhLaFIxYW5BcF9UWXhDQU5TYUx5?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798040161,
-"title": "Why Is Gold Price Falling Suddenly in India? 5 Major Reasons Behind the November 2026 Gold Market Crash",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tOUdjTzNVQlVLWDZqS2JjR1JISzBNTklFWkNSelFiUmt4TXJrbi04cTk3V1VqZUk0M0cyUzFLNEg3SDlCQkUwV2RJQ3FRMEh1OU1OaVROZG5LSTFTdG5hRXNmbmpRcXNsVlpROEtlLTNjU0wxaFpfbQ?oc=5",
-"tags": [
-"Gold price"
 ]
 }
 ]
