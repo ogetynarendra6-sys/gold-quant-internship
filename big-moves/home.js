@@ -30,12 +30,13 @@
   const nextOpen = () => { let t = Math.ceil(nowS() / 300) * 300; for (let i = 0; i < 2100 && !E.isOpen(t); i++) t += 300; return t; };
   function status() { const open = E.isOpen(nowS()), ok = open && feed.ok && feed.fresh(); $('live').className = 'live' + (ok ? ' on' : ''); $('live').lastElementChild.textContent = !open ? 'Market closed' : ok ? 'Live' : feed.ok ? 'Reconnecting' : 'Connecting'; }
   const put = (id, h) => { const e = $(id); if (e._h !== h) e.innerHTML = e._h = h; };
+  const first = (t) => t.match(/^.*?\.(?=\s|$)/)[0]; // the hero needs one sentence, the map has the rest
   function hero() {
-    if (!R) return; const c = price(), v = { d: trend() }, open = E.isOpen(nowS());
+    if (!R) return; const c = price(), open = E.isOpen(nowS());
     const a = answer();
-    put('h', open ? esc(a.title) : 'Gold is closed right now');
-    put('s', open ? `<b>${M(c)}</b> now. ${esc(a.text)}` : `Last price <b>${M(c)}</b>. ${closedText()}`); if (mapOn) panel();
-    if (ribbon.key !== lastBar + '/' + v.d) { ribbon.key = lastBar + '/' + v.d; ribbon(feed.m5, v.d); }
+    put('h', open ? esc(a.title) : 'Gold is closed');
+    put('s', open ? `<b>${M(c)}</b> now. ${esc(first(a.text))}` : `Last price <b>${M(c)}</b>. ${first(closedText())}`); if (mapOn) panel();
+    const d = open && a.state !== 'watch' ? a.side : 0; if (ribbon.key !== lastBar + '/' + d) { ribbon.key = lastBar + '/' + d; ribbon(feed.m5, d); } // the big arrow says the same as the headline
   }
 
   // ---------- the Main map: what to do in this part of the day ----------
@@ -146,6 +147,6 @@
   }
   $('ns').onclick = (e) => { const b = e.target.closest('button'); if (b) { pickedNews = +b.dataset.t; news(); const f = $('ns').querySelector(`[data-t="${pickedNews}"]`); if (f) f.focus({ preventScroll: true }); } };
 
-  fetch('live-stats.json?v=20261224a').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
+  fetch('live-stats.json?v=20261224b').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
   const refresh = () => { status(); hero(); news(); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
 })();

@@ -12,7 +12,7 @@ window.GoldRibbon = function (cv) {
       const a = pts[i], b = pts[i + 1], slope = (b[1] - a[1]) / (b[0] - a[0]), l = Math.max(0, 1 - Math.abs((a[0] + b[0]) / 2 - shine) / 150), v = Math.max(178, Math.min(255, Math.round(232 - slope * 30 + l * 30)));
       poly([a, b, [b[0] + dx, b[1] + dy], [a[0] + dx, a[1] + dy]], `rgb(${Math.min(255, v + 22)},${Math.min(255, v + 12)},${v - 28})`); poly([a, b, [b[0], b[1] + th], [a[0], a[1] + th]], '#b98200');
     }
-    if (shot <= 0) return;
+    if (shot <= 0 || !dir) return; // no side, no arrow
     const e = pts[pts.length - 1], a = [e[0] + dx / 2 - 4, e[1] + dy / 2], L = (W * 0.93 - a[0]) * shot, floor = H - (sm ? 46 : 84) - a[1], h = (dir > 0 ? -H * (sm ? 0.34 : 0.52) : dir < 0 ? floor : 0) * shot;
     // a falling arrow starts higher, so it has room to fall
     if (dir < 0) a[1] -= H * (sm ? 0.2 : 0.36) * shot;
