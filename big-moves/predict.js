@@ -2,7 +2,7 @@
 // both with the four indicators, and under them what we thought, what happened and what was learned.
 (function () {
   const E = window.GoldEngine, { FOUR, TFN, averages, look } = window.GoldMarks, $ = (id) => document.getElementById(id), esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  let tz; try { tz = localStorage.getItem('gm_tz'); new Intl.DateTimeFormat('en', { timeZone: tz || undefined }); } catch (e) { tz = null; } tz = tz || Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+  const tz = window.GM_TZ; // zone.js
   const nowS = () => Date.now() / 1000, M = (x) => '$' + Math.round(x).toLocaleString('en-US'), at = (t, o) => new Date(t * 1000).toLocaleString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', ...o }), hr = (t) => at(t).replace(':00', '');
   const UP = '#0c7a3d', DN = '#c81e1e', INK = '#0b1b33', way = (x) => (x > 0 ? 'up' : 'down'), pc = (a, b) => (b ? Math.round(a / b * 100) + '%' : 'None yet'), and = (L) => (L.length > 1 ? L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1] : L[0] || ''), cap = (s) => s && s[0].toUpperCase() + s.slice(1), low = (s) => (/^(Asia|London|US)/.test(s) ? s : s[0].toLowerCase() + s.slice(1));
   const dayNo = (d) => Date.parse(d) / 864e5, iso = (n) => new Date(n * 864e5).toISOString().slice(0, 10), nice = (d, o) => new Date(d + 'T12:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', ...o });

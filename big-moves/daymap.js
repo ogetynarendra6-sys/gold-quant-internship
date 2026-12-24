@@ -39,14 +39,14 @@ window.DayMap = function (tzOf, onChange) {
     const nextAsia = S.next('asia', t), later = nextAsia ? `Next chance: ${at(nextAsia, { weekday: 'long' })}.` : '', over = (x) => ({ target: 'reached the target', stop: 'hit the stop', time: 'ran out of time' }[x]);
     if (w.k === 'asia') {
       const b = eve.box, want = -eve.drift;
-      if (E.goldWeekday(w.asia) === 1) { a.title = 'No trade tonight'; a.text = `Sunday evenings were weaker in the tests, so they are skipped. ${later}`; }
-      else if (z) { a.title = 'Done for tonight'; a.text = `Tonight's ${word(z.side)} ${over(just || z.hit)}. One trade an evening only. ${later}`; }
-      else if (eve.broke) { a.title = 'No trade tonight'; a.text = `Price left the box ${eve.broke > 0 ? 'upward' : 'downward'}, the same way it was already going. That did not work in the tests. ${later}`; }
+      if (E.goldWeekday(w.asia) === 1) { a.title = 'No trade this session'; a.text = `The first Asia session of the week was weaker in the tests, so it is skipped. ${later}`; }
+      else if (z) { a.title = 'Done for this session'; a.text = `This session's ${word(z.side)} ${over(just || z.hit)}. One trade a session only. ${later}`; }
+      else if (eve.broke) { a.title = 'No trade this session'; a.text = `Price left the box ${eve.broke > 0 ? 'upward' : 'downward'}, the same way it was already going. That did not work in the tests. ${later}`; }
       else if (!b || !eve.drift || t < w.asia + R.BOX) { a.state = 'box'; a.title = 'Drawing the box'; a.text = `Do nothing until ${at(w.asia + R.BOX)}. The box is the high and low of these first 30 minutes.`; }
-      else { a.state = 'ready'; a.side = want; a.trigger = want > 0 ? b.hi : b.lo; a.title = `Get ready to ${word(want)}`; a.text = `${want > 0 ? 'Buy' : 'Sell'} only if a 5m candle closes ${want > 0 ? 'above' : 'below'} ${M1(a.trigger)} before ${at(w.asia + R.WINDOW)}. If one closes ${want > 0 ? `below ${M1(b.lo)}` : `above ${M1(b.hi)}`} first, there is no trade tonight.`; }
+      else { a.state = 'ready'; a.side = want; a.trigger = want > 0 ? b.hi : b.lo; a.title = `Get ready to ${word(want)}`; a.text = `${want > 0 ? 'Buy' : 'Sell'} only if a 5m candle closes ${want > 0 ? 'above' : 'below'} ${M1(a.trigger)} before ${at(w.asia + R.WINDOW)}. If one closes ${want > 0 ? `below ${M1(b.lo)}` : `above ${M1(b.hi)}`} first, there is no trade this session.`; }
     } else if (w.k === 'us') {
       const u = R.usLook(m5, S.trend(), t, E); a.state = 'watch'; a.us = u; a.side = u ? u.side : 0; a.title = 'Watch, do not enter';
-      a.text = a.side ? `Gold leans ${a.side > 0 ? 'up' : 'down'} this morning. That lean was right 57 of 100 times in past tests, too weak for an entry.` : 'No lean this morning. Gold moves fastest in these hours, so stay out.';
+      a.text = a.side ? `Gold leans ${a.side > 0 ? 'up' : 'down'} in this US session. That lean was right 57 of 100 times in past tests, too weak for an entry.` : 'No lean in this US session. Gold moves fastest in these hours, so stay out.';
     } else if (w.inLondon) {
       a.state = 'watch'; a.mode = 'london'; a.title = 'London is open, only watch';
       a.text = `Do not enter before ${at(w.london + LON)}. In past tests no entry with a $6 stop and a $12 target held up in the London hours. ${later}`;

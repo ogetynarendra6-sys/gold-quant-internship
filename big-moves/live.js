@@ -8,13 +8,13 @@
 
   // ---------- time zone (shared with the research page) ----------
   const mine = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
-  let tz = new URLSearchParams(location.search).get('tz') || store.get('gm_tz') || mine;
+  let tz = new URLSearchParams(location.search).get('tz') || store.get('gm_zone') || mine;
   try { new Intl.DateTimeFormat('en', { timeZone: tz }); } catch (e) { tz = mine; }
   window.GM_TZ = tz;
   const Z = [['Denver', 'America/Denver'], ['New York', 'America/New_York'], ['Chicago', 'America/Chicago'], ['Los Angeles', 'America/Los_Angeles'], ['London', 'Europe/London'], ['India', 'Asia/Kolkata'], ['Dubai', 'Asia/Dubai'], ['Singapore', 'Asia/Singapore'], ['Tokyo', 'Asia/Tokyo'], ['UTC', 'UTC']];
   for (const z of [mine, tz]) if (!Z.some((x) => x[1] === z)) Z.unshift([z.split('/').pop().replace(/_/g, ' '), z]);
   $('zone').innerHTML = Z.map((z) => `<option value="${esc(z[1])}"${z[1] === tz ? ' selected' : ''}>${esc(z[0])}</option>`).join('');
-  $('zone').onchange = (e) => { tz = window.GM_TZ = e.target.value; store.set('gm_tz', tz); chart.retime(); render(); side(); };
+  $('zone').onchange = (e) => { tz = window.GM_TZ = e.target.value; store.set('gm_zone', tz); chart.retime(); render(); side(); };
   const at = (t, o) => new Date(t * 1000).toLocaleString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', ...o });
   const inWords = (s) => { const m = Math.max(1, Math.round(s / 60)); return m < 60 ? `in ${m} min` : m < 2880 ? `in ${Math.floor(m / 60)}h ${m % 60}m` : `in ${Math.round(m / 1440)} days`; };
   const nextOpen = () => { let t = Math.ceil(nowS() / 300) * 300; for (let i = 0; i < 2100 && !E.isOpen(t); i++) t += 300; return t; };

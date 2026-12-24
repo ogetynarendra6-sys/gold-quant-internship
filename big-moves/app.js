@@ -233,8 +233,7 @@ function findCountry(tz){for(let i=0;i<C.length;i++)if(C[i][1].some(z=>z[1]==tz)
 function setTZ(tz,push){
   TZ=tz;window.GM_TZ=tz;const ci=findCountry(tz);cSel.value=ci;fillZones(ci,tz);
   const z=C[ci][1].find(z=>z[1]==tz);TZLABEL=(C[ci][0]=='Other (all time zones)'||C[ci][1].length>1)?(z?z[0]:tz):(C[ci][0]=='Universal time'?'UTC':z[0]);
-  try{localStorage.setItem('gm_tz',tz)}catch(e){}
-  if(push){const u=new URL(location);u.searchParams.set('tz',tz);history.replaceState(null,'',u)}
+  if(push){try{localStorage.setItem('gm_zone',tz)}catch(e){}const u=new URL(location);u.searchParams.set('tz',tz);history.replaceState(null,'',u)}
   const now=new Date().toLocaleTimeString('en-US',{timeZone:tz,hour:'numeric',minute:'2-digit',timeZoneName:'short'});
   $('tznow').textContent='Now '+now;
   localize(tz);renderAll();if(window.drawNewsLive)drawNewsLive();
@@ -242,7 +241,7 @@ function setTZ(tz,push){
 cSel.onchange=()=>{const ci=+cSel.value;fillZones(ci);setTZ(zSel.value,true)};
 zSel.onchange=()=>setTZ(zSel.value,true);
 let start=new URL(location).searchParams.get('tz');
-if(!start){try{start=localStorage.getItem('gm_tz')}catch(e){}}
+if(!start){try{start=localStorage.getItem('gm_zone')}catch(e){}}
 if(!start)start=Intl.DateTimeFormat().resolvedOptions().timeZone||'America/New_York';
 try{new Intl.DateTimeFormat('en-US',{timeZone:start})}catch(e){start='America/New_York'}
 setTZ(start,false);
