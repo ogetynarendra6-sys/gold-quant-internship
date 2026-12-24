@@ -28,6 +28,9 @@ jobs:
       - name: Weigh the high-impact US news, save the call, review the old ones
         continue-on-error: true
         run: node scripts/update_newscalls.js
+      - name: Keep what the Main map said
+        continue-on-error: true
+        run: node scripts/update_signals.js
       - name: Commit if changed
         run: |
           git config user.name "gold-hours-bot"
