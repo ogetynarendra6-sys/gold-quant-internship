@@ -8,7 +8,7 @@
   const dayNo = (d) => Date.parse(d) / 864e5, iso = (n) => new Date(n * 864e5).toISOString().slice(0, 10), nice = (d, o) => new Date(d + 'T12:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', ...o });
   const SEC = { h1: 3600, m15: 900, m5: 300 }, small = () => innerWidth < 760, up5 = (t) => Math.ceil(t / 300) * 300;
   const L = window.GoldChart($('left'), () => tz, true), R = window.GoldChart($('right'), () => tz, true), feed = window.GoldFeed(onFeed), on = new Set(Object.keys(FOUR));
-  const cache = new Map(), reads = new Map(); let I = null, red = [], from = '', to = '', tf = 'm5', sel = 'day', F = [], past = [], lastBar = 0, today = null, run = 0, shown = '', live = null;
+  const cache = new Map(), reads = new Map(); let I = null, red = [], from = '', to = '', tf = 'm5', sel = 'day', F = [], past = [], lastBar = 0, today = null, run = 0, shown = '', live = null, drawn = 0; // drawn: how many candles the charts hold, 0 while they wait for the feed
   const get = async (f) => { const r = await fetch(`${f}?t=${Math.floor(Date.now() / 120000)}`); if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); };
 
   // the day that is open now, or null when gold is closed
@@ -31,7 +31,7 @@
     } catch (e) { if (me === run) say('This day did not load. Check the connection and try again.'); return; } if (me !== run) return;
     F = got; past = old.filter((f) => f.m5); from = P[0]; to = P[P.length - 1]; reads.clear(); shown = '';
     if (!o.keep) { tf = one ? 'm5' : P.length > 5 ? 'h1' : 'm15'; const B = F[0].b, T = blocks(P[0]).map((x) => x[0]); sel = !one ? 'day' : T.includes(o.sel) ? o.sel : B.length ? (F[0].done ? B[0] : B[B.length - 1]).t : 'day'; }
-    $('d0').value = from; $('d1').value = to; $('d0').min = $('d1').min = D[0]; $('d0').max = $('d1').max = D[D.length - 1]; link(); render(true);
+    $('d0').value = from; $('d1').value = to; $('d0').min = $('d1').min = D[0]; $('d0').max = $('d1').max = D[D.length - 1]; link(); render(!o.keep);
   }
   const link = () => { const D = list(), h = F.length > 1 ? `#${from}_${to}` : to === D[D.length - 1] && !F[0].done ? '' : `#${from}${sel === 'day' ? '' : '@' + (blocks(from).findIndex((x) => x[0] === sel) * 4)}`; history.replaceState(null, '', location.pathname + h); };
   const say = (t) => { $('msg').hidden = !t; $('msg').textContent = t; };
@@ -76,15 +76,15 @@
     $('prev').disabled = from === D[0]; $('next').disabled = last;
     if (!$('pick').children.length) $('pick').innerHTML = Object.entries(FOUR).map(([k, [n, c]]) => `<button data-k="${k}" style="--c:${c}"><i></i>${esc(n)}</button>`).join('');
     for (const x of $('pick').children) x.setAttribute('aria-pressed', on.has(x.dataset.k)); $('pick').hidden = !b;
-    $('chips').hidden = !one; if (one) $('chips').innerHTML = blocks(from).map(([t, e]) => { const x = F[0].b.find((q) => q.t === t), o = x && x.out; return `<button data-t="${t}" aria-pressed="${sel === t}"${x ? '' : ' disabled'}>${hr(t)} to ${hr(e)}<small>${o ? (o.hit ? 'Right side' : 'Wrong side') : x ? (nowS() < x.e ? 'Running now' : 'Being checked') : 'Not made yet'}</small></button>`; }).join('') + `<button data-t="day" aria-pressed="${sel === 'day'}">Whole day<small>all periods</small></button>`;
+    $('chips').hidden = !one; if (one) $('chips').innerHTML = blocks(from).map(([t, e]) => { const x = F[0].b.find((q) => q.t === t), o = x && x.out; return `<button data-t="${t}" aria-pressed="${sel === t}"${x ? '' : ' disabled'}>${hr(t)} to ${hr(e)}<small>${o ? (o.hit ? 'Right side' : 'Wrong side') : x ? (nowS() < x.e ? 'Running now' : 'Being checked') : nowS() > t + 7200 ? 'Not saved in time' : 'Not made yet'}</small></button>`; }).join('') + `<button data-t="day" aria-pressed="${sel === 'day'}">Whole day<small>all periods</small></button>`;
     const pressed = $('chips').querySelector('[aria-pressed=true]'); if (fit && pressed) $('chips').scrollLeft = pressed.offsetLeft - $('chips').offsetLeft - 16;
     const v = [L, R].map((c) => c.chart.timeScale().getVisibleLogicalRange()); mute = true; const n = b ? period(F[0], b) : many();
-    if (n) [L, R].forEach((c, i) => { if (fit || !v[i]) c.zoom(n); else c.chart.timeScale().setVisibleLogicalRange(v[i]); }); setTimeout(() => { mute = false; }, 60);
+    if (n) [L, R].forEach((c, i) => { if (fit || !drawn || !v[i]) c.zoom(n); else c.chart.timeScale().setVisibleLogicalRange(v[i]); }); drawn = n; setTimeout(() => { mute = false; }, 60);
     const key = JSON.stringify([from, to, sel, tf, F.map((f) => f.b.map((x) => [x.t, x.out])), live && live.n]); if (key !== shown) { shown = key; $('detail').innerHTML = b ? story(F[0], b) : one ? '' : rangeView(); $('whole').innerHTML = one ? dayView(F[0]) : ''; }
   }
   function period(f, b) { // one period of 4 hours, with the hours before it
     const Q = bars(f), m0 = up5(b.made), sec = SEC[tf], tiny = small(), back = { m5: tiny ? 14 : 26, m15: tiny ? 14 : 28, h1: tiny ? 16 : 40 }[tf], old = Q.X.filter((x) => x.t < m0), real = Q.X.filter((x) => x.t >= m0 && x.t < b.e), P = dream(b) || [];
-    if (!old.length) { live = null; L.data([], [], 300); say(f.done ? 'This is the first saved period. There are no earlier candles to draw.' : 'Waiting for the live gold candles.'); return 0; } say('');
+    if (!old.length || (!f.done && !feed.ok)) { live = null; L.data([], [], 300); L.lines([]); L.shapes([], null); say(f.done ? 'This is the first saved period. There are no earlier candles to draw.' : 'Waiting for the live gold candles.'); return 0; } say('');
     const end = b.out ? b.e : Math.min(b.e, Math.floor(nowS() / 300) * 300), r0 = read(Q, b.made), r1 = real.length ? read(Q, end) : null, c1 = real.length ? real[real.length - 1].c : b.c; live = { r0, r1, V: real, c1, end, n: real.filter((x) => x.t + 300 <= nowS()).length, Q };
     const BL = inTf(Q, old.concat(P)).map((x) => (x.t + sec > m0 ? { ...x, g: 1 } : x)), BR = inTf(Q, old.concat(real)), i0 = Math.max(0, BR.findIndex((x) => x.t + sec > m0 || x === BR[BR.length - 1]) - back), first = BR[i0].t, stop = b.e + { m5: tiny ? 14 : 27, m15: tiny ? 6 : 10, h1: tiny ? 6 : 10 }[tf] * sec;
     const future = (B) => { const out = []; for (let t = B[B.length - 1].t + sec; t < stop; t += sec) out.push(t); return out; };
@@ -122,7 +122,7 @@
     const res = (d) => (!o ? ['Running', ''] : !d ? ['No side', ''] : d * mv > 0 ? ['Pointed right', 'ok'] : ['Pointed wrong', 'no']);
     T.push(['pa', `Swings: 1H ${swing(s0[0])}, 15m ${swing(s0[1])}, 5m ${swing(s0[2])}. ${side(G.pa.d)}`, V.length ? (diff.length ? `${cap(and(diff))}.` : 'The swings did not change.') : 'Nothing yet.', res(G.pa.d), '']);
     // boxes and lines: what was drawn, and what price did there
-    const tell = (name, lo, hi, d, held, broke) => { const h = V.length ? hit(V, lo, hi, d) : null; if (h) ev.push({ name, lo, hi, d, h }); return !h ? `${cap(name)} was not reached.` : h.through ? `${broke(h)}` : `${held(h)}`; };
+    const tell = (name, lo, hi, d, held, broke) => { const h = V.length ? hit(V, lo, hi, d) : null; if (h) ev.push({ name, lo, hi, d, h }); return !h ? `${cap(name)} ${/^the stops/.test(name) ? 'were' : 'was'} not reached.` : h.through ? `${broke(h)}` : `${held(h)}`; };
     const row = (k, items, none) => { const L0 = items.filter(Boolean), n = ev.length; const said = L0.length ? L0.map((x) => x.say).join(' ') : none, got = L0.length ? (V.length ? L0.map((x) => tell(x.name, x.lo, x.hi, x.d, x.held, x.broke)).join(' ') : 'Nothing yet.') : V.length ? 'Nothing to test.' : ''; return [said, got, ev.slice(n)]; };
     const turn = (n) => (h) => `Price reached ${n} at ${at(h.t)}${h.far > 0.5 ? ` and turned back ${M(h.far)}` : ' and stayed near it'}.`, pass = (n) => (h) => `Price closed through ${n} at ${at(h.through)}${h.back ? ', then came back' : h.far > 0.5 ? ` and went ${M(h.far)} further` : ''}.`;
     const [zr, zs] = X0.sr, srRow = row('sr', [zs && { say: `Support ${M(zs.mid)}${zs.from} should hold.`, name: `support ${M(zs.mid)}`, lo: zs.lo, hi: zs.hi, d: -1 }, zr && { say: `Resistance ${M(zr.mid)}${zr.from} should stop it.`, name: `resistance ${M(zr.mid)}`, lo: zr.lo, hi: zr.hi, d: 1 }].map((x) => x && { ...x, held: turn(x.name), broke: pass(x.name) }), 'No box near the price.');
