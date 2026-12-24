@@ -7,7 +7,7 @@
   const UP = '#0c7a3d', DN = '#c81e1e', FLAT = '#53617a', still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   // the four indicators, each in one color on the button, on the chart and in the text below it
   const { FOUR, TFN, averages: lines, sma, look } = window.GoldMarks;
-  const chart = window.GoldChart($('chart'), () => tz, true), ribbon = window.GoldRibbon($('rib')), feed = window.GoldFeed(onFeed), on = new Set(Object.keys(FOUR)), map = window.DayMap(() => tz, () => { if (R) { hero(); news(); } });
+  const chart = window.GoldChart($('chart'), () => tz, true), ribbon = window.GoldRibbon($('rib')), feed = window.GoldFeed(onFeed), on = new Set(Object.keys(FOUR)), map = window.DayMap(() => tz, () => { if (R) { hero(); news(); } }), meter = window.MoveMeter($('meter'), () => tz);
   let R = null, tf = 'm5', lastBar = 0, stats = null, run = 0, zoomed = '', keep = { S: [], range: [0, 0] }, pickedNews = null, tickAt = 0, F = null, busyUntil = 0, shown = '', averages = [];
 
   const price = () => feed.m5[feed.m5.length - 1].c, cl = (d) => (d > 0 ? 'up' : d < 0 ? 'dn' : ''), ar = (d) => (d > 0 ? '▲' : d < 0 ? '▼' : '•');
@@ -16,7 +16,7 @@
     status(); if (!feed.ok) { if (kind === 'error') say('The live gold feed did not answer. It retries every minute.'); return; }
     if (kind !== 'history' && kind !== 'tick') return;
     const closed = feed.m5.filter((b) => b.t + 300 <= nowS()), c = closed[closed.length - 1]; if (closed.length < 1000) return say('Not enough history from the feed yet. It retries every minute.');
-    if (kind === 'history' || c.t !== lastBar) { const first = !R; const H = E.hours(closed, feed.h1, c.t + 300); R = E.analyze(closed.slice(-1101), H); map.update(closed, H); guess(closed); lastBar = c.t; say(''); draw(first); hero(); news(); }
+    if (kind === 'history' || c.t !== lastBar) { const first = !R; const H = E.hours(closed, feed.h1, c.t + 300); R = E.analyze(closed.slice(-1101), H); map.update(closed, H); meter.update(closed); meter.draw(feed); guess(closed); lastBar = c.t; say(''); draw(first); hero(); news(); }
     else { const b = bars(), x = b[b.length - 1]; if (x.t !== chart.lastT) return draw(false); chart.tick(x); if (Date.now() - tickAt > 1500) { tickAt = Date.now(); hero(); if (performance.now() > busyUntil) arrow(1); } }
   }
   const say = (t) => { $('msg').hidden = !t; $('msg').textContent = t; };
@@ -174,9 +174,9 @@
       if (!R) return loading; const a = answer(), open = E.isOpen(nowS());
       return i === 0 ? this.brief() : i === 1 ? `**${open ? a.title : 'Gold is closed'}.** ${open ? a.text : closedText()}\n\nMost Asia trades lose: 42 of 100 made money in past tests. Demo account only.` : i === 2 ? frames() + '\n\nThis describes the chart. It is not an entry.' : calendar();
     },
-    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). Every time below is in this time zone. PRICE ${M(price())}${feed.source === 'backup' ? ' (backup feed, a gold token: it can sit $20 or more away from the broker price, say so when you give a price)' : ''}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\n${window.goldHours ? window.goldHours() : ''}HOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON EACH TIMEFRAME (they describe the chart, tested alone as an entry they lost money). The visitor is looking at ${TFN[tf]}:\n${frames(true)}\nFINAL ARROW (a guess, never an entry):\n${text('final')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
+    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). Every time below is in this time zone. PRICE ${M(price())}${feed.source === 'backup' ? ' (backup feed, a gold token: it can sit $20 or more away from the broker price, say so when you give a price)' : ''}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\n${window.goldHours ? window.goldHours() : ''}${meter.words()}HOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON EACH TIMEFRAME (they describe the chart, tested alone as an entry they lost money). The visitor is looking at ${TFN[tf]}:\n${frames(true)}\nFINAL ARROW (a guess, never an entry):\n${text('final')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
   };
 
   fetch('live-stats.json?v=20261224g').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
-  const refresh = () => { status(); hero(); news(); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
+  const refresh = () => { status(); hero(); news(); meter.draw(feed); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
 })();
