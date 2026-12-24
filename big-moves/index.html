@@ -17,7 +17,8 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=20261224b">
+<link rel="stylesheet" href="home.css?v=20261224c">
+<link rel="stylesheet" href="chat.css?v=20261224c">
 </head>
 <body>
 <header class="hero"><canvas id="rib" aria-hidden="true"></canvas><div class="w">
@@ -26,10 +27,10 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </div></header>
 <main>
 <section class="chart" id="chart-now"><div class="w">
-  <div class="top"><h2 id="t">Main map</h2><div class="seg" id="tf" role="group" aria-label="Timeframe" hidden><button data-k="h1">1H</button><button data-k="m15" aria-pressed="true">15m</button><button data-k="m5">5m</button></div></div>
+  <div class="top"><h2 id="t">Main map</h2><div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="h1">1H</button><button data-k="m15">15m</button><button data-k="m5" aria-pressed="true">5m</button></div></div>
   <div id="map"><div class="ans" id="ans" aria-live="polite"><strong>WAIT</strong><span>Reading the live candles.</span></div><div class="odds" id="odds"></div><ul class="steps" id="steps"></ul></div>
   <div id="chart"><div class="msg" id="msg">Loading live gold candles...</div></div>
-  <div class="key"><span><i style="background:#1553e0;height:6px"></i>MA 200</span><span><i style="background:#ff7b72"></i>MA 25</span><span><i style="background:#5fd08c"></i>Smoothed MA 15</span><button id="more" aria-expanded="false" aria-controls="pick">Look at one indicator</button></div>
+  <div class="key"><span><i style="background:#1553e0;height:6px"></i>MA 200</span><span><i style="background:#ff7b72"></i>MA 25</span><span><i style="background:#5fd08c"></i>Smoothed MA 15</span><span>▲▼ price above or below MA 200</span><button id="more" aria-expanded="false" aria-controls="pick">Look at one indicator</button></div>
   <div class="pick" id="pick" role="group" aria-label="Indicators" hidden></div>
   <ul class="mood" id="mood"></ul>
 </div></section>
@@ -37,13 +38,14 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </main>
 <footer><div class="w">For study on a demo account, not trading advice. The Asia rule was tested on 807 evenings (2011 to mid 2018, and April 2025 to December 2026): 42% made money. It was picked after seeing those years, so it is not proven. <a href="details.html">See the research</a>. Built by Narendra Ogety. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
-<script src="engine.js?v=20261224b"></script>
-<script src="feed.js?v=20261224b"></script>
-<script src="overlay.js?v=20261224b"></script>
-<script src="news.js?v=20261224b"></script>
-<script src="sessionrule.js?v=20261224b"></script>
-<script src="daymap.js?v=20261224b"></script>
-<script src="ribbon.js?v=20261224b"></script>
-<script src="home.js?v=20261224b"></script>
+<script src="engine.js?v=20261224c"></script>
+<script src="feed.js?v=20261224c"></script>
+<script src="overlay.js?v=20261224c"></script>
+<script src="news.js?v=20261224c"></script>
+<script src="sessionrule.js?v=20261224c"></script>
+<script src="daymap.js?v=20261224c"></script>
+<script src="ribbon.js?v=20261224c"></script>
+<script src="home.js?v=20261224c"></script>
+<script src="chat.js?v=20261224c"></script>
 </body>
 </html>
