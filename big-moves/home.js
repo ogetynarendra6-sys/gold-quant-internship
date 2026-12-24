@@ -85,7 +85,7 @@
   const sma = (B, n) => { let s = 0; return B.map((b, i) => { s += b.c - (i >= n ? B[i - n].c : 0); return i >= n - 1 ? s / n : null; }); }, smma = (B, n) => { const S = sma(B, n); let e = null; return B.map((b, i) => (e = e == null ? S[i] : e + (b.c - e) / n)); };
   const TFN = { h1: '1H', m15: '15m', m5: '5m' }, side200 = (k) => { const x = sma(bars(k), 200).pop(); return x == null ? 0 : Math.sign(price() - x); }; // which side of the blue 200 line
   // What each indicator sees on this timeframe: the closest thing above and below the price. The chart and the text use the same picks.
-  function look(q, c) {
+  function look(q, c, tf) {
     const near = (L, f, side) => L.filter((x) => (f(x) - c) * side > 0.15 * q.atr && Math.abs(f(x) - c) < 14 * q.atr).sort((x, y) => Math.abs(f(x) - c) - Math.abs(f(y) - c))[0], both = (L, f) => [near(L, f, 1), near(L, f, -1)];
     const pv = E.pivots(q.bars), name = (L, a, b) => L.map((p, i) => i && { ...p, up: b === 'LL', text: p.p > L[i - 1].p ? a : b }).filter(Boolean);
     // support is the closest box below the price, resistance the closest above. When this timeframe has none, the next bigger one is used
@@ -104,7 +104,7 @@
   function draw(animate) {
     const B = bars(), V = B.slice(-420), off = B.length - V.length, sec = E.TF[tf].sec, last = V[V.length - 1], fut = [], small = innerWidth < 600, soon = map.opens().filter((x) => x.t > last.t && x.t < last.t + 21600).pop(), ahead = Math.max(6, (tf === 'h1' ? (small ? 43200 : 72000) : small ? 7200 : Math.max(tf === 'm15' ? 25200 : 14400, soon ? soon.t - last.t + 1800 : 0)) / sec); // far enough to show the next opens
     for (let t = last.t + sec, g = 0; fut.length < ahead && g < 1200; t += sec, g++) if (E.isOpen(t)) fut.push(t);
-    const q = R.tf[tf], a = q.atr, c = price(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [c - 3 * a, c + 3 * a], X = look(q, c), C = (k) => FOUR[k][1];
+    const q = R.tf[tf], a = q.atr, c = price(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [c - 3 * a, c + 3 * a], X = look(q, c, tf), C = (k) => FOUR[k][1];
     if (on.has('sr')) X.sr.forEach((z, i) => { // support: a green box with an up arrow under it. Resistance: a red box with a down arrow over it
       if (!z) return; const up = i === 1, color = up ? UP : DN, p = up ? z.lo : z.hi;
       add('zone', { back: 1, right: 1, line: 1, lo: z.lo, hi: z.hi, t: z.t, color, text: `${up ? '▲ Support' : '▼ Resistance'} ${M(z.mid)}${z.from}` }); seen.push(z.lo - (up ? a : 0), z.hi + (up ? 0 : a));
@@ -167,13 +167,17 @@
   // ---------- Ask AI (chat.js): what the page knows right now ----------
   const text = (id) => $(id).innerHTML.replace(/<\/(li|div|b|strong|span|dt|dd)>/g, '\n').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/\s*\n\s*/g, '\n').trim(), trends = () => ['h1', 'm15', 'm5'].map((k) => `${TFN[k]} ${side200(k) > 0 ? 'up' : 'down'}`).join(', '), loading = 'The live prices are still loading. Try again in a few seconds.';
   const calendar = () => { const W = (window.newsWeek && window.newsWeek()) || [], L = W.filter((x) => x.hi && x.ts / 1000 > nowS() - 43200).map((x) => `- ${at(x.ts / 1000, { weekday: 'short' })}: ${plain(x)}`); return L.length ? L.join('\n') : 'No big US news left this week.'; };
+  // the final arrow in one line, and each timeframe in one line, for the chat
+  const side = () => (!keep.d ? '**No direction call now.**' : keep.guess ? `**${keep.d > 0 ? '▲ Up' : '▼ Down'}, toward ${M(keep.end)}.** Only a guess: it was right 51 of 100 times in tests.` : `**${keep.d > 0 ? '▲ Up' : '▼ Down'}, toward ${M(keep.end)}.** This is the Asia signal.`);
+  const frames = (all) => ['h1', 'm15', 'm5'].map((k) => { const q = R.tf[k], W = words(q, look(q, price(), k)), s = side200(k); return `- **${TFN[k]}:** ${s ? (s > 0 ? 'above' : 'below') + ' the blue MA 200' : 'no MA 200 yet'}. ${W.pa}${all ? ` ${W.sr.replace('\n', ' ')} Liquidity: ${W.liq} Levels: ${W.lev}` : ''}`; }).join('\n');
   window.liveChat = {
-    questions: ['What should I do now?', 'How often is this wrong?', 'What do the 4 indicators show?', 'What big US news is coming?'],
+    questions: ['Up or down?', 'Can I enter now?', 'How do 1H, 15m and 5m look?', 'Big US news?'],
+    brief() { if (!R) return loading; const a = answer(); return `${side()}\n\n**${E.isOpen(nowS()) ? a.title : 'Gold is closed'}.** ${E.isOpen(nowS()) ? a.text : closedText()}`; },
     answer(i) {
       if (!R) return loading; const a = answer(), open = E.isOpen(nowS());
-      return i === 0 ? `**${open ? a.title : 'Gold is closed'}.** ${open ? a.text : closedText()}\n\nStudy only, on a demo account.` : i === 1 ? text('odds') : i === 2 ? `On the ${TFN[tf]} chart:\n${text('reads') || 'All four are switched off.'}\n\nPrice against the blue MA 200: ${trends()}. These describe the chart, they are not an entry.` : calendar();
+      return i === 0 ? this.brief() : i === 1 ? `**${open ? a.title : 'Gold is closed'}.** ${open ? a.text : closedText()}\n\nMost Asia trades lose: 42 of 100 made money in past tests. Demo account only.` : i === 2 ? frames() + '\n\nThis describes the chart. It is not an entry.' : calendar();
     },
-    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON THE ${TFN[tf]} CHART (they describe the chart, tested alone as an entry they lost money):\n${text('reads')}\nFINAL ARROW (a guess, never an entry):\n${text('final')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
+    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}${feed.source === 'backup' ? ' (backup feed, a gold token: it can sit $20 or more away from the broker price, say so when you give a price)' : ''}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON EACH TIMEFRAME (they describe the chart, tested alone as an entry they lost money). The visitor is looking at ${TFN[tf]}:\n${frames(true)}\nFINAL ARROW (a guess, never an entry):\n${text('final')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
   };
 
   fetch('live-stats.json?v=20261224g').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});

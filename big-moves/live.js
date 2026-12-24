@@ -294,7 +294,7 @@
       if (i === 2) return impactView.summary();
       return plain('events');
     },
-    context() { return R ? `PAGE: live gold chart. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}).\nPRICE ${M(price())}. ${plain('leanT')}: ${plain('lean')}. ${plain('leanSub')}\nMOVE TODAY: ${plain('rng')}. ${plain('rngSub')}\nBREAKOUTS: up ${M(R.up.p)}, down ${M(R.down.p)}.\nREADS NOW (15 min):\n${Object.keys(E.WEIGHT).map((w) => w + ': ' + R.tf.m15[w].why.map((x) => x[1]).join(' ')).join('\n')}\nCHECKS:\n${plain('steps')}\nNEWS IMPACT ON GOLD AND THE DOLLAR:\n${impactView.summary()}\nNEWS:\n${plain('events')}\nHEADLINES:\n${plain('heads')}\nTODAY'S UPDATES:\n${plain('feed')}\nSCOREBOARD:\n${plain('score')}` : 'The live chart is still loading.'; },
+    context() { return R ? `PAGE: live gold chart. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}).\nPRICE ${M(price())}. ${plain('leanT')}: ${plain('lean')}. ${plain('leanSub')}\nMOVE TODAY: ${plain('rng')}. ${plain('rngSub')}\nBREAKOUTS: up ${M(R.up.p)}, down ${M(R.down.p)}.\nREADS NOW (15 min):\n${Object.keys(E.WEIGHT).map((w) => w + ': ' + R.tf.m15[w].why.map((x) => x[1]).join(' ')).join('\n')}\nCHECKS:\n${plain('steps')}\nNEWS IMPACT ON GOLD AND THE DOLLAR:\n${impactView.summary()}\nNEWS:\n${plain('events')}\nHEADLINES:\n${plain('heads')}\nTODAY'S UPDATES:\n${plain('feed')}\nSCOREBOARD:\n${plain('score')}\nONE YEAR TEST: the buy or sell call was right 247 of 520 times (47.5%), no better than a coin flip. Say this whenever you name a side.` : 'The live chart is still loading.'; },
   };
 
   function render() { if (!R) return; msg(''); head(); why(); buttons(); draw(true); read(); steps(); }

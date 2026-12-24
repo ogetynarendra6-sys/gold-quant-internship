@@ -9,12 +9,24 @@ const LIVE=window.liveChat||null; // set by live.js on the live chart page
 const QS=LIVE?LIVE.questions:['What news is today and who is favoured, gold or USD?','When should I be at the screen today?','What happens to gold after NFP?','Which hours should I avoid?'];
 let engine=null,busy=false,hist=[];
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
+const md=s=>esc(s).replace(/^#+\s*(.+)$/gm,'<b>$1</b>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^\s*[*-]\s+/gm,'• ').replace(/\n{2,}/g,'\n').replace(/\n/g,'<br>');
+// The visitor's language: Telugu script, Telugu typed in English letters, or whatever else they wrote in.
+const TELUGU=/\b(enti|ento|emi|emiti|ela|ila|ala|enduku|endukante|ippudu|eppudu|ekkada|entha|enta|evaru|undi|unda|undha|undi|unnadi|unnayi|kada|kadha|ledu|ledha|leda|kavali|cheppu|cheppandi|chey|cheyi|cheyali|cheyyi|cheyyali|konala|konali|konna|kona|ammala|ammali|perugutunda|perugutundi|peruguthunda|peruguthundi|perugutada|taggutunda|taggutundi|tagguthunda|tagguthundi|veltundi|velthundi|veltunda|velthunda|vellali|paiki|kindiki|kindaki|nenu|naku|naaku|manam|manaku|meeru|nuvvu|bangaram|dhara|ra|raa|avutundi|avuthundi|avunu|chala|baga|inka|kuda|matrame|entra|tisukovala|teesukovala|teesko|tisko)\b/gi;
+let lang='';
+function tongue(q){
+  if(/[\u0C00-\u0C7F]/.test(q))return 'te';
+  const n=(q.match(TELUGU)||[]).length,w=q.trim().split(/\s+/).length;
+  if(n&&(n>1||w<=4))return 'tl';
+  return w<=2&&lang?lang:''; // "why?" or "ok" keeps the language of the chat
+}
+const SPEAK={te:'Write the whole reply in simple spoken Telugu, in Telugu script. Keep trading words such as entry, support, resistance, stop and target in English.',
+  tl:'The visitor typed Telugu in English letters. Write the whole reply the same way: simple spoken Telugu in English letters, with trading words in English. Do not use Telugu script.',
+  '':'Reply in the same language as the last question.'};
 
 const ui=document.createElement('div');ui.id='ai';
 ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class="ai-spark"></span>Ask AI</button>
 <div class="ai-panel" id="aiPanel" role="dialog" aria-label="Ask Gold Hours AI">
- <div class="ai-head"><div><b>Ask Gold Hours AI</b><small id="aiSub">Open-source Gemma 4 model, fast answers</small></div><button class="ai-x" id="aiX" aria-label="Close">&times;</button></div>
+ <div class="ai-head"><div><b>Ask Gold Hours AI</b><small id="aiSub">Free Gemma 4 model. Reads this page live.</small></div><button class="ai-x" id="aiX" aria-label="Close">&times;</button></div>
  <div class="ai-body" id="aiBody">
   <div class="ai-start" id="aiStart" hidden>
    <p><b>Private mode.</b> Run a smaller open-source model inside your own browser instead.</p>
@@ -22,7 +34,7 @@ ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class=
    <div class="ai-btns"><button class="btn p" data-m="fast">Start AI <span class="hint2">${MODELS.fast[2]}</span></button><button class="btn s" data-m="smart">Smarter <span class="hint2">${MODELS.smart[2]}</span></button></div>
    <div class="ai-prog" id="aiProg" hidden><div class="ai-pb"><i id="aiBar"></i></div><div class="hint" id="aiPt">Starting...</div></div>
   </div>
-  <div id="aiMsgs"><div class="msg ai">Hi! Ask me anything. ${LIVE?'For the gold chart':'For gold hours'} and today\'s US news I use this page\'s live data; for everything else I answer like a normal AI assistant.</div></div>
+  <div id="aiMsgs"><div class="msg ai">Ask in English or Telugu. I read ${LIVE?'the live chart':'the gold hours'} and US news on this page, and I can answer other questions too.</div></div>
  </div>
  <div class="ai-chips" id="aiChips">${QS.map(q=>`<button>${esc(q)}</button>`).join('')}</div>
  <form class="ai-in" id="aiForm"><input id="aiQ" placeholder="Ask about gold, news, hours..." autocomplete="off"><button id="aiSend" aria-label="Send">&rarr;</button></form>
@@ -30,8 +42,11 @@ ui.innerHTML=`<button class="ai-fab" id="aiFab" aria-label="Ask AI"><span class=
 </div>`;
 document.body.appendChild(ui);
 const $=id=>document.getElementById(id);
-$('aiFab').onclick=()=>{ui.classList.toggle('open');if(ui.classList.contains('open'))$('aiQ').focus()};
-$('aiX').onclick=()=>ui.classList.remove('open');
+// On a wide screen the page makes room for the chat (chat.css), so the chart is never covered.
+const show=on=>{ui.classList.toggle('open',on);document.documentElement.classList.toggle('ai-open',on);if(on)$('aiQ').focus();else $('aiFab').focus()};
+$('aiFab').onclick=()=>show(!ui.classList.contains('open'));
+$('aiX').onclick=()=>show(false);
+ui.addEventListener('keydown',e=>{if(e.key=='Escape'&&ui.classList.contains('open'))show(false)});
 
 async function start(kind){
   if(engine||busy)return;
@@ -51,7 +66,9 @@ async function start(kind){
 }
 ui.querySelectorAll('.ai-btns button').forEach(b=>b.onclick=()=>start(b.dataset.m));
 
-function add(who,text){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=who=='ai'?md(text):esc(text);$('aiMsgs').appendChild(d);$('aiBody').scrollTop=1e9;return d}
+function add(who,text){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=who=='ai'?md(text):esc(text);$('aiMsgs').appendChild(d);follow();return d}
+// Follow the answer down, but never push the question it belongs to out of view.
+function follow(){const b=$('aiBody'),L=b.querySelectorAll('.msg.me'),q=L[L.length-1];b.scrollTop=q?Math.min(b.scrollHeight,q.getBoundingClientRect().top-b.getBoundingClientRect().top+b.scrollTop-10):1e9}
 
 function context(){
   if(LIVE)return LIVE.context().slice(0,7000);
@@ -87,44 +104,56 @@ function instant(i){
   return null;
 }
 function buildMsgs(q){
-  const sys=`You are Gold Hours AI, the assistant on a gold (XAUUSD) research website built by Narendra Ogety.
-You are a full, general AI assistant: answer ANY question (people, companies, markets, economics, trading concepts, coding, general knowledge) from your own knowledge, like a normal chatbot. Never refuse a question just because it is not about this page.
-When the question is about gold hours, today's news, this week's events or this site's statistics, use the DATA below (it is live and more accurate than your memory) and the user's time zone shown in DATA.
-Be clear and use simple words. Short bullet points with "- " when listing. Aim for under 150 words unless the user asks for more detail.
-"Gold win %" means the chance gold price goes UP in the 30 minutes after a release; "USD win %" means gold goes DOWN.
-If asked for buy or sell signals or certainty, give the historical chances from DATA and say it is not financial advice. Your general knowledge has a cut-off date, so for very recent events say your information may be out of date.
-DATA:
-${context()}`;
+  const sys=`You are Gold Hours AI, the assistant on a gold (XAUUSD) research website built by Narendra Ogety. You can answer any question, also ones that are not about gold.
+DATA (live from the page the visitor is looking at):
+${context()}
+END OF DATA
+
+HOW TO ANSWER
+1. The first sentence answers the exact question. No introduction, no "based on the data".
+2. Keep it to 2 to 4 short sentences, under 60 words, in plain words a new trader knows. Use a list only for three or more items. Go longer only when asked for detail.
+3. "Up or down?" is a question about direction. Say the side of the FINAL ARROW (or the lean) and its price first, then that it is only a guess and how often it was right in tests, then whether there is an entry now. If DATA has neither, say there is no direction call now.
+4. "Buy?", "sell?", "enter?" or "what should I do?" is a question about an entry. Follow ANSWER NOW, say when the next chance is, and never suggest an entry that DATA does not show.
+5. "Why?" gets the one or two strongest reasons from DATA, with prices.
+6. Take every price, time and percentage about gold now from DATA and never make one up. If DATA does not have it, say so. Never promise a result.
+7. For anything else use your own knowledge and leave gold out. For very recent events, say that you may be out of date.
+8. ${SPEAK[lang]}`;
   return [{role:'system',content:sys},...hist.slice(-4),{role:'user',content:q}];
 }
 async function cloud(msgs,out){
   const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),30000);
+  try{
   const r=await fetch(WORKER,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:msgs}),signal:ctl.signal});
   if(!r.ok||!r.body)throw new Error('server '+r.status);
   const rd=r.body.getReader(),dec=new TextDecoder();let buf='',txt='';
   for(;;){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});
     let i;while((i=buf.indexOf('\n'))>=0){const line=buf.slice(0,i).trim();buf=buf.slice(i+1);
       if(!line.startsWith('data:'))continue;const d=line.slice(5).trim();if(d=='[DONE]')continue;
-      try{const j=JSON.parse(d);const c=j.choices?j.choices[0]?.delta?.content:j.response;if(c){txt+=c;out.innerHTML=md(txt.trim());$('aiBody').scrollTop=1e9}}catch(e){}}}
-  clearTimeout(to);
+      try{const j=JSON.parse(d);const c=j.choices?j.choices[0]?.delta?.content:j.response;if(c){txt+=c;out.innerHTML=md(txt.trim());follow()}}catch(e){}}}
   if(!txt.trim())throw new Error('empty answer');
   return txt.trim();
+  }finally{clearTimeout(to)}
 }
 async function ask(q,idx){
   if(busy||!q.trim())return;
-  if(idx!=null){add('me',q);add('ai',instant(idx));return}
+  // the ready answers are in English, so a chat in Telugu goes to the model instead
+  if(idx==null)lang=tongue(q);
+  const ready=idx!=null&&instant(idx);
+  if(ready&&!lang){add('me',q);add('ai',ready);hist.push({role:'user',content:q},{role:'assistant',content:ready});return}
   busy=true;$('aiQ').value='';add('me',q);
   const out=add('ai','');out.classList.add('typing');
   if(!engine){
-    try{const txt=await cloud(buildMsgs(q),out);hist.push({role:'user',content:q},{role:'assistant',content:txt})}
-    catch(e){out.innerHTML=md('The online AI is busy right now. Try again in a minute, or use **Private mode** above to run a model in your browser.');$('aiStart').hidden=false}
-    out.classList.remove('typing');busy=false;$('aiQ').focus();return;
+    for(let i=0;i<20&&LIVE&&/still loading/.test(LIVE.context().slice(0,80));i++)await new Promise(r=>setTimeout(r,500)); // asked before the first prices came
+    const msgs=buildMsgs(q);
+    try{const txt=await cloud(msgs,out).catch(()=>cloud(msgs,out));hist.push({role:'user',content:q},{role:'assistant',content:txt})}
+    catch(e){out.innerHTML=md('The online AI did not answer. Try again in a minute, or use **Private mode** above.'+(LIVE&&LIVE.brief?'\n\nFrom the live map:\n'+LIVE.brief():''));$('aiStart').hidden=false}
+    out.classList.remove('typing');follow();busy=false;$('aiQ').focus();return;
   }
   const msgs=buildMsgs(q);
   let txt='';
   try{
     const st=await engine.chat.completions.create({messages:msgs,stream:true,temperature:0.3,max_tokens:350,extra_body:{enable_thinking:false}});
-    for await(const ch of st){txt+=ch.choices[0]?.delta?.content||'';const clean=txt.replace(/<think>[\s\S]*?(<\/think>|$)/g,'').trim();out.innerHTML=md(clean);$('aiBody').scrollTop=1e9}
+    for await(const ch of st){txt+=ch.choices[0]?.delta?.content||'';const clean=txt.replace(/<think>[\s\S]*?(<\/think>|$)/g,'').trim();out.innerHTML=md(clean);follow()}
     txt=txt.replace(/<think>[\s\S]*?<\/think>/g,'').trim();
     hist.push({role:'user',content:q},{role:'assistant',content:txt});
   }catch(e){out.innerHTML=md('Sorry, something went wrong: '+(e.message||e))}
