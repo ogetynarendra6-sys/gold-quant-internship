@@ -147,7 +147,7 @@ async function ask(q,idx){
     const msgs=buildMsgs(q);
     try{const txt=await cloud(msgs,out).catch(()=>cloud(msgs,out));hist.push({role:'user',content:q},{role:'assistant',content:txt})}
     catch(e){out.innerHTML=md('The online AI did not answer. Try again in a minute, or use **Private mode** above.'+(LIVE&&LIVE.brief?'\n\nFrom the live map:\n'+LIVE.brief():''));$('aiStart').hidden=false}
-    out.classList.remove('typing');busy=false;$('aiQ').focus();return;
+    out.classList.remove('typing');follow();busy=false;$('aiQ').focus();return;
   }
   const msgs=buildMsgs(q);
   let txt='';
