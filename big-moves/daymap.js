@@ -24,7 +24,7 @@ window.DayMap = function (tzOf, onChange) {
     if (z && z.open) { // the trade of this evening, also after the Asia hours end
       const d = z.side, hit = bar.t >= z.t && ((d > 0 ? bar.l <= z.stop : bar.h >= z.stop) ? 'stop' : (d > 0 ? bar.h >= z.target : bar.l <= z.target) ? 'target' : null);
       if (hit) just = hit; else {
-        a.trade = z; a.side = d; a.state = t - z.t <= 900 && Math.abs(c - z.entry) <= LATE * z.risk ? 'enter' : 'running'; a.title = `Asia: ${word(d)} setup ${a.state === 'enter' ? 'now' : 'already started'}`;
+        a.trade = z; a.side = d; a.state = t - z.t <= 900 && Math.abs(c - z.entry) <= LATE * z.risk ? 'enter' : 'running'; a.title = `${d > 0 ? 'Buy' : 'Sell'} ${a.state === 'enter' ? 'setup now' : 'already started'}`;
         a.text = a.state === 'enter' ? `Place the stop with the entry. Get out at the stop, at the target, or at ${at(z.t + R.HOLD)}, whichever comes first.` : `This ${word(d)} began at ${at(z.t)} at ${M1(z.entry)}. It is too late to enter now. If you are in it, get out at the stop, at the target, or at ${at(z.t + R.HOLD)}.`;
         return a;
       }
@@ -35,10 +35,10 @@ window.DayMap = function (tzOf, onChange) {
       if (E.goldWeekday(w.asia) === 1) { a.title = 'No trade tonight'; a.text = `Sunday evenings were weaker in the tests, so they are skipped. ${later}`; }
       else if (z) { a.title = 'Done for tonight'; a.text = `Tonight's ${word(z.side)} ${over(just || z.hit)}. One trade an evening only. ${later}`; }
       else if (eve.broke) { a.title = 'No trade tonight'; a.text = `Price left the box ${eve.broke > 0 ? 'upward' : 'downward'}, the same way it was already going. That did not work in the tests. ${later}`; }
-      else if (!b || !eve.drift || t < w.asia + R.BOX) { a.state = 'box'; a.title = 'Asia: drawing the box'; a.text = `Do nothing until ${at(w.asia + R.BOX)}. The box is the high and low of these first 30 minutes.`; }
-      else { a.state = 'ready'; a.side = want; a.trigger = want > 0 ? b.hi : b.lo; a.title = `Asia: get ready to ${word(want)}`; a.text = `${want > 0 ? 'Buy' : 'Sell'} only if a 5m candle closes ${want > 0 ? 'above' : 'below'} ${M1(a.trigger)} before ${at(w.asia + R.WINDOW)}. If one closes ${want > 0 ? `below ${M1(b.lo)}` : `above ${M1(b.hi)}`} first, there is no trade tonight.`; }
+      else if (!b || !eve.drift || t < w.asia + R.BOX) { a.state = 'box'; a.title = 'Drawing the box'; a.text = `Do nothing until ${at(w.asia + R.BOX)}. The box is the high and low of these first 30 minutes.`; }
+      else { a.state = 'ready'; a.side = want; a.trigger = want > 0 ? b.hi : b.lo; a.title = `Get ready to ${word(want)}`; a.text = `${want > 0 ? 'Buy' : 'Sell'} only if a 5m candle closes ${want > 0 ? 'above' : 'below'} ${M1(a.trigger)} before ${at(w.asia + R.WINDOW)}. If one closes ${want > 0 ? `below ${M1(b.lo)}` : `above ${M1(b.hi)}`} first, there is no trade tonight.`; }
     } else if (w.k === 'us') {
-      const u = R.usLook(m5, S.trend(), t, E); a.state = 'watch'; a.us = u; a.side = u ? u.side : 0; a.title = 'US hours: watch, do not enter';
+      const u = R.usLook(m5, S.trend(), t, E); a.state = 'watch'; a.us = u; a.side = u ? u.side : 0; a.title = 'Watch, do not enter';
       a.text = a.side ? `Gold leans ${a.side > 0 ? 'up' : 'down'} this morning. That lean was right 57 of 100 times in past tests, too weak for an entry.` : 'No lean this morning. Gold moves fastest in these hours, so stay out.';
     } else {
       a.title = 'Wait, no entry now'; a.text = `${just || (z && z.end > t - 6 * 3600) ? `The Asia ${word(z.side)} ${over(just || z.hit)}. ` : ''}No entry rule has been solid enough in these hours yet. ${later}`;
