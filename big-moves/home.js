@@ -32,12 +32,19 @@
     const d = open && a.state !== 'watch' ? a.side : 0; if (ribbon.key !== lastBar + '/' + d) { ribbon.key = lastBar + '/' + d; ribbon(feed.m5, d); } // the big arrow says the same as the headline
   }
 
-  // ---------- the final arrow: the four indicators and the three averages on 1H, 15m and 5m, added up once an hour ----------
-  // Tested on Dec 30 2025 to Dec 22 2026, 5,599 hours: price was on its side 4 hours later 51% of the time, a coin toss. So it is drawn as a guess, never as an entry.
+  // ---------- the final arrow: the four indicators and the three averages on 1H, 15m and 5m, added up at every 15 minute close ----------
+  // It turns only when the sum is clearly on the other side (more than CLEAR); in between it keeps the last clear side. Without that it turned 9 times a day, with it 3 times.
+  // Tested on Dec 30 2025 to Dec 22 2026, 23,424 closes of 15 minutes: price was on its side 4 hours later 50% of the time, a coin toss. So it is drawn as a guess, never as an entry.
   const PART = { pa: 0.3, sr: 0.15, liq: 0.15, lev: 0.15 }, FRAME = { h1: 0.45, m15: 0.35, m5: 0.2 }; // the averages count inside price action
+  const STEP = 900, CLEAR = 0.1;
+  function sum(closed, t) {
+    const B = closed.filter((b) => b.t + 300 <= t), H = E.hours(B, feed.h1, t); if (B.length < 1101 || H.length < 210) return null;
+    const r = E.analyze(B.slice(-1101), H); let s = 0; for (const k in FRAME) for (const x in PART) s += FRAME[k] * PART[x] * r.tf[k][x].dir; return { r, s };
+  }
   function guess(closed) {
-    const t = Math.floor(nowS() / 3600) * 3600; if (F && F.t === t) return; const B = closed.filter((b) => b.t + 300 <= t), H = E.hours(B, feed.h1, t); if (B.length < 1101 || H.length < 210) { F = null; return; }
-    const r = E.analyze(B.slice(-1101), H); let s = 0; for (const k in FRAME) for (const x in PART) s += FRAME[k] * PART[x] * r.tf[k][x].dir; F = { t, d: Math.sign(s), r };
+    const t = Math.floor(nowS() / STEP) * STEP; if (F && F.t === t) return; const now = sum(closed, t); if (!now) { F = null; return; }
+    let x = now; for (let u = t - STEP, n = 0; x && Math.abs(x.s) <= CLEAR && n < 200; u -= STEP) if (E.isOpen(u - 1)) { x = sum(closed, u); n++; } // back to the last clear side, so every visitor sees the same arrow
+    F = { t, d: Math.sign(x && Math.abs(x.s) > CLEAR ? x.s : now.s), r: now.r };
   }
   function goal(c) { const x = F.d > 0 ? F.r.up : F.r.down, a = F.r.tf.m15.atr; return [x.p, x.next].find((p) => (p - c) * F.d > a * 1.2) || c + F.d * a * 2; } // the next level on that side, not one that is already reached
 
@@ -111,7 +118,7 @@
     if (zoomed !== tf) { zoomed = tf; chart.zoom(tf === 'h1' ? (small ? 42 : 93) : (small ? 64 : 82 + fut.length)); }
     const G = signalShapes(c, V[0].t, fut.length ? fut[fut.length - 1] : last.t); keep = { ...G, S: G.S.concat(S), range: [Math.min(...seen, ...G.seen), Math.max(...seen, ...G.seen)], T: [last.t, ...fut.slice(0, { h1: 7, m15: 16, m5: 36 }[tf])] }; const me = ++run, t0 = performance.now();
     if (!animate || still || document.hidden) arrow(1); else { busyUntil = t0 + 700; const step = (n) => { if (me !== run) return; const u = Math.min(1, (n - t0) / 650); arrow(1 - (1 - u) ** 3); if (u < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
-    put('final', keep.guess ? `<b>Final arrow: ${keep.d > 0 ? '▲ up' : '▼ down'} toward ${M(keep.end)}</b> The four indicators and three lines added up on 1H, 15m and 5m, new every hour. This is a guess, not an entry: in one year of tests it was right 51 of 100 times after 4 hours, like tossing a coin.` : keep.d ? '<b>The arrow now is the Asia signal.</b> Its entry, stop and target are below.' : '<b>No final arrow now.</b> Gold is closed or the prices are still loading.');
+    put('final', keep.guess ? `<b>Final arrow: ${keep.d > 0 ? '▲ up' : '▼ down'} toward ${M(keep.end)}</b> The four indicators and three lines added up on 1H, 15m and 5m, checked again at every 15 minute candle close. Last check ${at(F.t)}, next ${at(F.t + STEP)}. It turns only when the other side is clearly stronger. This is a guess, not an entry: in one year of tests it was right 50 of 100 times after 4 hours, like tossing a coin.` : keep.d ? '<b>The arrow now is the Asia signal.</b> Its entry, stop and target are below.' : '<b>No final arrow now.</b> Gold is closed or the prices are still loading.');
     const W = words(q, X); put('reads', Object.keys(FOUR).filter((k) => on.has(k)).map((k) => `<li class="${k}" style="--c:${C(k)}"><b><i></i>${esc(FOUR[k][0])}</b><span>${esc(W[k])}</span></li>`).join(''));
     buttons();
   }
@@ -158,8 +165,8 @@
   const text = (id) => $(id).innerHTML.replace(/<\/(li|div|b|strong|span|dt|dd)>/g, '\n').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/\s*\n\s*/g, '\n').trim(), trends = () => ['h1', 'm15', 'm5'].map((k) => `${TFN[k]} ${side200(k) > 0 ? 'up' : 'down'}`).join(', '), loading = 'The live prices are still loading. Try again in a few seconds.';
   const calendar = () => { const W = (window.newsWeek && window.newsWeek()) || [], L = W.filter((x) => x.hi && x.ts / 1000 > nowS() - 43200).map((x) => `- ${at(x.ts / 1000, { weekday: 'short' })}: ${plain(x)}`); return L.length ? L.join('\n') : 'No big US news left this week.'; };
   // the final arrow in one line, and each timeframe in one line, for the chat
-  const side = () => (!keep.d ? '**No direction call now.**' : keep.guess ? `**${keep.d > 0 ? '▲ Up' : '▼ Down'}, toward ${M(keep.end)}.** Only a guess: it was right 51 of 100 times in tests.` : `**${keep.d > 0 ? '▲ Up' : '▼ Down'}, toward ${M(keep.end)}.** This is the Asia signal.`);
-  const frames = (all) => ['h1', 'm15', 'm5'].map((k) => { const q = R.tf[k], W = words(q, look(q, price(), k)), s = side200(k); return `- **${TFN[k]}:** ${s ? (s > 0 ? 'above' : 'below') + ' the blue MA 200' : 'no MA 200 yet'}. ${W.pa}${all ? ` ${W.sr.replace('\n', ' ')} Liquidity: ${W.liq} Levels: ${W.lev}` : ''}`; }).join('\n');
+  const side = () => (!keep.d ? '**No direction call now.**' : keep.guess ? `**${keep.d > 0 ? '▲ Up' : '▼ Down'}, toward ${M(keep.end)}.** Only a guess: it was right 50 of 100 times in tests. It is checked again every 15 minutes, next at ${at(F.t + STEP)}.` : `**${keep.d > 0 ? '▲ Up' : '▼ Down'}, toward ${M(keep.end)}.** This is the Asia signal.`);
+  const frames = (all) => ['h1', 'm15', 'm5'].map((k) => { const q = R.tf[k], W = words(q, look(R, price(), k)), s = side200(k); return `- **${TFN[k]}:** ${s ? (s > 0 ? 'above' : 'below') + ' the blue MA 200' : 'no MA 200 yet'}. ${W.pa}${all ? ` ${W.sr.replace('\n', ' ')} Liquidity: ${W.liq} Levels: ${W.lev}` : ''}`; }).join('\n');
   window.liveChat = {
     questions: ['Up or down?', 'Can I enter now?', 'How do 1H, 15m and 5m look?', 'Big US news?'],
     brief() { if (!R) return loading; const a = answer(); return `${side()}\n\n**${E.isOpen(nowS()) ? a.title : 'Gold is closed'}.** ${E.isOpen(nowS()) ? a.text : closedText()}`; },
