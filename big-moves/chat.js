@@ -143,6 +143,7 @@ async function ask(q,idx){
   busy=true;$('aiQ').value='';add('me',q);
   const out=add('ai','');out.classList.add('typing');
   if(!engine){
+    for(let i=0;i<20&&LIVE&&/still loading/.test(LIVE.context().slice(0,80));i++)await new Promise(r=>setTimeout(r,500)); // asked before the first prices came
     const msgs=buildMsgs(q);
     try{const txt=await cloud(msgs,out).catch(()=>cloud(msgs,out));hist.push({role:'user',content:q},{role:'assistant',content:txt})}
     catch(e){out.innerHTML=md('The online AI did not answer. Try again in a minute, or use **Private mode** above.'+(LIVE&&LIVE.brief?'\n\nFrom the live map:\n'+LIVE.brief():''));$('aiStart').hidden=false}
