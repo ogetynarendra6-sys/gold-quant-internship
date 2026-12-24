@@ -1,6 +1,22 @@
 {
-"updated": "2026-12-24T17:29:33+00:00",
+"updated": "2026-12-24T18:07:30+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798134835,
+"title": "GBP/USD Price Forecast — GBPUSD (1.2819) 1.2950 Upside Target on 0.51% Rally and 83% BoE Hike Odds",
+"src": "TradingNEWS",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGd6eV9IcjlsUlFWQ3dQUFJLMnNYZWlwbDA1UXpJLXdMWnROUGVVRjhmX1ljRmRRU3l0ZmxubFFPb2dCdUl3Nk1TZmVhTzBKVi1yOXdyR3BvR05hekppY2FkeVdJcEFacXdEaW9KRG5iTHJqS0NOOUF0elQ2Y1liZUZxMEhCU0ZnVEN4YnB2SnpwWkJZa3l1cWY4YlNfYjJBUVg5WVdFM2JRNW9WNWs5Q3hBN2ttWXpIYTBCa1VYeGs0QVRrbjZLRjhLLXZMMHIyNkdQbC1zLWtJMEtiYVVR?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798133640,
+"title": "Price Increases Kept Pressure on U.S. Consumers in November",
+"src": "The New York Times",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUks2MUdwS1hjR093eUFUNDFLdnNmZmtiT0FmZ1ZfaWltS05NVWtvRm9tZk1tQlc3M0ZrcUVRSEEtTEUzZEZLLW4xeFVRRndrSmhtZEc4d1M0VmlqaE5wbndQLWJTa3lDUC02VmZ4aFJ4OV9TdGNBal9CVTZ2TjJsSzhDU3ZRR0dTVTJlY1F3?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798132933,
@@ -32,12 +48,14 @@
 ]
 },
 {
-"usd": false,
-"t": 1798131268,
-"title": "India's growth remarkably resilient, aim to create up to 5 lakh manufacturing jobs: Chandrasekaran",
-"src": "cfo.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX1VWYXpnQWJ2aDFaZE5UeVhycExBSTJFWGRGRTRFc3lnNFFhNGJvcFl2VEwwWVUyQUxZSnhTa01JbTV6QlRUSDVaWXBqLVJnWDhWTTloWnZwdTFCQkhXR0xvejBoamVqc3VQQW01SElQRUlyS0htbzdaTzRIUWdsblJyM3dSbUZBRUVCWnlOejlIU0NRekJnYlRpUGx4a1dISE9PYVR4cXJtVHNYZDRGeGt4UnR5dkZTTjBKYjlQWk5GS1NSSVZTbURtbG5OOWg4TVNacXlVT1dseWtvVk5MNnZiRk9xSWdWTS1aejk0em_SAfYBQVVfeXFMTi1VcnlnN296QXVYWjRKM1V0WFpGRWVhX1c1M2c0N0hWbGVaT0FCY2ZPWkk5SExTV0RqVzJXRldCMlkxQy1rd2t3Wmw0N3RkOS1PcXMxdVZBdFpudVlwQzV6Z044RmtfWHZsdjZacWh2c2NTcDZ0Y3Y3akxQSDg4U2Z5d3pFam9qT05yclAtWU9waEJYSU0wMUFGQ282dHRUM240M0lzTGFxUG9UbjBrX1g5QW9DUWJNYXRCOWFMZUxmMDdFd0tMUHZXX0ZIaDA2MVNETEZPUkd4c1RKLWJ4NEYxdlNWbkQzcVdERmpVcGVjMjZEcnhn?oc=5",
-"tags": []
+"usd": true,
+"t": 1798130723,
+"title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions.",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
+"tags": [
+"Fed"
+]
 },
 {
 "usd": false,
@@ -48,6 +66,14 @@
 "tags": [
 "Geopolitics"
 ]
+},
+{
+"usd": false,
+"t": 1798130574,
+"title": "US stocks rise in their final, abbreviated day of trading for the week",
+"src": "Newsday",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTNTU0FHc0FXMDcyUnc0ZklVTGU3M3BxeTExRU1rUWNaQ1JUcWdQd2tTVTJhcUFyOEpneGhzMEpsX3pMN2ZEVlVLUEg4UXBQaV9EU2oyeGQtNzZ4UmtzQkE1eGFpXzhxdldWZ2tsblZHQzBsbzNyUjJjekRjZFhTYjlKNUk?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -65,14 +91,6 @@
 "title": "Mortgage Rate Predictions for 2029 and 2030: What Forecasters Expect",
 "src": "Norada Real Estate Investments",
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXdmTUZWUUszWFFJNjM5eUtLaWlKRk51djVwQkxfd2djZnlXaEE2VWw4dW9jV2g3Tm42Z3ZQRlh4OU1HMTBaaTYzWkx1ZmZNcW5vSW5FanFVT2lkMTVyY0Flc2tZOVpBd00zb0wwN25YNmNvQ3dfYm9Cc2c0NlhNMGdJUTdFWjQxd2RqNE9OTm1HdlV0eDJTM08yd3kwMHlpbWZDTVZ6Um1sUQ?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798130130,
-"title": "Mortgage rates today: 30-year and 15-year conventional rates jump ahead of Christmas",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQREM1cm1vQ2JzdzI3VWE5dzNoaFlTY0NBRXpNNFFFU2VZUUs1dFR5aVNTTjJiTjhybFVsY19ZcXgtUm4wcDh4RFZMdjFkb2tUbk05YlJVcy1HeEQ0YzJSTjc3SGJFdjlVdExwRktyNnRxelZwb0FJY3pncXBELTM0bDUzTHVSN2V6ZktEcjdIdl9xcjd1eEFBY2lkdUg2Z1JtcWFaVmZsTW1fTUpTMFdBbGhOb250Z21QYlF0N2NTN3luMXhLSmdxMmVPcVQzV3ROZ0pKVXM1QWc4M0JLMnNxVXVRZG5jRk3SAewBQVVfeXFMTlVab2pUYk5iUDdDWXFORkxZT1pLclBNYmdOVUhHSmZSblg5ZDhnc1FCaVYxTDBESzNuZTVHNElJX2FBbVJfYTJCa3hyNWhUQm1JaWFsOUQ1aFhRRWxQYWdKYndIR0lqZGJaRUhJdFNrSG9aSnpMblBqdjI4d2pYWXlrVVdkakZNRE5XblFDbmh4eHhxWXYtT3F0M24xWHkxT3JWdzR5c2xkMk9IczViN3dSM01iZzRSTk9lLUM0cjRHS0V3T2t3em45LW5HekNqcGdINnlCT2lHR0czN3lyaGg1VDRuSFR1aHhqZXo?oc=5",
 "tags": []
 },
 {
@@ -106,10 +124,10 @@
 },
 {
 "usd": true,
-"t": 1798126380,
-"title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying",
-"src": "Zacks Investment Research",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbThVX1FuSGZGY0R4M3pINWJ5bW1OQ2paakdnOHR2b3ZMNkdQSzZxSHJBcWFaQVFvbDlhd01tWWxaYU9TZzhlVnR3TlpENDVKMXlxQm96Nko0LWRjOG5DUW9iZVdiTUw1ZGVidkRfa3V4V1AzS2ZUdUhCMzcxbXQzQnZucHJGWUptWG15VHluLURBX2g2ZHhGb1pZOTNiWGRT?oc=5",
+"t": 1798126703,
+"title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5",
 "tags": [
 "Fed",
 "Gold price"
@@ -135,10 +153,31 @@
 },
 {
 "usd": true,
-"t": 1798125240,
-"title": "US Treasury sells $90 billion in 4-week bills at 4.165% rate as auction attracts 2.89 times demand",
-"src": "Business Upturn",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSXVfUVJaT01IaTJqTEEwd3JjOWl4WmRLVEI0Q1E3Nm9DMWI4WXQzbnZwdVoyNGJ1QWNOQnpIUTZSbWhIMnIyOGVWT0N6UWRPR3NJSmpLbFRyTVFBblNrOGJXMWlRdTJrOWxIWThmZmxSZ1Zrb2s4YW9QVDVMLVU2UEY3LWw2TTlzWDZPUTFHdnE2c2xBTDh1NWxSckw5T3FlZFZXMXV6SklWMHgzQW5fVWNVaDJselVRc1hSWVhkdzgxLUhHTTFCMi11cVg2SHFrOUx6WFhNeHlnNWQtcHc?oc=5",
+"t": 1798125008,
+"title": "Rupee falls 21 paise to close at 93 against US dollar as weak equities, strong greenback weigh",
+"src": "PSU Watch",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWWNzNl9Wb0NkZHkyb1kyb2FjaHp3TnF0VWEzS2NoRFN4cWs4MmdRbmoteGljb3VuUVVaS2NUbi1zdGpzaGpOTkNsYTdTQmRTTVo0VXdqMTdKd2NjeHNDTVRVa21PRjBHU1oxTFlOWi11cEhTc3V6cnlSU2RWUUdUd1ludWFBMURvbzQtZTlwMnBzOVRSdkIzeFhLWUtwU19yT0J5X3ktdVkxXzBLcGhmeU84dFZnRjBnZUd6Q29xMVN1eWNmS0xsanZhWUU1VUFjb3hR0gHgAUFVX3lxTFBFazFsM3RNNHV4YnBrdU9xYVlOa0NiaGpUZEYzVjRzMzdtb0NlSm1BQTJwb1ZlUE1MVDFRQ0pSdG1yWE1EYUdpa1BhSVFodHNwTUxVOW0tUTdaaFFTc1RhNlBSMzYzMzRjUEJ2bVNMcDlJS3VnblJpekFJY2dVMWdnMnY4Vjk4bm9pQXVmY216SVdtZE5vYmozTzVFVEVhdzE3aUxZY3M3WGZLZkFxUnhsUHB4MEtkcjM5elk4MEJ6ZjhzTFcxZDNtQ1RwWkFuUkJWWTdObDBmMU8xNGN5SFhG?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798125000,
+"title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying",
+"src": "Yahoo Finance Australia",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtN1B0ZGxhYUJpUWZkMDlrQnJGMzhBMGVldWFWUmhJUEc3MTFhNW1kb3BPeWtjZ1RjZnBBaEx2QVJocmtTN2p0ajBTZXY0NWx4QjFZeDdOSlc3LVlfOHZfV0p2MVRZaTduQmhqa3pFbGtDVkUwRlh2VXJNZGpDUjQ?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798124824,
+"title": "Low-Yielding Currencies Struggle Against Dollar Due to High U.S. Treasury Yields -- Market Talk",
+"src": "Moomoo",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHlncF9mNUxiWTdMNmVyaVdKa05XLWozZHg4dy1zblhVMXJodVVfLTZnYXZydEVZX0U5WDQtcjMxS1ZjWThJdkt2anYxRGtBMkpINUtPVy02N2V2Y0pMWjVjak1YTVNvalI5bWhQemM2Rmlkb0p1cTZpTmtwNmQxOHNveUhWakRXR190UnI5djJHVFBHWG1iaVRZWEJMQVJjSzVQWXVrVGQyZw?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -184,25 +223,6 @@
 "Fed",
 "Gold price"
 ]
-},
-{
-"usd": true,
-"t": 1798123200,
-"title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path",
-"src": "Forex Factory",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlhSdzl0TnFMVmtEc182akVIZFpxV2lCdzdyOENIenMwMnVsVE01djhObWZaR3plVVdzWHN3WlBzTVp6OGZHZklEMjhGdU1GOFg2cFNRODN6X0tOaVowa0RKUGJpMlBMVmZTNzFjQ1U5ZXQyb2RadnlJRWE5aUtTZm44dWh0d01URjFqOXVOdUhpY0HSAZgBQVVfeXFMUGVuS3pEQmNiamZONlhFR2l5TUpCcGJrbkM4UmoxalBQSFRRcHdCV0JIQjd4eEZJZTFvV05ZY2J4UnFiM1FJOG53dk5KQ2xVNGkxOUsyUTlFbjl4V0V3SHU2VkVzSDRCZWl0NFVzZ21MTktURFpYZHpNS2hxcnFhcHRJT1N1MWpMQUlrZmdkNEx5STNNUzFPUTQ?oc=5",
-"tags": [
-"Fed",
-"Oil"
-]
-},
-{
-"usd": false,
-"t": 1798122793,
-"title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check",
-"src": "The Globe and Mail",
-"link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQX0paX0g3clJ4enpkR3BrQmhmMDJjLXJDT3BpX3pUWEotSU50TGJhQWZlYk4yY3V1Tk9aRWFTY2pSWWVtZEZCa3JoMk5uWE52YWhzelZ0a1k3OVdIRTJyMkpmWGt5eTVac0ZBZkpsUkhFNXJRcnVDU0lmenJSd2I5Rk5MaE81RzJOdmpzdzA4MHRNTEtpaFd4WUxNNEoyRnl1MktOX3VCMmR4TFpKVGUyRUpEQXlwc29ISDZZMWh4RldDay0wSTRzdlcyc01nOXV5bGdCQU1fSG1nNVA2aTJhV0J4YlR5TEVERWFjelJzZVhRYXA3cWFlZzNNRm11Mm9kNFZibk1LdmZSenE1eEFMVXdiVzBwcFU?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -357,13 +377,12 @@
 },
 {
 "usd": true,
-"t": 1798117693,
-"title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5",
+"t": 1798117496,
+"title": "Deutsche Bank: US Treasury yield curve may steepen in the second half of 2027",
+"src": "富途牛牛",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnpXZWc5eE1WUUNOVWJMWjhiTHk4d2E0bFhGYW4xeTZGbTlnRi1LVnNWS0ZLMXdMM1ptdmtMbVAwRmtWdXlJdDhrRjQ1YXZXclJNaTNkZlFaYVdUVmg4YWxQXy0tNnAyb21SN2IteURKZ0o0aVhPSmpiZUVaX0FLcVMwRXpLNElEUWVsbU5ycFZxWUxaVDQwVk5hXzJldzRhdmc?oc=5",
 "tags": [
-"Fed",
-"Gold price"
+"Dollar"
 ]
 },
 {
@@ -385,27 +404,6 @@
 "tags": [
 "Dollar",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798114380,
-"title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-"src": "Forex Factory",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ080Smc0SnBTd3FETTdGb014RzBhVm0teFhCQWJwbWFfSlVkSV9IaWtXTmxUeVhsWXlSaFdrQjRCbmtnRmFFUDFkY2dCLTJzNll6ZXNPbDB2Qk1QLTVhalF1cUFjb1BLVmt3aWJNSUlhaWR0akQzV1pLdEVzR2p2a0NBSDJ1YU1lSG1jMNIBkgFBVV95cUxNN1pVMmpoVDJQQVZQd1VMLUhQRHpmcDR5WG5LejlKYkhkaGVWZm5LQlFnOVpIRXVnYmpyTV9sak5RcDhtX2FFWnNhWTFVbzJjV296QVJJX0JrS2FTNU90NFMtaUZkdmNWWEF4R0xxY04zZDk5MTJsVTNsYzAtemRoTEVyU0c1Z3hVbFRHM3pfMUZLZw?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798114109,
-"title": "Indonesian Rupiah Edges Up to 18,430 per US Dollar",
-"src": "JournalArta",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFRrVjVsWUpUUmRSRzlacjRVaGI3VkJ6VkF5Zkt4c2tFUENQMWtPTzN1MkotQ3B0MHlnbktOVC1EdTZ5RnBJR1htbzRkdnlNNVhfb1diU1c1aUNNNHIyR0xlaVBWWHRZaTZvSHRiM18xekE0WUxmdU9IRG1oS3kyZjVfNEY2aV9ZUTlicXZOTVhqYWc?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
