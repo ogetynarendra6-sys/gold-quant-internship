@@ -21,15 +21,14 @@
   }
   const say = (t) => { $('msg').hidden = !t; $('msg').textContent = t; };
   const nextOpen = () => { let t = Math.ceil(nowS() / 300) * 300; for (let i = 0; i < 2100 && !E.isOpen(t); i++) t += 300; return t; };
-  const spare = () => feed.ok && feed.source === 'backup'; // the main feed is down: a gold token's price, seen $25 away from the main one
-  function status() { const open = E.isOpen(nowS()), ok = open && feed.ok && feed.fresh(); $('spare').hidden = !spare(); $('live').className = 'live' + (ok && !spare() ? ' on' : ''); $('live').lastElementChild.textContent = !open ? 'Market closed' : ok ? (spare() ? 'Backup price' : 'Live') : feed.ok ? 'Reconnecting' : 'Connecting'; }
+  function status() { const open = E.isOpen(nowS()), ok = open && feed.ok && feed.fresh(); $('live').className = 'live' + (ok ? ' on' : ''); $('live').lastElementChild.textContent = !open ? 'Market closed' : ok ? 'Live' : feed.ok ? 'Reconnecting' : 'Connecting'; }
   const put = (id, h) => { const e = $(id); if (e._h !== h) e.innerHTML = e._h = h; };
   const first = (t) => t.match(/^.*?\.(?=\s|$)/)[0]; // the hero needs one sentence, the map has the rest
   function hero() {
     if (!R) return; const c = price(), open = E.isOpen(nowS());
     const a = answer();
     put('h', open ? esc(a.title) : 'Gold is closed');
-    put('s', open ? `<b>${M(c)}</b> now${spare() ? ' (backup price)' : ''}. ${esc(first(a.text))}` : `Last price <b>${M(c)}</b>. ${first(closedText())}`); panel();
+    put('s', open ? `<b>${M(c)}</b> now. ${esc(first(a.text))}` : `Last price <b>${M(c)}</b>. ${first(closedText())}`); panel();
     const d = open && a.state !== 'watch' ? a.side : 0; if (ribbon.key !== lastBar + '/' + d) { ribbon.key = lastBar + '/' + d; ribbon(feed.m5, d); } // the big arrow says the same as the headline
   }
 
@@ -173,12 +172,12 @@
   const frames = (all) => ['h1', 'm15', 'm5'].map((k) => { const q = R.tf[k], W = words(q, look(q, price(), k)), s = side200(k); return `- **${TFN[k]}:** ${s ? (s > 0 ? 'above' : 'below') + ' the blue MA 200' : 'no MA 200 yet'}. ${W.pa}${all ? ` ${W.sr.replace('\n', ' ')} Liquidity: ${W.liq} Levels: ${W.lev}` : ''}`; }).join('\n');
   window.liveChat = {
     questions: ['Up or down?', 'Can I enter now?', 'How do 1H, 15m and 5m look?', 'Big US news?'],
-    brief() { if (!R) return loading; const a = answer(); return `${spare() ? '**Backup price: do not trade from these levels or this arrow.**\n' : ''}${side()}\n\n**${E.isOpen(nowS()) ? a.title : 'Gold is closed'}.** ${E.isOpen(nowS()) ? a.text : closedText()}`; },
+    brief() { if (!R) return loading; const a = answer(); return `${side()}\n\n**${E.isOpen(nowS()) ? a.title : 'Gold is closed'}.** ${E.isOpen(nowS()) ? a.text : closedText()}`; },
     answer(i) {
       if (!R) return loading; const a = answer(), open = E.isOpen(nowS());
       return i === 0 ? this.brief() : i === 1 ? `**${open ? a.title : 'Gold is closed'}.** ${open ? a.text : closedText()}\n\nMost Asia trades lose: 42 of 100 made money in past tests. Demo account only.` : i === 2 ? frames() + '\n\nThis describes the chart. It is not an entry.' : calendar();
     },
-    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}${spare() ? ' (BACKUP PRICE from a gold token, because the main feed is down. It can sit $20 or more away from the broker price, so its levels, arrow and entry must not be used for a trade. Say this in every answer about price, direction or entry)' : ''}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON EACH TIMEFRAME (they describe the chart, tested alone as an entry they lost money). The visitor is looking at ${TFN[tf]}:\n${frames(true)}\nFINAL ARROW (a guess, never an entry):\n${text('final')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
+    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}${feed.source === 'backup' ? ' (backup feed, a gold token: it can sit $20 or more away from the broker price, say so when you give a price)' : ''}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON EACH TIMEFRAME (they describe the chart, tested alone as an entry they lost money). The visitor is looking at ${TFN[tf]}:\n${frames(true)}\nFINAL ARROW (a guess, never an entry):\n${text('final')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
   };
 
   fetch('live-stats.json?v=20261224g').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});

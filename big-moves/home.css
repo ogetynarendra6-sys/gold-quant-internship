@@ -38,4 +38,3 @@ footer{background:var(--gold);padding:26px 0 92px;font-weight:600;font-size:15px
 .odds{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 28px;border:1.5px solid var(--line);border-radius:14px;padding:14px 20px;margin-bottom:12px}.odds b{display:block;font-size:18px}.odds span{font-size:16px}
 .mood{grid-template-columns:repeat(2,1fr);margin:22px 0 0;gap:24px}.mood b{display:block}.mood span{font-size:16px;color:var(--mut)}
 @media(max-width:760px){.odds{grid-template-columns:1fr;padding:14px 16px}.steps{grid-template-columns:1fr;gap:8px}.steps li{padding:12px 14px}.mood{grid-template-columns:1fr;gap:14px}.ans{padding:16px 18px;font-size:18px}}
-.spare{margin:0 0 12px;padding:12px 14px;border:2px solid var(--dn);border-radius:10px;background:#fff1f0;color:var(--ink);line-height:1.45}.spare[hidden]{display:none}
