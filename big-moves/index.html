@@ -17,8 +17,8 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=20261224f">
-<link rel="stylesheet" href="chat.css?v=20261224f">
+<link rel="stylesheet" href="home.css?v=20261224g">
+<link rel="stylesheet" href="chat.css?v=20261224g">
 </head>
 <body>
 <header class="hero"><canvas id="rib" aria-hidden="true"></canvas><div class="w">
@@ -30,6 +30,7 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
   <div class="top"><h2 id="t">Live gold map</h2><div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="h1">1H</button><button data-k="m15">15m</button><button data-k="m5" aria-pressed="true">5m</button></div></div>
   <div class="pick" id="pick" role="group" aria-label="Indicators on the chart"></div>
   <div id="chart"><div class="lg" id="lg"></div><div class="msg" id="msg">Loading live gold candles...</div></div>
+  <p class="final" id="final"></p>
   <ul class="reads" id="reads"></ul>
   <p class="own">These show what is on the chart now. They are not buy or sell signals. Tested alone as an entry, with a $6 stop and a $12 target, they lost money.</p>
   <div id="map"><h3>What to do at this hour</h3><div class="ans" id="ans" aria-live="polite"><strong>WAIT</strong><span>Reading the live candles.</span></div><div class="odds" id="odds"></div>
@@ -40,14 +41,14 @@ if(/^#(answer|impact|today|proof)$/.test(location.hash))location.replace('detail
 </main>
 <footer><div class="w">For study on a demo account, not trading advice. The Asia rule was tested on 807 evenings (2011 to mid 2018, and April 2025 to December 2026): 42% made money. It was picked after seeing those years, so it is not proven. <a href="details.html">See the research</a>. Built by Narendra Ogety. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
-<script src="engine.js?v=20261224f"></script>
-<script src="feed.js?v=20261224f"></script>
-<script src="overlay.js?v=20261224f"></script>
-<script src="news.js?v=20261224f"></script>
-<script src="sessionrule.js?v=20261224f"></script>
-<script src="daymap.js?v=20261224f"></script>
-<script src="ribbon.js?v=20261224f"></script>
-<script src="home.js?v=20261224f"></script>
-<script src="chat.js?v=20261224f"></script>
+<script src="engine.js?v=20261224g"></script>
+<script src="feed.js?v=20261224g"></script>
+<script src="overlay.js?v=20261224g"></script>
+<script src="news.js?v=20261224g"></script>
+<script src="sessionrule.js?v=20261224g"></script>
+<script src="daymap.js?v=20261224g"></script>
+<script src="ribbon.js?v=20261224g"></script>
+<script src="home.js?v=20261224g"></script>
+<script src="chat.js?v=20261224g"></script>
 </body>
 </html>
