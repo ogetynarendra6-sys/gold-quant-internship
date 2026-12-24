@@ -1,4 +1,4 @@
-// The home page: the Main map (1H side, 15m setup, 5m entry, one arrow), and one yes or no about today's US news. All the detail is on details.html.
+// The home page: the Main map (one answer for the Asia, US and other hours), and one yes or no about today's US news. All the detail is on details.html.
 (function () {
   const E = window.GoldEngine, $ = (id) => document.getElementById(id), esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
@@ -6,7 +6,7 @@
   const nowS = () => Date.now() / 1000, M = (x) => '$' + Math.round(x).toLocaleString('en-US'), at = (t, o) => new Date(t * 1000).toLocaleString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', ...o });
   const UP = '#0c7a3d', DN = '#c81e1e', FLAT = '#53617a', still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const NAME = { pa: 'Price action', sr: 'Support & resistance', liq: 'Liquidity', lev: 'Levels', vol: 'Volume', delta: 'Delta', heat: 'Order heatmap' }, HEAT = 0.1; // the heatmap has no past to test, so it counts only when it is chosen
-  const chart = window.GoldChart($('chart'), () => tz), ribbon = window.GoldRibbon($('rib')), feed = window.GoldFeed(onFeed), on = new Set(), map = window.MainMap(() => { if (R) { hero(); news(); if (mapOn) draw(false); } });
+  const chart = window.GoldChart($('chart'), () => tz), ribbon = window.GoldRibbon($('rib')), feed = window.GoldFeed(onFeed), on = new Set(), map = window.DayMap(() => tz, () => { if (R) { hero(); news(); } });
   let R = null, book = null, tf = 'm5', lastBar = 0, stats = null, run = 0, zoomed = '', keep = { S: [], range: [0, 0] }, pickedNews = null, bookAt = 0, tickAt = 0, busyUntil = 0, mapOn = true, shown = ''; // mapOn: the Main map, off when single indicators are looked at
 
   // ---------- the arrow: the chosen reads, each by its weight. Nothing chosen means all of them ----------
@@ -32,44 +32,51 @@
   const put = (id, h) => { const e = $(id); if (e._h !== h) e.innerHTML = e._h = h; };
   function hero() {
     if (!R) return; const c = price(), v = { d: trend() }, open = E.isOpen(nowS());
-    const a = answer(); if (!a) return;
-    put('h', open ? TITLE(a) : 'Gold is closed right now');
-    put('s', open ? `<b>${M(c)}</b> now. ${esc(a.next)}` : `Last price <b>${M(c)}</b>. Opens ${at(nextOpen(), { weekday: 'long' })}.`); if (mapOn) panel();
+    const a = answer();
+    put('h', open ? esc(a.title) : 'Gold is closed right now');
+    put('s', open ? `<b>${M(c)}</b> now. ${esc(a.text)}` : `Last price <b>${M(c)}</b>. ${closedText()}`); if (mapOn) panel();
     if (ribbon.key !== lastBar + '/' + v.d) { ribbon.key = lastBar + '/' + v.d; ribbon(feed.m5, v.d); }
   }
 
-  // ---------- the Main map: 1H side, 15m setup, 5m entry, one answer ----------
-  
-  const bigNews = () => { const W = window.newsWeek && window.newsWeek(), n = nowS(); return W ? W.filter((x) => x.hi && x.ts / 1000 > n - 900).map((x) => ({ t: x.ts / 1000, name: "Big US news, " + plain(x) + ",", x })).sort((a, b) => a.t - b.t)[0] || null : null; };
-  const answer = () => map.answer(feed.m5[feed.m5.length - 1], bigNews()), trend = () => { const a = map.get(); return a ? a.now.h1 : 0; };
-  const P1 = (x) => '$' + x.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  const TITLE = (a) => (a.state === 'enter' ? (a.side > 0 ? 'Buy setup now' : 'Sell setup now') : a.state === 'ready' ? (a.side > 0 ? 'Get ready to buy' : 'Get ready to sell') : 'Wait, no entry yet');
+  // ---------- the Main map: what to do in this part of the day ----------
+  const bigNews = () => { const W = window.newsWeek && window.newsWeek(), n = nowS(); return W ? W.filter((x) => x.hi && x.ts / 1000 > n).map((x) => ({ t: x.ts / 1000, x })).sort((a, b) => a.t - b.t)[0] || null : null; };
+  const answer = () => map.answer(feed.m5[feed.m5.length - 1]), trend = () => map.trend(), P1 = E.money;
+  const span = (a, h) => `${at(a)} to ${at(a + h * 3600)}`;
   function panel() {
-    const a = answer(); if (!a) return; const open = E.isOpen(nowS()), K = ['Price action', 'Levels', 'Volume', 'Buying and selling'], go = a.state === 'enter', tag = (d, t) => `<strong class="${cl(d)}">${ar(d)} ${t}</strong>`, p1 = P1;
-    put('t', `Main map <small>(1H) (15m) (5m)</small>`);
-    $('ans').className = 'ans ' + (open && go ? (a.side > 0 ? 'buy' : 'sell') : open && a.state === 'ready' ? 'ready' : '');
-    put('ans', `<strong>${open ? { enter: a.side > 0 ? '▲ BUY' : '▼ SELL', ready: 'GET READY' }[a.state] || 'WAIT' : 'CLOSED'}</strong><span>${open ? (go ? '1H, 15m and 5m agree. Always place the stop. Demo account only.' : esc(a.next)) : `Opens ${at(nextOpen(), { weekday: 'long' })}.`}</span>` + (go && open ? `<dl><div><dt>Entry</dt><dd>${p1(a.trade.entry)}</dd></div><div><dt>Stop, ${p1(a.trade.risk)} away</dt><dd>${p1(a.trade.stop)}</dd></div><div><dt>Target, ${p1(a.trade.risk * 2)} away</dt><dd>${p1(a.trade.target)}</dd></div></dl>` : ''));
-    put('steps', `<li><b>1H</b>${tag(a.h1, a.h1 > 0 ? 'Look for buys only' : 'Look for sells only')}<span>Price is ${a.h1 > 0 ? 'above' : 'below'} the 1H 200 average, ${M(a.line)}.</span></li>`
-      + `<li><b>15m</b>${tag(a.lead, a.lead ? `${a.count} of 4 point ${a.lead > 0 ? 'up' : 'down'}` : 'No side yet')}<span class="four">${K.map((k, i) => `<em class="${cl(a.four[i])}">${ar(a.four[i])} ${k}</em>`).join('')}</span></li>`
-      + `<li><b>5m</b>${a.trade ? tag(a.side, go ? 'Entry is on' : 'Already started') : a.ready ? tag(a.ready, `Close ${a.ready > 0 ? 'above' : 'below'} ${p1(a.trigger)}`) : '<strong>No entry yet</strong>'}<span>${a.trade ? `Entry ${p1(a.trade.entry)}, stop ${p1(a.trade.stop)}, target ${p1(a.trade.target)}.` : a.ready ? 'That close is the entry.' : 'Opens only when 1H and 15m agree.'}</span></li>`);
-    const d = map.dollar(), D = d == null ? 0 : Math.abs(d) < 0.03 ? 0 : Math.sign(d), w = book, B = w ? (Math.abs(w.ratio) < 0.1 ? 0 : Math.sign(w.ratio)) : 0, n = bigNews(), done = a.done.slice(-5);
-    put('mood', `<li><b>Big players</b><span>${w ? `${B ? `More ${B > 0 ? 'buy' : 'sell'} orders are waiting.` : 'Buy and sell orders are about equal.'} ${w.wallBid ? `Biggest buy order ${M(w.wallBid.p)}.` : ''} ${w.wallAsk ? `Biggest sell order ${M(w.wallAsk.p)}.` : ''}` : 'Waiting for the order book.'}</span></li>`
-      + `<li><b>US dollar</b><span>${d == null ? 'No live dollar price right now.' : D ? `${D > 0 ? 'Up' : 'Down'} ${Math.abs(d).toFixed(2)}% in the last hour. That usually ${D > 0 ? 'pulls gold down' : 'lifts gold'}.` : 'Flat in the last hour.'}</span></li>`
-      + `<li><b>US news</b><span>${n ? `Next big one: ${esc(plain(n.x))}, ${at(n.t, { weekday: 'short' })}. No entries 15 minutes before and after.` : 'No big US news left this week.'}</span></li>`
-      + `<li><b>Last ${done.length || ''} signals</b><span>${done.length ? `${done.filter((x) => x.R > 0).length} right, ${done.filter((x) => x.R <= 0).length} wrong. Last one: ${done[done.length - 1].side > 0 ? 'buy' : 'sell'} at ${M(done[done.length - 1].entry)}, ${{ target: 'reached the target', stop: 'hit the stop', time: 'ran out of time' }[done[done.length - 1].hit]}.` : 'None in the last days.'}</span></li>`);
-    const key = [a.state, a.side, a.h1, a.trigger].join(); if (key !== shown) { shown = key; draw(true); }
+    const a = answer(), open = E.isOpen(nowS()), go = open && a.state === 'enter', live = open && a.trade, w = a.w, e = a.eve, c = price(), li = (k, on, name, time, body) => `<li${on ? ' class="now"' : ''}><b>${name}</b>${on ? '<em>Now</em>' : ''}<strong>${time}</strong>${body}</li>`;
+    $('ans').className = 'ans ' + (go ? (a.side > 0 ? 'buy' : 'sell') : open && a.state === 'ready' ? 'ready' : '');
+    put('ans', `<strong>${!open ? 'CLOSED' : { enter: a.side > 0 ? '▲ BUY' : '▼ SELL', ready: 'GET READY', watch: 'WATCH ONLY', running: 'TOO LATE' }[a.state] || 'WAIT'}</strong><span>${open ? esc(a.text) : closedText()}</span>`
+      + (live ? `<dl><div><dt>Entry</dt><dd>${P1(a.trade.entry)}</dd></div><div><dt>Stop, ${P1(a.trade.risk)} away</dt><dd>${P1(a.trade.stop)}</dd></div><div><dt>Target, ${P1(a.trade.risk * 3)} away</dt><dd>${P1(a.trade.target)}</dd></div></dl>` : ''));
+    // how often it is wrong, always next to the signal
+    const N = a.done.filter((x) => !x.skip && x.box && (!x.trade || !x.trade.open)), T = N.filter((x) => x.trade), won = T.filter((x) => x.trade.R > 0).length;
+    put('odds', `<div><b>Most of these trades lose</b><span>In past tests 42 of 100 Asia trades made money and 58 lost. A win paid about twice what a loss cost. Ten losses in a row happened.</span></div>`
+      + `<div><b>${N.length ? `Last ${N.length} evenings on these prices` : 'Recent evenings'}</b><span>${N.length ? `<i class="up">${won} won</i>, <i class="dn">${T.length - won} lost</i>, ${N.length - T.length} had no trade.` : 'No finished evening in the live prices yet.'}</span></div>`
+      + `<div><b>Demo account only</b><span>This is a study, not advice. It has not been proven with real money.</span></div>`);
+    // the three parts of the day; a part that is over shows its next date
+    const n = nowS(), A = w.k === 'asia' ? w.asia : map.next('asia', n), U = w.k === 'us' ? w.us : map.next('us', n), day = (t) => (t - n > 43200 ? { weekday: 'short' } : {}), when = (t) => (t ? at(t, day(t)) + ' to ' + at(t + 10800) : 'Closed');
+    const drift = e.drift && n < w.asia + 10800 && !e.skip, d = -e.drift;
+    put('steps', li('asia', open && w.k === 'asia', 'Asia', when(A), drift ? `<span>Gold went <i class="${cl(e.drift)}">${e.drift > 0 ? 'up' : 'down'} ${M(Math.abs(e.to - e.from))}</i> before the open, so only a <i class="${cl(d)}">${d > 0 ? 'buy' : 'sell'}</i> counts.${e.box && n >= w.asia ? ` Box: ${M(e.box.lo)} to ${M(e.box.hi)}.` : ''}</span>` : '<span>The only hours with an entry. The arrow comes when a 5m candle closes outside the first 30 minutes, against the earlier move.</span>')
+      + li('us', open && w.k === 'us', 'US', when(U), a.us ? `<span>Price began in the ${a.us.edge > 0 ? 'top quarter' : a.us.edge < 0 ? 'bottom quarter' : 'middle'} of its last 12 hours, and the 1H trend is ${trend() > 0 ? 'up' : 'down'}. ${a.us.side ? 'They agree.' : 'They do not agree.'}</span>` : '<span>The biggest moves, but no entry rule held up. The map shows a lean, to watch and learn.</span>')
+      + li('other', open && w.k === 'other', 'All other hours', 'Wait', '<span>London and the quiet hours. No entry rule has been solid enough here yet.</span>'));
+    const D0 = map.dollar(), D = D0 == null ? 0 : Math.abs(D0) < 0.03 ? 0 : Math.sign(D0), B0 = book, B = B0 ? (Math.abs(B0.ratio) < 0.1 ? 0 : Math.sign(B0.ratio)) : 0, x = bigNews(), h = trend();
+    put('mood', `<li><b>1H trend</b><span>${h ? `Price is ${h > 0 ? 'above' : 'below'} the 1H 200 average, ${M(map.line())}. The bigger trend is ${h > 0 ? 'up' : 'down'}.` : 'Reading the chart.'}</span></li>`
+      + `<li><b>Big players</b><span>${B0 ? `${B ? `More ${B > 0 ? 'buy' : 'sell'} orders are waiting.` : 'Buy and sell orders are about equal.'} ${B0.wallBid ? `Biggest buy order ${M(B0.wallBid.p)}.` : ''} ${B0.wallAsk ? `Biggest sell order ${M(B0.wallAsk.p)}.` : ''}` : 'Waiting for the order book.'}</span></li>`
+      + `<li><b>US dollar</b><span>${D0 == null ? 'No live dollar price right now.' : D ? `${D > 0 ? 'Up' : 'Down'} ${Math.abs(D0).toFixed(2)}% in the last hour. That usually ${D > 0 ? 'pulls gold down' : 'lifts gold'}.` : 'Flat in the last hour.'}</span></li>`
+      + `<li><b>US news</b><span>${x ? `Next big one: ${esc(plain(x.x))}, ${at(x.t, { weekday: 'short' })}. Expect a bigger move, either way.` : 'No big US news left this week.'}</span></li>`);
+    const key = [a.mode, a.state, a.side, a.trigger, a.eve.box && a.eve.box.done].join(); if (key !== shown) { shown = key; draw(true); }
   }
-  function mapShapes(V, c) { // everything the trade needs, each with its timeframe in brackets
-    const a = answer(), S = [], add = (k, o) => S.push({ k, ...o }), o = map.get(), seen = [c]; if (!a || !o) return { S, range: [c, c], pts: null };
-    const near = o.known.concat(o.now.zone ? [{ p: o.now.zone.hi, name: 'Top of busy zone' }, { p: o.now.zone.lo, name: 'Bottom of busy zone' }] : []), reach = (o.now.stop || 10) * 3;
-    for (const d of [1, -1]) { const x = near.filter((l) => (l.p - c) * d > 1 && Math.abs(l.p - c) < reach).sort((p, q) => Math.abs(p.p - c) - Math.abs(q.p - c))[0]; if (x) { add('line', { p: x.p, color: FLAT, w: 1.5, dash: [6, 5], text: `(15m) ${x.name} ${M(x.p)}` }); seen.push(x.p); } }
+  const closedText = () => { const t = map.next('asia', nowS()); return `Gold opens ${at(nextOpen(), { weekday: 'long' })}.${t ? ` The next Asia hours with a possible entry are ${at(t, { weekday: 'long', month: 'short', day: 'numeric' })}.` : ''}`; };
+  function mapShapes(V, c) { // the box, the entry, the stop and the target, and where each part of the day starts
+    const a = answer(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [c], w = a.w, b = a.eve.box, n = nowS();
+    for (const [t, text] of [[w.asia, 'Asia'], [w.asia + 10800, 'Asia ends'], [w.us, 'US'], [w.us + 10800, 'US ends']]) if (t < n + (innerWidth < 600 ? 6600 : 13800)) add('vline', { t, text }); // later than that is off the chart
+    if (b && n < w.asia + 21600) { add('zone', { back: 1, lo: b.lo, hi: b.hi, t: w.asia, t1: w.asia + 10800, color: '#c98f00', text: innerWidth < 600 ? '' : `Box ${M(b.lo)} to ${M(b.hi)}` }); seen.push(b.lo, b.hi); }
     if (a.trade) { const x = a.trade; add('zone', { back: 1, lo: Math.min(x.entry, x.target), hi: Math.max(x.entry, x.target), t: x.t, color: UP }); add('zone', { back: 1, lo: Math.min(x.entry, x.stop), hi: Math.max(x.entry, x.stop), t: x.t, color: DN });
-      for (const [p, color, text] of [[x.entry, '#0b1b33', '(5m) Entry'], [x.stop, DN, 'Stop'], [x.target, UP, 'Target']]) { add('line', { p, t: x.t, color, w: 2.5, right: 1, text: `${text} ${P1(p)}` }); seen.push(p); } }
-    else if (a.trigger) { add('line', { p: a.trigger, color: a.side > 0 ? UP : DN, w: 2.5, right: 1, text: `(5m) ${a.side > 0 ? 'Buy above' : 'Sell below'} ${P1(a.trigger)}` }); seen.push(a.trigger); }
-    if (Math.abs(a.line - c) < reach) { add('line', { p: a.line, color: '#1553e0', w: 2, dash: [10, 6], text: `(1H) 200 average ${M(a.line)}` }); seen.push(a.line); }
-    const B = ema(feed.m5, 200), blue = B[B.length - 1]; if (Math.abs(blue - c) < reach * 3) seen.push(blue); // the thick blue 200 line stays in view
-    const d = a.side || a.h1, end = a.trade ? a.trade.target : c + d * (o.now.stop || 10) * (a.ready ? 2 : 1.2); seen.push(end, c - d * 5);
-    return { S, range: [Math.min(...seen), Math.max(...seen)], d, end, strong: !!a.trade, text: a.trade ? (a.side > 0 ? 'Buy' : 'Sell') : a.ready ? `(1H) (15m) ${a.ready > 0 ? 'up' : 'down'}, wait for (5m)` : `(1H) ${d > 0 ? 'up' : 'down'}, wait` };
+      for (const [p, color, text] of [[x.entry, '#0b1b33', 'Entry'], [x.stop, DN, 'Stop'], [x.target, UP, 'Target']]) { add('line', { p, t: x.t, color, w: 2.5, right: 1, text: `${text} ${P1(p)}` }); seen.push(p); } }
+    else if (a.trigger) { add('line', { p: a.trigger, color: a.side > 0 ? UP : DN, w: 2.5, right: 1, text: `${a.side > 0 ? 'Buy above' : 'Sell below'} ${P1(a.trigger)}` }); seen.push(a.trigger); }
+    if (a.us) for (const [p, text] of [[a.us.hi, '12 hour high'], [a.us.lo, '12 hour low']]) if (Math.abs(p - c) < 80) { add('line', { p, color: FLAT, w: 1.5, dash: [6, 5], text: `${text} ${M(p)}` }); seen.push(p); }
+    const L = ema(feed.m5, 200), blue = L[L.length - 1], u = R.tf.m15.atr; if (Math.abs(blue - c) < u * 9) seen.push(blue); // the thick blue 200 line stays in view
+    const d = a.side, end = a.trade ? a.trade.target : c + d * u * 1.5; seen.push(end, c - u, c + u);
+    return { S, range: [Math.min(...seen), Math.max(...seen)], d, end, strong: a.state === 'enter', text: a.trade ? (a.state === 'enter' ? (d > 0 ? 'Buy' : 'Sell') : 'Too late to enter') : a.state === 'ready' ? `Wait for the close ${d > 0 ? 'above' : 'below'}` : `Lean ${d > 0 ? 'up' : 'down'}, watch only` };
   }
 
   // ---------- chart ----------
@@ -96,13 +103,14 @@
     if (!animate || still || document.hidden) arrow(1); else { busyUntil = t0 + 700; const step = (n) => { if (me !== run) return; const u = Math.min(1, (n - t0) / 650); arrow(1 - (1 - u) ** 3); if (u < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
     buttons();
   }
-  function arrow(grown) { // from the live price to the next level; it grows after a click
-    const m = mapOn ? keep : null, v = m ? { d: m.d || 0, s: m.strong ? 1 : 0 } : read([...on]), c = price(), end = m ? m.end ?? c : v.d ? goal(v.d) : c, T = keep.T, n = (T.length - 1) * 0.8, k = Math.max(1, Math.round(grown * n)), pts = []; for (let i = 0; i <= k; i++) { const z = Math.min(1, i / n); pts.push([T[i], c + (end - c) * z * z * (3 - 2 * z)]); }
+  function arrow(grown) { // from the live price to the next level; it grows after a click. No side on the Main map means no arrow
+    const m = mapOn ? keep : null; if (m && !m.d) return chart.shapes(keep.S, keep.range);
+    const v = m ? { d: m.d || 0, s: m.strong ? 1 : 0 } : read([...on]), c = price(), end = m ? m.end ?? c : v.d ? goal(v.d) : c, T = keep.T, n = (T.length - 1) * 0.8, k = Math.max(1, Math.round(grown * n)), pts = []; for (let i = 0; i <= k; i++) { const z = Math.min(1, i / n); pts.push([T[i], c + (end - c) * z * z * (3 - 2 * z)]); }
     chart.shapes(keep.S.concat({ k: 'arrow', pts: pts.length > 3 ? [...pts.slice(0, -2), pts[pts.length - 1]] : pts, color: v.d > 0 ? UP : v.d < 0 ? DN : FLAT, w: v.s > 0.35 ? 11 : 8, dash: m && !m.strong ? [14, 10] : null, text: grown === 1 && v.d ? (m ? m.text : `Next ${M(end)}`) : '' }), [Math.min(keep.range[0], end), Math.max(keep.range[1], end)]);
   }
   function buttons() {
     const v = read([...on]), names = on.size > 2 ? `${on.size} indicators together` : [...on].map((k) => NAME[k]).join(' + ') || 'Everything together', f = document.activeElement && document.activeElement.closest && document.activeElement.closest('#pick button');
-    if (!mapOn) put('t', `${esc(names)}: <span class="${cl(v.d)}">${ar(v.d)} ${v.d > 0 ? 'up' : v.d < 0 ? 'down' : 'sideways'}</span>`);
+    put('t', mapOn ? 'Main map' : `${esc(names)}: <span class="${cl(v.d)}">${ar(v.d)} ${v.d > 0 ? 'up' : v.d < 0 ? 'down' : 'sideways'}</span>`);
     put('pick', `<button data-k="" aria-pressed="${mapOn}">Main map</button>` + Object.keys(NAME).map((k) => { const d = read([k]).d, no = k === 'heat' && !book; return `<button data-k="${k}" aria-pressed="${on.has(k)}"${no ? ' disabled title="Waiting for live orders"' : ''}>${esc(NAME[k])}<i class="${cl(d)}">${ar(d)}</i></button>`; }).join(''));
     if (f && !$('pick').contains(document.activeElement)) { const b = $('pick').querySelector(`[data-k="${f.dataset.k}"]`); if (b) b.focus({ preventScroll: true }); }
     for (const b of $('tf').children) b.setAttribute('aria-pressed', b.dataset.k === tf);
@@ -138,6 +146,6 @@
   }
   $('ns').onclick = (e) => { const b = e.target.closest('button'); if (b) { pickedNews = +b.dataset.t; news(); const f = $('ns').querySelector(`[data-t="${pickedNews}"]`); if (f) f.focus({ preventScroll: true }); } };
 
-  fetch('live-stats.json?v=20261223n').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
+  fetch('live-stats.json?v=20261224a').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
   const refresh = () => { status(); hero(); news(); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
 })();

@@ -37,7 +37,7 @@ window.GoldChart = function (box, tzOf) {
       if (layer) for (const s of shapes) if (s.k === 'zone' && s.text) label1(s.text, 4, (Y(s.hi) + Y(s.lo)) / 2, 'left', s.color);
       for (const s of shapes) {
         if ((s.back ? 0 : 1) !== layer) continue;
-        if (s.k === 'zone') { const a = Y(s.hi), b = Y(s.lo); if (a == null) continue; const x = Math.max(0, X(s.t) || 0); g.fillStyle = rgba(s.color, 0.13); g.fillRect(x, a, W - x, Math.max(3, b - a)); }
+        if (s.k === 'zone') { const a = Y(s.hi), b = Y(s.lo); if (a == null) continue; const x = Math.max(0, X(s.t) || 0); g.fillStyle = rgba(s.color, 0.13); g.fillRect(x, a, (s.t1 ? Math.min(W, X(s.t1) ?? W) : W) - x, Math.max(3, b - a)); }
         else if (s.k === 'line') { const y = Y(s.p); if (y == null) continue; const x = s.t == null ? 0 : Math.max(0, X(s.t) || 0); g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash || []); g.beginPath(); g.moveTo(x, y); g.lineTo(W, y); g.stroke(); g.setLineDash([]); if (s.text) label1(s.text, s.right ? W - 4 : 4, y, s.right ? 'right' : 'left', s.color); }
         else if (s.k === 'seg') { const x0 = X(s.t0), x1 = X(s.t1), y0 = Y(s.p0), y1 = Y(s.p1); if (x0 == null || y0 == null || y1 == null) continue; g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash || []); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.setLineDash([]); }
         else if (s.k === 'vline') { const x = X(s.t); if (x == null || x < 0 || x > W) continue; g.strokeStyle = '#a9b4c2'; g.lineWidth = 1; g.setLineDash([3, 4]); g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); g.setLineDash([]); label(s.text, x + 3, 12, '#5a6779'); }

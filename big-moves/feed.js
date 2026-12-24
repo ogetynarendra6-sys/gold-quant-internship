@@ -23,7 +23,7 @@ window.GoldFeed = function (on) {
     if (loading) return; loading = true;
     try {
       let m5, h1;
-      try { [m5, h1] = await Promise.all([main('5m', 12), main('1h', 45)]); if (m5.length < 1000 || h1.length < 210) throw new Error('short history'); S.source = 'main'; }
+      try { [m5, h1] = await Promise.all([main('5m', 17), main('1h', 45)]); if (m5.length < 1000 || h1.length < 210) throw new Error('short history'); S.source = 'main'; }
       catch (e) { [m5, h1] = await Promise.all([spare('5m', 4), spare('1h', 1)]); S.source = 'backup'; S.book = null; }
       S.m5 = m5; S.h1 = h1; S.ok = m5.length > 0; S.at = Date.now(); applyFlow(); on('history', S);
     } catch (e) { S.ok = S.m5.length > 0; on('error', S); } finally { loading = false; }
