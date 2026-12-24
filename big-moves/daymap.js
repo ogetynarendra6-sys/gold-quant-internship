@@ -13,13 +13,20 @@ window.DayMap = function (tzOf, onChange) {
   S.update = (a, h1) => { m5 = a; const L = E.ema(h1, 200); line = h1.length < 210 ? null : L[L.length - 1]; E5 = R.evenings(m5, E); };
   S.trend = () => (line == null || !m5.length ? 0 : Math.sign(m5[m5.length - 1].c - line));
   S.line = () => line;
+  // London: 3 hours from 8:00 in London. No entry rule held up there, so it is only for watching
+  const LON = 3 * 3600, london = (d) => E.sessions(d).london[0];
   // the first start of a window after t on a day that trades
-  S.next = (k, t) => { for (let d = E.goldDay(t), i = 0; i < 14; d++, i++) { const x = R.times(d, E)[k]; if (x > t && E.isOpen(x) && !(k === 'asia' && E.goldWeekday(x) === 1)) return x; } return null; };
+  S.next = (k, t) => { for (let d = E.goldDay(t), i = 0; i < 14; d++, i++) { const x = k === 'london' ? london(d) : R.times(d, E)[k]; if (x > t && E.isOpen(x) && !(k === 'asia' && E.goldWeekday(x) === 1)) return x; } return null; };
+
+  // every open from three days ago to tomorrow, for the dotted lines on the chart
+  S.opens = () => { const d = E.goldDay(nowS()), L = []; for (let i = d - 4; i <= d + 1; i++) { const T = R.times(i, E); L.push({ t: T.asia, text: 'Asia' }, { t: london(i), text: 'London' }, { t: T.us, text: 'US' }); } return L.filter((x) => E.isOpen(x.t)); };
 
   const word = (d) => (d > 0 ? 'buy' : 'sell');
   // The answer right now. bar: the candle still forming
   S.answer = (bar) => {
     const t = nowS(), w = R.mode(t, E), c = bar.c, eve = E5.find((x) => x.day === w.day) || { box: null, drift: 0 }, a = { mode: w.k, w, eve, state: 'wait', side: 0, done: E5.filter((x) => x.day !== w.day || t >= w.asia + R.WINDOW) };
+    w.london = london(w.day); w.inLondon = t >= w.london && t < w.london + LON;
+    if (w.inLondon) { const L = m5.filter((b) => b.t >= w.london).concat(bar.t >= w.london ? bar : []); if (L.length) a.lon = { hi: Math.max(...L.map((b) => b.h)), lo: Math.min(...L.map((b) => b.l)) }; }
     const z = eve.trade; let just = null;
     if (z && z.open) { // the trade of this evening, also after the Asia hours end
       const d = z.side, hit = bar.t >= z.t && ((d > 0 ? bar.l <= z.stop : bar.h >= z.stop) ? 'stop' : (d > 0 ? bar.h >= z.target : bar.l <= z.target) ? 'target' : null);
@@ -40,6 +47,9 @@ window.DayMap = function (tzOf, onChange) {
     } else if (w.k === 'us') {
       const u = R.usLook(m5, S.trend(), t, E); a.state = 'watch'; a.us = u; a.side = u ? u.side : 0; a.title = 'Watch, do not enter';
       a.text = a.side ? `Gold leans ${a.side > 0 ? 'up' : 'down'} this morning. That lean was right 57 of 100 times in past tests, too weak for an entry.` : 'No lean this morning. Gold moves fastest in these hours, so stay out.';
+    } else if (w.inLondon) {
+      a.state = 'watch'; a.mode = 'london'; a.title = 'London is open, only watch';
+      a.text = `Do not enter before ${at(w.london + LON)}. In past tests no entry with a $6 stop and a $12 target held up in the London hours. ${later}`;
     } else {
       a.title = 'Wait, no entry now'; a.text = `${just || (z && z.end > t - 6 * 3600) ? `The Asia ${word(z.side)} ${over(just || z.hit)}. ` : ''}No entry rule has been solid enough in these hours yet. ${later}`;
     }
