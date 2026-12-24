@@ -79,34 +79,40 @@
   function look(q, c) {
     const near = (L, f, side) => L.filter((x) => (f(x) - c) * side > 0.15 * q.atr && Math.abs(f(x) - c) < 14 * q.atr).sort((x, y) => Math.abs(f(x) - c) - Math.abs(f(y) - c))[0], both = (L, f) => [near(L, f, 1), near(L, f, -1)];
     const pv = E.pivots(q.bars), name = (L, a, b) => L.map((p, i) => i && { ...p, up: b === 'LL', text: p.p > L[i - 1].p ? a : b }).filter(Boolean);
-    return { sr: both(q.sr.zones, (z) => z.mid), liq: both(q.liq.pools.filter((x) => (x.p - c) * x.side > 0), (x) => x.p), lev: both(R.K.list.filter((l) => l.k !== 'R'), (l) => l.p), swings: name(pv.hi, 'HH', 'LH').slice(-4).concat(name(pv.lo, 'HL', 'LL').slice(-4)) };
+    // support is the closest box below the price, resistance the closest above. When this timeframe has none, the next bigger one is used
+    const box = (side) => { for (const k of ['m5', 'm15', 'h1'].slice(['m5', 'm15', 'h1'].indexOf(tf))) { const z = near(R.tf[k].sr.zones, (x) => x.mid, side); if (z) return { ...z, from: k === tf ? '' : ` (${TFN[k]})` }; } };
+    return { sr: [box(1), box(-1)], liq: both(q.liq.pools.filter((x) => (x.p - c) * x.side > 0), (x) => x.p), lev: both(R.K.list.filter((l) => l.k !== 'R'), (l) => l.p), swings: name(pv.hi, 'HH', 'LH').slice(-4).concat(name(pv.lo, 'HL', 'LL').slice(-4)) };
   }
   function words(q, X) {
     const st = q.pa.structure, [ra, rb] = X.sr, [la, lb] = X.liq, [ka, kb] = X.lev, sw = q.liq.sweep, list = (a, b, none) => [a, b].filter(Boolean).join(' ') || none;
     return {
       pa: st > 0 ? 'Higher highs and higher lows. The swings point up.' : st < 0 ? 'Lower highs and lower lows. The swings point down.' : 'Mixed highs and lows. No clear direction in the swings.',
-      sr: list(ra && `Resistance ${M(ra.mid)}, touched ${ra.n} times.`, rb && `Support ${M(rb.mid)}, touched ${rb.n} times.`, 'No tested zone near the price.'),
+      sr: `${ra ? `▼ Resistance ${M(ra.mid)}${ra.from}, touched ${ra.n} times.` : '▼ No resistance close above.'}\n${rb ? `▲ Support ${M(rb.mid)}${rb.from}, touched ${rb.n} times.` : '▲ No support close below.'}`,
       liq: list(sw && `Price went past ${M(sw.p)} at ${at(sw.t)} and closed back ${sw.side > 0 ? 'below' : 'above'} it.`, la || lb ? `Stops are likely ${[la && `above ${M(la.p)}`, lb && `below ${M(lb.p)}`].filter(Boolean).join(' and ')}.` : '', 'No untouched high or low near the price.'),
       lev: list(ka && `Above: ${ka.name} ${M(ka.p)}.`, kb && `Below: ${kb.name} ${M(kb.p)}.`, 'No key level near the price.'),
     };
   }
   function draw(animate) {
-    const B = bars(), V = B.slice(-420), off = B.length - V.length, sec = E.TF[tf].sec, last = V[V.length - 1], fut = [], small = innerWidth < 600, soon = map.opens().filter((x) => x.t > last.t && x.t < last.t + 21600).pop(), ahead = Math.max(6, (tf === 'h1' ? 43200 : small ? 7200 : Math.max(14400, soon ? soon.t - last.t + 1800 : 0)) / sec); // far enough to show the next opens
+    const B = bars(), V = B.slice(-420), off = B.length - V.length, sec = E.TF[tf].sec, last = V[V.length - 1], fut = [], small = innerWidth < 600, soon = map.opens().filter((x) => x.t > last.t && x.t < last.t + 21600).pop(), ahead = Math.max(6, (tf === 'h1' ? (small ? 43200 : 72000) : small ? 7200 : Math.max(tf === 'm15' ? 25200 : 14400, soon ? soon.t - last.t + 1800 : 0)) / sec); // far enough to show the next opens
     for (let t = last.t + sec, g = 0; fut.length < ahead && g < 1200; t += sec, g++) if (E.isOpen(t)) fut.push(t);
     const q = R.tf[tf], a = q.atr, c = price(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [c - 3 * a, c + 3 * a], X = look(q, c), C = (k) => FOUR[k][1];
-    if (on.has('sr')) for (const z of X.sr) if (z) { add('zone', { back: 1, right: 1, lo: z.lo, hi: z.hi, t: z.t, color: C('sr'), text: `${z.mid < c ? 'Support' : 'Resistance'} ${M(z.mid)}` }); seen.push(z.lo, z.hi); }
+    if (on.has('sr')) X.sr.forEach((z, i) => { // support: a green box with an up arrow under it. Resistance: a red box with a down arrow over it
+      if (!z) return; const up = i === 1, color = up ? UP : DN, p = up ? z.lo : z.hi;
+      add('zone', { back: 1, right: 1, line: 1, lo: z.lo, hi: z.hi, t: z.t, color, text: `${up ? '▲ Support' : '▼ Resistance'} ${M(z.mid)}${z.from}` }); seen.push(z.lo - (up ? a : 0), z.hi + (up ? 0 : a));
+      add('mark', { t: small ? V[V.length - 16].t : (fut[tf === 'm5' ? 7 : 4] || last.t), p, up, color, big: 1.5 }); // on a phone the names fill the space beside the price
+    });
     if (on.has('liq')) for (const x of X.liq) if (x) { add('line', { p: x.p, t: x.t, color: C('liq'), w: 3, dash: [3, 5], right: 1, text: `Stops ${x.side > 0 ? 'above' : 'below'} ${M(x.p)}` }); seen.push(x.p); }
     if (on.has('lev')) for (const l of X.lev) if (l) { add('line', { p: l.p, color: C('lev'), w: 2, right: 1, text: `${l.name} ${M(l.p)}` }); seen.push(l.p); }
-    if (on.has('pa')) for (const p of X.swings) if (p.t >= V[0].t) add('mark', { t: p.t, p: p.p, up: p.up, color: C('pa'), text: p.text });
+    if (on.has('pa')) for (const p of X.swings) if (p.t >= V[0].t) add('mark', { t: p.t, p: p.p, up: p.up, plain: 1, color: C('pa'), text: p.text });
     chart.data(V, fut, sec); chart.lastT = last.t;
     averages = [['MA 25', '#ee5f57', 2, sma(B, 25)], ['MA 200', '#1553e0', 4, sma(B, 200)], ['SMMA 15', '#3aa648', 2, smma(B, 15)]];
     chart.lines(averages.map(([, color, w, L]) => ({ name: '', color, w, data: L.slice(off).map((y, i) => ({ time: V[i].t, value: y })).filter((x) => x.value != null) })));
     put('lg', averages.map(([n, color, , L]) => { const y = L[L.length - 1]; return `<span>${n}<b style="color:${color}">${y == null ? '' : y.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</b></span>`; }).join(''));
     const blue = averages[1][3][B.length - 1]; if (blue != null && Math.abs(blue - c) < a * 16) seen.push(blue); // the thick blue 200 line stays in view
-    if (zoomed !== tf) { zoomed = tf; chart.zoom(tf === 'h1' ? (small ? 42 : 85) : (small ? 64 : 82 + fut.length)); }
+    if (zoomed !== tf) { zoomed = tf; chart.zoom(tf === 'h1' ? (small ? 42 : 93) : (small ? 64 : 82 + fut.length)); }
     const G = signalShapes(c, V[0].t, fut.length ? fut[fut.length - 1] : last.t); keep = { ...G, S: G.S.concat(S), range: [Math.min(...seen, ...G.seen), Math.max(...seen, ...G.seen)], T: [last.t, ...fut.slice(0, tf === 'h1' ? 7 : 36)] }; const me = ++run, t0 = performance.now();
     if (!animate || still || document.hidden) arrow(1); else { busyUntil = t0 + 700; const step = (n) => { if (me !== run) return; const u = Math.min(1, (n - t0) / 650); arrow(1 - (1 - u) ** 3); if (u < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
-    const W = words(q, X); put('reads', Object.keys(FOUR).filter((k) => on.has(k)).map((k) => `<li style="--c:${C(k)}"><b><i></i>${esc(FOUR[k][0])}</b><span>${esc(W[k])}</span></li>`).join(''));
+    const W = words(q, X); put('reads', Object.keys(FOUR).filter((k) => on.has(k)).map((k) => `<li class="${k}" style="--c:${C(k)}"><b><i></i>${esc(FOUR[k][0])}</b><span>${esc(W[k])}</span></li>`).join(''));
     buttons();
   }
   function arrow(grown) { // only the Asia signal has an arrow. The four indicators do not predict, so they get none
@@ -160,6 +166,6 @@
     context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON THE ${TFN[tf]} CHART (they describe the chart, tested alone as an entry they lost money):\n${text('reads')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
   };
 
-  fetch('live-stats.json?v=20261224e').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
+  fetch('live-stats.json?v=20261224f').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
   const refresh = () => { status(); hero(); news(); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
 })();
