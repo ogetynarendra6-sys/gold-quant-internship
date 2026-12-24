@@ -365,5 +365,5 @@
     return { side: S, events: ev };
   }
 
-  return { track, callTimes, callAt, scoreCall, cutAt, hours, LEAN, HOLD, isBig, days, dayForecast, dayRange, analyze, resample, ema, smma, atr, barDelta, bookRead, goldDay, goldWeekday, dayStart, dayClose, sessions, isOpen, nyOffset, WEIGHT, TF, RULE, money };
+  return { track, callTimes, callAt, scoreCall, cutAt, hours, LEAN, HOLD, isBig, days, dayForecast, dayRange, analyze, resample, ema, smma, pivots, atr, barDelta, bookRead, goldDay, goldWeekday, dayStart, dayClose, sessions, isOpen, nyOffset, WEIGHT, TF, RULE, money };
 });

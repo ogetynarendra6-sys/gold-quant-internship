@@ -1,19 +1,20 @@
 // The chart: candles from Lightweight Charts plus one drawing layer for zones, profile, order heatmap and the predicted path.
-window.GoldChart = function (box, tzOf) {
+window.GoldChart = function (box, tzOf, dark) {
   const L = window.LightweightCharts, UP = '#15803d', DN = '#c81e1e', INK = '#0b1b33';
+  const T = dark ? { bg: '#0b0c0f', text: '#aeb7c4', grid: '#1a1d23', edge: '#2a2f38', ink: '#f2f5f9', tag: 'rgba(11,12,15,.85)', up: '#4fc08d', dn: '#ef5b5b', upFill: '#4fc08d' } : { bg: '#ffffff', text: '#5a6779', grid: '#f1f4f8', edge: '#e3e8ee', ink: INK, tag: 'rgba(255,255,255,.93)', up: UP, dn: DN, upFill: '#fff' };
   const fmt = (o) => (t) => new Date((t - off) * 1000).toLocaleString('en-US', { timeZone: tzOf(), ...o });
   // The chart library thinks in UTC, so candles are shifted by today's offset to put day breaks at local midnight.
   let off = 0; const setOff = () => { const d = new Date(); d.setSeconds(0, 0); off = Math.round((Date.parse(d.toLocaleString('en-US', { timeZone: tzOf() }) + ' UTC') - d) / 1000); }; setOff();
   const hm = fmt({ hour: 'numeric', minute: '2-digit' }), md = fmt({ month: 'short', day: 'numeric' }), full = fmt({ weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   const chart = L.createChart(box, {
-    autoSize: true, layout: { background: { color: '#ffffff' }, textColor: '#5a6779', fontFamily: '"Schibsted Grotesk", system-ui, sans-serif', fontSize: 12, panes: { separatorColor: '#e3e8ee' } },
-    grid: { vertLines: { color: '#f1f4f8' }, horzLines: { color: '#f1f4f8' } }, crosshair: { mode: 0 },
-    rightPriceScale: { borderColor: '#e3e8ee', scaleMargins: { top: 0.08, bottom: 0.08 } },
-    timeScale: { borderColor: '#e3e8ee', timeVisible: true, secondsVisible: false, tickMarkFormatter: (t, type) => (type < 3 ? md(t) : hm(t)) },
+    autoSize: true, layout: { background: { color: T.bg }, textColor: T.text, fontFamily: '"Schibsted Grotesk", system-ui, sans-serif', fontSize: 12, panes: { separatorColor: T.edge } },
+    grid: { vertLines: { color: T.grid }, horzLines: { color: T.grid } }, crosshair: { mode: 0 },
+    rightPriceScale: { borderColor: T.edge, scaleMargins: { top: 0.08, bottom: 0.08 } },
+    timeScale: { borderColor: T.edge, timeVisible: true, secondsVisible: false, tickMarkFormatter: (t, type) => (type < 3 ? md(t) : hm(t)) },
     localization: { timeFormatter: full, priceFormatter: (p) => p.toFixed(1) },
     handleScroll: { vertTouchDrag: false },
   });
-  const candles = chart.addSeries(L.CandlestickSeries, { upColor: '#fff', borderUpColor: UP, wickUpColor: UP, downColor: DN, borderDownColor: DN, wickDownColor: DN, priceLineColor: INK, autoscaleInfoProvider: (orig) => { const r = orig(); if (r && r.priceRange && fit) { r.priceRange.minValue = Math.min(r.priceRange.minValue, fit[0]); r.priceRange.maxValue = Math.max(r.priceRange.maxValue, fit[1]); } return r; } });
+  const candles = chart.addSeries(L.CandlestickSeries, { upColor: T.upFill, borderUpColor: T.up, wickUpColor: T.up, downColor: T.dn, borderDownColor: T.dn, wickDownColor: T.dn, priceLineColor: T.ink, autoscaleInfoProvider: (orig) => { const r = orig(); if (r && r.priceRange && fit) { r.priceRange.minValue = Math.min(r.priceRange.minValue, fit[0]); r.priceRange.maxValue = Math.max(r.priceRange.maxValue, fit[1]); } return r; } });
   let shapes = [], fit = null, times = [], sec = 900, extra = [], redraw = () => {};
 
   const X = (t) => { // any time to a pixel: snaps to its candle, clamps to the left edge
@@ -30,22 +31,22 @@ window.GoldChart = function (box, tzOf) {
       const label = (text, x, y, color, align = 'left') => {
         const w = g.measureText(text).width + 10; if (align === 'right') x -= w; x = Math.max(2, Math.min(W - w - 2, x)); y = Math.max(9, Math.min(H - 9, y));
         const hit = () => used.some((u) => x < u[0] + u[2] && x + w > u[0] && Math.abs(y - u[1]) < 17), y0 = y; if (hit()) { y = y0 + 18; if (hit()) { y = y0 - 17; if (hit()) return; } } // a label far from its line would mislead, so it is left out
-        used.push([x, y, w]); g.fillStyle = 'rgba(255,255,255,.93)'; g.fillRect(x, y - 8, w, 16); g.fillStyle = color; g.fillText(text, x + 5, y + 0.5);
+        used.push([x, y, w]); g.fillStyle = T.tag; g.fillRect(x, y - 8, w, 16); g.fillStyle = color; g.fillText(text, x + 5, y + 0.5);
       };
       const pills = [], label1 = (text, x, y, align, bg) => { if (y > -4 && y < H + 4) pill(text, x, y, bg || INK, align); };
       const pill = (text, x, y, bg, align) => pills.push({ text, x, y, bg, align, at: y }); 
-      if (layer) for (const s of shapes) if (s.k === 'zone' && s.text) label1(s.text, 4, (Y(s.hi) + Y(s.lo)) / 2, 'left', s.color);
+      if (layer) for (const s of shapes) if (s.k === 'zone' && s.text) label1(s.text, s.right ? W - 4 : 4, (Y(s.hi) + Y(s.lo)) / 2, s.right ? 'right' : 'left', s.color);
       for (const s of shapes) {
         if ((s.back ? 0 : 1) !== layer) continue;
-        if (s.k === 'zone') { const a = Y(s.hi), b = Y(s.lo); if (a == null) continue; const x = Math.max(0, X(s.t) || 0); g.fillStyle = rgba(s.color, 0.13); g.fillRect(x, a, (s.t1 ? Math.min(W, X(s.t1) ?? W) : W) - x, Math.max(3, b - a)); }
+        if (s.k === 'zone') { const a = Y(s.hi), b = Y(s.lo); if (a == null) continue; const x = Math.max(0, X(s.t) || 0); g.fillStyle = rgba(s.color, dark ? 0.38 : 0.13); g.fillRect(x, a, (s.t1 ? Math.min(W, X(s.t1) ?? W) : W) - x, Math.max(3, b - a)); }
         else if (s.k === 'line') { const y = Y(s.p); if (y == null) continue; const x = s.t == null ? 0 : Math.max(0, X(s.t) || 0); g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash || []); g.beginPath(); g.moveTo(x, y); g.lineTo(W, y); g.stroke(); g.setLineDash([]); if (s.text) label1(s.text, s.right ? W - 4 : 4, y, s.right ? 'right' : 'left', s.color); }
         else if (s.k === 'seg') { const x0 = X(s.t0), x1 = X(s.t1), y0 = Y(s.p0), y1 = Y(s.p1); if (x0 == null || y0 == null || y1 == null) continue; g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash || []); g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.setLineDash([]); }
-        else if (s.k === 'vline') { const x = X(s.t); if (x == null || x < 0 || x > W) continue; g.strokeStyle = '#a9b4c2'; g.lineWidth = 1; g.setLineDash([3, 4]); g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); g.setLineDash([]); label(s.text, x + 3, 12, '#5a6779'); }
-        else if (s.k === 'mark') { const x = X(s.t), y = Y(s.p); if (x == null || y == null) continue; const d = s.up ? 1 : -1, y0 = y + d * 7; g.fillStyle = s.color; g.beginPath(); g.moveTo(x, y0); g.lineTo(x - 5, y0 + d * 8); g.lineTo(x + 5, y0 + d * 8); g.fill(); if (s.text) label(s.text, x - g.measureText(s.text).width / 2 - 5, y0 + d * 18, INK); }
+        else if (s.k === 'vline') { const x = X(s.t); if (x == null || x < 0 || x > W) continue; g.strokeStyle = '#a9b4c2'; g.lineWidth = 1; g.setLineDash([3, 4]); g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); g.setLineDash([]); label(s.text, x + 3, 12, T.text); }
+        else if (s.k === 'mark') { const x = X(s.t), y = Y(s.p); if (x == null || y == null) continue; const d = s.up ? 1 : -1, y0 = y + d * 7; g.fillStyle = s.color; g.beginPath(); g.moveTo(x, y0); g.lineTo(x - 5, y0 + d * 8); g.lineTo(x + 5, y0 + d * 8); g.fill(); if (s.text) label(s.text, x - g.measureText(s.text).width / 2 - 5, y0 + d * 18, dark ? s.color : INK); }
         else if (s.k === 'bars') { const top = Math.max(...s.rows.map((r) => r.v)) || 1, x = s.left ? 0 : Math.max(0, X(s.t) || 0), w = s.width * W; for (const r of s.rows) { const a = Y(r.p + s.step / 2), b = Y(r.p - s.step / 2); if (a == null || b == null) continue; g.fillStyle = r.color; g.fillRect(x, a, Math.max(1, r.v / top * w), Math.max(1, b - a - 1)); } }
         else if (s.k === 'heat') { const x = X(s.t) || 0; for (const r of s.rows) { const a = Y(r.p + s.step / 2), b = Y(r.p - s.step / 2); if (a == null || b == null) continue; g.fillStyle = rgba(r.color, 0.06 + 0.8 * r.v); g.fillRect(x, a, W - x, Math.max(2, b - a - 1)); } }
         else if (s.k === 'cone') { const pts = (q, f) => s.t.map((t, i) => [X(t), Y(s.p0 + f * s.a * q * Math.sqrt(i / (s.t.length - 1)))]); for (const [q, al] of [[s.p80, 0.1], [s.p50, 0.14]]) { const u = pts(q, 1), d = pts(q, -1).reverse(); g.fillStyle = `rgba(224,150,0,${al})`; g.beginPath(); [...u, ...d].forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.fill(); } }
-        else if (s.k === 'arrow') { const P = s.pts.map((p) => [X(p[0]), Y(p[1])]); if (P.some((p) => p[0] == null || p[1] == null)) continue; g.strokeStyle = g.fillStyle = s.color; g.lineWidth = s.w; g.lineJoin = 'round'; g.setLineDash(s.dash || []); g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke(); g.setLineDash([]); const [x1, y1] = P[P.length - 1], [x0, y0] = P[P.length - 2], an = Math.atan2(y1 - y0, x1 - x0), z = 8 + s.w * 2.2; g.beginPath(); g.moveTo(x1 + Math.cos(an) * z * 0.6, y1 + Math.sin(an) * z * 0.6); g.lineTo(x1 + Math.cos(an + 2.5) * z, y1 + Math.sin(an + 2.5) * z); g.lineTo(x1 + Math.cos(an - 2.5) * z, y1 + Math.sin(an - 2.5) * z); g.fill(); if (s.text) label(s.text, x1 + 4, y1 + (y1 > y0 ? 16 : -16), INK, 'right'); }
+        else if (s.k === 'arrow') { const P = s.pts.map((p) => [X(p[0]), Y(p[1])]); if (P.some((p) => p[0] == null || p[1] == null)) continue; g.strokeStyle = g.fillStyle = s.color; g.lineWidth = s.w; g.lineJoin = 'round'; g.setLineDash(s.dash || []); g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke(); g.setLineDash([]); const [x1, y1] = P[P.length - 1], [x0, y0] = P[P.length - 2], an = Math.atan2(y1 - y0, x1 - x0), z = 8 + s.w * 2.2; g.beginPath(); g.moveTo(x1 + Math.cos(an) * z * 0.6, y1 + Math.sin(an) * z * 0.6); g.lineTo(x1 + Math.cos(an + 2.5) * z, y1 + Math.sin(an + 2.5) * z); g.lineTo(x1 + Math.cos(an - 2.5) * z, y1 + Math.sin(an - 2.5) * z); g.fill(); if (s.text) label(s.text, x1 + 4, y1 + (y1 > y0 ? 16 : -16), T.ink, 'right'); }
       }
       // names stay in price order: sorted, then pushed apart
       pills.sort((a, b) => a.y - b.y); for (let n = 0; n < 30; n++) for (let i = 1; i < pills.length; i++) { const a = pills[i - 1], b = pills[i], d = 25 - (b.y - a.y); if (d > 0) { a.y -= d / 2; b.y += d / 2; } }
