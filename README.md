@@ -47,7 +47,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `big-moves/feed.js` | Free live data in the visitor's browser: gold perpetual on Hyperliquid, with a PAX Gold backup |
 | `big-moves/engine.js` | All the analysis. The page, the recorder and the tests run this same file |
 | `big-moves/home.js`, `ribbon.js`, `home.css` | The home page: arrow, news answer and the moving picture on top |
-| `big-moves/meter.js` | The Move Meter under the chart: the chance that gold moves 0.4% up or down in the next hour. Size only, no direction |
+| `big-moves/meter.js` | The Move Meter under the chart: a 0 to 100 score for the chance that gold moves 0.4% up or down in the next hour. Size only, no direction |
 | `big-moves/overlay.js` | Chart drawings, used by both pages |
 | `big-moves/live.js` | Text of the details page |
 | `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
