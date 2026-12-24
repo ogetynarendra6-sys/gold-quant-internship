@@ -8,7 +8,7 @@
   // the four indicators, each in one color on the button, on the chart and in the text below it
   const FOUR = { pa: ['Price action', '#a86a00'], sr: ['Support & resistance', '#23808f'], liq: ['Liquidity', '#8057e8'], lev: ['Levels', '#cf2a62'] };
   const chart = window.GoldChart($('chart'), () => tz, true), ribbon = window.GoldRibbon($('rib')), feed = window.GoldFeed(onFeed), on = new Set(Object.keys(FOUR)), map = window.DayMap(() => tz, () => { if (R) { hero(); news(); } });
-  let R = null, tf = 'm5', lastBar = 0, stats = null, run = 0, zoomed = '', keep = { S: [], range: [0, 0] }, pickedNews = null, tickAt = 0, busyUntil = 0, shown = '', averages = [];
+  let R = null, tf = 'm5', lastBar = 0, stats = null, run = 0, zoomed = '', keep = { S: [], range: [0, 0] }, pickedNews = null, tickAt = 0, F = null, busyUntil = 0, shown = '', averages = [];
 
   const price = () => feed.m5[feed.m5.length - 1].c, cl = (d) => (d > 0 ? 'up' : d < 0 ? 'dn' : ''), ar = (d) => (d > 0 ? '▲' : d < 0 ? '▼' : '•');
 
@@ -16,7 +16,7 @@
     status(); if (!feed.ok) { if (kind === 'error') say('The live gold feed did not answer. It retries every minute.'); return; }
     if (kind !== 'history' && kind !== 'tick') return;
     const closed = feed.m5.filter((b) => b.t + 300 <= nowS()), c = closed[closed.length - 1]; if (closed.length < 1000) return say('Not enough history from the feed yet. It retries every minute.');
-    if (kind === 'history' || c.t !== lastBar) { const first = !R; const H = E.hours(closed, feed.h1, c.t + 300); R = E.analyze(closed.slice(-1101), H); map.update(closed, H); lastBar = c.t; say(''); draw(first); hero(); news(); }
+    if (kind === 'history' || c.t !== lastBar) { const first = !R; const H = E.hours(closed, feed.h1, c.t + 300); R = E.analyze(closed.slice(-1101), H); map.update(closed, H); guess(closed); lastBar = c.t; say(''); draw(first); hero(); news(); }
     else { const b = bars(), x = b[b.length - 1]; if (x.t !== chart.lastT) return draw(false); chart.tick(x); if (Date.now() - tickAt > 1500) { tickAt = Date.now(); hero(); if (performance.now() > busyUntil) arrow(1); } }
   }
   const say = (t) => { $('msg').hidden = !t; $('msg').textContent = t; };
@@ -31,6 +31,15 @@
     put('s', open ? `<b>${M(c)}</b> now. ${esc(first(a.text))}` : `Last price <b>${M(c)}</b>. ${first(closedText())}`); panel();
     const d = open && a.state !== 'watch' ? a.side : 0; if (ribbon.key !== lastBar + '/' + d) { ribbon.key = lastBar + '/' + d; ribbon(feed.m5, d); } // the big arrow says the same as the headline
   }
+
+  // ---------- the final arrow: the four indicators and the three averages on 1H, 15m and 5m, added up once an hour ----------
+  // Tested on Dec 30 2025 to Dec 22 2026, 5,599 hours: price was on its side 4 hours later 51% of the time, a coin toss. So it is drawn as a guess, never as an entry.
+  const PART = { pa: 0.3, sr: 0.15, liq: 0.15, lev: 0.15 }, FRAME = { h1: 0.45, m15: 0.35, m5: 0.2 }; // the averages count inside price action
+  function guess(closed) {
+    const t = Math.floor(nowS() / 3600) * 3600; if (F && F.t === t) return; const B = closed.filter((b) => b.t + 300 <= t), H = E.hours(B, feed.h1, t); if (B.length < 1101 || H.length < 210) { F = null; return; }
+    const r = E.analyze(B.slice(-1101), H); let s = 0; for (const k in FRAME) for (const x in PART) s += FRAME[k] * PART[x] * r.tf[k][x].dir; F = { t, d: Math.sign(s), r };
+  }
+  function goal(c) { const x = F.d > 0 ? F.r.up : F.r.down, a = F.r.tf.m15.atr; return [x.p, x.next].find((p) => (p - c) * F.d > a * 1.2) || c + F.d * a * 2; } // the next level on that side, not one that is already reached
 
   // ---------- the Asia signal: what to do in this part of the day ----------
   const bigNews = () => { const W = window.newsWeek && window.newsWeek(), n = nowS(); return W ? W.filter((x) => x.hi && x.ts / 1000 > n).map((x) => ({ t: x.ts / 1000, x })).sort((a, b) => a.t - b.t)[0] || null : null; };
@@ -62,7 +71,7 @@
   function signalShapes(c, from, to) { // where each part of the day starts, and the box, entry, stop and target while the Asia signal is on
     const a = answer(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [], w = a.w, b = a.eve.box, n = nowS();
     for (const x of map.opens()) if (x.t >= from && x.t <= to) add('vline', x);
-    if (!E.isOpen(n) || !(a.trade || a.trigger)) return { S, seen, d: 0 };
+    if (!E.isOpen(n) || !(a.trade || a.trigger)) { if (!E.isOpen(n) || !F || !F.d) return { S, seen, d: 0 }; const end = goal(c); return { S, seen: [end], d: F.d, end, guess: 1, text: `Final guess: ${F.d > 0 ? 'up' : 'down'}` }; }
     if (b) { add('zone', { back: 1, lo: b.lo, hi: b.hi, t: w.asia, t1: w.asia + 10800, color: '#c98f00' }); seen.push(b.lo, b.hi); }
     if (a.trade) { const x = a.trade; for (const [p, color, text] of [[x.entry, '#53617a', 'Entry'], [x.stop, DN, 'Stop'], [x.target, UP, 'Target']]) { add('line', { p, t: x.t, color, w: 2.5, right: 1, text: `${text} ${P1(p)}` }); seen.push(p); } }
     else { add('line', { p: a.trigger, color: a.side > 0 ? UP : DN, w: 2.5, right: 1, text: `${a.side > 0 ? 'Buy above' : 'Sell below'} ${P1(a.trigger)}` }); seen.push(a.trigger); }
@@ -110,15 +119,16 @@
     put('lg', averages.map(([n, color, , L]) => { const y = L[L.length - 1]; return `<span>${n}<b style="color:${color}">${y == null ? '' : y.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</b></span>`; }).join(''));
     const blue = averages[1][3][B.length - 1]; if (blue != null && Math.abs(blue - c) < a * 16) seen.push(blue); // the thick blue 200 line stays in view
     if (zoomed !== tf) { zoomed = tf; chart.zoom(tf === 'h1' ? (small ? 42 : 93) : (small ? 64 : 82 + fut.length)); }
-    const G = signalShapes(c, V[0].t, fut.length ? fut[fut.length - 1] : last.t); keep = { ...G, S: G.S.concat(S), range: [Math.min(...seen, ...G.seen), Math.max(...seen, ...G.seen)], T: [last.t, ...fut.slice(0, tf === 'h1' ? 7 : 36)] }; const me = ++run, t0 = performance.now();
+    const G = signalShapes(c, V[0].t, fut.length ? fut[fut.length - 1] : last.t); keep = { ...G, S: G.S.concat(S), range: [Math.min(...seen, ...G.seen), Math.max(...seen, ...G.seen)], T: [last.t, ...fut.slice(0, { h1: 7, m15: 16, m5: 36 }[tf])] }; const me = ++run, t0 = performance.now();
     if (!animate || still || document.hidden) arrow(1); else { busyUntil = t0 + 700; const step = (n) => { if (me !== run) return; const u = Math.min(1, (n - t0) / 650); arrow(1 - (1 - u) ** 3); if (u < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
+    put('final', keep.guess ? `<b>Final arrow: ${keep.d > 0 ? '▲ up' : '▼ down'} toward ${M(keep.end)}</b> The four indicators and three lines added up on 1H, 15m and 5m, new every hour. This is a guess, not an entry: in one year of tests it was right 51 of 100 times after 4 hours, like tossing a coin.` : keep.d ? '<b>The arrow now is the Asia signal.</b> Its entry, stop and target are below.' : '<b>No final arrow now.</b> Gold is closed or the prices are still loading.');
     const W = words(q, X); put('reads', Object.keys(FOUR).filter((k) => on.has(k)).map((k) => `<li class="${k}" style="--c:${C(k)}"><b><i></i>${esc(FOUR[k][0])}</b><span>${esc(W[k])}</span></li>`).join(''));
     buttons();
   }
-  function arrow(grown) { // only the Asia signal has an arrow. The four indicators do not predict, so they get none
+  function arrow(grown) { // green or red: the Asia signal. Dark and dashed: the final guess
     const m = keep; if (!m.d) return chart.shapes(m.S, m.range);
     const c = price(), T = m.T, n = (T.length - 1) * 0.8, k = Math.max(1, Math.round(grown * n)), pts = []; for (let i = 0; i <= k; i++) { const z = Math.min(1, i / n); pts.push([T[i], c + (m.end - c) * z * z * (3 - 2 * z)]); }
-    chart.shapes(m.S.concat({ k: 'arrow', pts: pts.length > 3 ? [...pts.slice(0, -2), pts[pts.length - 1]] : pts, color: m.d > 0 ? UP : DN, w: m.strong ? 11 : 8, dash: m.strong ? null : [14, 10], text: grown === 1 ? m.text : '' }), m.range);
+    chart.shapes(m.S.concat({ k: 'arrow', pts: pts.length > 3 ? [...pts.slice(0, -2), pts[pts.length - 1]] : pts, color: m.guess ? '#0b1b33' : m.d > 0 ? UP : DN, w: m.strong ? 11 : m.guess ? 6 : 8, dash: m.strong ? null : [14, 10], text: grown === 1 ? m.text : '' }), m.range);
   }
   function buttons() {
     if (!$('pick').children.length) $('pick').innerHTML = Object.entries(FOUR).map(([k, [n, c]]) => `<button data-k="${k}" style="--c:${c}"><i></i>${esc(n)}</button>`).join('');
@@ -163,9 +173,9 @@
       if (!R) return loading; const a = answer(), open = E.isOpen(nowS());
       return i === 0 ? `**${open ? a.title : 'Gold is closed'}.** ${open ? a.text : closedText()}\n\nStudy only, on a demo account.` : i === 1 ? text('odds') : i === 2 ? `On the ${TFN[tf]} chart:\n${text('reads') || 'All four are switched off.'}\n\nPrice against the blue MA 200: ${trends()}. These describe the chart, they are not an entry.` : calendar();
     },
-    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON THE ${TFN[tf]} CHART (they describe the chart, tested alone as an entry they lost money):\n${text('reads')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
+    context() { return R ? `PAGE: Live gold map. TIME: ${new Date().toLocaleString('en-US', { timeZone: tz })} (${tz}). PRICE ${M(price())}.\nANSWER NOW: ${$('h').textContent}. ${text('ans')}\nHOW OFTEN IT IS WRONG:\n${text('odds')}\nPARTS OF THE DAY:\n${text('steps')}\nTHE FOUR INDICATORS ON THE ${TFN[tf]} CHART (they describe the chart, tested alone as an entry they lost money):\n${text('reads')}\nFINAL ARROW (a guess, never an entry):\n${text('final')}\nSIDE OF THE SIMPLE 200 AVERAGE: ${trends()}\nBACKGROUND:\n${text('mood')}\nBIG US NEWS:\n${calendar()}\nRULE: Asia hours only. London and US hours are for watching. Box is the first 30 minutes. Entry when a 5m candle closes outside it against the earlier move. Stop 1.5 times the usual 15m candle, target 3 times the stop, out after 6 hours. Never tell the visitor to enter when ANSWER NOW does not say BUY or SELL.` : loading; },
   };
 
-  fetch('live-stats.json?v=20261224f').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
+  fetch('live-stats.json?v=20261224g').then((r) => r.json()).then((j) => { stats = j; news(); }).catch(() => {});
   const refresh = () => { status(); hero(); news(); }; setInterval(refresh, 10000); [1200, 3000, 6000].forEach((ms) => setTimeout(refresh, ms)); map.start(); feed.start();
 })();
