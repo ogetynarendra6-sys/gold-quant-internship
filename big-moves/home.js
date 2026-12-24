@@ -6,7 +6,7 @@
   const nowS = () => Date.now() / 1000, M = (x) => '$' + Math.round(x).toLocaleString('en-US'), at = (t, o) => new Date(t * 1000).toLocaleString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', ...o });
   const UP = '#0c7a3d', DN = '#c81e1e', FLAT = '#53617a', still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   // the four indicators, each in one color on the button, on the chart and in the text below it
-  const FOUR = { pa: ['Price action', '#a86a00'], sr: ['Support & resistance', '#23808f'], liq: ['Liquidity', '#8057e8'], lev: ['Levels', '#cf2a62'] };
+  const { FOUR, TFN, averages: lines, sma, look } = window.GoldMarks;
   const chart = window.GoldChart($('chart'), () => tz, true), ribbon = window.GoldRibbon($('rib')), feed = window.GoldFeed(onFeed), on = new Set(Object.keys(FOUR)), map = window.DayMap(() => tz, () => { if (R) { hero(); news(); } });
   let R = null, tf = 'm5', lastBar = 0, stats = null, run = 0, zoomed = '', keep = { S: [], range: [0, 0] }, pickedNews = null, tickAt = 0, F = null, busyUntil = 0, shown = '', averages = [];
 
@@ -81,17 +81,7 @@
 
   // ---------- chart ----------
   const bars = (k = tf) => (k === 'm5' ? feed.m5 : k === 'm15' ? E.resample(feed.m5, 900) : (() => { const own = E.resample(feed.m5, 3600); return feed.h1.filter((b) => b.t < own[1].t).concat(own.slice(1)); })());
-  // the same three lines as on Naren's own chart: simple 25 and 200, smoothed 15
-  const sma = (B, n) => { let s = 0; return B.map((b, i) => { s += b.c - (i >= n ? B[i - n].c : 0); return i >= n - 1 ? s / n : null; }); }, smma = (B, n) => { const S = sma(B, n); let e = null; return B.map((b, i) => (e = e == null ? S[i] : e + (b.c - e) / n)); };
-  const TFN = { h1: '1H', m15: '15m', m5: '5m' }, side200 = (k) => { const x = sma(bars(k), 200).pop(); return x == null ? 0 : Math.sign(price() - x); }; // which side of the blue 200 line
-  // What each indicator sees on this timeframe: the closest thing above and below the price. The chart and the text use the same picks.
-  function look(q, c, tf) {
-    const near = (L, f, side) => L.filter((x) => (f(x) - c) * side > 0.15 * q.atr && Math.abs(f(x) - c) < 14 * q.atr).sort((x, y) => Math.abs(f(x) - c) - Math.abs(f(y) - c))[0], both = (L, f) => [near(L, f, 1), near(L, f, -1)];
-    const pv = E.pivots(q.bars), name = (L, a, b) => L.map((p, i) => i && { ...p, up: b === 'LL', text: p.p > L[i - 1].p ? a : b }).filter(Boolean);
-    // support is the closest box below the price, resistance the closest above. When this timeframe has none, the next bigger one is used
-    const box = (side) => { for (const k of ['m5', 'm15', 'h1'].slice(['m5', 'm15', 'h1'].indexOf(tf))) { const z = near(R.tf[k].sr.zones, (x) => x.mid, side); if (z) return { ...z, from: k === tf ? '' : ` (${TFN[k]})` }; } };
-    return { sr: [box(1), box(-1)], liq: both(q.liq.pools.filter((x) => (x.p - c) * x.side > 0), (x) => x.p), lev: both(R.K.list.filter((l) => l.k !== 'R'), (l) => l.p), swings: name(pv.hi, 'HH', 'LH').slice(-4).concat(name(pv.lo, 'HL', 'LL').slice(-4)) };
-  }
+  const side200 = (k) => { const x = sma(bars(k), 200).pop(); return x == null ? 0 : Math.sign(price() - x); }; // which side of the blue 200 line
   function words(q, X) {
     const st = q.pa.structure, [ra, rb] = X.sr, [la, lb] = X.liq, [ka, kb] = X.lev, sw = q.liq.sweep, list = (a, b, none) => [a, b].filter(Boolean).join(' ') || none;
     return {
@@ -104,7 +94,7 @@
   function draw(animate) {
     const B = bars(), V = B.slice(-420), off = B.length - V.length, sec = E.TF[tf].sec, last = V[V.length - 1], fut = [], small = innerWidth < 600, soon = map.opens().filter((x) => x.t > last.t && x.t < last.t + 21600).pop(), ahead = Math.max(6, (tf === 'h1' ? (small ? 43200 : 72000) : small ? 7200 : Math.max(tf === 'm15' ? 25200 : 14400, soon ? soon.t - last.t + 1800 : 0)) / sec); // far enough to show the next opens
     for (let t = last.t + sec, g = 0; fut.length < ahead && g < 1200; t += sec, g++) if (E.isOpen(t)) fut.push(t);
-    const q = R.tf[tf], a = q.atr, c = price(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [c - 3 * a, c + 3 * a], X = look(q, c, tf), C = (k) => FOUR[k][1];
+    const q = R.tf[tf], a = q.atr, c = price(), S = [], add = (k, o) => S.push({ k, ...o }), seen = [c - 3 * a, c + 3 * a], X = look(R, c, tf), C = (k) => FOUR[k][1];
     if (on.has('sr')) X.sr.forEach((z, i) => { // support: a green box with an up arrow under it. Resistance: a red box with a down arrow over it
       if (!z) return; const up = i === 1, color = up ? UP : DN, p = up ? z.lo : z.hi;
       add('zone', { back: 1, right: 1, line: 1, lo: z.lo, hi: z.hi, t: z.t, color, text: `${up ? '▲ Support' : '▼ Resistance'} ${M(z.mid)}${z.from}` }); seen.push(z.lo - (up ? a : 0), z.hi + (up ? 0 : a));
@@ -114,7 +104,7 @@
     if (on.has('lev')) for (const l of X.lev) if (l) { add('line', { p: l.p, color: C('lev'), w: 2, right: 1, text: `${l.name} ${M(l.p)}` }); seen.push(l.p); }
     if (on.has('pa')) for (const p of X.swings) if (p.t >= V[0].t) add('mark', { t: p.t, p: p.p, up: p.up, plain: 1, color: C('pa'), text: p.text });
     chart.data(V, fut, sec); chart.lastT = last.t;
-    averages = [['MA 25', '#ee5f57', 2, sma(B, 25)], ['MA 200', '#1553e0', 4, sma(B, 200)], ['SMMA 15', '#3aa648', 2, smma(B, 15)]];
+    averages = lines(B);
     chart.lines(averages.map(([, color, w, L]) => ({ name: '', color, w, data: L.slice(off).map((y, i) => ({ time: V[i].t, value: y })).filter((x) => x.value != null) })));
     put('lg', averages.map(([n, color, , L]) => { const y = L[L.length - 1]; return `<span>${n}<b style="color:${color}">${y == null ? '' : y.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</b></span>`; }).join(''));
     const blue = averages[1][3][B.length - 1]; if (blue != null && Math.abs(blue - c) < a * 16) seen.push(blue); // the thick blue 200 line stays in view

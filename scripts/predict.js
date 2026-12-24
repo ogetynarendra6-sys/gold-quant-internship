@@ -4,6 +4,7 @@
 //   model.json      what the model believes now. index.json: one line per day for the page
 // One prediction: t start, e end, made when it was written, live 1 = written before the move and never edited after (only `out` is added),
 //   live 0 = worked out later from the candles that were closed at that time. c price, d 1 up / -1 down, to where, w box half height,
+//   p the past block whose chart looked most alike: d its day, t its start, x how much to stretch its candles. The page draws the predicted candles from it
 //   s the side of the starting model that never learns, f the ten readings, z the prices each indicator was watching, out the result.
 const fs = require('fs'), path = require('path'), E = require('../big-moves/engine.js');
 const BIG = path.join(__dirname, '../big-moves'), DIR = path.join(BIG, 'predict'), H4 = 4 * 3600;
@@ -32,10 +33,26 @@ function predict(S, X, H, b, made, live) {
   const zone = (z) => z && [r1(z.lo), r1(z.hi)];
   return { h: b.h, t: b.t, e: b.e, made, live, c: r1(c), d, to: r1(c + d * far), w: r1(w), s: side(dot(f, START)), f, z: { sup: zone(q.sr.sup), res: zone(q.sr.res), up: q.liq.up && r1(q.liq.up.p), dn: q.liq.dn && r1(q.liq.dn.p), ...lv } };
 }
+// The predicted candles: the block of an earlier day, same hour, that ended on our side and had the most similar readings. L: the finished day files before it.
+function alike(b, L) {
+  let best = null; const need = b.e - Math.ceil(b.made / 300) * 300;
+  for (const F of L) for (const q of F.b) {
+    if (q.h !== b.h || !q.f || !q.out) continue; const i0 = Math.ceil((q.made - F.start) / 300), n = need / 300, end = F.m5.filter((m) => m[0] >= i0 && m[0] < i0 + n); if (end.length < n - 2) continue;
+    if ((F.p0 + end[end.length - 1][4] / 10 - q.c) * b.d <= 0.1 * q.w) continue; const far = q.f.reduce((a, v, i) => a + START[i] * (v - b.f[i]) ** 2, 0);
+    if (!best || far < best.far) best = { far, d: F.date, t: q.t, x: r3(Math.min(b.w / q.w, 0.95 * b.w / Math.max(...end.map((m) => Math.max(F.p0 + m[2] / 10 - q.c, q.c - F.p0 - m[3] / 10))))) }; // stretched to our box, and never out of it
+  }
+  return best && { d: best.d, t: best.t, x: best.x };
+}
+// How busy the block was against the middle one of the same hours in the last two weeks, from traded volume.
+function busy(b, X) {
+  const vol = (t, e) => { let v = 0, n = 0; for (let i = from(X, t); i < X.length && X[i].t < e; i++) { v += X[i].v; n++; } return n > 6 ? v / n : null; }, me = vol(b.t, b.e), D = []; for (let k = 1; k <= 14; k++) { const v = vol(b.t - k * 86400, b.e - k * 86400); if (v) D.push(v); }
+  D.sort((a, v) => a - v);
+  return me && D.length > 4 ? +(me / D[D.length >> 1]).toFixed(2) : undefined;
+}
 function judge(b, X) {
   const V = X.slice(from(X, Math.ceil(b.made / 300) * 300), from(X, b.e)); if (!V.length || b.e - V[V.length - 1].t > 900) return;
   const c = V[V.length - 1].c, hi = Math.max(...V.map((x) => x.h)), lo = Math.min(...V.map((x) => x.l));
-  b.out = { c: r1(c), hi: r1(hi), lo: r1(lo), hit: (c - b.c) * b.d > 0 ? 1 : 0, s: (c - b.c) * b.s > 0 ? 1 : 0, box: hi <= b.c + b.w && lo >= b.c - b.w ? 1 : 0 };
+  b.out = { c: r1(c), hi: r1(hi), lo: r1(lo), hit: (c - b.c) * b.d > 0 ? 1 : 0, s: (c - b.c) * b.s > 0 ? 1 : 0, box: hi <= b.c + b.w && lo >= b.c - b.w ? 1 : 0, v: busy(b, X) };
 }
 // After the close: check every hour of the day, reward the readings that pointed the right way, count the wrong ones less.
 function learn(S, day, X, H) {
@@ -73,32 +90,42 @@ function line(F) { // one row of index.json
   return { d: F.date, n: J.length, hit: n(J, 'hit'), s: n(J, 's'), box: n(J, 'box'), ...(live.length ? { ln: live.length, lh: n(live, 'hit'), ls: n(live, 's'), lb: n(live, 'box') } : {}), ch: V ? r1((V[V.length - 1][4] - V[0][1]) / 10) : 0, big: F.why.range > 1.5 * F.why.usual ? 1 : 0 };
 }
 const save = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o) + '\n'); }, dayFile = (d) => path.join(DIR, 'days', dateOf(d) + '.json');
-const saveIndex = (S, L) => { save(path.join(DIR, 'model.json'), { ...S, w: S.w.map(r4), k: r4(S.k), usual: S.usual && { range: r1(S.usual.range), top: r1(S.usual.top) }, reach: Object.fromEntries(Object.entries(S.reach).map(([k, v]) => [k, r4(v)])) }); fs.writeFileSync(path.join(DIR, 'index.json'), `{"keys":${JSON.stringify(KEYS)},"start":${JSON.stringify(START)},"w":${JSON.stringify(S.w.map(r4))},"k":${r3(S.k)},"learned":${S.days},"days":[\n${L.map((x) => JSON.stringify(x)).join(',\n')}\n]}\n`); };
+// which of the four pointed the right way, by part of the day, over all finished days and the last 20
+const PART = { 0: 'asia', 4: 'asia', 8: 'london', 12: 'us', 16: 'us', 20: 'us' }, FOUR = { pa: [0, 3, 6], sr: [1, 4, 7], liq: [2, 5, 8], lev: [9] };
+const files = () => { const D = path.join(DIR, 'days'); return fs.existsSync(D) ? fs.readdirSync(D).sort().map((f) => read(path.join(D, f))).filter((F) => F && F.done) : []; };
+function works() {
+  const T = {}, A = files(), late = A.length - 20;
+  A.forEach((F, n) => F.b.forEach((b) => { if (!b.out) return; for (const k in FOUR) { const v = FOUR[k].reduce((a, i) => a + START[i] * b.f[i], 0), m = b.out.c - b.c; if (!v || !m) continue; for (const g of [PART[b.h], 'all', ...(n >= late ? ['last'] : [])]) { const q = ((T[k] = T[k] || {})[g] = T[k][g] || [0, 0]); q[0] += v * m > 0; q[1]++; } } }));
+  return T;
+}
+const saveIndex = (S, L) => { save(path.join(DIR, 'model.json'), { ...S, w: S.w.map(r4), k: r4(S.k), usual: S.usual && { range: r1(S.usual.range), top: r1(S.usual.top) }, reach: Object.fromEntries(Object.entries(S.reach).map(([k, v]) => [k, r4(v)])) }); fs.writeFileSync(path.join(DIR, 'index.json'), `{"keys":${JSON.stringify(KEYS)},"start":${JSON.stringify(START)},"w":${JSON.stringify(S.w.map(r4))},"k":${r3(S.k)},"learned":${S.days},"four":${JSON.stringify(works())},"days":[\n${L.map((x) => JSON.stringify(x)).join(',\n')}\n]}\n`); };
 const NO_GOLD = ['2025-12-25', '2026-01-01', '2026-04-03']; // the past days come from an exchange that never closes, gold itself was closed
 const NAMES = { PCE: 'PCE inflation', CPI: 'CPI inflation', NFP: 'Jobs report', FOMC: 'Fed decision', GDP: 'GDP' };
 
 // One run: close and learn every finished day, then write the prediction for the block that has just begun.
-function update(S, X, H, now, news, src, load, store) {
+function update(S, X, H, now, news, src, load, store, lib) {
+  const past = (d) => (lib ? lib(d) : []);
   const days = [...new Set(X.map((b) => E.goldDay(b.t)))].filter((d) => d > S.last && !NO_GOLD.includes(dateOf(d)));
   for (const d of days) {
     const B = blocks(d); if (!B.length) continue; const F = load(d) || { b: [] };
-    if (now >= closeOf(d) + 300) { if (!look(X, H, B[0].t)) continue; store(d, finish(S, d, X, H, F, news, src), true); continue; }
+    if (now >= closeOf(d) + 300) { if (!look(X, H, B[0].t)) continue; const Z = finish(S, d, X, H, F, news, src), L = past(d); for (const b of Z.b) if (!b.p) b.p = alike(b, L); store(d, Z, true); continue; }
     let touched = false; for (const b of F.b) if (!b.out && now >= b.e + 300) { judge(b, X); touched = touched || !!b.out; }
     const b = B.find((x) => now >= x.t && now < x.t + LATE && x.e - now >= 6000);
-    if (b && !F.b.some((x) => x.t === b.t)) { const p = predict(S, X, H, b, now, 1); if (p) { F.b.push(p); touched = true; } }
+    if (b && !F.b.some((x) => x.t === b.t)) { const p = predict(S, X, H, b, now, 1); if (p) { p.p = alike(p, past(d)); F.b.push(p); touched = true; } }
+    for (const q of F.b) if (!q.p) { q.p = alike(q, past(d)); if (q.p) { q.pl = 1; touched = true; } } // saved before the page had candles: same readings, picked later
     if (touched) store(d, { date: dateOf(d), start: E.dayStart(d), close: closeOf(d), src, b: F.b }, false);
   }
 }
-module.exports = { update, predict, judge, learn, look, blocks, fresh, line, KEYS, START };
+module.exports = { update, alike, busy, works, predict, judge, learn, look, blocks, fresh, line, KEYS, START };
 
 if (require.main === module) (async () => {
   const recent = (read(path.join(BIG, 'news/stats.json'), {}).recent || []).map((x) => ({ t: x[0], name: NAMES[x[1]] || x[1] }));
   if (process.argv[2] === '--seed') {
-    let S = fresh(); const I = [];
+    let S = fresh(); const I = [], all = [];
     process.argv.slice(3).forEach((f, n, A) => {
       const X = read(f).map((a) => ({ t: a[0], o: a[1], h: a[2], l: a[3], c: a[4], v: a[5] })).filter((b) => E.isOpen(b.t)), H = E.resample(X, 3600);
       if (n < A.length - 1) { for (const d of new Set(X.map((b) => E.goldDay(b.t)))) if (blocks(d).length) learn(S, d, X, H); S.usual = null; return; }
-      update(S, X, H, X[X.length - 1].t + 300, recent, 'Binance', () => null, (d, F, done) => { if (done && F.b.length > 3) { save(dayFile(d), F); I.push(line(F)); } });
+      update(S, X, H, X[X.length - 1].t + 300, recent, 'Binance', () => null, (d, F, done) => { if (done && F.b.length > 3) { save(dayFile(d), F); I.push(line(F)); all.push(F); } }, () => all);
     });
     saveIndex(S, I); console.log('days', I.length, 'arrow', I.reduce((a, x) => a + x.hit, 0), 'start', I.reduce((a, x) => a + x.s, 0), 'box', I.reduce((a, x) => a + x.box, 0), 'of', I.reduce((a, x) => a + x.n, 0)); return;
   }
@@ -106,6 +133,6 @@ if (require.main === module) (async () => {
   const get = async (interval, days) => { const r = await fetch('https://api.hyperliquid.xyz/info', { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(30000), body: JSON.stringify({ type: 'candleSnapshot', req: { coin: 'xyz:GOLD', interval, startTime: Date.now() - days * 864e5, endTime: Date.now() } }) }); if (!r.ok) throw new Error('candles HTTP ' + r.status); return (await r.json()).map((x) => ({ t: x.t / 1000, o: +x.o, h: +x.h, l: +x.l, c: +x.c, v: +x.v })).filter((b) => E.isOpen(b.t)); };
   const [m5, h1] = await Promise.all([get('5m', 17), get('1h', 45)]), now = Math.floor(Date.now() / 1000), X = m5.filter((b) => b.t + 300 <= now), own = E.resample(X, 3600), H = h1.filter((b) => b.t < own[1].t).concat(own.slice(1));
   const news = recent.concat(read(path.join(BIG, 'news/week.json'), { events: [] }).events.filter((e) => e.impact !== 'Low').map((e) => ({ t: Date.parse(e.date) / 1000, name: e.title }))), I = read(path.join(DIR, 'index.json')).days; let changed = false;
-  update(S, X, H, now, news, 'Hyperliquid', (d) => read(dayFile(d), null), (d, F, done) => { save(dayFile(d), F); changed = true; if (done) I.push(line(F)); console.log(F.date, done ? 'closed and learned' : 'saved', F.b.slice(-1)); });
+  update(S, X, H, now, news, 'Hyperliquid', (d) => read(dayFile(d), null), (d, F, done) => { save(dayFile(d), F); changed = true; if (done) I.push(line(F)); console.log(F.date, done ? 'closed and learned' : 'saved', F.b.slice(-1)); }, (d) => files().filter((F) => F.date < dateOf(d)));
   if (changed) saveIndex(S, I); console.log('days learned', S.days, 'index', I.length);
 })().catch((e) => { console.error(e); process.exit(1); });
