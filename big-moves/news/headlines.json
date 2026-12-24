@@ -1,12 +1,41 @@
 {
-"updated": "2026-12-24T21:59:45+00:00",
+"updated": "2026-12-24T22:33:44+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798151486,
+"title": "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading",
+"src": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oZ19MN044VjhaRE9SZDYyczNjQkJHRHJ1NFdRNFhNZDNIVnJhYms0R1htOXIwZTA5b2szMjVuMTB4cTZCWTQwX0tJcGd6WlNMWFpZaUZERHFzVFItTy1lYXB0a3U?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": false,
+"t": 1798151400,
+"title": "S&P 500 climbs 0.71% to 7,430.93 as Nasdaq and Dow extend two-session winning streak",
+"src": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IX0Y5QzgzSXhVNGhMajE4TVd4bWNwSnBBbVN6eUY2Sm14Uzh0SWoxN1NwZUg2ODJMeHRGN0ZUVlQyUXB0MXBtZWEyMnlRRlBKR3phUzRHZlY5b2hSVVZpYmpncWhZTWphNC1z?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798149765,
+"title": "Zimbabwe inflation eases, as ZiG, US dollar rates moderate",
+"src": "Herald.co.zw",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZzVjaFNPcUR3eDdQSVItRm9sU1RWdWFGUXVZT3l5MkdNa2g2RmdqSjBqRVNGYUYtVmNfcm96NWs5MFhucXY5b0RwZ3R6aHZPT2hPSWVLNDZmc1ZSLXlLa1Y0YU8yMkNNQ195RWw5YWg1ZWEzT0FuSkV0WlBzcXYyUy1aZkpNeVQzZTRRdlZad0ozZw?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
 {
 "usd": true,
 "t": 1798148695,
 "title": "US Dollar rate today: Why is USD heading for strongest year since 2022? Check reasons",
 "src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbThDbVNtSWdxaURnXzhTa1RTaUlWWDVENkp1bV9KT2dqMGtkbEEySXNJYVkwV3RFRFM3MmY5X1ozaHE3SE5CczU1U0JuU1dIQUt4S2tnU2t0X0FMeGlEekJzQ3N2am1iM0ZrTzV3WW9rdXpIc0NiTVR1UnB6NnpINDIyamNTdkFac004OE9IQ2FVLWI5a1ZDODI2d1JmdGlEX1F1MFIwNXY2MkRNMDFUVWJBMzlLem5UTlU0eG5Rc2hzQVJBUmdSNVEwblZCQ0t1dUNQc190M1FGUlRLQW5JLTlsZk12T3hvMmlXV05EWmtGQTQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMGZ2NlNvUGxWZWt2eVVyQWZqRFdvdTBHZnQ4MHdCNjNQd25pREpBT3hjd19wSXVXUUx5UFM4aUhqUGRTZVIwcnV4SWQtTjV0VEctREdrMkpsRG1FUnBnQlBTM3ppRnBGNDZJV3dBal9YNFBJWVZtRndsU25hcGZZT2FjcjRFckk0WFN2a3Z1cFg5WGdFRF9kbzBCaHJMaXVoRUdiM1k1UUZ1R3gtZGxKV3ZtVWpueEZnRDZSalVta2xpZDhscndtYjRWY0M3eDRNQ21RWFRzalF3TWRBNlhVcmZrdUoxa2_SAewBQVVfeXFMTnFWY3BSUzdObnBlR2lYSkluNjZFNHhSV1pGeGRJT0Q3OE54LUdpQ0tyby1Ja2FXX0Y5VEZuZE9OVTAwUGlGQ3BlQUxsbDdIUVFTYjZieFktQkpxazJkZnlXdFRkYmNpU05DOGNfeHFFQkRvN1NTcXJNWjdXYzFydmZMZU1yVjBBYWZxYUJuMWNzUWhldUVLTlBoME9QM3h1ZEhPU2ZwZ0FjYkxfeEdzeUNWaFlPbGoxNkFpeWZsNXVlZnlwYU1makFpT256UWV0YTF2bHp5d19JSG41THViTFE4c1BsYTh0VGN0R2E?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -156,6 +185,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798138078,
+"title": "US stocks rise to the finish of a second straight winning week",
+"src": "Hartford Courant",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MUVJYMGVJb1dxMm1tcnhHa3oyNEIxZk5fZzBZaU9HY3NRR0VCdHFSYXF4MldzcmlTWWp3TmpTQk11TnBqa3N4azM0Qmp1V3psTTNuMUFfUGtfNFBiNC16UFIzNkk2U053c0NrQWNGaGhNQW8?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798137414,
 "title": "Gold, Silver Edge Higher Amid Fed Rate Concerns; Bullion Remains Under Pressure",
@@ -165,6 +202,14 @@
 "Fed",
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798135807,
+"title": "When will mortgage rates go down? Why 7% could be the new normal.",
+"src": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -184,6 +229,16 @@
 "src": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdzFvNmtKSXctWDVodTZmTWliX3FCTXNtNERUSDhoSUY3ZmgxMGxsSU5HaVZiZW1IN0N2ZnQwVzRpOTM4NmFLWmFYMjB1aHAtYnZoV2wybTBNSUZuOHRuTDNjUmtUZVlGR0p6dTgxYnJOMWpSQ1FqN1lXSF9yd09XRm9GNjhCbHlPWjNoZEwzTDA3SE9RdzlDcWoxM1BNOWdBY0VkUDFGX2xQZS05Z21kcjJ1U2Z5SnRyWmF1WXJETGt5ZmRkbkx2NWlUUQ?oc=5",
 "tags": []
+},
+{
+"usd": true,
+"t": 1798134861,
+"title": "Oil Falls On Higher U.S. Inventories, Risks Easing In The Middle East",
+"src": "Forbes",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHA1MC02Zl9sa0hFbk94YUNFNVJVcFM1MjVndlItQVA4YUQxUzlFc1V4VlVkb1JJeGxUSXN4OG5tRHRHQmhXaUNUOE5VZWJkMHFtb1BYMEhGdFRiZTBZbC1vRGtwMHM0M1NpSkpmUWkyQnptdDZSN2ZLY2E5dHpIOF9oWXduOUJJQTJkRzVIbmQ0d1VNb09tU05BZUZBTGhLLWVhZFVpU0ozUkhiWUwzVXdDdTFZNlRXQVptTQ?oc=5",
+"tags": [
+"Oil"
+]
 },
 {
 "usd": false,
@@ -221,30 +276,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798132057,
-"title": "Mortgage Rates Today: 30-Year Rate Rises to 7.21%, Up From 7.15% Last Week and 6.18% a Year Ago",
-"src": "Around Prague",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHFNdzgtTVlMYkt5dXFPWUk0am1vNVJadFNUVlpZU3JMR0toMFJCNUZhanF6Uy1ncWtLS0stWEg1VDZ2QUtndzNkOGhoMEFRTlBpbktteVdEZERxMUxURHlCLVREZjlnVnVMZmFrNkFWMW1JMGVXWlRpblBrMXZSM09MMDhVQ01JbXhxcWlHZmF5ajNlU3BiaElxblhJckVSWlJDMGg4VzM0WEprbnlBZk5fVzU?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798131268,
-"title": "India's growth remarkably resilient, aim to create up to 5 lakh manufacturing jobs: Chandrasekaran",
-"src": "cfo.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX1VWYXpnQWJ2aDFaZE5UeVhycExBSTJFWGRGRTRFc3lnNFFhNGJvcFl2VEwwWVUyQUxZSnhTa01JbTV6QlRUSDVaWXBqLVJnWDhWTTloWnZwdTFCQkhXR0xvejBoamVqc3VQQW01SElQRUlyS0htbzdaTzRIUWdsblJyM3dSbUZBRUVCWnlOejlIU0NRekJnYlRpUGx4a1dISE9PYVR4cXJtVHNYZDRGeGt4UnR5dkZTTjBKYjlQWk5GS1NSSVZTbURtbG5OOWg4TVNacXlVT1dseWtvVk5MNnZiRk9xSWdWTS1aejk0em_SAfYBQVVfeXFMTi1VcnlnN296QXVYWjRKM1V0WFpGRWVhX1c1M2c0N0hWbGVaT0FCY2ZPWkk5SExTV0RqVzJXRldCMlkxQy1rd2t3Wmw0N3RkOS1PcXMxdVZBdFpudVlwQzV6Z044RmtfWHZsdjZacWh2c2NTcDZ0Y3Y3akxQSDg4U2Z5d3pFam9qT05yclAtWU9waEJYSU0wMUFGQ282dHRUM240M0lzTGFxUG9UbjBrX1g5QW9DUWJNYXRCOWFMZUxmMDdFd0tMUHZXX0ZIaDA2MVNETEZPUkd4c1RKLWJ4NEYxdlNWbkQzcVdERmpVcGVjMjZEcnhn?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798131120,
-"title": "U.S. stocks rise to the finish of a second straight winning week",
-"src": "Pittsburgh Post-Gazette",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDMzbHo5bFhwZTR2eUNqYU9IY3ZjOE5ocExEcE9zNHJHODJpaFdnbEU4eHdLUUN2SWdQWEZQOGdJbGFWZUxvVjY2NlYtNW5QQ1AyY3FscUx4VEs2eU1JZ0NKeGJQNUlZTmRneE1Va29NNUF2cURLSjgxMW8zU3FBanlfVlJRUEZ6QUhyTjlEOXZqaUEyVTlucmpzTEpFd09VVW1zTi1DbUkxaHVJaDc0?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798131082,
 "title": "5-Year TIPS Yield Rises to 2.712% in December. What Changes for Gold Owners?",
@@ -263,6 +294,16 @@
 "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
 "tags": [
 "Fed"
+]
+},
+{
+"usd": true,
+"t": 1798128801,
+"title": "Treasury bill rate falls as CBN cuts allotment despite ₦4.3trn demand",
+"src": "Businessamlive",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjQydzd3ZjJ2Q2tLQ1U2X1dsaTcxTW85UEc1dnk0QWstcDUzeHV1Tm5EcExURHppTkZyU1ktbS1IZjdOMm1wNkNLSE5pdVFtWXRENHpnTTRfRFVvNmN1WWtES2ZoajRaX1M3elJ4ckhfbUFTZTVZTHBCV1R2NUZjZGdhc3pSaXRGU2dHTmlqYjRsZnE3d0NTaXMwcnJmTThzVXd3RnA0Tm8?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -319,10 +360,10 @@
 },
 {
 "usd": true,
-"t": 1798125240,
-"title": "US Treasury sells $90 billion in 4-week bills at 4.165% rate as auction attracts 2.89 times demand",
-"src": "Business Upturn",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSXVfUVJaT01IaTJqTEEwd3JjOWl4WmRLVEI0Q1E3Nm9DMWI4WXQzbnZwdVoyNGJ1QWNOQnpIUTZSbWhIMnIyOGVWT0N6UWRPR3NJSmpLbFRyTVFBblNrOGJXMWlRdTJrOWxIWThmZmxSZ1Zrb2s4YW9QVDVMLVU2UEY3LWw2TTlzWDZPUTFHdnE2c2xBTDh1NWxSckw5T3FlZFZXMXV6SklWMHgzQW5fVWNVaDJselVRc1hSWVhkdzgxLUhHTTFCMi11cVg2SHFrOUx6WFhNeHlnNWQtcHc?oc=5",
+"t": 1798125644,
+"title": "Mortgage Rates Take Little Cue From Near-Steady 10-Year Treasury Yield | Today, December 24, 2026",
+"src": "The Mortgage Reports",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTZDTFZmU2VkZ2xneTNkTi01WUpiLVdsb2FKQ085bjI5TTJIOWlvR25ZXzFBcGxCMzdsRFU1QUxCZU41X2tMX0tpel9ldHlhT1ZSblFnOGpUcmxnbHp6T1QzQ2VDb012RUxiR2NuTFFLeUphbzk5SGZ5RWtaNHlZTnNicVpyWE9RQjJtNUVLN1M?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -356,48 +397,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798124919,
-"title": "Gold Rebounds as Dollar Weakens, but Fed Rate Hike Expectations Put Bullion on Track for Third Weekly Loss",
-"src": "Tekedia",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFhiR0diaVBtdlZpTlFKblBnWHE2WUZaeEdnUG93bmZVbUtxOFF1WHpZWldIUjNVMV9sUXN6Z1JrWkxMeGFMeHI5ZHBCQnc5NVFscUQ5UDdib2M1VWxiR3RDQVNEN2otWldTS19XakNYdFdqWlQwRUNkcGJQVmQ4SHRVRGxLRTl2N2JfcmhQampqXzlvcjJJYW5MT0h2OTc3el9SMENRVjBlclFDNHNxU2NyWE9lSjBjU21PX2szcHJaal8tMTBITll3?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798124882,
-"title": "Oil Prices Hold Above $90 as Trump Rules Out Immediate Iran Action, Treasury Yields Change a Little",
-"src": "Tekedia",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmhrZkRueXhJUWdhTG0zaVdudlZEdTQ4a0owZ1d6WWw3LVNTaV9CLXNkNHJvZE9KYVNGa2xtNHNOa0JJX1RBQks2djctcXZKYjdQcU5jb2l6MWtVZ0Fha3ZJUlJkWThMOXBwM3I4WEp2eEpUaENkX29mMEhYUHl0eWx2Q3RYUmVjbkpTOVVSLWxxTWY2UVpuMGpVRm04Q29YdC1kc1pVX2Njb1pYZm41ZEhjRlBjZHpodjhxdGYybw?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798124824,
-"title": "Low-Yielding Currencies Struggle Against Dollar Due to High U.S. Treasury Yields -- Market Talk",
-"src": "Moomoo",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHlncF9mNUxiWTdMNmVyaVdKa05XLWozZHg4dy1zblhVMXJodVVfLTZnYXZydEVZX0U5WDQtcjMxS1ZjWThJdkt2anYxRGtBMkpINUtPVy02N2V2Y0pMWjVjak1YTVNvalI5bWhQemM2Rmlkb0p1cTZpTmtwNmQxOHNveUhWakRXR190UnI5djJHVFBHWG1iaVRZWEJMQVJjSzVQWXVrVGQyZw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798124498,
-"title": "Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y)",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDZWUk1GWENPZU9UZFQydUkzTU5vV2pCUjE1YVhZYW5kWGs2THI1QXhsb0hncHdQVS1iVHM3MWk2SnFTeDhOZk03dVhQOHVaQWxBWU1OWDZaeDdRb05aQTlqNDZNcUtHMl9kcy00YTYxeVViY1g2a3lMTzNwTGs3ZXlEMVl1TERkQUVaZWZla1NsOUptd0VITEtjX3J0U195VzMwUV9ZV3JUcUZVZlhUWTI2Q0pwUQ?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
