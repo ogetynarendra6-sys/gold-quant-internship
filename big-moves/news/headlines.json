@@ -1,25 +1,33 @@
 {
-"updated": "2026-12-24T04:41:07+00:00",
+"updated": "2026-12-24T05:39:23+00:00",
 "items": [
 {
-"usd": false,
-"t": 1798086903,
-"title": "Gold & Silver Price Update for Today, 24-Dec-2026",
-"src": "TechJuice",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEMHJ1aTVLVUN4U0V4bl90dE96OUZYMDdndUR2Q2xrMFdUOGM5cC1DRTJPblJHYTdOYzRhOURaRGJwV09CX1NWel9TR2Qzb2I2LTBwcUF4eFJiZWp2eVozdlYyUnhZOGhTaVBnZkRxMjVCQkx1RENaYk5CX20?oc=5",
+"usd": true,
+"t": 1798090178,
+"title": "RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit",
+"src": "Telangana Today",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdFdSbmRKZEtaZTRUQUFnRU1TMkNsbExTVUVEZlFtNW9WZmNINXFBVHF1WVkyNU1ZWFp1SWg5SGtzSWVUZklONUtwWlR4NnZCMzBSRkotRW93SXBHZGJlelRxVGoyWW12VmZlUmI1YW16cG5mX1ZDOHhKcTczNHdGSkNlbXZWR2J1bFpHemVhcllUaUZBTDdXLTZFNlU?oc=5",
 "tags": [
-"Gold price"
+"Dollar",
+"Central banks"
 ]
 },
 {
+"usd": false,
+"t": 1798088690,
+"title": "Japanese investors sell foreign bonds at fastest pace in three months",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFJzR3NrWkh2bF9VUXBCYWlCMzJ0d3BxdkIyOC0wOUN2N2RXOVI4cDh4cjNEMjg0SU1WZVZlSHN1OFpiYVlmdllWM2YyNkUzQlBDazlSaHdNT2U1cDNpLUxVbUNKVjhGaG5TSTgtUmNPWkxXaFprRXlETGpBbnhuck1aWTgzZWIySHdYT1RmRjdfcFZqQTdvbzRmVU9zQlM5UTRnM2ZmYzh3Nm1NZnpWTm5BME9CaWxZU2JaYkwxQWIyZlh2VEcxa2YwSk5Xc3NQWGgwVXFpeXlJV19VZzAw0gHkAUFVX3lxTE9zUUlGWldMT3R2RmRQT0tlbl8zVWtiVUFxRE1VLWxkUkNRd3BmQVlmcUtHdnBsbkh5NzFKc3NrTW1LSjl2SXJWNnFyUjduSzJrWEMwQWVtRDNTUDlGZ3FHeUlVUFpmUDJOd3VXWnBZUHMtd3R5U2ZTQnF5M1pTT0NtOVdrYmozRFlNZEJ2MGQ4czZTU08zc25jMEdTN3MxZHZ4NWpobDdUUTBxSXVTTHBqVWxUUlVNNjNoTk12SnZNY3ZXR0E1LXlGU0J3RE9xUnJyQzdlNVhublE3QTBhaXRDM3dnWQ?oc=5",
+"tags": []
+},
+{
 "usd": true,
-"t": 1798086900,
-"title": "Gold holds near $3,620 as traders raise bets on January Fed hike",
-"src": "PRESS Insider",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSzZKSklkY1lfUjZXQ3ZMazNtWWl4WC1weEtRMWJETDhuLW5PVUY2VTU0b0I0MGpGMjluRWN6WUZHTUd1cWstMmVRaTZBZjR4c1RhXzZXNm9PRFY4MjYxZ19xclBTeEw5MXVrQkdWTVFGUmM?oc=5",
+"t": 1798088054,
+"title": "Morning briefing: The US treasury yields continue to stay higher",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUprQmREd0xuY0RnemFTYTk3Wk11NGNSOFdhVmZsYjlnNWVYdWhSWTdFTWZPbkVNTENFSDhkTHhkWkpyQVBIZDBpcDlBSjJBUjV6TXQxTFVXX0liU282Q3FOd09yZmpyQXM3Qmo1cWZzZDRZQUZlSTZoZlJ6eWVNWjlOUDdRNElTdWRCWENhZ2ItMFdFYmQxOWhya285WXNVWF9RY2FFSGFqR1kydzBF?oc=5",
 "tags": [
-"Fed",
-"Gold price"
+"Dollar"
 ]
 },
 {
@@ -34,66 +42,23 @@
 },
 {
 "usd": true,
-"t": 1798085693,
-"title": "World gold prices reverse outlook, Fed becomes a major concern",
-"src": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOThpZXRDVFdWYzEyOWxsbEk0Q1ZvTFNRNk1TbXhqQ2hiQnU4cGp2dlZPRGlHLU9mWTNWT0daOVdfcl9TaDV2amhUd2tuNTdEU3JDa3lWc18zU0tveGwtOGc4c01GdEpPZk1OdWQ2bm4xN1E0cHNIbkpEZjl3NmktV3paRW9iTC12b2dZS01rV2dUaU5QTWlQVEdOYW1KWkhrd3BSQTlhLUlSTzhJNm9fUXVqMy0?oc=5",
+"t": 1798086420,
+"title": "Federal Reserve Rate-Hike Expectations Reshape the 2027 Market Debate",
+"src": "kalkine.co.uk",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVrSDh3NVN0YlVGUmtTa040MXVTRzBIX0xabV84RmNOUnVCWkljSHNlWkFiM29qbHlJeUQ3cFFuZlNKeERPYm9ZRHR1NDJWbWVaS2MzS3pBdGpfZXJHa2s3Q2VsUTBVOWZCQUkxRmJYWGRROFZXVk9wLWR4cmlpQnl3MXA3TDR2QzFPQ1lXWVdkY2ZFclJBQVFiNk5KMTk4MUExbmJtZmdiZWtCSkE?oc=5",
 "tags": [
-"Fed",
-"Gold price"
+"Fed"
 ]
 },
 {
 "usd": true,
-"t": 1798085580,
-"title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
-"src": "The Business Times",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1Nvei00ZWRuOUNxRFM2enMxWWdKRHh4WkRzSXN3Uy1mQnotQXYtS1pUUlRDVDJPMzFkUFBfX1JXak02ekxQaW1hLVhvdThpQUZ6Nk5wWnNlNHJmOUdDTnF5ZklPS1gzX0dmQWVYc0xOcEd5NklSRy1IQkNWTmdRYzdPUlNvcElhdG81dTNpYmZSNWJKV1dVYnN0ejUxQzJmdkI3ODhQLWU5UF9uVkRnMDhmamlBc1hVb2JuU3JodkQ3ek91X3RIamlWdG0?oc=5",
+"t": 1798086180,
+"title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+"src": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
 "tags": [
 "Fed",
 "Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798084285,
-"title": "Gold extends recovery from monthly low as bulls shrug off Fed hike bets amid softer USD",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV0psdEYwX1ZXdGlvTjEzeDZHaWlORUNEbXl5NU5qREl6cHBmTGF0TUpsb2VHbDJIc2ZYWEhJRENQNEFEejRtMnBlNXFUN01xUG1hS0NwODNnTEhDOGVCTWNEZkFoQ0tHOExyd2I4dXVuSkJwSFRQbTF2bWdoNUl3bEZtTGhWWnpZYV9YclM0ZVVmQ1JVNUgtUkR2Y3VCblNFZnpXRzEyYVhRZ1puNWZVM2w1RWtnMVRkSURNYzN6YjQ5OWQzTlp2NEp3?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798083569,
-"title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com",
-"src": "Investing.com",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798082150,
-"title": "Gold and silver price today, December 24: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other...",
-"src": "Moneycontrol.com",
-"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMUQxMkVROEJNbjFnSzRQa2dsblBwM0NJTTFLRHIxT0J6bmJiODhDeEdvNl9Xdl91NzN3cHVSY0dKU1FabUtiaUswclg0UjBObVhyNlBwMjI1NEdROXh2ek9MY1RLdzdoZVlSMVptT1c0bGNVLUFXU01QLUJiQTlqSUpjV2lLRFg3TzdnS2daNjBXeUVjVURNRG5yUEdobGdmV09WRUxybnlTdGtzbkk2OXAxaTJfb3BRVlpuWWI5T2RwWlYtblpXMGFFU21rR0s0T2hKOVo4UTdlS2czRTF0QlVXQmgzY1loNDN2aWxvRlJsTzVLSVdWYWJIanFhaE8xakw4NUhSZS04Z9IBjwJBVV95cUxObGEzbHppUmQ0cm9MRnlDU1JtOElrZGdHUG1YVnpRcXJ1MW5qY1Rqa3Via0hOR2d6Ym5PM1M1WFhGSlU2amVJS2pLbW40Nmtac05zRE05bklubmVnNW9hSlFiekUxWXhZSEswdkphVEIzanozZXZIVGpTVENzbXk0b0c4X2FrMVF4TXZxZ1VUYTY5LWdGWjB1VjdNQ09qeEFuSWRMWERUQ0dSbF9vNm1aT1dnZnlKSXhxeWZWM2l0WXBOeU9LXy02ajEtV01QVzJzSElIRHZQSlN0NWVud1ZMalc3SjJNYko3RFNUVHU0UFlUQzhDNENWai10Ty1PLUp2UUlFZTVkbHo0RlBuUFVr?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798082050,
-"title": "Gold Silver price: Gold adds a bit of shine but silver sinks to 14-month low",
-"src": "News9live",
-"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1Y4RUZXQmx3MHNvZVdDbGppaXhjR1VCd2lvQkFkajFUaXJ0TUcxa0tBdWVCQi1RNnY2NVNyYmxocFZkNUNucElQV1NuYTN6Tk5iSkpmSldreERETTdrOWg3ZEl5em5DQ1l1emYxWDJ3aHJrcG5HazR6NVRjeUxfYVdaVnVUem1TYXNpaUFGQk9iaGlsTkktY0cwT1dsUWlyY0k4Ui1pQ29lOVZzTWFCSlhVS0RoRnFDQnE4SVNrX19YS0pGY2xseERRc25KX2lY0gHWAUFVX3lxTE9uNHgtZ1plTDNFdUIwUWp1Y3d5Q1g2WUJwTE5NYXRlSzkzSHZaMVRLRF9NN2l4dW5NYVRxMzl5dnl6b1RHWEZYMDdjcE5hbk1BRl9sc2tYeWRFbDl6Sm1qZHJhOFFaYURuSkZaaGpXVHV6b1NFd1hodnFqOUlEa3BVYWlwR1BrTGM0bTFYX3NLYnpWRC1yblhueEpzT09kOXFIckxhdUluMGN4cXYxcUZEQUVDbHdRdjJTeFlzZ1NVbFZyMl9rb1VZZVZZeV9NQUZpWjZYaVE?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
@@ -104,17 +69,6 @@
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUlrMW4wd1d5Q3FGUjV3SHpncnN2ZVlWV201RnF4eDNHbTZNQ2VlLVR1MlhJc3djU3NycDNfVTJqc0tsenVXQU9JakRxM2ZaM0N0VWhvakJNSmJLR2RMU0huWFZkNF80aVRoQ3RWQ2VIeGh0YjhjN1FtSDgwd20wa3VCUV9jS0JHUldPNXAxUXk?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798080643,
-"title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLTM2Qm40cF9SMzZibmpKbzVKaDRJa2k0WXpvUENMOHBMeGhERkpzNS01QTRhSENuempUYjQybUdUMW9zMldnQ2w2OEFmNXVuWnJpUXg2XzNlSmRXd1ozQ3VPZHVvcTloTGJJUUo3ZUQ0M291YjFaMHpHTU9mMnRsS1NQTmhBZnBSb3pLcmNVc1BqVmdGZHR0RTRIeEFnakJHUGxWaTBENDZqdnhrNTN3UVRvWnA0MjJPQWlQVmUtSzkycXA3X1BnSF9WcFY5cHVjYzVtSFJJRjI4R1g5aWxpYmZMQdIB6AFBVV95cUxORkx3cW8tckZLUWJ4c21McnVPYTBva0lxQ2JXNFJIdHJ4V0RJcmtDOFhEODRUbkZmbFA5UDZ2ZzhVMGh6c2h4LVAzUjhyS2JkbTNObzFTQnRKRjJfdTF6QnR3OE5UZ2xEdkJsOUNuQTNYeTRMcE02Y0c0VkZEOElCYXBmeG9ZcUxSVkJMNFRsUThNTEhXYXV0U0pIS2ZsV2hNeEVZaGpHdG1KUFRZcVdLM3RZSFFDWDR6OWd0YVhzZ010QUtISnlrYXp6cFM4R0ZXcHFnUEJ5X2xXSHdkS20yN29XeVRVM1NL?oc=5",
-"tags": [
-"Fed",
-"Inflation"
 ]
 },
 {
@@ -163,48 +117,6 @@
 },
 {
 "usd": true,
-"t": 1798078782,
-"title": "Gold prices updated today, December 24th, remain unchanged; the Fed continues to exert pressure, will they return to record highs?",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2pReGV6dndtU2hxWmdielFIUk45Y3ZQcEZQLXRaQ1RSdkEzdnp6UENTRXpiajNmaEJEMW5iYlFsSXhoc19NR09XNEk4bkM2NkVtQjJ5ZTlNRG1vVE5NVjU2T2J1VHoxVUNlbkRqSEFnZWRSRS13SmdIX2xtN0dWMUNzUlk0M3FnMVJIUTdOOGVwcjd5X0xoRUh0RkQ3TlB3bGxHMXRiSGF5VWEtVnVJRHZ2ZURvZ3h5MGlYVHdUZVBoaTNXNG9QclUtMHdhMm16d0Y2MA?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798078284,
-"title": "World gold prices reverse direction, losing momentum before Christmas",
-"src": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTN4R1NpVXEzSHI1MjFjbkFmeGpKR19tQ2NqUjI5R2M2WDNRbDVZRTVNMHdwMUMwdE5MNXFTZWotdXRQeU9fOFZwVDUxZldIS1p4OXBSdkNWeVd3R0VlSkNQRnJ1NnFBZi01Q3NGVVBwU1BSUTR6ampZQm5ER28yODQyZEVHVnk4SFZyZHMxVVZLR29mMzVmZGZFVmJrYVBBbTVMMm1NSDVNOGtpZVcxaUlR?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798078281,
-"title": "Silver Price Forecast: XAG/USD hovers around $42.00 despite facing Fed rate hike pressure",
-"src": "www.tmgm.com",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLTNCVlZTanJDU3Bva0JWV3BJcVZqb1hkZ3dkZFhHWHc5blNCdXhZQTJGNUViTWdTVjdrZk91OFBOaDNyeXRjdHN6dXEyLWVaYXVyZ243ampESWhwbGhsWkNPa3lMRmNPajNWREp3MWR6WnpWYVZfcTFZVExFR0MzaVFZS3BCRkNLbnIwQzdMdEc2UEF0MzVTQjNVQV9iSXNadExHYk5QcWxEVkVXRTNoQnphRnR1azFoWTBQaWZ5cHpJZjVKZlRkS2p1Q21PejA4REJvUDExVlFDcGxLSUNjWEk1cS13bHRTaG1n?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798078177,
-"title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTNfcVR1T2JTWVE2aGdFbGNFdmhoZVQwZFd1NlE0dXNUT3NZazF4dE16NVBrNFd2ZDJXMld3TzZDakpzWU0xLWRmalF6MG40TXYwSmZ0d282MEJEdldJbmt5aW9sNTRWUWVPaGlmcHhkclZyaTExVkkyUENjUlZsZ01YNkJhZHpoWG1vRU44LWk4TmRKRDlZbEZNVjBXeUYtaG5uTlllbWs5a1JjVW90aGNFNFUxc3YtS3ROU2xTRTlaQURnSFdvOFdFZHMyc1FCNHdB0gHYAUFVX3lxTE9hMjBJbXNTdUVIQkhHbE8tVklNU1ZrTGpJM3ZlUDFrYXpMVVprRFNuMkUwUFNnVUE2RW9kMV9qUU1EY0YzNXEwa3VvUTFnclh3d013LTE5MV9TcG15VkZJaEhGNlRGRUFSa3pLREhBWmZELWpIZEhSeWJVbWRVUGQwNHdISVY5Yml2VWlKWGtVZV9rZGtuOFZXcS13M0xIazZDVDl6eUQ4clpQdVFodl9SRXotRjRhWFJ1bUVqRm1zWkdwUWNpdC1IZ0paaTVPZ1hpUWtUQUt2Vw?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
 "t": 1798077921,
 "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions.",
 "src": "www.stonex.com",
@@ -233,45 +145,12 @@
 },
 {
 "usd": true,
-"t": 1798077420,
-"title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-"src": "Bloomberg.com",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
 "t": 1798076794,
 "title": "Gold Holds Near US$3,620 As Traders Assess Fed Rate Outlook",
 "src": "BusinessToday Malaysia",
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzN3Y1RtdlYyVFBxYUZ5NlpNRnBLd0VQd0JxU01MSi1UM1FqVGNCVjBEN1EyVFhWQkIyWENGaHBrVjE3UVVDNTM1ZXlCWHRXb1pOZEF4eHE5ZnRpTGUxeHFJci1VcUtYZGlJNVhxQ2RnUkI3TFB0YlkydVp0Y05lc0FhSnFZTFdhTnVUTWlZTV9hd2U2WlRtQTN1V0FfVEdISHBQbA?oc=5",
 "tags": [
 "Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798076200,
-"title": "Global gold prices edged higher but remained near a four-week low due to pressure from the Fed.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFRqU0kyY1NCOWF2elBSdlozZ3F6bUZKVENfV0FLMEMwUUVtR0U3UVd0cXhBYWU4bm5rcjZBa3NOZlhxWXMwQVVoWTJzSkV0dnlaMExqSVkzdTBidXdHSWYxSlJSNkJLelMzTWZXMUJ4RXg5M0Z4ckl5R2VvVGJzenA3c2JKQzZrLW5qRUdQclAtaVljSzBqS1FsMmo?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798076001,
-"title": "Global gold prices surged despite higher-than-expected US inflation.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcklhZ3JkUW9SYS1OdTJnUDNmYTdzalU4V3pXNHpjaDhqbWtxNE1jNnlfVTI0SnY2S1lhM09lc2JqSUU1ZnlScGdmVkViTG9MZ243eGREeDdidUNtTlY4VWc2YnoycXE2YkVHajl1MHNtVDRQR241bS1lemt2RUJPcFc1Wkk?oc=5",
-"tags": [
-"Inflation",
 "Gold price"
 ]
 },
@@ -295,17 +174,6 @@
 },
 {
 "usd": true,
-"t": 1798073340,
-"title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpfbHdYMDU2SndCclpVQWxTYVYyWFBjMlBDNG5yX1YzQWZBajBYTnBUTnlhZXl1ZlBfZF95NlFPdkRrdl9sei10Vk90V0dhWUtrc1UtSmZuVEllNFNOaThaSHJaeHRQbW0tWHU3UFl2eGtSNzdsVW9FREt5T0dueXFwQ1FocjF5QlBGeDQtemZ1ZHlYdnNvMUFWc1g4WDBJRnZVSHNVQ3pYWTZ6WTRoVE9YdmdRU0hCY29NQ2YyZF9wc1V3?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
 "t": 1798071412,
 "title": "Is a 5.6% Yield Enough for Realty Income When the 10-Year Treasury Pays 5.0%?",
 "src": "TIKR.com",
@@ -316,28 +184,10 @@
 },
 {
 "usd": false,
-"t": 1798071049,
-"title": "Gold prices today, December 24th: Breaking through a sensitive threshold, gold becomes unpredictable.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYnhid1RFb3FhR3J3c05SY3RjOGVzZ0ZCa2l2eEV2QVdPRFFhQnB2Q0IyZ09laWhrNTlqOXdtdG1DdmxLZzl1eEFFNXVXUE9aTnVPMVhjMFgtVk9yM3Y0QlVEWkdyMnZJT2cwM1NFdDVzeU9fb2VZZ0s1bGhRUWd0TFBSckgxNUdqcE5LVXkxbUJ6bndQalln?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
 "t": 1798070559,
 "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
 "src": "Stocktwits",
 "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQalBjdDUtZVVNUDk4cFZqYTVBeXZXN0F0TFQ5dm5JaFYxZXV0R0tqZjFFM2d6UkxDX0liNmZzZ2RPQ1pzTXZrbWtYSnM0Y3U0LUlzbHNvWGJyRzFMRHMyX08wWnJzQTRqNDNsaGxnOE9hSTI1TEVoNUlYUlVqVVZnSXJjR1lWVEpRTjRudFBCTFdnaXlkekhPaFB1Nl9jTGxkaFcwem9JTFBsZExyTWRSdEd2djB5Xy03djdEWmtYckdMZWJXbUNCaEpEM2JVRGlWckpaZm4zRGVJbGVLZ0x6ekpLeC14TjU0Zm15QWV3?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798070400,
-"title": "Silver Price Canada Today | Live Silver Price in CAD",
-"src": "Kitco",
-"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MZDRUVzg4QjdZWjNaT29QYlRYZWFTNjdBZjBSRy1jZ3ZtSW1EVXBzMk0zOE55ZGtCam1JZ3RkbnJFaWY1OHVmRk9xVVgzVEJoZEZZOVFEMA?oc=5",
 "tags": []
 },
 {
@@ -352,15 +202,12 @@
 ]
 },
 {
-"usd": true,
-"t": 1798068600,
-"title": "Gold prices fall as Fed rate hike odds hit 85%",
-"src": "IDNFinancials",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0duY0RDRHhWT1BaSl83TDROYkFKaXMyN1Q0TjV4ckFVTC1SWGRONnVOdU1vMlhSNmxrVDBfN3QyQTNtbUpTak5zZ0xKNlFNM0J6UHVnVUNKVm1nR25ROGthbmpTcTRHZjdmeGw1UDZFallTWVFvWEtyOVBCOU40Y1E3VFpJWlBmOE9CNzRvdw?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
+"usd": false,
+"t": 1798068418,
+"title": "Platinum price SWOT analysis for 2027",
+"src": "Invezz",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUlReWJhRGM5czk4bGk5NnMybXZSd3BBdXhfWkVGSi1sMVV0Q0QxcHhSbWlBeGNDSGFPOFhvOW92ai1Eb1ZYcmJDZEh2WGxUMk1nQm1SZ0VmQXZGUElQNnpTUkFOQThINzY0REVkcUlCSGVXUm1IbVRHLW5DNkxJY2hn?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -373,11 +220,19 @@
 ]
 },
 {
+"usd": false,
+"t": 1798066894,
+"title": "US stocks rise in their last full day of trading for the week",
+"src": "WHDH",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjFGMkFVTWlBUkZ4ODQzUFg5Sk9LU3lfMC04S3hUbTNVQ0hsX2lkMFpGQ25uVXNKNWtnYW5FQlJETV94QU81RFQ3R2RfOXpPcEVvVlhhVmFJR2lKbko1SmgxTXplWVJZSlFDZjVSSFhXQlZEVWkyZndEQ2lVWkVfcEl2XzZJUTBIMmdpOQ?oc=5",
+"tags": []
+},
+{
 "usd": true,
-"t": 1798067973,
-"title": "Gold recovers above $3,600 despite soft US PCE inflation data",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc05EME9jbDV6RG1KOGtoVWpUOUs0dkNPLUlHVjZYN24xdVFxN3JhSGpwSzdZVXlFZm82cVVNME5FUG1tekdSOFgyRXJrMlBwYVZDSnUxOVNQWTVmNk5jM1J2eGJ5eWpONG5sdUtGZWJkVGdJN2F1akt6enY4S1Axd0V0Xzc0WmlhX09uRmNIR3doUmJFTVZ6Rk5wWjRXaEZvWDJRMnhB?oc=5",
+"t": 1798064711,
+"title": "Gold ticks higher despite stronger than expected PCE inflation reading",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2lBcXVTdl9VNkN2WHNYdEFaZjZJd3lsQXYweDJmUi1nbGstVjk0ZFREZVNZeFdNemZ4VFRkNVFrVnRaRXVhQVRhNzVrOHFHVmNyMzhXYUhNWVB4alBSYmxReDN5QWFtMEZneHlSRUEyUTFpeERtQl90dE5PREYtRy1XcWxTNzVOazZDSHZxUTJJQzRFc1NPaWVwQVRIR0pLQzFsU0NtV0dKeFRnNW51aXF0RGxHVnBsUGIzcDZ0U3JrX25oWXRzdVhEdWlpUQ?oc=5",
 "tags": [
 "Inflation",
 "Gold price"
@@ -385,35 +240,161 @@
 },
 {
 "usd": true,
-"t": 1798067760,
-"title": "Gold recovers after US inflation dip, and major banks see $4,500 to $5,000 by late 2027",
-"src": "investingLive",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3RjaEVDWXRCeUptREVUTkRkNWdWS0JGTENNcEtnbE1uLTZBNWU0ZDJnMzVwZEpnNVhtV1B5Umo2ejdKYkh0QjMxT2FKbjA2WWQydGlTLUp3QmZVSlBKTlN5dGRRRnFWMlVUeWZXVEJvamJqQl9Waml2UEYzRTc2bktMRnVfY0VoVGpDV25WV1JUSjNuRnNwa3VJbVVHbF9sZUowdENPZGI5UEdQejE0V0ZUMXIxamJXeE9PcFdoU04?oc=5",
+"t": 1798064040,
+"title": "US Bond market today: Why are 10-year, 30-year, 2-year treasury yield notes up ahead of Christmas holiday?",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNczh5aHd4N2Zfc2pzZC1UYjNzSXB3X2JYd2NjanNXbVAyVnNZVzBhTGc1LU5IRUhRUzBzNExWWFJHOGExNEZYZjdTZ2M0QlQydHdfM3IxdlZQVXRibzlUZGF4Uk01WnhSdWtoYi1ZOXM2Nkc1aV9udXFUUlFFQWZoQmhMLW1KQWN3b0J6aEFwM1UxM2VxTVE3X0hDVzZhdnhZSUd3dXJObUhyTDFydjZadDJrcTBiclYzQ3BPcDF4aXBvX1ZScEdvWHBNT0dDMG85V0FlaDM1TDhUdUJvT1lsU0p5R1QzTG1VNHdEQkdFaHg3VGtsY1Vxcjd3S2UzWHVj0gGGAkFVX3lxTE1xRS1vbXNLcHRsUm5UZGI5Sks5ek1xeVhuWS1VQkw1RER6TE1uVnBBTzl5RHFSR2JtNGoyTkhUTkpfUlZsc3RaQ1hsc0I4V1paNXdvSEdBR3VaLWhOdTVRNGEwTjNSS1hFZ2RZYmZMcEhQRVF6TEJlVE4zaEY4eTlRWHQ5cmtjcjNjRmhfWE01YW5zdlVpOTFCeGlUZEtLRFAwSlNzTnpldHNTd3F4NkFra3lXUllPTFozNGVoZjNScEhORXdRSVpZQ2lpU1NRYlo3YVoycEwxSm1FMXg1TVpBWUF6ckxuX1ZqQmdVek10UXhUQmJKQ1FESFZGV1BMVGFJYUtVTXc?oc=5",
 "tags": [
-"Inflation",
-"Gold price"
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798061844,
+"title": "Americans’ Relationship With Gas Prices Is Complicated",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3ZzdEdSeFJabzJyMFRXWVQwUmJoa3MzWnl2SzdnN3A0anZ3MTdHQ0JZUUVaRE5vTUVPRW16Y1ROSzZoa3ZhSTRqejV3V0hkN2c2RzhyMzBwN01CcmV2WUZBdDZjMjZNUEp2M0g1SnRvRzRNVXg2YXdVNFhHcUFhUWpLel95VE13bGFIZA?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798060305,
+"title": "Rising Yields & Wider Spreads Test Bond Investors in 2027",
+"src": "ETF Database",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzlqSk9tejdDb0QtblFDd1B4S082TDRrREtCZmZ6WGR2Tkc4SU4ybDVfLUZMUTdIbllCYV9YNGVVTzdzN2tXTUVmUHNkN1NTazM5a3FXSi1YVTNiT1JhTVhkZjdqWng3aG1vS1dkWFlWSG1FUmpOSWVHLUh6ZXNYVVVMNkN5bjdiRGRjRHpQZ2laRDFKUy01R0p3?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
 "usd": true,
-"t": 1798067640,
-"title": "Gold Edges Higher as Fed Rate Hike Bets Persist",
-"src": "cwibc.co.id",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWVzl1SF9XQ05lOEpmb044MDZnWnlPQThzcllzZnpsdEJpQWlCdk9JRDBUel9kQjBraGNGakJZdV9BVHAyeS1BZ01nRHZGbEVnRWRack9PWkIyaDU0YkExZnZKWQ?oc=5",
+"t": 1798059950,
+"title": "U.S. employers shed 6,000 jobs in November; unemployment holds near 4%",
+"src": "Mahomet Daily",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWVvQXQ4WGEtMXhCbVdoOWV2cy1kN0JGYlVKOW4ydU1xY2dVbTZjTVhjLWRWZElPRkJ0TVZ0R2hUejNyc0xPblhwQ1RmNnV4U0ZhQVFEMlRjNkF5SXA4MGlQVDBuSENNN0Y3WUUyZHlVUWJDUXNmTkxzUzE0ZzM3VkdUbmcwNVM5VjJvM2hPNTJHMlFQTkZF?oc=5",
+"tags": [
+"Jobs"
+]
+},
+{
+"usd": true,
+"t": 1798059670,
+"title": "US Core Inflation Hits Three-Year High",
+"src": "Sada Elbalad English",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3MzNTNVJGZnVRZGgtWFhwdERELXNsU043WUt6MW1wWXNqWHBGUjVhbS1SNDlQbkQ1a0ZzWjk0R3BrVThDZVNIeGlwVXdhOEdES3BDbFVweC1xMGR6SV84Qno2WkVVQQ?oc=5",
+"tags": [
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798058548,
+"title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+"src": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798057981,
+"title": "MUFG predicts two-year US Treasury yield to fall by end of next year",
+"src": "Crypto Briefing",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEx1VXNTVURUdi1PWnBVWFp2SkxpVk1JNVg3dHBEUlRoUHpFVlZhZ2xJM1VPaXQ4Q1YxWFpXT2x6ZzVzaGJEalBaMmZELVdiZ0V2UEVYSG0yNFJua0xwdC0xN0ZBMEVkaFM1NW9KWEtjZ29mSnlPTEpTX3JjbFBfMGcxeUNVMHRXOGlNRGJFMFNtVThrWkdDVHFtNXg?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798057174,
+"title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+"src": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
 "tags": [
 "Fed",
-"Gold price"
+"Dollar"
 ]
 },
 {
 "usd": true,
-"t": 1798066800,
-"title": "Gold prices edge higher as oil prices retreat",
-"src": "IDNFinancials",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbC1GaW1iZVRiUUY0TjVMMDBJazRDWjhUMF9wSDR0Q19NVERVcVFoakF5VW5MRVcwblBiOW5OczVzTnFVY1ZnekpoOGl3TE5BaWprZDhyNmpyQW1mbFlIbFllR3dTZWI5WDB5TGpDNHVYMnBzZS1MZ3g2M3dwZDZNTzhLTUFfTUFBTVUwOHJ5WQ?oc=5",
+"t": 1798056881,
+"title": "Apple edges higher amid renewed focus on government bond yields and equity values",
+"src": "Traders Union",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWtjdW0zSmtnOUEteE5GLW5HTUhVSzJ0TU9BbFNKRmV5cmc4SzZFRDNvV1BTZ3lzVDRhTEhSdDh3dnN2YWlfekdvMlBKbzFTUGo5UVluSXA2OWlGZ3NIazFmTFladXJWWlF3UFpFVEFMQ29yempWU2N5a2hta0xXOEFrSW93Y3gtVVBZ?oc=5",
 "tags": [
-"Oil",
-"Gold price"
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798055083,
+"title": "Inflation outlook 2027: What treasury yields and financial conditions are signaling",
+"src": "Silicon Valley Bank",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3A2RXlBQlZJUG9xajB0SXNqYzZ3Y2JOTmJwbnM0VGZPeWNoeGNqcElpa1Bia2xhY2ZkTi0wdktNdFRlWmxvRGt5VUZ3dHlSZ0R3dGRCNGVmM0RTTVlRdUN1R1laTWROUFFmRjNCYWJFVC10UTBJTV9DMWhVRWNPekprdkpaSTNjRkU2NzZRcE8zMHFYaXUzZ2N0bnNvU0Y5Mm9zUFVuQ1RlTkx4?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798054573,
+"title": "TREASURIES-US Treasury yields advance as inflation data keeps hike bets intact",
+"src": "www.marketscreener.com",
+"link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcm5SM0xneHlCSWN0ZFRjYy1UYjdkdFFVbi1BR0kzWEFTc1lHbGNuUVBBU2tZbmxzLUJyQXNmLUZ1bzhaZzZXNENzRk92SEJpMmhZUjFnY080aTJ5cEhzVkV4U1hReHlHeGFKLWNWR25jSDVRcTlDV0Y0LXJWQnBKeWhvX2pqQjBtQ3VqR2ZHRXBiMm1ub0E3aWY4M092VTVYeDhXU0p0ckg0YXZRQ29sQTU5Mm9iS09MYlJSTEVmT3NQYWRTcVJpUG5DTDZ3VFFJd0lJUWFOM01TNk8yc05PWUtIYzF3SzNYVlptWTdDSzhONjA2QUVaa0FvOWZMWjhQckdFaWJUZGhYbFJXOEpHVlNGOVRib1pRUFlGQzNuOEU4RkdXdV9Ra2JVTS11MkhyUU12cExsWFlpWWxBZjdmeA?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798054504,
+"title": "US Treasury yields advance as inflation data keeps hike bets intact",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY2x3TVBqQ3l1M1FVck0ybkMxWU9ONXNPcFpKUlBlLXJpQlJLaHV5RHlvUHc0Tmdia3ptS2FDMDJ4aWdaenZ3MDM5Y0hYa1BXeEp5RGViM0ZWaDRYOUZ6R21VLUU4SThBQzl1T3BGck9uWW1PMTNPMEw1eV81UWxmMm1VZWdHcnZzOEdJUGNpQ04yR0ttM1NKNkVLSmxxWDBkSDZIUU9nZThrYmFzODhqZXJ6ZkRCNmlLX2xFYlZTa3A3STJQR1dyQk8zVGxtclNiZXVJ?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": false,
+"t": 1798054290,
+"title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory'",
+"src": "ABC News - Breaking News, Latest News and Videos",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGNFemF1MkxCY1FJcC0xZE41RFpxb3NFQWlaNE9PNUNUMWtaRUFaVXlIWUdKa0lTVkc4UWFpbVE2cnZjOERHcUhIbDU1akF4ajBvUHdkU0RHUUxGblE5WENBcHBEYmxHZXhGbGxqNk8yZWQ3aW12SEpxbmtkbDU0aFJkcDdyOEEzb18xR1NiQy3SAZYBQVVfeXFMTjEtazlZUUpJRDNTYlpJSUlzNVNnbXhKT1p0cV9mODk2SDNzVU13R3VwYU9KR1dlU3BIaU1ySlJObmFnR1NBYzZhNmFERFpvbV8yQTh4VzRmX3ZUTGFSa0hxOWM3Q2E5MnpuRDJBSnZQYmtmSHpxeTZPY1B3OWNLdEF3VXJPWEtRSklicG9RcGFKTGMxUThR?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798052517,
+"title": "US new home sales hit four-year low amid mortgage rate spike",
+"src": "Al Jazeera",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0dCcFgxcWNUeTJRRDBJN1E4U1pSa0E3T2pOcnVwSTFITzlVR1dBeFc5N0VmdFNjV0g0U1hReHc2MW5kcXZnQjV6TFpqR1pERHBWekF5LUFON2Q5dklsTDlDaU91WExDUW81X3JhRFFVdnhkRFNIWjBLTjJiX2pZYWYxN3MwS0w1T09JNFhDX003dkFPUmNTeml3NGlCTS1DLW5sTkczZmLSAa4BQVVfeXFMTnUxWURlQkNaN01vSnp1Rjl0VkFSRHA0MGtGb2ZwSjlUU0FTMVA1YnlpbjJKR2JGXzlmOGluZHFWdHhmaXU4VkhadWVwSG96RldnZTZ3QXBzbm4tU1JYZTVlOVNqeWVKQXFJY3dNVkxNY29IcUJRNXFqWWlkblVPWUxCSEx5VHk1SFNqQmtTSHlpa3g3V1pqQ0pQdTJ5eG5VU1RlOE1xd05qMndfSXVR?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798052284,
+"title": "Mortgage Rates Get Little Lift as 10-Year Treasury Yield Inches Up | Today, December 23, 2026",
+"src": "The Mortgage Reports",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGtiSEdTcjYweWdxbTJzSWhmVmJlQURmTFdwMlFWaURBNFgzSDA3QjZjZGxQeHhxcWRpc0YwUnhaQTJneXgxR3FfeXZkUTlwNVVnV2dNTkNZeDFtN1lzN3lCTjBLYXlHYTQ3YzExNjg3VENCUG5EZlFCODNsNnRXVmJjN3QxQzBRZjJyUEt1WE8?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798049589,
+"title": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
+"src": "investingLive",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWpvZlN3SkNxNVZ4Tk5TaUg1QlNtSWpiTEpobHNWcDRzVGlLaDNGTHFId3p3eV9GY25BbkdDOXN6cldidHBSc01LcUEwU2RvcjF1RHV2ZFN2NWk1dGdkeDkxNkp4ZXo0VGMwTVpmcjVka1JzWnNubDd2VzZSLTBNZnZQYVRBZ0lkR1hUVVNadFhOY1Nad1h2dUJ2UHJNc2ktUmc?oc=5",
+"tags": [
+"Dollar"
 ]
 }
 ]
