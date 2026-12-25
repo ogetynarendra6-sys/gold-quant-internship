@@ -1,9 +1,20 @@
 {
-"updated": "2026-12-25T18:34:16+00:00",
+"updated": "2026-12-25T19:34:26+00:00",
 "items": [
 {
+"usd": true,
+"t": 1798223437,
+"title": "Gold flat with Fed rate hike risk and rising US yields in focus",
+"src": "Traders Union",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnhDYkp0ODBsdHZKb3NOQVdLUTJ6R2ZkQjlpSkdoZzZrVG1CU1lpcjBGeUM0aktXdkRWQldrUkZOdHBTN1NkNGlybnhVZFRfVzNadU1FNE1NeHhnS1ZDS1k3UG0wZTBoM0YwcENDb0JBZTdMaWJMci1KX2xQUnZMclEweWdDQQ?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
 "usd": false,
-"t": 1798221749,
+"t": 1798221929,
 "title": "Doubling Canadian oil exports and cutting income taxes could create 837,000 jobs",
 "src": "WestCentralOnline",
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTRXTW9Gd2hRMG9hcTRGbmw5SGpYeEpNUU0ybGd1ZnVnN1d4VHNXT1FyZnZsaGxRVHphRE1FM19vcDlRcnp3aUlMZVEyWXo4WndMNlBlMzNhODhqbDFnUXM3N0QzbUIyMzZ5OEVzSWdEVTlaUExmSFNuUkRDdkFHZHl4THp5V0xlZzNBUDFpczd2VE9lakJvaXd3dmZWVUNYUFlKRjlkWnBQOF9FOVA0MHFmMzMzWFE2RGh2ODBRWQ?oc=5",
@@ -98,6 +109,26 @@
 },
 {
 "usd": true,
+"t": 1798214483,
+"title": "US, Canada Yet to Reach Trade Deal as January 1 Auto Tariff Deadline Nears",
+"src": "The Diplomatic Insight",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bE44T2E2SFBzLWt6Vk9SdXBKOU5TdHVadTBoVzcxOXdPZnoxUEtWWWRNM1JUNXB5VUFtVGlSUnBZZkRlLVk1NVBqYldKb3ktMU5NT3VPd1h1a3JPc2RWOUU0UWQyaHUzNjJ5eGlUN1pwM0FDMkFLbGVWUDZWQms?oc=5",
+"tags": [
+"Trade"
+]
+},
+{
+"usd": false,
+"t": 1798212000,
+"title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
+"src": "inkl",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUndBLUgydWszc3RtNGZHbVdkU0Fsb2t2VmhueVpVaVZnaXBlQzk2RnFhLXhUTGNOT0NsWVlyOXp6M1Azamwyam9lQ0hoaTlLLXZ6ZFR0ODVzeFRzek0xdTRKRXFHNk9YV0JaRG54TzFQbWRDTDVPNWVEdndsQnltMUN2ZnJVRVdwM3FqcmlsYmRVRU9YZXNBdl9FYXp4UQ?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
 "t": 1798211400,
 "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
 "src": "24/7 Wall St.",
@@ -114,6 +145,17 @@
 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdGlXYlhRbFFkc2g1WlR0RWdaMmdkU1ZsbFE3RXlDN09hbGFidzJjU0k1aG9ZTGNFR0pPS2hiUm14QmFVelpkM0NVNW5pTWszWmttc1lSbEU5Nk1TTTZhSWhqU1pWbmxqSHYzZlRJcFVSRi1MazZBV0w0c1ExSUJJczlHTGF4LWRHa0kwc3cxRVJVSGFpNEF3bjBnbHhUdlZ2WEZWVWpoaXdVSmdCZDNEUGpEeXF6ZG42a3FFS3JUMmJiU2s?oc=5",
 "tags": [
 "Dollar",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798210605,
+"title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
+"src": "LiveChennai",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GR000M0R5U3hoSEVBOW81Q0MxNEZWcW5SZXF0NGRzYkJVVDQzOWp2bnpxc0VFbGRzaERLNGdObkg5bDJEWWY5bDhvZ1J3NS1kLU52d1NFd1ZQSVRvM3VpNjlCb1ZtOWQ0dWhkOWFOUnJUUQ?oc=5",
+"tags": [
+"Fed",
 "Gold price"
 ]
 },
@@ -159,14 +201,6 @@
 "Fed",
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798207238,
-"title": "New Haven's November Employment Data Released, Here's What The Numbers Reveal",
-"src": "Patch",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlZNTkRDV1Fzcy1PTDg4MklWTUNUbF8wcWZlb1ZqZEFjNDgtU0JnR0dtdVBMUHhfaExUbTRORGpueWRwbVpxbGJUU3hpQk5OZDhyUGpSd0ZHOUc1SnpTNnUtQUNfVC1hdDNwVzU3QVJGN05QQXBZa19Eb1J6Q0FsLTJlVFVkekdSeHhKbGJJSjczQ0RyckxvTUZ6YURKV1VTS1RyVDNPZXFpSzV4YTloRm9iR3BkMnAwZHdIMWtHdThCVExl0gHEAUFVX3lxTE9SVk1ORENXUXNzLU9MODgySVZNQ1RsXzBxZmVvVmpkQWM0OC1TQmdHR211UExQeF9oTFRtNE5Eam55ZHBtWnFsYlRTeGlCTk5kOHJQalJ3Rkc5RzVKelM2dS1BQ19ULWF0M3BXNTdBUkY3TlBBcFlrX0RvUnpDQWwtMmVUVWR6R1J4eEpsYklKNzNDRHJyTG9NRnphREpXVVNLVHJUM09lcWlLNXhhOWhGb2JHcGQycDBkd0gxa0d1OEJUTGU?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -256,16 +290,6 @@
 },
 {
 "usd": true,
-"t": 1798196693,
-"title": "Libya announces reopening of Hamada–Zawiya oil pipeline after eight weeks",
-"src": "energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1FVeGR4NnR6WkVuR3ljbHBDekc0eXBGWjhnaC02dlN1LWRWM2liTFktVkVWeGoyZ2ZWYVJZbE9mRk1vaDlGMHlRV0xWNzZsUHpfUm53cHBNbWtSOGFkWE0weDYwdldUaUJRbHZZSGFxalhsMmowN1lrdk91MzFQdEhBN0ZtVld0UVB2ZmVJWlMxQ01ZbExqd0I1QQ?oc=5",
-"tags": [
-"Oil"
-]
-},
-{
-"usd": true,
 "t": 1798193161,
 "title": "Gold-Silver Price Crash? US PCE Data से Fed Rate Hike का डर बढ़ा",
 "src": "Zee Business",
@@ -321,12 +345,33 @@
 },
 {
 "usd": true,
+"t": 1798189792,
+"title": "Goldman Sachs Raises Oil Price Forecasts, Sees Brent Upside at $140 a Barrel",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWdLclFHZ2c4cHNSTG5Gb2pzM3dyUXJ0dTRfaURrRW1QcUVaeVNOWEJxQmtrRDRmUFhUc3YxVjI4Q1B1M2ZKb3paWExmOGx0dU4tU3VIWVV4V0VrbmI1TlhWQng2eWZkejkxdXk5LWF0RWpkNl9ET1ZWTHFxeGxfeFNMTEVTbURCSF9zNm5WTWkxZWViX3FTYUNhRk5laTA3WGxJOWszQm0?oc=5",
+"tags": [
+"Oil",
+"Gold price"
+]
+},
+{
+"usd": true,
 "t": 1798188578,
 "title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
 "src": "Investing.com",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
 "tags": [
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798188012,
+"title": "Occidental Oil Prices Jump as Supply Concerns Lift Crude",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakxHSUxsOFEybW94UVozellhWmZqeVFkT0dnbXJfSHRNY1JoYnpCd0lfNkNQRUxtNjZKTEh4U1kwZjNRak8xS1JjT1l1MV9fRjRWQ1dBVGU3d1hvcGt6SDk2TFZkZXpNV01EaHM2SGpzeXhkV3huOGRweHNoYjdNamJra3ppWmFUcUUyRUNYTnI?oc=5",
+"tags": [
+"Oil"
 ]
 },
 {
@@ -369,48 +414,6 @@
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW9WSGhEdzRsNG9QMGRBSFZYZEZEOEd3eWFYcE9GYllEOWJOdGVFb0pVRWNEWGJnclBXS1ZWb2E4TGFkSUFTWmZRQzhUaGhubV9vOGZ4MDgxQTlzX0JucmdYWVBVNUcxMUdjYS1WVUZBUmJWbjlzQ1JxWl9XS1U0RnA2Vjl2N1dkQi1Ga3gzcVB1TVpuS05tR1B4aHlueHY0eGwtZ2pVdkZOd3lGWmpHUW1WcmdkcWIzNWc?oc=5",
 "tags": [
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798185273,
-"title": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes",
-"src": "The Financial Express",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798183138,
-"title": "VGIT: Comparable Yields Available At Even Lower Duration (NASDAQ:VGIT)",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnh0TWo4cm9ET0gzODNFYV9uenN5bHlGVFhRTlJwZVlsbWxhWHozNVNweXJLTlFJYUg1Q0VDclQ3MTAwY012TldYTlZ3TmJzaHE5elZSdzNfd0pVS2tQMkFSVV9PV3ZrV3JiM0FveU80MmtoWURfSHBDMEkwNTB4dXlQREdkZzdTNzl1RVpTa2g0VktlQURiM2NFYi0?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798180676,
-"title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798176019,
-"title": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHRPYlpUekhjYm11ZVJnTzhiR29xMk91SlVFRnc2TzZ6OWk0NHBlTXljM2RVTWRJaU9zQ3VhcTRZS1k0MG9YRjhqUHFTeWNvZ2diOWZhanRuWTZLcXhueExoaXJybUgyejVPZURZSzZFNm5LMmxobHdtQ1Z3cUVwMElUbDdFREowaDhscGtMbmhXYl9qN2FfaGhwVGxnQkVyaFBOSU1vR3lDQjg?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 }
 ]
