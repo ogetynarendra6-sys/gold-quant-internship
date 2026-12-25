@@ -62,6 +62,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `research/day17_price_levels.js` | How often price reaches a level and turns there, against made-up prices |
 | `big-moves/marks.js` | EMA 9, EMA 15 and MA 200 for the Prediction page's charts |
 | `scripts/predict.js` | Runs when every 4 hours begin and with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the box size (`big-moves/predict/`). `--redo` works out the past days again |
+| `big-moves/checks.js` | The 8 checks before a trade. All yes: buy or sell. The past test is `research/day18_eight_checks.js` |
 | `research/day15_direction_test.js` | How often the trends point the right way over the next 4 hours, 2019 to 2026 |
 | `big-moves/predict/notes.json` | Reasons for a day's move written by hand, by date, each with its source |
 | `big-moves/news/notes.json` | Research notes written by hand after a release, each fact with its source |
