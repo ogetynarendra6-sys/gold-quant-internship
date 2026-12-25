@@ -5,7 +5,7 @@
   const nowS = () => Date.now() / 1000, M = (x) => '$' + Math.round(x).toLocaleString('en-US'), P1 = E.money, at = (t, o) => new Date(t * 1000).toLocaleString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', ...o });
   const UP = '#0c7a3d', DN = '#c81e1e', INK = '#0b1b33', pips = (d) => Math.round(Math.abs(d) / Y.HIS.pip).toLocaleString('en-US') + ' pips';
   // what can be drawn, each with the color it has on the button and on the chart
-  const PICK = { fib: ['Pullback 50 to 61%', '#c98f00'], zone: ['Buy and sell zones', '#23808f'], sweep: ['Stops taken', '#8057e8'], ema: ['EMA 9 and 15', '#ee5f57'], ma: ['MA 200', '#1553e0'], past: ['Past signals', '#53617a'] }, TF = { h4: ['4H', 14400], h1: ['1H', 3600], m15: ['15m', 900], m5: ['5m', 300] };
+  const PICK = { fib: ['Pullback 50 to 61%', '#c98f00'], zone: ['Buy and sell zones', '#23808f'], sweep: ['Stops taken', '#8057e8'], ema: ['EMA 9 and 15', '#12a150'], ma: ['MA 200', '#1553e0'], past: ['Past signals', '#53617a'] }, TF = { h4: ['4H', 14400], h1: ['1H', 3600], m15: ['15m', 900], m5: ['5m', 300] };
   const chart = window.GoldChart($('chart'), () => tz, true), ribbon = window.GoldRibbon($('rib')), feed = window.GoldFeed(onFeed, 200), on = new Set(Object.keys(PICK));
   let R = null, F = null, trades = [], tf = 'm15', lastBar = 0, stats = null, zoomed = '', pickedNews = null, tickAt = 0, dollar = null, Z = null;
 
@@ -87,7 +87,7 @@
     const B = bars(), V = B.slice(-420), off = B.length - V.length, sec = TF[tf][1], last = V[V.length - 1], fut = [], small = innerWidth < 760, ahead = small ? 10 : { h4: 14, h1: 18, m15: 26, m5: 36 }[tf];
     for (let t = last.t + sec, g = 0; fut.length < ahead && g < 1200; t += sec, g++) if (E.isOpen(t)) fut.push(t);
     chart.data(V, fut, sec); chart.lastT = last.t; Z = { V, fut, last };
-    const L = (on.has('ema') ? [['EMA 9', '#ee5f57', 2, E.ema(B, 9)], ['EMA 15', '#3aa648', 2, E.ema(B, 15)]] : []).concat(on.has('ma') ? [['MA 200', '#1553e0', 4, sma(B, 200)]] : []);
+    const L = (on.has('ema') ? [['EMA 9', '#12a150', 2, E.ema(B, 9)], ['EMA 15', '#e0322b', 2, E.ema(B, 15)]] : []).concat(on.has('ma') ? [['MA 200', '#1553e0', 4, sma(B, 200)]] : []);
     chart.lines(L.map(([, color, w, q]) => ({ name: '', color, w, data: q.slice(off).map((y, i) => ({ time: V[i].t, value: y })).filter((y) => y.value != null) })));
     put('lg', L.map(([n, color, , q]) => { const y = q[q.length - 1]; return `<span>${n}<b style="color:${color}">${y == null ? '' : y.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</b></span>`; }).join(''));
     if (zoomed !== tf) { zoomed = tf; chart.zoom((small ? 52 : 110) + fut.length); }
