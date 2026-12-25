@@ -1,6 +1,6 @@
 // Day 18: the 8 checks of the Prediction page (big-moves/checks.js) at every 15 minute close, 2023 to 2026. A trade only when all 8 are yes.
 // Prices: PAX Gold on Binance, the longest free 5 minute history (a gold token, so some candles differ a little from spot). Cost: $0.50 a trade.
-// Entry at that close, stop and target 1:2 as shown on the page. One trade at a time, one for each pullback, no new one after 2 stops in a day.
+// Entry at that close, stop and target 1:2 as shown on the page. A trade is closed early when Week, Day and 4H no longer agree on its side. One trade at a time, one for each pullback, no new one after 2 stops in a day.
 // If one candle touches stop and target, it counts as the stop. News is checked from the day our calendar starts. Only check 8 was changed after a first run: 20% within 4 hours
 // left 12 trades (4 reached the target), because these trades last about 15 hours. Without check 8 the result is about the same, see the last line.
 // Usage: node research/day18_eight_checks.js [first year] [last year] [saved candles.json]
@@ -20,5 +20,5 @@ async function candles(a, b) {
   const each = (r) => { if (!r) return; all++; for (let i = 0; i < 8 && r.ok[i] === true; i++) pass[i]++; };
   for (const n in RUN) trades[n] = C.replay(F, from, Date.UTC(y1 + 1, 0, 1) / 1000, { news, range, need: RUN[n] || undefined, each: RUN[n] ? undefined : each }).filter((z) => z.hit != null).map((z) => ({ t: z.t, side: z.side, hit: z.hit, won: z.won, x: +z.x.toFixed(3), hours: +((z.end - z.t) / 3600).toFixed(1) }));
   if (process.env.JSON_OUT) return console.log(JSON.stringify({ all, pass, trades })); console.log('15m closes', all, '| still yes after check 1 to 8:', pass.join(', '), '| news known from', new Date(news[0] * 1000).toISOString().slice(0, 10));
-  for (const n in trades) { const L = trades[n], w = L.filter((z) => z.hit).length; console.log(n.padEnd(30), `${L.length} trades, ${w} reached the target, after costs ${L.reduce((a, z) => a + z.won, 0).toFixed(1)} times the risk`); }
+  for (const n in trades) { const L = trades[n], k = (h) => L.filter((z) => z.hit === h).length; console.log(n.padEnd(30), `${L.length} trades, ${k(1)} reached the target, ${k(0)} the stop, ${k(2)} closed when the trends changed, after costs ${L.reduce((a, z) => a + z.won, 0).toFixed(1)} times the risk`); }
 })();

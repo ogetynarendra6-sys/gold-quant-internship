@@ -25,13 +25,19 @@
     for (const b of F.m15) {
       const t = b.t + 900; if (t <= from || t > to || t < busy || !E.isOpen(t)) continue; const D = Y.cut(F, t); D.h1 = D.h1.slice(-3000); while (o.news && k < o.news.length && o.news[k] <= t) k++;
       const r = eight(D, t, { news: o.news && o.news[k], lost: stops(E.goldDay(t)), range: o.range }); if (o.each) o.each(r); if (!r || !r.trade || !need(r.ok) || r.R.leg.b.t === seen) continue;
-      seen = r.R.leg.b.t; const z = { t, leg: seen, ...r.trade, hit: null, end: null }; L.push(z); judge(z, F.m5); busy = z.end || Infinity;
+      seen = r.R.leg.b.t; const z = { t, leg: seen, ...r.trade, hit: null, end: null }; L.push(z); judge(z, F.m5, F.h1); busy = z.end || Infinity;
     }
     return L;
   }
-  function judge(z, X) { // hit: 1 target, 0 stop. won: in times the risk, after the cost
-    let l = 0, h = X.length; while (l < h) { const m = (l + h) >> 1; if (X[m].t < z.t) l = m + 1; else h = m; }
-    for (; l < X.length; l++) { const q = X[l], s = z.side; if (s > 0 ? q.l <= z.stop : q.h >= z.stop) z.hit = 0; else if (s > 0 ? q.h >= z.target : q.l <= z.target) z.hit = 1; if (z.hit != null) { z.end = q.t + 300; z.won = +((z.hit ? Y.HIS.rr : -1) - COST / z.risk).toFixed(2); return; } }
+  // hit: 1 target, 0 stop, 2 closed early because Week, Day and 4H no longer agree on our side. won: in times the risk, after the cost
+  // Closing at a 15m close past the EMAs lost 15 times the risk in the same test, and turning round after a wrong call lost 25. So we do neither.
+  function judge(z, X, H) {
+    const from = (B, t) => { let l = 0, h = B.length; while (l < h) { const m = (l + h) >> 1; if (B[m].t < t) l = m + 1; else h = m; } return l; }, s = z.side;
+    for (let i = from(X, z.t); i < X.length; i++) {
+      const q = X[i], t = q.t + 300; let won = null; if (s > 0 ? q.l <= z.stop : q.h >= z.stop) { z.hit = 0; won = -1; } else if (s > 0 ? q.h >= z.target : q.l <= z.target) { z.hit = 1; won = Y.HIS.rr; }
+      else if (t % 3600 === 0) { const k = from(H, t - 3599), r = Y.three(H.slice(Math.max(0, k - 1500), k), t); if (r && r.dir !== s) { z.hit = 2; won = (q.c - z.entry) * s / z.risk; z.out = +q.c.toFixed(1); } }
+      if (won != null) { z.end = t; z.won = +(won - COST / z.risk).toFixed(2); return; }
+    }
   }
   // Big US news from our own files: news/stats.json and news/week.json
   const bigNews = (stats, week) => [...new Set((stats.recent || []).filter((x) => ((stats.stats || {})[x[1]] || {}).imp === 'h').map((x) => x[0]).concat(((week || {}).events || []).filter((e) => e.impact === 'High').map((e) => Date.parse(e.date) / 1000)))].sort((a, b) => a - b);
