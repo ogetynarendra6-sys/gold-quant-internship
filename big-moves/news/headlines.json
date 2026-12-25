@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T06:45:43+00:00",
+"updated": "2026-12-25T06:59:33+00:00",
 "items": [
 {
 "usd": false,
@@ -45,6 +45,17 @@
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzdYclpYZV96Rk1yeGo0eEExeW92SUdPS0ZhLU5adXc0SG1xSDcxRkQyVGN3NHV4V1Y2NDR5aTlDd3dRWFZOY1JNY3JRNWdvaFR5MlBMMTZReS10VDMtMmMyQmVzTVlmU3lqLTd1NlE3c29kQzJuVWxtT01BMDgzNDQ5WDZFSk5WbVA0?oc=5",
 "tags": [
 "Oil"
+]
+},
+{
+"usd": true,
+"t": 1798176019,
+"title": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHRPYlpUekhjYm11ZVJnTzhiR29xMk91SlVFRnc2TzZ6OWk0NHBlTXljM2RVTWRJaU9zQ3VhcTRZS1k0MG9YRjhqUHFTeWNvZ2diOWZhanRuWTZLcXhueExoaXJybUgyejVPZURZSzZFNm5LMmxobHdtQ1Z3cUVwMElUbDdFREowaDhscGtMbmhXYl9qN2FfaGhwVGxnQkVyaFBOSU1vR3lDQjg?oc=5",
+"tags": [
+"Fed",
+"Gold price"
 ]
 },
 {
@@ -176,17 +187,6 @@
 },
 {
 "usd": true,
-"t": 1798165061,
-"title": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHltVkJIcVgtN2hBTF85bW8zWHVHRFdzdVk3LU9zdDJQMmFHLW1pcXprSDdJVlY2b2RWSll1WFRGZXh6dXd1LXRRV2N6RnpHQ1RSbjd2TnJMc3NVaGxtM1F0OTJ3ZGdpNjM3YzNhUllWa2NaUzVIZk1nem1uMktYMVNHTlVTcWFOYl9BSWtiYS1KOUZKWWJUWUEwckpGRDNlZGoyZDZna1RxTGc?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
 "t": 1798164801,
 "title": "Gold Slumps Into Christmas as Rate Hike Bets and Strong Dollar Weigh on Bullion",
 "src": "citybuzz -",
@@ -205,17 +205,6 @@
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798156012,
-"title": "How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41S3dDUkVsM2w2SEY3cjFtVFVHbGdfUjA5RExQS21lcGJWM01sbHVVeEhLcWdMbXhyelVWZFVrSVZEeUhKSDVWWXJROXBvRDNnTl9EVVlaOE03cmtCT3U2RFltN3paS0ZvOEQtTFlJUnJMQQ?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 },
 {
@@ -407,6 +396,17 @@
 "tags": [
 "Fed",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798135692,
+"title": "RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit",
+"src": "bfsi.economictimes.indiatimes.com",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlZkWlVvcU9Mc1hJSzhOaHBQdEhGUC0xTnRoVk9rRy1qQXJxb2I5WEdVcFlsX05QZGV3SUVPTTlCZlZXeHgyclVTTXlHQWM5bnJGZHJ0bWx6YVhKX3hYVzhaZS1YcHYyTVkwTDI1R3gyNXlIQmcxUGNLSVNMQ05EN1hzaTV1ajlWM1p4aFhud3lEMVZyT0lZOUJmU2xMR0luUG40ZFlncW1RRlB0dlhvNkRxQkt3ZTh6aGJFRFlpeFlDV3NNeFJYaGZn0gHPAUFVX3lxTE5fRGw5TjE2M3dZOEMtY21BalFNRmNTU1RScVNJeHctTENMQ2pMcU1TQ3dUdVNDQnRVdWphUEhzYmkxS3YwcVRmRnQyYkpuZy1HbWNKTGRwdF9JZ05GT05VTVZaSTV3ZWgxalhqSzRYX1hPSE1kX3ZHZGRIa0NFWkdyMU1kVlpES01pRWFmWHJJUl9fNzhBRzR5SHNDMXVzbEVfUDRDQm5hZFR5d2tkWUJta3JkeWl5YjhtQkJ6Z243OHdOTVYxVVJkZTVsTXp2QQ?oc=5",
+"tags": [
+"Dollar",
+"Central banks"
 ]
 }
 ]
