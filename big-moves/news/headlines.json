@@ -1,6 +1,66 @@
 {
-"updated": "2026-12-25T13:22:49+00:00",
+"updated": "2026-12-25T14:13:22+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798207400,
+"title": "Silver, gold prices dip in India as markets expect further Fed rate hikes",
+"src": "FlipItMoney",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzFDNTNBcnVkWUxBRS1iZldOYmxfbFpWSTFYSlNBLTlQbXNBQWZlYTdENGxURXN3NURvQUJ6dVN5ZjRKM0t2dnE1QmYyV2ZmSkkyQzlhMVQ2bFBPczFoenNtV0ZfS3RfUlZPekZ0aDQtd1V4WUVwRjFSaTVzRmstNmVGaU5KendtbVl4LXgwNTBra1FTdU4xdTJocTBNT1c1?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798207317,
+"title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh",
+"src": "PrimeXBT",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSk1IbUJTczZua0pSdjhweV9HVTZ6SDRLcG82bXZQOWtkVHJQWFJLVWlDRmh1d0dNM3NBbzh6b0RHZXVtZFRZMlRiRGxoZmcxMEVHRnNVNHpyb3hCQUZLRlNLUWgxZFdYUUdSblc5UDFKcFItTTVEcnBUMVJNWnVCNEpxVkU2UGx2SmNrR2JlUjI?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798206750,
+"title": "CES 2027 Stocks to Watch, 4-9 January: What Can Move Them?",
+"src": "Admirals",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3SHo4ZkpUbFdqUG82ZVZqdUEwUTVLeHZuemp5clhHdWVHWVh2a0FWUWQzdG5MQ3k5LXZSUm84MWxoak9RYmVOTU1hb1dkNE04VTh6ZklqZ3dRWEZiODZEUkp6VFlMWWEzRG1wZ2tmRzEtSERpREJYRVZDMTJ3aEk?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798206000,
+"title": "Gold price forecast: UBS sees $3,500 support as two more Fed rate hikes threaten bullion in 2027",
+"src": "Business Upturn",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUl4amJJT09GckhTbFVjRzZhWC04dUlBSGx1SjVxZjBjSnk0OVlpZFpPYm1LZlNtdHhZT25xMTcyZHdENFlla2dxSUpSWVJMQWNzbHRzb3FES25PNHRVRnAwT1U0djJjRVdWdkEwdk5tZkVKM2doNkRDSVJKSExZdTAyVHJWZGhlbk5BcVBtRzBMeFNjaERCWFd2R3NYQVZ5X1REWko4d1poZTR2cWJXX3Q2czBCRTdRdTZjbi1ESmpyQTlvMzZRaUJ4dURDcnZxdXp1NWx5cmZyTmM?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798204996,
+"title": "Fundamental Analysis #2: Which News Really Moves Price? for FX_IDC:EURUSD by TrendReason",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZE5MWldORDBPYzU4YjloNkgtQUpJem5lMmNUdUJreUlLdXE1d0QxY2p4ZlItanNjaUpEWVBlWHhMV3dIQWJEM2laaE1NWmE2aEQtTXNINXdVNTUxSnBWY0V5UzBteVZ4ODBOcUhyUEJROS1hVUEtZXNXSHlfTkR4QXBYSlV4VkdwRmZHWFBKY2MtdXRaTU8zcDhJU3VlOHNna2YyUmRn?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798204680,
+"title": "No more glitter: Gold to suffer third straight weekly loss on Fed rate hike concerns",
+"src": "The Star",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcDRmWEdTTEE0cXNGQ0t4NExuZDExX1dlZU9fTVpSejdhQk9vcnVadlVpV2ZBeU9PQXBhdzE2RFFvTmpieU56ZHFpUXNtcVpkSWJ3Z3NqV0FwYm4tTHZtUUktX1RzZTd5bmJDMkFRbHZkU2U4dDVMTzNaQ3ItbDNFSHM4MW5qQ1ZVTklXek1YQ2NPYlA0YmV5VXMyVWduTjNnOHFabWpoTjRUWkN0UTFqcndvV1JyN2Z5eFVBVENHX2tBWjhiVFMyaW9Oek5qQi0xWkJ6N1pZQXZXU19hcXVzMQ?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798203562,
@@ -13,10 +73,10 @@
 },
 {
 "usd": false,
-"t": 1798201705,
-"title": "GTRI asks India to stay out of US offshoring debate, let American firms make their case",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZnlHQzhfTm42S0lqelllMWNzaS1mc1o4dk90bF9PTnhIY1Q5NVVyVzdFX2k3d215bWt6Ql9tdWw1bk9zbzV1YlFkYzZDVmZFbnBDRTlHN2doRWU5SWNNOURMWHVBYzZGbVVNdXp3RmJ6ZDE2dWpZdTV5bGNIbFlfQkZ1VktybFMyQXp1UU00N1pWTzhubmVfY3BKOUQ1UlV0cDVIbkY1WG43MG5IY2g3TDJ0eWU3X0xhVGlJY3QwQ0xrMl83TVdHNXhQQ29nMUpIZmRadXBYT053T3VSMXZjYmNLeHBMUS1EZjFzay1IajdnQldicFZNSFlEMnluWnZEdlHSAYcCQVVfeXFMT1hMbHlaQ1JQMjMyWTRMRndMeUlFTlV5MnhIeTJ0V19WSFRsVlhJRElRVzE0QWFMV29nTlVRZHZMeU96bVkxZnlyY0RvanVRRkdkeTBQQ1ZtVWhTbFVuQ1NycTFfQ0gxY3FLRDByelI5X1NMNC1abC1VR1p5LUlhdW9HcXlKY3hLencwMExlRDBEUG4yaE5oaHJmYldTOVBPQXlZejFCSDZZTm43VUttVUpfOVZMSTdzVEZ5QnBfejVVU08wTVFzOUJFRHNrbnljUXVJd2xLdmZ2Q2Fmd0lENVdRR0hDMVl4T3VVZDlzRUdRLVZmeDN1TjAzMEtwdTZvMWt4dGJ6WG8?oc=5",
+"t": 1798201838,
+"title": "East Haven's November Employment Data Released, Here's What The Numbers Reveal",
+"src": "Patch",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDdzRGVPY2swZzFhOG1uYTJnZDBwYVRtczRpZUxUV2VFc20tTjhZMHJwVENfVHpWcjVfRm43SkVPd3RUR2dnVlFyOTFXYS1QWTJRMGI0dEEtRS1hNWotYzF3eXdMcmI1bURtTEx4V2s2RVFqVHdqNEhwVVVFZTNBRGh3b3dJSVRWdV9sMEpRVkZCdC1MU1hULTd0OWc5OWl3RGtuRkF5bGRURF9TZUV6NUw1TTRSUVdmLXdaOWdNNU1LOGtXQ3Fv0gHHAUFVX3lxTE5YN3NEZU9jazBnMWE4bW5hMmdkMHBhVG1zNGllTFRXZUVzbS1OOFkwcnBUQ19UelZyNV9GbjdKRU93dFRHZ2dWUXI5MVdhLVBZMlEwYjR0QS1FLWE1ai1jMXd5d0xyYjVtRG1MTHhXazZFUWpUd2o0SHBVVUVlM0FEaHdvd0lJVFZ1X2wwSlFWRkJ0LUxTWFQtN3Q5Zzk5aXdEa25GQXlsZFREX1NlRXo1TDVNNFJRV2Ytd1o5Z001TUs4a1dDcW8?oc=5",
 "tags": []
 },
 {
@@ -146,35 +206,6 @@
 },
 {
 "usd": true,
-"t": 1798192800,
-"title": "US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027",
-"src": "kalkine.co.uk",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVJBZFRGeVFuVjd1MWhyU0x2dS1FNHdGalpKdHQyUGc3d0YyamtsSHZzSU0wUnBNTTdocmd4WEtDNUE0bUF0TS1CT1RjcDFueTFnbnQ4VHI4cFAyektteHRoSVkyS2t0NS1ZZGNLdXlzbjBvenJIY0FtVTBnUGE1ZEdudkFFWlNUcm5zaF9wWElrWGFjbFFFU0syTlR3T0dWTzRJYUQ4QXdGc3ZwUmdpN1N2SVpfUnhJemx5dC1YX29Kdw?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": false,
-"t": 1798191923,
-"title": "World gold prices regain green color, investors remain cautious",
-"src": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFJYX292WDlnZElJYnZlTVFMcmFKejM1bjVwVTBHTmxBUldCNV9TeGJLTVZ0ZDBlRFFreDhaT00tMW1fTjBub1pRLWlCNGVzOC1oOWhLVVBHdG1ieURlNTZhdDhwWlZBUWNqR0cteG9QY1l3UHdXaXgwbDMxSUQ3alg1YnJCVF9na01DVFNLSzMxbW05TERCdE5LZGNmYlg2YUxPc1pJWFR1cHc?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798191429,
-"title": "Silver Price Forecast January 2027: 65% Below Its Peak",
-"src": "Admirals",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkZRYVI0RmQxY3BBR0MzSWNHVFRWWmlSdG5wTkZWNmRvRWEyVFlKeTRiYUdIYU1IQ0xGQ3UxUkw5MXBHZkxsZ3ExRkt2V0NCY0pKc2RMbVRyb0dvXzVHczVhc3dqd0s3TlExS19OVXhHdTM1NFZZb2RXNVZQTDFSdjh0OUN0WENSVldnbQ?oc=5",
-"tags": []
-},
-{
-"usd": true,
 "t": 1798190861,
 "title": "Gold trades near one-month low as US rate-hike expectations persist despite easing inflation",
 "src": "Investify",
@@ -290,6 +321,16 @@
 },
 {
 "usd": true,
+"t": 1798174706,
+"title": "Asian stocks climb as sliding oil prices buoy sentiment",
+"src": "DD News",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTFaSzNPRFhtajg4TzNDWDFJOFRFUk5GQ0ZKZEZwVnFnb2ptUnhYQVBVdDgtRVFDazNhLVdJUXdaYXJOMUdNdkplR1dwOXNDT0VCX1Azd3ZJckhvMFBNVG9veXQ1OGlHbDZ2c09UYkdhdGwwMUplNjRlaThwWFRjdkRIaldZa0t2?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": true,
 "t": 1798173954,
 "title": "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027?",
 "src": "CryptoRank",
@@ -356,48 +397,6 @@
 "src": "Magzter",
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWIxQnJTQ2l3dlJOVUFBeHN2WHQzMHhFM2NTQkNxVl9YeEhZTThBSV8tVGdLTDE3bTgyLTB4cFc5cFZnb0lJN3ZjdjhRclNESzBsRVRNek9uZGpmSzNmUXR6cEd3b2FZckhKZWMtR0N0emd5dlhBMHYtVTR3a2NXNHFXTzcwaXF4S0FpMExqX0p0TFJKSGs0VkFWTTVyRFgtenRYUUNSc3pOYVBxRUpUS3B1SHlGSGlQeDRnUXVB?oc=5",
 "tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798165140,
-"title": "Strong dollar, year-end demand may keep rupee under pressure at 92-94 per USD: UBI",
-"src": "ANI News",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTG4xMEYzVFZiNkZfS3M4b1Y5M0lUcEtFZ3h2Wkp0TkhrTlIxRHBOOXZNaWphVG92Vzdza05LLU80TXlpQjR5RW9VWE9Gdk5waEh6LVgtY216RGpaSTRnMTZFWjExUHhiT2xLNWtVU1pMNE41alBkUXlsQ1VWNmgwMDFENFFUOXdZS1Ntd0M3MGcwMWROSGUzQWVieTJ5b05jM0xMaHRtM1RBYzFxNHFoU1JTZ2JSYnNZaVdZLUxaLW1iUEZScFlGeF9TVE0?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798164801,
-"title": "Gold Slumps Into Christmas as Rate Hike Bets and Strong Dollar Weigh on Bullion",
-"src": "citybuzz -",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUm1odFZJanhXeVN4Wk1COUlHRk10ZlJaLVAyaGxmV292NlJGd2djTzA0cTJaMHhZQnpXaWRmdmhuZDBJNlozU2pEeGdGTGQzWDBIMHVfM01jTzJobFNkRlRpbGlKUjB6N1FCZ25XZ29FTFBpa25ueVh5ckJUa0JuSjNRaVhqeWpzUVRjWWRvZWRlQ3lGcVcwNHdKdkJiYVBZTHlZMEZtejNBeEtHM1RqMTZWSGpVZw?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798164115,
-"title": "Rupee falls 22 paise to close at 93.01 against US dollar",
-"src": "The Shillong Times",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVG5fZnc0dUh2S0g4bTNSbXZRaDY3MnUzYk1sTzNhYW9MZ3JVeEo0MUJiYko2ZFlVc0ctQzIyTld4bTNaSFJjWVlpUjZoeVZZSTh1V1R3VlBRN3pWMklWQnRIZmVSQ29Ta1J6ZmV0d2hEVGU0V0k2UHJWM2VZYzVYaHZHTUdWeHRjQ1RnUXROaXFPZG5tMTdYSVExU2U5Zw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798158120,
-"title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSFktV2traHZFNmdwdkdUa0ZIXzdqX3hRUmlqVDVILUw4Y0RlOFZ4RUV5NmNzdE5pcE5rUDBUc2hPZUpCenE2UkpuQ2VUSFJ0TmRTSGVNR0luRUdFcDNhSE9wQlV2WG5nUGFtbVl4dkZsMGtpd202QkhROHZUXy1WOE0tS1lMR3Z1ZTgwakRfclBTMlM4ZEpMTzhpM1FTdVYxZTg5bC1uUVBJT2NEaHRyeW01eC1zeEJFUDBycXZmejY1QnF0NTY5RTFvODlPYkN2QmtTUEJLd3dySHhpb0NTWWNCRVhYeERRU05xS0NnNTN4OHFaRkdSUFlob08?oc=5",
-"tags": [
-"Fed",
 "Dollar"
 ]
 }
