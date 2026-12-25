@@ -1,6 +1,47 @@
 {
-"updated": "2026-12-25T02:39:21+00:00",
+"updated": "2026-12-25T03:39:29+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798169719,
+"title": "BP buys Canadian Hibernia crude cargo from Suncor via Platts",
+"src": "energynews.pro",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjhIUjRGSUZFZ2hZZFg0VmFLY0FZd3AxTEpSTU5jRFFHT3p5UmRuUm9zYTJoa0tIbS00cTd4RThXaWhSSm9CenVqWDU2YnFLZ1p3STVPUnBzM0hTZ1R0cmpqZU5yVXBsOVFLeWhJRF9Geno1blEzX1c5OEtqSnI0QjdxQ1dOdFRnbWpJ?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798168114,
+"title": "US Treasury Gives State-Licensed Stablecoin Issuers Up to 12 Months Under GENIUS Act",
+"src": "CryptoRank",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzljMzJPRTNWdzFaeVRkaHlQZEhGSjE4M0paWFVMT1dwaU1vWEY3ZHZCSm53d2w4a2dQQkFSSExJY2o5LUhUV3NaOVBkdHJEQl9lWWo2ZHJIZnl1Rl9jblJWVk1HUmVFRDN3RkNmVkVBSWt4UXBWUHgtUmdrV1RVeEFUdWMyMGlpYmEwbGpvNUxuOFR1RnN1eGoxZ0V3TEF1ZVQzUHlxZDY1dzMtaURfWGpabjFWd1dtMEtYN1Q5dw?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798166494,
+"title": "Rupee falls 21 paise to close at 93.00 against US dollar | The Pioneer Bhubaneswar - newspaper",
+"src": "Magzter",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWIxQnJTQ2l3dlJOVUFBeHN2WHQzMHhFM2NTQkNxVl9YeEhZTThBSV8tVGdLTDE3bTgyLTB4cFc5cFZnb0lJN3ZjdjhRclNESzBsRVRNek9uZGpmSzNmUXR6cEd3b2FZckhKZWMtR0N0emd5dlhBMHYtVTR3a2NXNHFXTzcwaXF4S0FpMExqX0p0TFJKSGs0VkFWTTVyRFgtenRYUUNSc3pOYVBxRUpUS3B1SHlGSGlQeDRnUXVB?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798164801,
+"title": "Gold Slumps Into Christmas as Rate Hike Bets and Strong Dollar Weigh on Bullion",
+"src": "citybuzz -",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUm1odFZJanhXeVN4Wk1COUlHRk10ZlJaLVAyaGxmV292NlJGd2djTzA0cTJaMHhZQnpXaWRmdmhuZDBJNlozU2pEeGdGTGQzWDBIMHVfM01jTzJobFNkRlRpbGlKUjB6N1FCZ25XZ29FTFBpa25ueVh5ckJUa0JuSjNRaVhqeWpzUVRjWWRvZWRlQ3lGcVcwNHdKdkJiYVBZTHlZMEZtejNBeEtHM1RqMTZWSGpVZw?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
 {
 "usd": false,
 "t": 1798163138,
@@ -103,14 +144,6 @@
 "tags": [
 "Dollar"
 ]
-},
-{
-"usd": false,
-"t": 1798155200,
-"title": "US Diesel Prices Fall Below $5 per Gallon, Hit Seven-Month Low",
-"src": "The Hawk",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEh2WUNkT0xyTU93M3VhVFJGTE41aFU2RmpQQmNaRFpPcVlPTFRtdHhyODhqelY3bWtMSGVqZjFrT1dtNm85QTlja2tLalR0NmhXOE43NHNmX0hpaGVtQ19RZVBMWG0wb1VGaGItTnc3ZkYzX0gwNVJEZjlLWG5Cb05MWUtnVXQ3dm5faFhjZ1lJOU1Tcll6aGVR?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -284,6 +317,16 @@
 },
 {
 "usd": true,
+"t": 1798139763,
+"title": "10-Year U.S. Treasury Note Sep 2027 Overview (TYU27)",
+"src": "Barron's",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeldOTmR5RHhqMHAyU1RFTnpxRC15SVhBUDBUZ0ZpdEJ0NGdzT3A2aG10WklhZWVYSnp6bjkyb2MyVTdIUTh1MzdCVExlM0VWLUZXNzkyX0hUNWhnWlRCQ1FFRFN3dGZsejhfMXNtV3dKYUNPeURiVllIMVVDWkFPbGREY28yUQ?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798139657,
 "title": "Inside the Treasury yield shock that rocked non-QM lending",
 "src": "Scotsman Guide",
@@ -365,48 +408,6 @@
 "tags": [
 "Dollar",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798130723,
-"title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions.",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798128801,
-"title": "Treasury bill rate falls as CBN cuts allotment despite ₦4.3trn demand",
-"src": "Businessamlive",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjQydzd3ZjJ2Q2tLQ1U2X1dsaTcxTW85UEc1dnk0QWstcDUzeHV1Tm5EcExURHppTkZyU1ktbS1IZjdOMm1wNkNLSE5pdVFtWXRENHpnTTRfRFVvNmN1WWtES2ZoajRaX1M3elJ4ckhfbUFTZTVZTHBCV1R2NUZjZGdhc3pSaXRGU2dHTmlqYjRsZnE3d0NTaXMwcnJmTThzVXd3RnA0Tm8?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798128000,
-"title": "U.S. Treasury yields little changed as inflation remains firm",
-"src": "Rich Picks Daily",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ09POUtIamNPbHhQdmpVWG5xdzhQZ2U4S2tUeXJrQ1FrV2Y2b2FRZklxRVdvY24zS1hQV1BHbnZnSGZSVDJVZVBQMDVHM0pXSDhqQ0hYbmJ3NXhKUklhLXlxUGUyQTY5SUg0TWhaZFRVc1pJUFBHbDAyMnQweHFCdUhBVUlwdTNjc1E?oc=5",
-"tags": [
-"Dollar",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798127967,
-"title": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says",
-"src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA1a0JOZkNidjVKMUdMeFhSZ2dCTFpYbzlER0pmZGRWZUtjMkEtLVVTOUZHSkFwbFQ3cUV5WDNsSldBVVdBdlVqYXpzWllJSTJqNmNVTlpsRVZsU3lOdlNFaE9ZcDVDUHdvdkpjSTl1OFZhTEpmT2hZUGg5cVZ3blpSUFRsODROR3p0TmlnM0habkI3dHZsRm82VVoxY2NOQ20xYjNLTDY?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
 ]
 }
 ]
