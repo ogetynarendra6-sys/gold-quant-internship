@@ -1,6 +1,32 @@
 {
-"updated": "2026-12-25T08:43:46+00:00",
+"updated": "2026-12-25T09:37:12+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798188535,
+"title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
+"src": "Investing.com Canada",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVp1cEFEekd4cW4yd0hfcjZ1ajhXTWFRaVg3OWFwM3ppbkVsbHlLUGJ4NjE2V25Hd19uOTNIdXZhY3M1ZDFUY2QwNWJUdDVReC1hS2taRzFsdGhxWkw1YkVfX1NFdVd4ZkpoQ1ZRTzdMVWVMWFRXTU1Bb1Rvcm9Hb1k3a0ZQdjZ1alNYbm1BZE84U0hRVDhPX3RGVDBPNWttaE4xUUxR?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798188247,
+"title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQzdxYk5PVmhZenRaU2RXelB5M2Fuc2lVeDRWZEFLc1V0ejJ4cDFMakZBa21zNkpEOTJoWTZMMHFuMy1uemxxSVhUMlo1SXlzV0dSQWNHakswUFV2RDVaWXpyVkEzREhRS0ZzNHQtZ3hZMHQ4UTBOZk5yZmxOc1NQRTJiTlV1Y2tvYUFIaHJ0WFhBSHE4YTRHVE1QOV9WVjZYVWpveU5pYzZhNm5NTGFQZTdKWWtVcGpYLWNMRUM2VzFCVmZGbkRHZw?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798187467,
+"title": "AI Boom Defies High Rates as Data Center Demand Outstrips Supply",
+"src": "매일경제",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSZHVxX2tNenNqQ1Q0THg0R3I3aWFyOGotZ1B3YlNYckxNZWZrMEJmSm9CXzNueU1tWDNYZGVYYnRHTzlqN1Y3d19mVzhDR00?oc=5",
+"tags": []
+},
 {
 "usd": true,
 "t": 1798186767,
@@ -24,6 +50,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798184482,
+"title": "Repsol — Energy company",
+"src": "energynews.pro",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oR2hWa3Y4RXBrbC1IQXhBamFha1JHdmtLMUJDU1MzQmNHaTdvOVRvaUFoYVpROHhiNmpCc09KY0RnT2lQdXR5VW9Yd25Edw?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798183138,
 "title": "VGIT: Comparable Yields Available At Even Lower Duration (NASDAQ:VGIT)",
@@ -35,6 +69,14 @@
 },
 {
 "usd": false,
+"t": 1798180210,
+"title": "PLN/USD Jun 2028 Overview (PLZCM28)",
+"src": "Barron's",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRGJwSjZMWGRaYklGTTlYSHAycFZ3TFZOa0kydUh0Q0F1ZWJ1NmQ1ZlJhVEJJZGhoaVMxOTBfNUxyVGUwa2l5UGdRQ1B5bHN1QVhyTTkwSTFxMlhjWnp0MUtkeTdpbEVtaVVmVURCbkpUUVNuVE9WdVN1R3V2eXRJVEpiYmdXRXRr?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798178159,
 "title": "Following its sharp decline, gold prices face two opposing scenarios in 2027.",
 "src": "Vietnam.vn",
@@ -42,14 +84,6 @@
 "tags": [
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798177857,
-"title": "When will mortgage rates go down? Why 7% could be the new normal.",
-"src": "Yahoo Finance",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
-"tags": []
 },
 {
 "usd": false,
@@ -130,16 +164,6 @@
 },
 {
 "usd": true,
-"t": 1798174380,
-"title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
-"src": "The Globe and Mail",
-"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcERhSkJGNkFYZU01Qm9jNHZXZy1XSmFiTUJib2RzYmViREgxeWRPUlpWdThWRXdGQUJPTm1SVVVITzJyYjVJZmxubVBYTkFPYXBWZzUxSjlhQzdOeHBULVg5NXdzNUNEQ3ZXUzRSRkhHSlFXRnRNcFhHU3IzVVpxMHZKTVpiQ1V0Q2pyZnhNWXM4c1RLcVpqU0JMbnYzUVBqcXFhM3lsdFItU081VF9xejZUNkc2ZVpCcEVwd1lkYmJheF81R2YtNEg4NDRQNWNnRFRTRXZodlk?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798173954,
 "title": "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027?",
 "src": "CryptoRank",
@@ -190,40 +214,12 @@
 },
 {
 "usd": true,
-"t": 1798172952,
-"title": "Latest Currency Exchange Rates in Pakistan – US Dollar, Dirham, Riyal - 25 December 2026",
-"src": "Daily Pakistan",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa3k1cXR3XzZua2t0Q1YzRWdGWkZzWlMzVDZTWi1QX0NqREs3cGg1LVEzTEswcTJVZEx4M3lWdEdaMU1IQ1Y5Ul9Vel9udkRybEVYT3E2MUd0UzNHbV9yRVQ4bnFHVFlzc08zaWNmUzI4UW5DSW1kX3BrcXdGcUloR2NyZGt4VVM0WXBheUpIRE14eDN3UGFmZDhXUUlpaWw1X2pkUFdid0ZvY282X2t3cTExeEtoTkxlREdvdEVsWWsydnhj?oc=5",
+"t": 1798172400,
+"title": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+"src": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXYzRWZiMTk0Zi1uRDJhSlkzUXhxWmpPdW5DVEJzczlCa1c3eVZDX0R4SEYxNlljTkJSQzJZcWg3MHVuQVR2Y00xajdtTXFub1A3RDU2dkJuYkZMMXdoX2hrb2llN2lZaE1BYndKNFhuWnowNVRIRmx2QTFFcW5nd2Jua3Bpbm5qR2EyNy1MN081X0g0Rko3eQ?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798171500,
-"title": "John Hancock Freedom 529 Portfolio 2025-2028 Q3 2026 Commentary (JEFAX)",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTi02aHlobzRpS2Q5SWRKekRucDFFQjNfRkxGMkZySUMyM0hGQmR4eWV0VS0wdVJaUUJBZ3NOWjZQdGI0R1NNV3RtQjBiczJ4ZnplU0prajRUZzNYRnBacm9FRERuQTFwYm14TnpfWFUtYmZJZTlpeC1JUjVXTzFPSkUxOHNLU3NxbzdUU2FvTHd5bjFQNmxYbG1JaFgwUmcwS3pVQVUzWQ?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798170652,
-"title": "UAE gold: Prices head for worst year since 2013, will 2027 bring more relief?",
-"src": "Gulf News",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1VuTHNITE9wTEZqUlZrTzdoVndLbjZqaGdLd2hzdjFJczlqeEFXcnYyMklIZHpNRHZEV0lLOTQtZnN6aThxU1hYWDBkTjF6N2E1Mkt6Yl9nTE5hVWJwTEhFRlBCM2hTR3BfdU9YY05qeFNIWHN6THpHc0ZSMG1JME5aaERIdkVlWFlaTTRjclZwNjY1S21Idmg3LXVfeHgzUjlhbXF4RWZaM3JrOU9JMWVrc0FZQXY5RXBmLVdqbHByQdIB1AFBVV95cUxQTkpIUFhOZkhNakpSTlVjbUk4THdQRVZkek00QlE4NkhDU1d4SVIzR2ktQnlZYmZOZGdqT3NNXzYyVG5EMnNJclJxU3kySDZwa084UXJZM2hCdnJDSmN5SHl4ejVfVUdBZXM4RzdIUlNtUXpjOHBsVDZRZnBQMEY1dEJzZE9RTnJKem9HNjJmTndyZGFCQm1SanRBdmtZQTF6cHlxRXA2TU9mcGNCNmdackZsdlFPdDJvY3VxWURQNkhHUV9wRFdkMWxDa2FHc0Iyek1vTQ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798170586,
-"title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 25, 2026",
-"src": "Mitrade",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1NsenRnbEd4TW5SVUVlUmM1YVU2VW01clk4NzVaXy1yNC1ZR2xtejV4bmlLSFBVLVEzcTEtMzdLSzU2cUJ0OTRORkJsR210dU8yMnFjNzMyQ2xhaTVqWTlCYzNuTldsekM0cnhDNXNLeFk5aU9HYXQ3WDRRSm13MzdlTTdDRHpjaldkbUxtY3ZGWFpLOE1sN2lsZk8?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
@@ -269,35 +265,13 @@
 },
 {
 "usd": true,
-"t": 1798158120,
+"t": 1798158607,
 "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSFktV2traHZFNmdwdkdUa0ZIXzdqX3hRUmlqVDVILUw4Y0RlOFZ4RUV5NmNzdE5pcE5rUDBUc2hPZUpCenE2UkpuQ2VUSFJ0TmRTSGVNR0luRUdFcDNhSE9wQlV2WG5nUGFtbVl4dkZsMGtpd202QkhROHZUXy1WOE0tS1lMR3Z1ZTgwakRfclBTMlM4ZEpMTzhpM1FTdVYxZTg5bC1uUVBJT2NEaHRyeW01eC1zeEJFUDBycXZmejY1QnF0NTY5RTFvODlPYkN2QmtTUEJLd3dySHhpb0NTWWNCRVhYeERRU05xS0NnNTN4OHFaRkdSUFlob08?oc=5",
+"src": "Asianet Newsable",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOamhQUmFXdnpHMlU4anctZmliQjFyWmlJWDQzVF9rbXlnTFFYVW1LQ3dlWXBWdXlxeVRhbi1JTTlwcHVoNlp2U0RxU1R4bnFqN29RdUNJVXhNTDMwY0hJSTZ4WFlZRmlQRDE1c2tIWjVpYm05bE90WmZxQWJTcmRVeTJ1azVVeVJWcERjNFplck9GXzgxQ09pV0xBQ213TGVhOVBRR0EzR3BEOUdod29JSTZnR0Q0RVV1QXFscWZZbmpuRjZCekFmd1AtUEhjQWgzVzNjWC0yRFZuVzluRXdJZWE2UWZ1NDY1UXNfYklhbl9tUUNVeWZwUmRRUVTSAYICQVVfeXFMT0VhTG5kYjFkclBoNU5YZDdreEpNRVNqQ1J0NTZuaXRMRVNyNFIwbkIwNjN1N3VzRFZ5Z1VsWjJaYVNyMko2bFlqX1J0VE01WklnUzFtUkZ1MG03WDhmc3NkOEJzUjlSVnBOdDN2ZVhHSWZfVlBPODBmNXd5QVBDOW9RSWVhV3ZDS0dvODdiQTNoMmdhb2RJeHdqenczVXBWMVowaTRzQ2U3M3ZTYXpCaTZmOUpKalhSRHIyRzBrRDFiQWtQU2NJMmlqdkZNVWQtVXl3UjAtYTBKNmM3ZUlmZ2RxZWpscThxa2d3RmRhZDJ4dFhyZkJCcHdoVU1hcVYwNjJ3?oc=5",
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798156407,
-"title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVpXcUpBalVCdlB3WjdtMTlWR1BwRks4WjVWYW5LTEp1ME1UWEtTV0JNNVZVQmNnbGx0STVBNFhqNzRlTXR2QVk1bVNwTGdUaktTNlZqdnF2MUprcnpKc0Q3QjVuN2pRVzV4Tk9ERlVQdw?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798156012,
-"title": "How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41S3dDUkVsM2w2SEY3cjFtVFVHbGdfUjA5RExQS21lcGJWM01sbHVVeEhLcWdMbXhyelVWZFVrSVZEeUhKSDVWWXJROXBvRDNnTl9EVVlaOE03cmtCT3U2RFltN3paS0ZvOEQtTFlJUnJMQQ?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 },
 {
@@ -354,6 +328,17 @@
 },
 {
 "usd": true,
+"t": 1798149900,
+"title": "US-China Trade Truce Extended by Six Months; NY Stocks Continue Higher, Dollar Soft, 10-Year Yield Holds Above 5%",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jRG9HZ3p0amhjVkZfRE83eHVmT3JmVkNvR0dmTVd5T2xndDZ3VUNUNTJyWlVwdVFwaFNNOEh5N1BsM0ZDQ1B3azZreWFSZlloRHRyeWExRnVRNy1CRlFiNi12blA2cjRhTTd0ZU9xSmZmY2YxaUE?oc=5",
+"tags": [
+"Dollar",
+"Geopolitics"
+]
+},
+{
+"usd": true,
 "t": 1798149526,
 "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
 "src": "WSJ",
@@ -402,6 +387,17 @@
 "tags": [
 "Dollar",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798143420,
+"title": "A Retired Couple, Both 66, Can Turn $1 Million Into About $50,000 a Year for 30 Years, With a Raise Every Time Prices Rise, From Treasury Bonds Now Paying Close to 3% Above Inflation. The 4% Rule Starts Them at $40,000",
+"src": "24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOWGQ0SWo0MkkxUW5xcndDUVlGemloUmpxS1l3RzN5OVU0dGRacWQyOG1IbHVpbHU3a096eTNDRTVrOVFneE5rNDNmVklkTTRHam0xS2pEdzVuV1dZcTVneUFtbDZlQkpkR3NzcGxNbDVEN0U4dGdjNFNrMVQtelF2OVNMeGFyUDJvMm5vWGlMZWtsd0tDTXFiZzhoVGVsUEp2R1hqdWNCWEpYcGdmMjR4TFp4VE8zZHp2dkNwdmtRQlNnRndFdHM2UXVvUWUyMk1qTlpQX25tc1J0RGdMWGZ4NHE0b0tJVWlBZzVyOTBSdklHSncwbkRiNjJ4QjFjb2ttc2w1djRNMnJyR3dsYmxwV0poRnZHcVZ2MV81X2FodUVSdTR5UWRoblBQeHNKVlVNLVRJRUVmVm95RHh6Y0diTDlSX3JORjZBMFp4bWd1eFgtLTNVbk00?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
 ]
 }
 ]
