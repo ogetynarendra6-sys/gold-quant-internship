@@ -6,9 +6,10 @@
 // One prediction: t start, e end, made when it was written, live 1 = written before the move and never edited after (only `out` is added),
 //   live 0 = worked out later from the candles that were closed at that time. c price, T the Week, Day and 4H trend, d 1 up / -1 down / 0 no side,
 //   m how big the move will be: p chance of more than usual, u the usual high to low in dollars, d 1 big / -1 quiet / 0 no call (big-moves/size.js),
+//   lv the price levels near it: n name, p price, s 1 above / -1 below, x chance to reach it before the end, hit 1 reached (big-moves/levels.js),
 //   to where, w box half height, f ten readings used only to find p, the past block whose chart looked most alike: d its day, t its start,
 //   x how much to stretch its candles. The page draws the imagined candles from it. out: the result. Without T it was made by the old method, before Dec 25, 2026.
-const fs = require('fs'), path = require('path'), E = globalThis.GoldEngine = require('../big-moves/engine.js'), Y = require('../big-moves/mayank.js'), Z = require('../big-moves/size.js');
+const fs = require('fs'), path = require('path'), E = globalThis.GoldEngine = require('../big-moves/engine.js'), Y = require('../big-moves/mayank.js'), Z = require('../big-moves/size.js'), V = require('../big-moves/levels.js');
 const BIG = path.join(__dirname, '../big-moves'), DIR = path.join(BIG, 'predict'), H4 = 4 * 3600;
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } }, r1 = (x) => +x.toFixed(1), r3 = (x) => +x.toFixed(3), r4 = (x) => +x.toFixed(4);
 const KEYS = ['h1', 'm15', 'm5'].flatMap((k) => ['pa', 'sr', 'liq'].map((x) => `${k}.${x}`)).concat('lev'), LIKE = [0.18, 0.09, 0.09, 0.14, 0.07, 0.07, 0.08, 0.04, 0.04, 0.2]; // how much each reading counts when looking for a similar chart
@@ -27,8 +28,8 @@ function look(X, H, t) {
 }
 const sizeOf = (H, t, c) => { const q = Z.size(H, t, c); return q ? { p: +q.p.toFixed(2), u: r1(q.usual), d: q.call } : null; };
 function predict(S, X, H, b, made, live) {
-  const L = look(X, H, made), q = Y.three(H.slice(0, from(H, made - 3599)), made); if (!L || !q) return null; const w = S.k * (S.reach[b.h] || 2) * L.a;
-  return { h: b.h, t: b.t, e: b.e, made, live, c: r1(L.c), T: q.T, d: q.dir, to: r1(L.c + q.dir * 0.5 * w), w: r1(w), f: L.f, m: sizeOf(H, b.t, L.c) };
+  const L = look(X, H, made), q = Y.three(H.slice(0, from(H, made - 3599)), made); if (!L || !q) return null; const w = S.k * (S.reach[b.h] || 2) * L.a, m = sizeOf(H, b.t, L.c);
+  return { h: b.h, t: b.t, e: b.e, made, live, c: r1(L.c), T: q.T, d: q.dir, to: r1(L.c + q.dir * 0.5 * w), w: r1(w), f: L.f, m, lv: V.levels(X.slice(0, from(X, made - 299)), made, L.c, w, m ? m.d : 0) };
 }
 // The predicted candles: the block of an earlier day, same hour, that ended on our side and had the most similar readings. L: the finished day files before it.
 function alike(b, L) {
@@ -49,6 +50,7 @@ function busy(b, X) {
 function judge(b, X) {
   const V = X.slice(from(X, Math.ceil(b.made / 300) * 300), from(X, b.e)); if (!V.length || b.e - V[V.length - 1].t > 900) return;
   const c = V[V.length - 1].c, hi = Math.max(...V.map((x) => x.h)), lo = Math.min(...V.map((x) => x.l));
+  for (const l of b.lv || []) l.hit = (l.s > 0 ? hi >= l.p : lo <= l.p) ? 1 : 0;
   const all = X.slice(from(X, b.t), from(X, b.e)), far = Math.max(...all.map((x) => x.h)) - Math.min(...all.map((x) => x.l)); // the size is judged on all 4 hours, also when the prediction was written a bit later
   b.out = { c: r1(c), hi: r1(hi), lo: r1(lo), hit: b.d ? ((c - b.c) * b.d > 0 ? 1 : 0) : null, m: b.m && b.m.d ? ((far > b.m.u ? 1 : -1) === b.m.d ? 1 : 0) : null, box: hi <= b.c + b.w && lo >= b.c - b.w ? 1 : 0, v: busy(b, X) };
 }
@@ -82,8 +84,10 @@ function line(F) { // one row of index.json. n: all periods, m: those with a sid
   return { d: F.date, n: J.length, m: m(J), hit: n(J, 'hit'), box: n(J, 'box'), z: z(J), zh: n(J, 'm'), ...(live.length ? { ln: live.length, lm: m(live), lh: n(live, 'hit'), lb: n(live, 'box'), lz: z(live), lzh: n(live, 'm') } : {}), ch: V ? r1((V[V.length - 1][4] - V[0][1]) / 10) : 0, big: F.why.range > 1.5 * F.why.usual ? 1 : 0 };
 }
 const save = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o) + '\n'); }, dayFile = (d) => path.join(DIR, 'days', dateOf(d) + '.json');
+// said against happened for the price levels, in five steps of 20%: [sum of the chances, reached, all], for saved before and worked out later
+const steps = () => { const T = [0, 1].map(() => [0, 1, 2, 3, 4].map(() => [0, 0, 0])); for (const F of files()) for (const b of F.b) if (b.out) for (const l of b.lv || []) { const q = T[b.live ? 0 : 1][Math.min(4, Math.floor(l.x * 5))]; q[0] += l.x; q[1] += l.hit; q[2]++; } return T.map((A) => A.map(([a, h, n]) => [+a.toFixed(1), h, n])); };
 const files = () => { const D = path.join(DIR, 'days'); return fs.existsSync(D) ? fs.readdirSync(D).sort().map((f) => read(path.join(D, f))).filter((F) => F && F.done) : []; };
-const saveIndex = (S, L) => { save(path.join(DIR, 'model.json'), { k: r4(S.k), reach: Object.fromEntries(Object.entries(S.reach).map(([k, v]) => [k, r4(v)])), usual: S.usual && { range: r1(S.usual.range), top: r1(S.usual.top) }, last: S.last, days: S.days }); fs.writeFileSync(path.join(DIR, 'index.json'), `{"k":${r3(S.k)},"days":[\n${L.map((x) => JSON.stringify(x)).join(',\n')}\n]}\n`); };
+const saveIndex = (S, L) => { save(path.join(DIR, 'model.json'), { k: r4(S.k), reach: Object.fromEntries(Object.entries(S.reach).map(([k, v]) => [k, r4(v)])), usual: S.usual && { range: r1(S.usual.range), top: r1(S.usual.top) }, last: S.last, days: S.days }); fs.writeFileSync(path.join(DIR, 'index.json'), `{"k":${r3(S.k)},"levels":${JSON.stringify(steps())},"days":[\n${L.map((x) => JSON.stringify(x)).join(',\n')}\n]}\n`); };
 const chicago = (x) => { const t = Date.parse(x.replace(' ', 'T') + 'Z') / 1000; return t - E.nyOffset(t + 21600) + 3600; }; // the spot file's clock to UTC
 const NO_GOLD = ['2025-12-25', '2026-01-01', '2026-04-03']; // the past days come from an exchange that never closes, gold itself was closed
 const NAMES = { PCE: 'PCE inflation', CPI: 'CPI inflation', NFP: 'Jobs report', FOMC: 'Fed decision', GDP: 'GDP' };
@@ -110,15 +114,16 @@ if (require.main === module) (async () => {
   const get = async (interval, days) => { const r = await fetch('https://api.hyperliquid.xyz/info', { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(30000), body: JSON.stringify({ type: 'candleSnapshot', req: { coin: 'xyz:GOLD', interval, startTime: Date.now() - days * 864e5, endTime: Date.now() } }) }); if (!r.ok) throw new Error('candles HTTP ' + r.status); return (await r.json()).map((x) => ({ t: x.t / 1000, o: +x.o, h: +x.h, l: +x.l, c: +x.c, v: +x.v })).filter((b) => E.isOpen(b.t)); };
   const [m5, h1] = await Promise.all([get('5m', 17), get('1h', 200)]), now = Math.floor(Date.now() / 1000), X = m5.filter((b) => b.t + 300 <= now), own = E.resample(X, 3600), H = h1.filter((b) => b.t < own[1].t).concat(own.slice(1));
   if (process.argv[2] === '--redo') { // spot 1H candles up to where the file ends (its clock is Chicago), the live feed after it. What was saved before the move stays as it was
-    const old = fs.readFileSync(path.join(__dirname, '../data/XAUUSD_H1_2019-2026.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).map((a) => ({ t: chicago(a[0]), o: +a[1], h: +a[2], l: +a[3], c: +a[4], v: 1 })).filter((b) => E.isOpen(b.t)), L = old.concat(H.filter((b) => b.t > old[old.length - 1].t)), done = [];
+    const old = fs.readFileSync(path.join(__dirname, '../data/XAUUSD_H1_2019-2026.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).map((a) => ({ t: chicago(a[0]), o: +a[1], h: +a[2], l: +a[3], c: +a[4], v: 1 })).filter((b) => E.isOpen(b.t)), L = old.concat(H.filter((b) => b.t > old[old.length - 1].t)), done = []; let M5 = [];
     for (const F of files()) {
+      M5 = M5.filter((x) => x.t > F.start - 16 * 86400).concat(F.m5.map((m) => ({ t: F.start + m[0] * 300, h: F.p0 + m[2] / 10, l: F.p0 + m[3] / 10 })));
       for (const b of F.b) {
-        delete b.s; delete b.z; delete b.out.s; if (b.live) continue; const h = L.slice(Math.max(0, from(L, b.t - 3599) - 3000), from(L, b.t - 3599)), q = Y.three(h, b.t); b.m = sizeOf(h, b.t, b.c);
+        delete b.s; delete b.z; delete b.out.s; if (b.live) continue; const h = L.slice(Math.max(0, from(L, b.t - 3599) - 3000), from(L, b.t - 3599)), q = Y.three(h, b.t); b.m = sizeOf(h, b.t, b.c); b.lv = V.levels(M5.slice(0, from(M5, b.t)), b.t, b.c, b.w, b.m ? b.m.d : 0).map((l) => ({ ...l, hit: (l.s > 0 ? b.out.hi >= l.p : b.out.lo <= l.p) ? 1 : 0 }));
         b.T = q.T; b.d = q.dir; b.to = r1(b.c + b.d * 0.5 * b.w); b.out.hit = b.d ? ((b.out.c - b.c) * b.d > 0 ? 1 : 0) : null; b.out.m = b.m && b.m.d ? ((b.out.hi - b.out.lo > b.m.u ? 1 : -1) === b.m.d ? 1 : 0) : null; delete b.p; const p = alike(b, done); if (p) b.p = p;
       }
       delete F.learn; save(dayFile(Date.parse(F.date) / 864e5), F); done.push(F);
     }
-    saveIndex(S, done.map(line)); const I = done.map(line), n = (k) => I.reduce((a, x) => a + (x[k] || 0), 0); console.log('days', I.length, 'periods', n('n'), 'with a side', n('m'), 'right', n('hit'), 'in the box', n('box'), 'size calls', n('z'), 'right', n('zh')); return;
+    saveIndex(S, done.map(line)); const I = done.map(line), n = (k) => I.reduce((a, x) => a + (x[k] || 0), 0); console.log('days', I.length, 'periods', n('n'), 'with a side', n('m'), 'right', n('hit'), 'in the box', n('box'), 'size calls', n('z'), 'right', n('zh'), 'levels', JSON.stringify(steps()[1].map(([a, h, n]) => [n, Math.round(100 * a / n), Math.round(100 * h / n)]))); return;
   }
   const news = recent.concat(read(path.join(BIG, 'news/week.json'), { events: [] }).events.filter((e) => e.impact !== 'Low').map((e) => ({ t: Date.parse(e.date) / 1000, name: e.title }))), I = read(path.join(DIR, 'index.json')).days; let changed = false;
   update(S, X, H, now, news, 'Hyperliquid', (d) => read(dayFile(d), null), (d, F, done) => { save(dayFile(d), F); changed = true; if (done) I.push(line(F)); console.log(F.date, done ? 'closed and learned' : 'saved', F.b.slice(-1)); }, (d) => files().filter((F) => F.date < dateOf(d)));
