@@ -1,6 +1,6 @@
 // The Prediction page: our prediction for every 4 hours of the gold day, saved before the move, then judged.
 // The side is one simple rule (Mayank.three in big-moves/mayank.js): the Week, Day and 4H trend must all point the same way, else there is no side.
-// Runs with the news refresh and writes big-moves/predict/. `node scripts/predict.js --redo` works out the past days again with the rule.
+// Runs when every 4 hours begin (.github/workflows/predict.yml) and with the news refresh, and writes big-moves/predict/. `node scripts/predict.js --next` prints the seconds to the next 4 hours. `node scripts/predict.js --redo` works out the past days again with the rule.
 //   days/DATE.json  b: the predictions, m5: the finished day's candles
 //   model.json      the size of the box, which follows how far price really goes. index.json: one line per day for the page
 // One prediction: t start, e end, made when it was written, live 1 = written before the move and never edited after (only `out` is added),
@@ -16,6 +16,7 @@ const KEYS = ['h1', 'm15', 'm5'].flatMap((k) => ['pa', 'sr', 'liq'].map((x) => `
 // How fast the box follows. Picked on 2011 to 2018 only and then checked on 2025 and 2026, so do not tune it on new days.
 const REACH = 0.05, SAFETY = 0.03, MISS = 0.2; // the box should fail 2 times in 10
 const LATE = 7200; // a prediction written later than this after the block began is not a prediction
+const ONTIME = 600, late = (b) => b.live && b.made - b.t > ONTIME; // written more than 10 minutes late: shown on the page, but not counted
 
 const from = (X, t) => { let l = 0, h = X.length; while (l < h) { const m = (l + h) >> 1; if (X[m].t < t) l = m + 1; else h = m; } return l; }; // first bar at or after t
 const closeOf = (day) => E.sessions(day).close, dateOf = (day) => new Date(day * 864e5).toISOString().slice(0, 10);
@@ -80,17 +81,20 @@ function finish(S, day, X, H, file, news, src) {
   return { date: dateOf(day), start: s, close: closeOf(day), src, done: 1, b: L, why, p0, m5: V.map((b) => [(b.t - s) / 300, ...[b.o, b.h, b.l, b.c].map((p) => Math.round((p - p0) * 10))]) };
 }
 function line(F) { // one row of index.json. n: all periods, m: those with a side, hit: right side, box: stayed inside. l..: the same for those saved before the result
-  const J = F.b.filter((b) => b.out && b.T), n = (L, k) => L.reduce((a, b) => a + (b.out[k] || 0), 0), live = J.filter((b) => b.live), V = F.m5, m = (L) => L.filter((b) => b.d).length, z = (L) => L.filter((b) => b.m && b.m.d).length;
+  const J = F.b.filter((b) => b.out && b.T && !late(b)), n = (L, k) => L.reduce((a, b) => a + (b.out[k] || 0), 0), live = J.filter((b) => b.live), V = F.m5, m = (L) => L.filter((b) => b.d).length, z = (L) => L.filter((b) => b.m && b.m.d).length;
   return { d: F.date, n: J.length, m: m(J), hit: n(J, 'hit'), box: n(J, 'box'), z: z(J), zh: n(J, 'm'), ...(live.length ? { ln: live.length, lm: m(live), lh: n(live, 'hit'), lb: n(live, 'box'), lz: z(live), lzh: n(live, 'm') } : {}), ch: V ? r1((V[V.length - 1][4] - V[0][1]) / 10) : 0, big: F.why.range > 1.5 * F.why.usual ? 1 : 0 };
 }
 const save = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o) + '\n'); }, dayFile = (d) => path.join(DIR, 'days', dateOf(d) + '.json');
 // said against happened for the price levels, in five steps of 20%: [sum of the chances, reached, all], for saved before and worked out later
-const steps = () => { const T = [0, 1].map(() => [0, 1, 2, 3, 4].map(() => [0, 0, 0])); for (const F of files()) for (const b of F.b) if (b.out) for (const l of b.lv || []) { const q = T[b.live ? 0 : 1][Math.min(4, Math.floor(l.x * 5))]; q[0] += l.x; q[1] += l.hit; q[2]++; } return T.map((A) => A.map(([a, h, n]) => [+a.toFixed(1), h, n])); };
+const steps = () => { const T = [0, 1].map(() => [0, 1, 2, 3, 4].map(() => [0, 0, 0])); for (const F of files()) for (const b of F.b) if (b.out && !late(b)) for (const l of b.lv || []) { const q = T[b.live ? 0 : 1][Math.min(4, Math.floor(l.x * 5))]; q[0] += l.x; q[1] += l.hit; q[2]++; } return T.map((A) => A.map(([a, h, n]) => [+a.toFixed(1), h, n])); };
 const files = () => { const D = path.join(DIR, 'days'); return fs.existsSync(D) ? fs.readdirSync(D).sort().map((f) => read(path.join(D, f))).filter((F) => F && F.done) : []; };
 const saveIndex = (S, L) => { save(path.join(DIR, 'model.json'), { k: r4(S.k), reach: Object.fromEntries(Object.entries(S.reach).map(([k, v]) => [k, r4(v)])), usual: S.usual && { range: r1(S.usual.range), top: r1(S.usual.top) }, last: S.last, days: S.days }); fs.writeFileSync(path.join(DIR, 'index.json'), `{"k":${r3(S.k)},"levels":${JSON.stringify(steps())},"days":[\n${L.map((x) => JSON.stringify(x)).join(',\n')}\n]}\n`); };
 const chicago = (x) => { const t = Date.parse(x.replace(' ', 'T') + 'Z') / 1000; return t - E.nyOffset(t + 21600) + 3600; }; // the spot file's clock to UTC
 const NO_GOLD = ['2025-12-25', '2026-01-01', '2026-04-03']; // the past days come from an exchange that never closes, gold itself was closed
 const NAMES = { PCE: 'PCE inflation', CPI: 'CPI inflation', NFP: 'Jobs report', FOMC: 'Fed decision', GDP: 'GDP' };
+
+// Seconds from now to the next block that begins within `max`, 0 if one began just now, else null
+function wait(now, max) { const d = E.goldDay(now), b = [d, d + 1].flatMap(blocks).find((x) => x.t > now - ONTIME); return b && b.t - now <= max ? Math.max(0, b.t - now) : null; }
 
 // One run: close every finished day, then write the prediction for the block that has just begun.
 function update(S, X, H, now, news, src, load, store, lib) {
@@ -106,9 +110,10 @@ function update(S, X, H, now, news, src, load, store, lib) {
     if (touched) store(d, { date: dateOf(d), start: E.dayStart(d), close: closeOf(d), src, b: F.b }, false);
   }
 }
-module.exports = { update, alike, busy, predict, judge, learn, look, blocks, line };
+module.exports = { update, alike, busy, predict, judge, learn, look, blocks, line, wait };
 
 if (require.main === module) (async () => {
+  if (process.argv[2] === '--next') { const s = wait(Math.floor(Date.now() / 1000), 85 * 60); if (s !== null) console.log(s); return; } // for .github/workflows/predict.yml
   const recent = (read(path.join(BIG, 'news/stats.json'), {}).recent || []).map((x) => ({ t: x[0], name: NAMES[x[1]] || x[1] }));
   const S = read(path.join(DIR, 'model.json')); if (!S) throw new Error('model.json is missing');
   const get = async (interval, days) => { const r = await fetch('https://api.hyperliquid.xyz/info', { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(30000), body: JSON.stringify({ type: 'candleSnapshot', req: { coin: 'xyz:GOLD', interval, startTime: Date.now() - days * 864e5, endTime: Date.now() } }) }); if (!r.ok) throw new Error('candles HTTP ' + r.status); return (await r.json()).map((x) => ({ t: x.t / 1000, o: +x.o, h: +x.h, l: +x.l, c: +x.c, v: +x.v })).filter((b) => E.isOpen(b.t)); };

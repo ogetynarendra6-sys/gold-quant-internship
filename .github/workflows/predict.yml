@@ -1,0 +1,39 @@
+name: Save the prediction on time
+
+# GitHub starts scheduled runs late, often once an hour. So a run that starts up to 85 minutes before the next 4 hours waits for them.
+on:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: predict
+  cancel-in-progress: false
+
+jobs:
+  predict:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the next 4 hours, then save the prediction
+        run: |
+          s=$(node scripts/predict.js --next)
+          if [ -z "$s" ]; then echo "No new 4 hours soon"; exit 0; fi
+          echo "Waiting $s seconds"; sleep $((s + 15))
+          git config user.name "gold-hours-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Start again from the newest files each time, because the news refresh may save at the same moment
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            if node scripts/predict.js; then
+              git add big-moves/predict
+              if git diff --cached --quiet; then echo "Already saved"; exit 0; fi
+              git commit -q -m "Prediction saved" && git push -q origin HEAD:main && exit 0
+            fi
+            sleep 20
+          done
+          exit 1
