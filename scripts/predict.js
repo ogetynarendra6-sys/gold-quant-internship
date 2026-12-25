@@ -2,6 +2,7 @@
 // The side is one simple rule (Mayank.three in big-moves/mayank.js): the Week, Day and 4H trend must all point the same way, else there is no side.
 // Runs when every 4 hours begin (.github/workflows/predict.yml) and with the news refresh, and writes big-moves/predict/. `node scripts/predict.js --next` prints the seconds to the next 4 hours. `node scripts/predict.js --redo` works out the past days again with the rule.
 //   days/DATE.json  b: the predictions, m5: the finished day's candles
+//   trades.json     every time all 8 checks were yes (big-moves/checks.js) since `from`, checked up to `upto`: entry, stop, target, x chance to reach it, how it ended
 //   model.json      the size of the box, which follows how far price really goes. index.json: one line per day for the page
 // One prediction: t start, e end, made when it was written, live 1 = written before the move and never edited after (only `out` is added),
 //   live 0 = worked out later from the candles that were closed at that time. c price, T the Week, Day and 4H trend, d 1 up / -1 down / 0 no side,
@@ -9,7 +10,7 @@
 //   lv the price levels near it: n name, p price, s 1 above / -1 below, x chance to reach it before the end, hit 1 reached (big-moves/levels.js),
 //   to where, w box half height, f ten readings used only to find p, the past block whose chart looked most alike: d its day, t its start,
 //   x how much to stretch its candles. The page draws the imagined candles from it. out: the result. Without T it was made by the old method, before Dec 25, 2026.
-const fs = require('fs'), path = require('path'), E = globalThis.GoldEngine = require('../big-moves/engine.js'), Y = require('../big-moves/mayank.js'), Z = require('../big-moves/size.js'), V = require('../big-moves/levels.js');
+const fs = require('fs'), path = require('path'), E = globalThis.GoldEngine = require('../big-moves/engine.js'), Y = require('../big-moves/mayank.js'), Z = require('../big-moves/size.js'), V = require('../big-moves/levels.js'), C = require('../big-moves/checks.js');
 const BIG = path.join(__dirname, '../big-moves'), DIR = path.join(BIG, 'predict'), H4 = 4 * 3600;
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } }, r1 = (x) => +x.toFixed(1), r3 = (x) => +x.toFixed(3), r4 = (x) => +x.toFixed(4);
 const KEYS = ['h1', 'm15', 'm5'].flatMap((k) => ['pa', 'sr', 'liq'].map((x) => `${k}.${x}`)).concat('lev'), LIKE = [0.18, 0.09, 0.09, 0.14, 0.07, 0.07, 0.08, 0.04, 0.04, 0.2]; // how much each reading counts when looking for a similar chart
@@ -110,7 +111,14 @@ function update(S, X, H, now, news, src, load, store, lib) {
     if (touched) store(d, { date: dateOf(d), start: E.dayStart(d), close: closeOf(d), src, b: F.b }, false);
   }
 }
-module.exports = { update, alike, busy, predict, judge, learn, look, blocks, line, wait };
+// The 8 checks at every 15 minute close since the last run. A call is only added, later runs only write how it ended.
+function calls(K, X, H, now, news, dayOf) {
+  const F = { m5: X, m15: E.resample(X, 900), h1: H }, to = X.length ? Math.min(now, X[X.length - 1].t + 300) : 0, was = JSON.stringify(K); for (const z of K.L) if (z.hit == null) C.judge(z, X);
+  const range = (t) => { const f = dayOf(E.goldDay(t)), b = f && f.b.find((x) => t >= x.t && t < x.e); return b ? { w: b.w, call: b.m ? b.m.d : 0 } : null; };
+  if (to > K.upto) { for (const z of C.replay(F, K.upto, to, { news, range, past: K.L })) K.L.push({ ...z, made: now, entry: r1(z.entry), stop: r1(z.stop), target: r1(z.target), risk: r1(z.risk), x: r3(z.x) }); K.upto = Math.floor(to / 900) * 900; }
+  return JSON.stringify(K) !== was;
+}
+module.exports = { update, calls, alike, busy, predict, judge, learn, look, blocks, line, wait };
 
 if (require.main === module) (async () => {
   if (process.argv[2] === '--next') { const s = wait(Math.floor(Date.now() / 1000), 85 * 60); if (s !== null) console.log(s); return; } // for .github/workflows/predict.yml
@@ -132,5 +140,6 @@ if (require.main === module) (async () => {
   }
   const news = recent.concat(read(path.join(BIG, 'news/week.json'), { events: [] }).events.filter((e) => e.impact !== 'Low').map((e) => ({ t: Date.parse(e.date) / 1000, name: e.title }))), I = read(path.join(DIR, 'index.json')).days; let changed = false;
   update(S, X, H, now, news, 'Hyperliquid', (d) => read(dayFile(d), null), (d, F, done) => { save(dayFile(d), F); changed = true; if (done) I.push(line(F)); console.log(F.date, done ? 'closed and learned' : 'saved', F.b.slice(-1)); }, (d) => files().filter((F) => F.date < dateOf(d)));
+  const K = read(path.join(DIR, 'trades.json')); if (K && calls(K, X, H, now, C.bigNews(read(path.join(BIG, 'news/stats.json'), {}), read(path.join(BIG, 'news/week.json'), {})), (d) => read(dayFile(d)))) save(path.join(DIR, 'trades.json'), K);
   if (changed) saveIndex(S, I); console.log('days learned', S.days, 'index', I.length);
 })().catch((e) => { console.error(e); process.exit(1); });

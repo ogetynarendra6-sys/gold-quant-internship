@@ -5,6 +5,8 @@
 (function (root) {
   const E = root.GoldEngine || require('./engine.js'), NEAR = 0.08, FAR = 1.5;
   const chance = (x, call) => 1 / (1 + Math.exp(-(-1.1033 - 1.0388 * x - 0.1868 * x * x - 1.2771 * Math.log(x) + (call > 0 ? 0.6347 : call < 0 ? -0.2601 : 0))));
+  // The same chance for the next full day of trading (23 hours). Fitted and checked on the same years: said 8, 27, 50, 68, 83%, reached 7, 27, 50, 66, 81%
+  const day1 = (d, call) => { const x = Math.min(d, 10); return 1 / (1 + Math.exp(-(0.4372 - 0.5786 * x + 0.0291 * x * x - 1.0485 * Math.log(x) + (call > 0 ? 0.5399 : call < 0 ? -0.1409 : 0)))); };
   // X: closed 5m candles up to time t, at least from the start of last week. c price, w half height of the range, call from size.js
   function levels(X, t, c, w, call) {
     const day = E.goldDay(t), week = (d) => Math.floor((d + 3) / 7), S = E.sessions(day), L = [], D = new Map(); if (!X.length) return L;
@@ -21,5 +23,5 @@
     }
     return out;
   }
-  if (typeof module === 'object' && module.exports) module.exports = { levels, chance }; root.GoldLevels = { levels, chance };
+  if (typeof module === 'object' && module.exports) module.exports = { levels, chance, day: day1 }; root.GoldLevels = { levels, chance, day: day1 };
 })(typeof window !== 'undefined' ? window : globalThis);

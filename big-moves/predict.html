@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="home.css?v=20261224p">
-<link rel="stylesheet" href="predict.css?v=20261225d">
+<link rel="stylesheet" href="predict.css?v=20261225g">
 </head>
 <body>
 <header class="hero slim"><div class="w">
@@ -19,6 +19,7 @@
   <div class="now"><h1 id="h">Our prediction</h1><p id="s">Loading the saved predictions.</p></div>
 </div></header>
 <main class="w">
+<section id="eight"></section>
 <section>
   <div class="bar">
     <div class="days"><button id="prev" aria-label="Earlier">‹</button><label>From<input type="date" id="d0"></label><label>To<input type="date" id="d1"></label><button id="next" aria-label="Later">›</button></div>
@@ -37,14 +38,14 @@
 <section id="record"></section>
 <section class="how"><h2>How it thinks</h2>
   <ol>
-    <li><b>It looks at the trend.</b> Week, Day and 4H, the first thing Mayank looks at.</li>
-    <li><b>It takes a side only when all three agree.</b> Up, down, or no clear side. When a trend changes, the answer at the top changes with it.</li>
+    <li><b>It runs 8 checks.</b> At every 15 minute close, in the same order. It asks you nothing.</li>
+    <li><b>It says buy or sell only when all 8 are yes.</b> One no means no trade. The trend alone is shown small, because it is close to a coin toss.</li>
     <li><b>It says big or quiet.</b> Gold's speed comes in waves. If the last hours and days were fast, the next 4 hours usually are too. This is our own idea, not Mayank's.</li>
     <li><b>It watches price levels.</b> Yesterday, last week, Asia, the last 4 hours and round numbers, each with the chance to reach it.</li>
     <li><b>It saves the answer first.</b> When every 4 hours begin, the prediction is written to GitHub. If it is more than 10 minutes late, it is not counted.</li>
     <li><b>It sets a range.</b> How far gold usually goes at that hour. If price leaves it, the next one gets wider.</li>
   </ol>
-  <p class="say2 mt">He uses the Day and 4H trend for the side and only shows the Week. Asking for the Week as well, and how a trend is measured, is our choice. Imagined candles come from the earlier period that looked most alike and ended on that side.</p>
+  <p class="say2 mt">Checks 1 to 7 are Mayank's rules. Three parts are ours: the Week must agree too, the trap is a must, and check 8. Where he gave no number, such as the size of a zone or how a trend is measured, the number is ours. Imagined candles come from the earlier period that looked most alike and ended on that side.</p>
 </section>
 </main>
 <footer><div class="w">For study on a demo account, not trading advice. Do not enter a trade from this page. <a href="./">Live map</a>. <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship/commits/main/big-moves/predict">Every saved prediction on GitHub</a>. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
@@ -55,8 +56,9 @@
 <script src="overlay.js?v=20261224k"></script>
 <script src="mayank.js?v=20261225b"></script>
 <script src="size.js?v=20261225c"></script>
-<script src="levels.js?v=20261225d"></script>
+<script src="levels.js?v=20261225g"></script>
+<script src="checks.js?v=20261225g"></script>
 <script src="marks.js?v=20261225b"></script>
-<script src="predict.js?v=20261225f"></script>
+<script src="predict.js?v=20261225g"></script>
 </body>
 </html>
