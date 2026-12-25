@@ -1,6 +1,50 @@
 {
-"updated": "2026-12-25T20:26:01+00:00",
+"updated": "2026-12-25T21:01:05+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798231680,
+"title": "Free church meals in Western Pa. patch household budgets",
+"src": "Pittsburgh Post-Gazette",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzBXWnZjcXJrLWVlOGZyVWJ4MzZhcTJzUmpDMkVXdldLdGFZX2kzb1NZZXZNenQxb0hscWtCQXJMOEZodXkwc1YyS0FvemROQnFzQkN1RVpNZ1N3UWk1QTJDNmF0N3FINkJTOEdGQnZPV196MV9CcGVmTHF5N3hEdmYyNV8telZBYzhZWUE1UnY3dVZ2ODJOSnVIV3NmLWVaOGI3dkFCSXcweGhBTUpiVVNnbjBqdw?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798231365,
+"title": "Coinbase Expects Federal Reserve Interest Rates and Quantum Computing Security to Impact Bitcoin Price in 2027",
+"src": "Crowdfund Insider",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMHF2Z2lPaVE3X29lVWc2SVAyMWl5aERCMHhINmlpa0VxdWxsTUpPdW9ZcThXQnlXakZpT2hpb3JSdGtRUkU2ZmhSckFTcUowNDJDeGlLd3V2a05COGVYUWVfdDctbFI2U3NOQ3ZsWjhXOUxKQmR1WkZteWpNMEM1dXFrdlZQaENNRFh2LW96Y01zYXI3R3FMSC1Ccy1RaHp5UnVfOVlxXzRmMzJmQ29GRFcyY0c0T2ozQ2wzNUh2T09NcDJpWEhlN0x3UzQ0WGVCMmhmcUpyd1FUcXJTdXBvNG1HNXNsSXhNT05TRXBRTFE?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
+"t": 1798230822,
+"title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt?",
+"src": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWl9CaWRuVDl6S3VnSm1fbnJONXBscGh0akJkOGl3czB4MnBJTXR1LTNiSjhPQlVyXzZ5dzhXYWV0Ql84U2FTV2VYa3pSR3QwUVU3cGZOcUZCY2s0OUhRalE4S0ZDZXRSZG9lTjNNQkJuTTBnUTA0MEg2ZWVWbWxuZi1WQkFod01kSXJleVpTLWJFcVhFY3c?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": false,
+"t": 1798230720,
+"title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+"src": "24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWVITjFtYUF1R1N2V2paNTRzNElaR1NSU1lEQVdBSmtIZkNXMERhRXozNHdQRzRvVWtYbFZiaWgtWTNGQ3ZFbjc0bGZrdFhFM3YwcXQwQksyX3hRVHJaQ3dqUldUTE5MVEo1NFFDMnZrWTVFVC1ZdVUtM0ZZb0lrQVBWVEY3UVlMcHZFUGdIOTFnNW53RDctNHM2NVlzRnU5aDRDbHdCSkkzZ1FnVW03eDJvemoyOTZmbHlwSndPdXJ5NUdwY0JRVWRKSDBLQQ?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798229041,
+"title": "Ares Management — Energy company",
+"src": "energynews.pro",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sZVc5T2ZNMVNvSGZuWlJMU2dNT0RrWHlZV1hwSFVlX1ItcXRZT1p5eV9KaWNRenhjMkdrVHZWTmcyamMzS3NlZHgxZDlySDZMX1JSajl5SWdsQQ?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798228692,
@@ -10,6 +54,14 @@
 "tags": [
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798225993,
+"title": "Mortgage Rate Predictions for the Next 6 Months: January to June 2027",
+"src": "Norada Real Estate Investments",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVk1MTUZ2U2k3dWJUZlB6OXR3WlZjWjJVUDBDUVo0dUJHZlRRa1dNdkpNaFJWNWNkNWR3NmxwTTRkdjZTNkNnSmg0U0NqWS1mU3JpUWpoTDVnd0pLN0JUbUYzUXFTMWduM0dvVl9VdC1QLXBYNmhJMGFwbFNsZHktTkpmZkl2NkRSUVBZWGdOLWh0b2UwU3QyRkJTdVo?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -60,6 +112,16 @@
 "tags": []
 },
 {
+"usd": true,
+"t": 1798219759,
+"title": "Inflation Ticks Down: Here’s Where Prices Dropped And Where They Didn’t",
+"src": "Eastern NC Now",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMDVKRng0MDF4Mk1fUjR3NHJhVmlNdkV6V3lYM1gxNUZDa0s3QlBaa0lySS1vTml5WVpxa05PcTVQakZpdTFwOEt1Nl9zcVpTbF81VDhZc1Q1VEJjOGdSb3dSVkowMGpyUS1hTmZfXzhpajlaWWdKbFNEcThpeVA1OEE5LTJESjl2alRfV1pNZ1VkanFFODExX3FQbXdUUkJSd3JkWWtPMlNRM3FlSkRUSXM4X3pNT3A5d1VQUg?oc=5",
+"tags": [
+"Inflation"
+]
+},
+{
 "usd": false,
 "t": 1798218215,
 "title": "All that glitter is still gold: Gold lost lustre in 2026, but China’s betting big on its enduring value to",
@@ -72,31 +134,11 @@
 },
 {
 "usd": false,
-"t": 1798218050,
-"title": "Fundamental Analysis #8: Big Money Loved Gold. Then It Fell 17% for TVC:GOLD by TrendReason",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWNBbHE5UTBxT1lhWGk0WEw1YjNwM1NsSmg2QVRxVGRZQ1luX2tIZDZYaGF5TldFcm1DS1lyVXV0VWt0Q2hZd201cjl0RFVoUjNGZTM2S3Z5amp2M3M2TG12TVRnRXlBSlNGcDJ2c0pYXzEwTDZsclZoTl9LOWJTc0pFS0Rzd2pFNFhWdXgyUGdtRGZlVkhLczBlS1Y2YVpmcUdoQmhZZ0pDUi1z?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
 "t": 1798216091,
 "title": "Fundamental Analysis #7: Is the Economy Growing or Slowing? for NASDAQ:NDX by TrendReason",
 "src": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1MzdlljX1YtLXItVjJIOERCU3MwMm1KOFVFMEVXeWotQ2NTbHFrVnhiNWxWV0V2WFJxRjVYbm5PTGYyOVQ2YnpkLU5QcHI4Y0lBdlh5Y0llR285WlE5c1N3RnNIbFpKMjA2MHRPMHNVaTUwTm9TUHNDMFFFeDlMS2toUk0xYnhTdUprWEphazZWYUJDVDJsQUw5MU94REFlNmU3MFBlWQ?oc=5",
 "tags": []
-},
-{
-"usd": false,
-"t": 1798215515,
-"title": "Could Gold Fall Below $3,100 in 2027? World Gold Council Outlines the Risks",
-"src": "Coinpaper",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOajdPMzY4cjlWRFBBWjlIM1dmYmsxUmM2X0J3eGxKWmI2OXkteUlhU015VVlib3k4TjdJZ010My1fWEpYVDR6WWRsM2laZ3ByNi10R1d3V3BuMFlQcjNYRWxYR1cyM1ZweWRBM2U2M1Y1NlMwdEl2MXduLThPa09UQVRuZl94ZGRZeC1kUlVrMXA3UkRTY082UDZxQ1E0YVRGcWp3?oc=5",
-"tags": [
-"Gold price"
-]
 },
 {
 "usd": true,
@@ -136,16 +178,6 @@
 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdGlXYlhRbFFkc2g1WlR0RWdaMmdkU1ZsbFE3RXlDN09hbGFidzJjU0k1aG9ZTGNFR0pPS2hiUm14QmFVelpkM0NVNW5pTWszWmttc1lSbEU5Nk1TTTZhSWhqU1pWbmxqSHYzZlRJcFVSRi1MazZBV0w0c1ExSUJJczlHTGF4LWRHa0kwc3cxRVJVSGFpNEF3bjBnbHhUdlZ2WEZWVWpoaXdVSmdCZDNEUGpEeXF6ZG42a3FFS3JUMmJiU2s?oc=5",
 "tags": [
 "Dollar",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798210584,
-"title": "Banks see gold recovering in 2027 after a 35% fall from its January record",
-"src": "Startup Fortune",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWdCbnllamNnekVfVDd0dEJtX1h5TmJCazVVandIcWJBVjlSaVRBOWx0NGJFaGxEX3lBS19aR3lsb0FWZ2txaWNvd3Qwd0U5MF9IYlFHVFhCX3FNRnlGM204Q1hnM3hFcUs1R0R6Snd4SmdwcGRDYlhtakpfYkU0TUItNWlWM04tV0tlODVpU0ZLX3NzcDdJV2stdDNnS2ZLX2xJ?oc=5",
-"tags": [
 "Gold price"
 ]
 },
@@ -191,14 +223,6 @@
 "tags": [
 "Fed"
 ]
-},
-{
-"usd": false,
-"t": 1798207238,
-"title": "New Haven's November Employment Data Released, Here's What The Numbers Reveal",
-"src": "Patch",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGo0UWR5Y0NoU09fX2gxTkRBUnZIUjRnNFRnQmVJbEpUTVRQd2hYYnUxNktLdjZwMUozNU1xUVVxYldrNnV3eU1zajdkZ3NubWdOY0Y5TE1DWHh4YXVVbVpBSU1RUkk4TlRtNWVxbTRsZ0NvdXB3VUpIYVgxSkY5YTdQMkd0X21XcFBVcDhzbTlUa3V3MDRBeElhN0J6anVkckFicEtZQ0RCbHdMcHfSAcQBQVVfeXFMT1JWTU5EQ1dRc3MtT0w4ODJJVk1DVGxfMHFmZW9WamRBYzQ4LVNCZ0dHbXVQTFB4X2hMVG00TkRqbnlkcG1acWxiVFN4aUJOTmQ4clBqUndGRzlHNUp6UzZ1LUFDX1QtYXQzcFc1N0FSRjdOUEFwWWtfRG9SekNBbC0yZVRVZHpHUnh4SmxiSUo3M0NEcnJMb01GemFESldVU0tUclQzT2VxaUs1eGE5aEZvYkdwZDJwMGR3SDFrR3U4QlRMZQ?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -353,6 +377,16 @@
 },
 {
 "usd": true,
+"t": 1798190222,
+"title": "US Oil and Gas Auction for New Mexico Leases Draws Record $4 Billion in Bids",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVnhGakZiM2FxS3dkRVVJMlpuT0FzNHBCX3BaQ2RlS3pMeU5lbEdCcVNXeHZqYnpyeE92NDFJMDdMY2xxVVR0X2FINEF5bW9KRU9id3p5NXFHZVcyS1lZMk5uOE4ySlV4eENoZ0V6eWFTTDh6TFBpNFB4WGVfSVg3b2FGd3VlZFZTNGJIQnQ0b2VONU5GUnBid2pMdTZqT0RtSk5mb3dDRkpnZw?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": true,
 "t": 1798189440,
 "title": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock",
 "src": "EnergyNow.com",
@@ -364,53 +398,10 @@
 },
 {
 "usd": true,
-"t": 1798188825,
-"title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
-"src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
-]
-},
-{
-"usd": true,
 "t": 1798188578,
 "title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
 "src": "Investing.com",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798186767,
-"title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR29qWFVoTFJ1WUVLN0NHNVZreFBXYXBZZzNVcEdJZWNTbzg0RGE2SE43bXVocnNyRUd5Z29mN1VEaUcxdFdpLTUtMHRvdERzUnRYMlg3bXhyRU9EYzNuRXlTc3IxQ1Z1QV9mN3BhckpLMkZiLTVDTHJpbkZsblE2TmpYVjRfY252cGpxdWczRURmTm0tZlFIeFpwcWNTcDBSajMyNFFxV3lZMGwtc2lONnYyUWcxcXhVd1JRa01neHFDWUwxQ2xsUEVCWjdxLVFKNmlaaVlDX2tQRkNYWEEydlhBYWU0Yl9qdXZlVS11eHFHakxqd1hsR3RhRWxveDNuRG14TUV2U1NjZ1lGNlHSAZMCQVVfeXFMUEhweDVzckdNY1ROcFhPUi1mcU9vZS1XajJLZkNVODNLMTQ3Ujh4M3JaYkVOM1pha29JMnQ1Z1l3NEJaQ2xGaVdjTnZVZFJtXzl1eE5ZYVZZNmhpV0xmRlhaNWJRV1J1QnBlYXBMenpjUGRldmszSkoxdEZ5RS1tXzZGUUJfZmRodVNCbkZIVWFmVkZLUDQ4Q3ZwSDhzSlNwaXhLY2QzbUhldVlYSjhzMklPSEFJWjRHczNiT2RvYjlHSnRtUnpwZWhsemtCZU5naW1Qa3JRbk8tWGlaWno4N0gxd0hJMVJ4bnBkNHVuTDllX3ZXbGoyR2J2TE1vVDYzcEo5cDVOR1VGYzBSLUtRZ0c5Vms?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798186097,
-"title": "Gold forecast: XAU/USD undermined by US dollar strength",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798185600,
-"title": "Rate Watch: 10-Year Treasury Yield Closes at 5.02% as 30-Year Mortgage Rate Falls to 7.15%; Pasadena SBA Loan Costs $100.12 More a Month Than in December 2025",
-"src": "Pasadena Now",
-"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZ3R6NGt2bEZDaTlmWlZXNTFELTNHejJoaTZial9YMkQ3azFvMTJCU3cyYmZwYm5raHZzTzlzZDJhQ2pJWDBJa1FQcmNsMzZZWUVRcWQ5dVUwNjF1WG81TzdGU1lTUWVsUHdyMS1aZmJrR2swRlpIQzhUdG1fV0xhZWZ1VmlPX1cwbTBDRk5DUGN1aHpxMjdOZmJaNVdmeDh0WlJQbzlZUE5GYXIteGlOdmZ5aEVoS3hMMzdoLXN0WndUZE5oeXVsa205TzU3akNzNUhDYm92Y2pjelJiOFBFbGxyOXZFdVk1ckQ5ZjE5WGpIMFlHUG5uVkRIWlMzTm1LODNIZGxVMHk5eGdBMlhVbmp2OHVQdVBhV2hZ?oc=5",
 "tags": [
 "Dollar"
 ]
