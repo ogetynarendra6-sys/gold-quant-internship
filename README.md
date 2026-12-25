@@ -56,6 +56,8 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `big-moves/newscall.js` | The call before each US release: signs for and against gold, one answer, and what is learned after the result |
 | `scripts/update_newscalls.js` | Runs with the news refresh. Collects dated facts before each high-impact release, locks the call one hour before, reviews it after (`big-moves/news/news-calls.json`) |
 | `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: a side only when the Week, Day and 4H trend agree, the candles we imagined beside the real ones, and a summary of every 4 hours |
+| `big-moves/size.js` | Big or quiet: will the next 4 hours move more than usual? Says nothing about up or down |
+| `research/day16_move_size.py` | The fit and the yearly test behind it |
 | `big-moves/marks.js` | EMA 9, EMA 15 and MA 200 for the Prediction page's charts |
 | `scripts/predict.js` | Runs with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the box size (`big-moves/predict/`). `--redo` works out the past days again |
 | `research/day15_direction_test.js` | How often the trends point the right way over the next 4 hours, 2019 to 2026 |
