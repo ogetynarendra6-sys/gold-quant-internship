@@ -1,6 +1,27 @@
 {
-"updated": "2026-12-25T19:34:26+00:00",
+"updated": "2026-12-25T20:26:01+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798228692,
+"title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally",
+"src": "FXEmpire",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798224054,
+"title": "Gold Bears May Be Running Out of Road Ahead of US PCE",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
+"tags": [
+"Inflation",
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798223437,
@@ -69,16 +90,6 @@
 },
 {
 "usd": false,
-"t": 1798215810,
-"title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
 "t": 1798215515,
 "title": "Could Gold Fall Below $3,100 in 2027? World Gold Council Outlines the Risks",
 "src": "Coinpaper",
@@ -109,26 +120,6 @@
 },
 {
 "usd": true,
-"t": 1798214483,
-"title": "US, Canada Yet to Reach Trade Deal as January 1 Auto Tariff Deadline Nears",
-"src": "The Diplomatic Insight",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bE44T2E2SFBzLWt6Vk9SdXBKOU5TdHVadTBoVzcxOXdPZnoxUEtWWWRNM1JUNXB5VUFtVGlSUnBZZkRlLVk1NVBqYldKb3ktMU5NT3VPd1h1a3JPc2RWOUU0UWQyaHUzNjJ5eGlUN1pwM0FDMkFLbGVWUDZWQms?oc=5",
-"tags": [
-"Trade"
-]
-},
-{
-"usd": false,
-"t": 1798212000,
-"title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027",
-"src": "inkl",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUndBLUgydWszc3RtNGZHbVdkU0Fsb2t2VmhueVpVaVZnaXBlQzk2RnFhLXhUTGNOT0NsWVlyOXp6M1Azamwyam9lQ0hoaTlLLXZ6ZFR0ODVzeFRzek0xdTRKRXFHNk9YV0JaRG54TzFQbWRDTDVPNWVEdndsQnltMUN2ZnJVRVdwM3FqcmlsYmRVRU9YZXNBdl9FYXp4UQ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": true,
 "t": 1798211400,
 "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
 "src": "24/7 Wall St.",
@@ -145,17 +136,6 @@
 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdGlXYlhRbFFkc2g1WlR0RWdaMmdkU1ZsbFE3RXlDN09hbGFidzJjU0k1aG9ZTGNFR0pPS2hiUm14QmFVelpkM0NVNW5pTWszWmttc1lSbEU5Nk1TTTZhSWhqU1pWbmxqSHYzZlRJcFVSRi1MazZBV0w0c1ExSUJJczlHTGF4LWRHa0kwc3cxRVJVSGFpNEF3bjBnbHhUdlZ2WEZWVWpoaXdVSmdCZDNEUGpEeXF6ZG42a3FFS3JUMmJiU2s?oc=5",
 "tags": [
 "Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798210605,
-"title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GR000M0R5U3hoSEVBOW81Q0MxNEZWcW5SZXF0NGRzYkJVVDQzOWp2bnpxc0VFbGRzaERLNGdObkg5bDJEWWY5bDhvZ1J3NS1kLU52d1NFd1ZQSVRvM3VpNjlCb1ZtOWQ0dWhkOWFOUnJUUQ?oc=5",
-"tags": [
-"Fed",
 "Gold price"
 ]
 },
@@ -204,6 +184,24 @@
 },
 {
 "usd": true,
+"t": 1798207314,
+"title": "Ethereum in January 2027: Upgrade Set a Day Before the Fed",
+"src": "Admirals",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVTRrZ0p1bWk5bHdKTnIxQVZOYk5PdVA2b0xwdVhLWk0wLThIbGVuNzRDYl9nUjViaVdVTWFkWlBPQ0pLNGdPc0FxVk14dzdaOG1nS3VfVU9MbzNLdkN1ZlFoWFltelFxTGpfU29ONTF4OVdlTElLeU9Wb0prdk5FMDVVNA?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": false,
+"t": 1798207238,
+"title": "New Haven's November Employment Data Released, Here's What The Numbers Reveal",
+"src": "Patch",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGo0UWR5Y0NoU09fX2gxTkRBUnZIUjRnNFRnQmVJbEpUTVRQd2hYYnUxNktLdjZwMUozNU1xUVVxYldrNnV3eU1zajdkZ3NubWdOY0Y5TE1DWHh4YXVVbVpBSU1RUkk4TlRtNWVxbTRsZ0NvdXB3VUpIYVgxSkY5YTdQMkd0X21XcFBVcDhzbTlUa3V3MDRBeElhN0J6anVkckFicEtZQ0RCbHdMcHfSAcQBQVVfeXFMT1JWTU5EQ1dRc3MtT0w4ODJJVk1DVGxfMHFmZW9WamRBYzQ4LVNCZ0dHbXVQTFB4X2hMVG00TkRqbnlkcG1acWxiVFN4aUJOTmQ4clBqUndGRzlHNUp6UzZ1LUFDX1QtYXQzcFc1N0FSRjdOUEFwWWtfRG9SekNBbC0yZVRVZHpHUnh4SmxiSUo3M0NEcnJMb01GemFESldVU0tUclQzT2VxaUs1eGE5aEZvYkdwZDJwMGR3SDFrR3U4QlRMZQ?oc=5",
+"tags": []
+},
+{
+"usd": true,
 "t": 1798206697,
 "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak",
 "src": "www.stonex.com",
@@ -222,6 +220,16 @@
 "tags": [
 "Fed",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798205429,
+"title": "GBP/USD, Oil Forecast: Two trades to watch",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWHJ2WXRZN2owZ1ZHTW9GVnB5ZXlUbWYxaWJqVjVyZUQ5WVhCUWsxWWdrbUFEN2N2cUZMNW8yTVlwZ0VhSjBPR2VoSFNGb0JwS2hjbVZSRVNrbUNCN25GbzNGMDNUcExXMldzRm9xSXJ3VDdJVWVjY3pqRnpmcXNLT2lsbmk2RFFnVFZsVDRBN2RvRjl0TlBsSzdn?oc=5",
+"tags": [
+"Oil"
 ]
 },
 {
@@ -345,13 +353,24 @@
 },
 {
 "usd": true,
-"t": 1798189792,
-"title": "Goldman Sachs Raises Oil Price Forecasts, Sees Brent Upside at $140 a Barrel",
+"t": 1798189440,
+"title": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock",
 "src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWdLclFHZ2c4cHNSTG5Gb2pzM3dyUXJ0dTRfaURrRW1QcUVaeVNOWEJxQmtrRDRmUFhUc3YxVjI4Q1B1M2ZKb3paWExmOGx0dU4tU3VIWVV4V0VrbmI1TlhWQng2eWZkejkxdXk5LWF0RWpkNl9ET1ZWTHFxeGxfeFNMTEVTbURCSF9zNm5WTWkxZWViX3FTYUNhRk5laTA3WGxJOWszQm0?oc=5",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5",
 "tags": [
 "Oil",
-"Gold price"
+"Geopolitics"
+]
+},
+{
+"usd": true,
+"t": 1798188825,
+"title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+"tags": [
+"Oil",
+"Geopolitics"
 ]
 },
 {
@@ -362,16 +381,6 @@
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798188012,
-"title": "Occidental Oil Prices Jump as Supply Concerns Lift Crude",
-"src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakxHSUxsOFEybW94UVozellhWmZqeVFkT0dnbXJfSHRNY1JoYnpCd0lfNkNQRUxtNjZKTEh4U1kwZjNRak8xS1JjT1l1MV9fRjRWQ1dBVGU3d1hvcGt6SDk2TFZkZXpNV01EaHM2SGpzeXhkV3huOGRweHNoYjdNamJra3ppWmFUcUUyRUNYTnI?oc=5",
-"tags": [
-"Oil"
 ]
 },
 {
@@ -404,16 +413,6 @@
 "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZ3R6NGt2bEZDaTlmWlZXNTFELTNHejJoaTZial9YMkQ3azFvMTJCU3cyYmZwYm5raHZzTzlzZDJhQ2pJWDBJa1FQcmNsMzZZWUVRcWQ5dVUwNjF1WG81TzdGU1lTUWVsUHdyMS1aZmJrR2swRlpIQzhUdG1fV0xhZWZ1VmlPX1cwbTBDRk5DUGN1aHpxMjdOZmJaNVdmeDh0WlJQbzlZUE5GYXIteGlOdmZ5aEVoS3hMMzdoLXN0WndUZE5oeXVsa205TzU3akNzNUhDYm92Y2pjelJiOFBFbGxyOXZFdVk1ckQ5ZjE5WGpIMFlHUG5uVkRIWlMzTm1LODNIZGxVMHk5eGdBMlhVbmp2OHVQdVBhV2hZ?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798185458,
-"title": "US Crude Oil Inventories Rise by 800,000 Barrels Despite Expected Decline — New Turk Post",
-"src": "نيو ترك بوست",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW9WSGhEdzRsNG9QMGRBSFZYZEZEOEd3eWFYcE9GYllEOWJOdGVFb0pVRWNEWGJnclBXS1ZWb2E4TGFkSUFTWmZRQzhUaGhubV9vOGZ4MDgxQTlzX0JucmdYWVBVNUcxMUdjYS1WVUZBUmJWbjlzQ1JxWl9XS1U0RnA2Vjl2N1dkQi1Ga3gzcVB1TVpuS05tR1B4aHlueHY0eGwtZ2pVdkZOd3lGWmpHUW1WcmdkcWIzNWc?oc=5",
-"tags": [
-"Oil"
 ]
 }
 ]
