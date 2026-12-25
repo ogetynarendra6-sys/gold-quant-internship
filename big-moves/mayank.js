@@ -96,6 +96,12 @@
     if (!back) R.state = 'deep'; else if (R.count < SET.reasons) R.state = 'weak'; else if (news) R.state = 'news'; else if (R.side) R.state = 'side'; else R.state = n - g < SET.fresh && (c - x.c) * s < risk * 0.5 ? 'enter' : 'late';
     return R;
   }
+  // The first thing he looks at, and the only part that pointed the right way a little more often than a coin (research/day15_direction_test.js):
+  // the Week, Day and 4H trend. All three the same: that side. Anything else: no side. h1: 1H candles closed at time t
+  function three(h1, t) {
+    if (h1.length < 1400) return null; const H = h1.slice(-1500), D = days(H).filter((b) => b.d < E.goldDay(t)), h4 = E.resample(H, 14400); if (h4[h4.length - 1].t + 14400 > t) h4.pop();
+    const T = [trend(weeks(D), 1).dir, trend(D).dir, trend(h4).dir]; return { T, dir: T[0] && T[0] === T[1] && T[1] === T[2] ? T[0] : 0 };
+  }
   // Cuts candles to what was closed at time t
   const cut = (F, t) => { const f = (B, len, max) => { let l = 0, h = B.length; while (l < h) { const m = (l + h) >> 1; if (B[m].t + len <= t) l = m + 1; else h = m; } return B.slice(max ? Math.max(0, l - max) : 0, l); }; return { m15: f(F.m15, 900, 400), h1: f(F.h1, 3600) }; };
   // Every past signal between two times, and how each ended. One trade at a time; if one candle touches both, it counts as the stop
@@ -109,6 +115,6 @@
     }
     return out;
   }
-  const api = { SET, HIS, SRC, trend, legs, zones, sweeps, read, cut, past };
+  const api = { SET, HIS, SRC, trend, legs, zones, sweeps, read, three, cut, past };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; root.Mayank = api;
 })(typeof window !== 'undefined' ? window : globalThis);

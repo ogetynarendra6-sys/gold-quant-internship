@@ -55,9 +55,10 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
 | `big-moves/newscall.js` | The call before each US release: signs for and against gold, one answer, and what is learned after the result |
 | `scripts/update_newscalls.js` | Runs with the news refresh. Collects dated facts before each high-impact release, locks the call one hour before, reviews it after (`big-moves/news/news-calls.json`) |
-| `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: the candles we imagined beside the real ones with the four indicators, a summary of every 4 hours, and which of the four works |
-| `big-moves/marks.js` | What the four indicators see on one timeframe, used by the Prediction page |
-| `scripts/predict.js` | Runs with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the weights and the box size (`big-moves/predict/`). `--seed` rebuilds the past days |
+| `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: a side only when the Week, Day and 4H trend agree, the candles we imagined beside the real ones, and a summary of every 4 hours |
+| `big-moves/marks.js` | EMA 9, EMA 15 and MA 200 for the Prediction page's charts |
+| `scripts/predict.js` | Runs with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the box size (`big-moves/predict/`). `--redo` works out the past days again |
+| `research/day15_direction_test.js` | How often the trends point the right way over the next 4 hours, 2019 to 2026 |
 | `big-moves/predict/notes.json` | Reasons for a day's move written by hand, by date, each with its source |
 | `big-moves/news/notes.json` | Research notes written by hand after a release, each fact with its source |
 | `scripts/update_calls.js` | Runs with the news refresh. Saves each call before its result, then scores it (`big-moves/news/calls.json`) |
