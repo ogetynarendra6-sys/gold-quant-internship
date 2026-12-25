@@ -2,7 +2,7 @@
 // Main:   gold perpetual (xyz:GOLD) on Hyperliquid: candles, every trade with its aggressive side, and the order book.
 // Backup: PAX Gold token candles on Binance's public market-data host, if the main feed is down.
 // Spot:   gold-api.com, shown only to compare. Candles outside gold market hours are dropped, so weekends do not bend the levels.
-window.GoldFeed = function (on) {
+window.GoldFeed = function (on, h1Days = 45) {
   const E = window.GoldEngine, COIN = 'xyz:GOLD', REST = 'https://api.hyperliquid.xyz/info', WS = 'wss://api.hyperliquid.xyz/ws';
   const S = { m5: [], h1: [], book: null, spot: null, source: 'main', at: 0, ok: false };
   let ws = null, tries = 0, last = 0, flowFrom = Infinity, loading = false;
@@ -23,7 +23,7 @@ window.GoldFeed = function (on) {
     if (loading) return; loading = true;
     try {
       let m5, h1;
-      try { [m5, h1] = await Promise.all([main('5m', 17), main('1h', 45)]); if (m5.length < 1000 || h1.length < 210) throw new Error('short history'); S.source = 'main'; }
+      try { [m5, h1] = await Promise.all([main('5m', 17), main('1h', h1Days)]); if (m5.length < 1000 || h1.length < 210) throw new Error('short history'); S.source = 'main'; }
       catch (e) { [m5, h1] = await Promise.all([spare('5m', 4), spare('1h', 1)]); S.source = 'backup'; S.book = null; }
       S.m5 = m5; S.h1 = h1; S.ok = m5.length > 0; S.at = Date.now(); applyFlow(); on('history', S);
     } catch (e) { S.ok = S.m5.length > 0; on('error', S); } finally { loading = false; }

@@ -40,21 +40,23 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 
 ## Live page
 
-[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) is one simple page: which way gold leans now, the live chart with one arrow (all indicators together, or the ones you click), and a yes or no on today's US news. Everything else (reasons, news impact, calendar, entry checks, scoreboard) is on `big-moves/details.html`. The older hour-by-hour study is on `big-moves/research.html`.
+[big-moves/](https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/) is one simple page: the live chart with one arrow, read in the order Mayank Raj (The Trade Room) teaches in his public videos, his ten checks beside it, and a yes or no on today's US news. He did not make or approve it. Everything else (reasons, news impact, calendar, entry checks, scoreboard) is on `big-moves/details.html`. The older hour-by-hour study is on `big-moves/research.html`.
 
 | File | Job |
 |---|---|
 | `big-moves/feed.js` | Free live data in the visitor's browser: gold perpetual on Hyperliquid, with a PAX Gold backup |
 | `big-moves/engine.js` | All the analysis. The page, the recorder and the tests run this same file |
-| `big-moves/home.js`, `ribbon.js`, `home.css` | The home page: arrow, news answer and the moving picture on top |
-| `big-moves/meter.js` | The Move Meter under the chart: a 0 to 100 score for the chance that gold moves 0.4% up or down in the next hour. Size only, no direction |
+| `big-moves/mayank.js` | His rules: Day and 4H trend, 50 to 61% pullback, zone, stops taken, 15m close past EMA 9 and 15, stop, 1:2 target. `SET` holds the numbers he never gave, chosen by us |
+| `big-moves/home.js`, `ribbon.js`, `home.css` | The home page: the map, the ten checks, news answer and the moving picture on top. MA 200 is our own line, shown only |
+| `research/day14_mayank_rules.js` | Those rules over the past 50 days of 15 minute candles |
+| `big-moves/meter.js` | The Move Meter (not on the home page since the Mayank map): a 0 to 100 score for the chance that gold moves 0.4% up or down in the next hour. Size only, no direction |
 | `big-moves/overlay.js` | Chart drawings, used by both pages |
 | `big-moves/live.js` | Text of the details page |
 | `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
 | `big-moves/newscall.js` | The call before each US release: signs for and against gold, one answer, and what is learned after the result |
 | `scripts/update_newscalls.js` | Runs with the news refresh. Collects dated facts before each high-impact release, locks the call one hour before, reviews it after (`big-moves/news/news-calls.json`) |
 | `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: the candles we imagined beside the real ones with the four indicators, a summary of every 4 hours, and which of the four works |
-| `big-moves/marks.js` | What the four indicators see on one timeframe, shared by the live map and the Prediction page |
+| `big-moves/marks.js` | What the four indicators see on one timeframe, used by the Prediction page |
 | `scripts/predict.js` | Runs with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the weights and the box size (`big-moves/predict/`). `--seed` rebuilds the past days |
 | `big-moves/predict/notes.json` | Reasons for a day's move written by hand, by date, each with its source |
 | `big-moves/news/notes.json` | Research notes written by hand after a release, each fact with its source |
@@ -68,6 +70,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `research/day09_range_and_impact.py` | Size of the day, size of each news release. Writes `big-moves/live-stats.json` |
 
 **Test results:**
+- Mayank map (Nov 7 to Dec 24 2026, $0.50 cost, news not checked): 10 signals, 4 reached the 1:2 target, 6 hit the stop, +1.8R in total. Far too few to prove anything.
 - Buy or sell call at the Asia, London and US open (Dec 2025 to Dec 2026): right 247 of 520 times, 47.5% (95% range 43.2% to 51.8%). No edge.
 - One side at a time, all day: right 434 of 919 times after 4 hours, 47.2% (margin 3.2%). It changes about once a day. No edge.
 - Call before the news: right 111 of 228 times (48.7%), 64 of 128 on high-impact news. A coin flip, and the page says so.
