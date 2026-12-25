@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-25T21:01:05+00:00",
+"updated": "2026-12-25T21:57:59+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798232561,
+"title": "Gold faces annual slump as Fed tightens policy",
+"src": "Borneo Bulletin",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObm1WZFlsYTRKODh6OFdyRnVtY0F4d2FVajN0N2FEZkFvbkZjdFo0WHhBRml1VnZ6V2ZiM3V6ZUR2MGp6aEVFaHY2dDhISldTazVRd2dtdU02UlhYYlJJM0VfRFN6UmFobWxRUHgxWk1NU190YlpZdzY4dVgyUVgtZ0tRdw?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
 {
 "usd": false,
 "t": 1798231680,
@@ -39,6 +50,16 @@
 },
 {
 "usd": false,
+"t": 1798230480,
+"title": "Tether Gold (XAUT) - $3,623.17",
+"src": "Bleap",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCUFNLa3BTMXpCWThCRkl1U201T3pGU0VIWFVyUGU0Q2tEZVFtS3psVXN0QnNPWmRBalZDdlA0aVVLQmRGWnlXS0hHbDVYS2pBMm53aXdfdGZjM0FENXc?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
 "t": 1798229041,
 "title": "Ares Management — Energy company",
 "src": "energynews.pro",
@@ -54,14 +75,6 @@
 "tags": [
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798225993,
-"title": "Mortgage Rate Predictions for the Next 6 Months: January to June 2027",
-"src": "Norada Real Estate Investments",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVk1MTUZ2U2k3dWJUZlB6OXR3WlZjWjJVUDBDUVo0dUJHZlRRa1dNdkpNaFJWNWNkNWR3NmxwTTRkdjZTNkNnSmg0U0NqWS1mU3JpUWpoTDVnd0pLN0JUbUYzUXFTMWduM0dvVl9VdC1QLXBYNmhJMGFwbFNsZHktTkpmZkl2NkRSUVBZWGdOLWh0b2UwU3QyRkJTdVo?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -112,16 +125,6 @@
 "tags": []
 },
 {
-"usd": true,
-"t": 1798219759,
-"title": "Inflation Ticks Down: Here’s Where Prices Dropped And Where They Didn’t",
-"src": "Eastern NC Now",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMDVKRng0MDF4Mk1fUjR3NHJhVmlNdkV6V3lYM1gxNUZDa0s3QlBaa0lySS1vTml5WVpxa05PcTVQakZpdTFwOEt1Nl9zcVpTbF81VDhZc1Q1VEJjOGdSb3dSVkowMGpyUS1hTmZfXzhpajlaWWdKbFNEcThpeVA1OEE5LTJESjl2alRfV1pNZ1VkanFFODExX3FQbXdUUkJSd3JkWWtPMlNRM3FlSkRUSXM4X3pNT3A5d1VQUg?oc=5",
-"tags": [
-"Inflation"
-]
-},
-{
 "usd": false,
 "t": 1798218215,
 "title": "All that glitter is still gold: Gold lost lustre in 2026, but China’s betting big on its enduring value to",
@@ -134,11 +137,23 @@
 },
 {
 "usd": false,
-"t": 1798216091,
-"title": "Fundamental Analysis #7: Is the Economy Growing or Slowing? for NASDAQ:NDX by TrendReason",
+"t": 1798218050,
+"title": "Fundamental Analysis #8: Big Money Loved Gold. Then It Fell 17% for TVC:GOLD by TrendReason",
 "src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1MzdlljX1YtLXItVjJIOERCU3MwMm1KOFVFMEVXeWotQ2NTbHFrVnhiNWxWV0V2WFJxRjVYbm5PTGYyOVQ2YnpkLU5QcHI4Y0lBdlh5Y0llR285WlE5c1N3RnNIbFpKMjA2MHRPMHNVaTUwTm9TUHNDMFFFeDlMS2toUk0xYnhTdUprWEphazZWYUJDVDJsQUw5MU94REFlNmU3MFBlWQ?oc=5",
-"tags": []
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWNBbHE5UTBxT1lhWGk0WEw1YjNwM1NsSmg2QVRxVGRZQ1luX2tIZDZYaGF5TldFcm1DS1lyVXV0VWt0Q2hZd201cjl0RFVoUjNGZTM2S3Z5amp2M3M2TG12TVRnRXlBSlNGcDJ2c0pYXzEwTDZsclZoTl9LOWJTc0pFS0Rzd2pFNFhWdXgyUGdtRGZlVkhLczBlS1Y2YVpmcUdoQmhZZ0pDUi1z?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798216367,
+"title": "U.S. 10-Year Treasury Yield Back Above 5.02% Reignites Euro Selling; Dollar-Yen Edges Up in Upper 161 Range",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CRjhIS1o2T2JwOFpucFoyb1BuckNvSDIycTZDZ2hNYjQ2VWJCZTNoSjhDOTlqLUtES1c2WGlYUXdGSEFfakhDTG9RWlljcFlsbzNTYzhGUGRWem8xWi1PdC1OSXlPMkVlV1d4YTdVRmFqdjVDcnc?oc=5",
+"tags": [
+"Dollar"
+]
 },
 {
 "usd": true,
@@ -394,16 +409,6 @@
 "tags": [
 "Oil",
 "Geopolitics"
-]
-},
-{
-"usd": true,
-"t": 1798188578,
-"title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
-"src": "Investing.com",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
