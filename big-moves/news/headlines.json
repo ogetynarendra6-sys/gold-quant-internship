@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-25T23:22:55+00:00",
+"updated": "2026-12-25T23:55:24+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798240164,
+"title": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
+"src": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzlOTm04MzlSMFduR2liSGtBUXRYUkw4bTJGLXZEZWZRQzNmbFNKQ3FTM2t0eHJOSkNqeW9EalB2Vy1DSXRQdnVheW84WjhSZndQVl8wdTgxWEt4Y0FrLWhMem5tOHZhVGNvNDR1NlNvWkJTZUkxYnFmSVNiY2RnbFd2M0laMGlSMXEwd1V1TW5UQ1BQV19ObWlmM0tTRk91R2c?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": false,
 "t": 1798239526,
@@ -28,6 +38,14 @@
 "tags": [
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798237863,
+"title": "Democrats, Republicans battle for narrative, solutions about economy and cost of living",
+"src": "KMPH Fox 26",
+"link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMHZkTV92dVlSOTltc052bWNhdnJFa3A1c2NubFBxd3drU2dwR1k0ZDdsRkd2a2lHSkRSM2VlT0ZZUThGVmQxTW9aWEV1ZjZpN0kyTXMtSHFXeTVXUk5TaEx5WFhFNklyM19COTFudS15ZldETTUyMGxYZ2dBaERwMmhUSHlwSXNuZ25jRi1xeG1FamFuZWlMVTRZOHd6bTh5cGtLbnJIQnplMW95WXFmOEZZQUViNTR0alkwdHRNU0h2dWJUMHI0MU1RRC1Db291VU1IRXB4ZW53Y1prQkZmdTVqYTZhSWUzMjhLVWJsV3hwWXhaZm42MDZlMXRjMUZEV2xKU1h3Ukh1aTdfTVM2R2RxWG5WS09Ha3psczlsZGtpOFJ0TC1tdktwWDFmekhZQ0h5OWxWYzY?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -140,17 +158,9 @@
 {
 "usd": false,
 "t": 1798220754,
-"title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
+"title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know | Today News",
 "src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNUstb1JUT1NxVTFValYwN244akVINXExNGhKU1NQTWlCcGJZWGNZMEpfZ1hSODY1R1FpM1VkMEhOaU5Wb2lrbHBfVHFJdXQyZEV1aWpsUUxHNU5FUUFjcG1RTGhpUjgzLVV0RHEyRXh0YmVMMDZqRFJobUZJdExralVrVDZaRkoxQTc5dnZLNE9xWGhMYUZkcnd2WVlfTUcwU25vRG5uXzIxeWpkMDc4eE12UlhIY1dPbmswX1FIRDNFR2pwczRlNUNLNHFGY2V3TGhtZlRicmFUYy16cUp6Nm1fRS1YTlpfMk9NbkYzSEpsRnlmTXcyazNlZUHSAYICQVVfeXFMT2l4RU91TmlWQThZdDVpY2JLc1pIS05hSTh0bE04d0stV2t3al9XY3Q3d1JsZ1lIbmtEbkp0VTNBVG0zLU8ycG9JOFJzd2IzMGtqclFkTzZwVW1hemZuM0xwdkI5R2wtd2hnSlJmQmtLZFRzcWdoSm1IS2ZxVGdSR0pyanYzRkhuZFBwZWJITElXaG1fNXNlNEpJZzFpYUlQTUhUWW44RS03Zkt6Z3lKTTBpcXZFRE9ic0tpNmk4T1I2c2N3Yl80emJBTGJ0VmVneFpTS1dRXzNZVjA1d0RYSi04dUR0OHN1U1JGQmNkamFtZVBha0JzbmplaXhDTFdHeTZn?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798220034,
-"title": "Fundamental Analysis #9: Why Is the Crowd on the Wrong Side? for FX_IDC:EURUSD by TrendReason",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZE94OTJ1dWxhV1pYdW1oemw3Mm5oNE1DRy1xX0FQMGZUX05qenctYmdDODdvamhDbWFCVFpWNGxqRjhrb1ZBVEo4eHJ6eUtEamxBX0RzYXg2NXVmYU1zVWFaVG8wdjdlVjIyM2Y2OGRMV181eE53SkhYWDZlb0JXY0Mta1MxeVNRNVEtU0h4SDVBUFMtbzY4dGtSelA0OFBMQ21jWWhPa2RPLXpf?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNUstb1JUT1NxVTFValYwN244akVINXExNGhKU1NQTWlCcGJZWGNZMEpfZ1hSODY1R1FpM1VkMEhOaU5Wb2lrbHBfVHFJdXQyZEV1aWpsUUxHNU5FUUFjcG1RTGhpUjgzLVV0RHEyRXh0YmVMMDZqRFJobUZJdExralVrVDZaRkoxQTc5dnZLNE9xWGhMYUZkcnd2WVlfTUcwU25vRG5uXzIxeWpkMDc4eE12UlhIY1dPbmswX1FIRDNFR2pwczRlNUNLNHFGY2V3TGhtZlRicmFUYy16cUp6Nm1fRS1YTlpfMk9NbkYzSEpsRnlmTXcyazNlZUE?oc=5",
 "tags": []
 },
 {
@@ -344,6 +354,16 @@
 },
 {
 "usd": true,
+"t": 1798198288,
+"title": "Bitget launches U.S. Treasury-linked product combining crypto, stock arbitrage",
+"src": "Crypto News",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ZFhuMEotSmdhcW4ybTNPcldqQWpHbDlyRFc1dUE1ZXlxd3VBOTNreWg1cmpHM3ktUkNqTUdqMHF0M1E1VmdVQUtISFVQNVoteDRFVEk0d0J5aGNRMGsyQVJ5Z1RyRXRjdXd1dVNvNFBqc2NES2JqUUZB?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798197635,
 "title": "Jobs report shows hiring accelerated in October",
 "src": "ABC News - Breaking News, Latest News and Videos",
@@ -383,28 +403,6 @@
 "tags": [
 "Dollar",
 "Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798192800,
-"title": "Gold Rebounds as Investors Weigh Inflation, Rising Bond Yields and Safe-Haven Demand",
-"src": "kalkine.co.uk",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWxKOUJGYjlwbTVlZk1ULVJ2czB5cTY4N18waUdkcTdsc2I4UXRTdDlZNUdQS1F0M2daNmJ1cHVQSDdKU0FzaUlLMEp1MWhJTkRJU3VvSWtWRURUbS1Xd2JnTHEzcDFXY2hOQzlzdWpJbnVQYk51LTdmV3NTeWIwQmpCRXRUcnFpSG83ZWJ6TEs0UTZwZnVFYTJTMHBEdXQzbzdZVGp5VUdGenVTVmRISndJSE5WckMzbmN0b0lTSm4?oc=5",
-"tags": [
-"Dollar",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798190861,
-"title": "Gold trades near one-month low as US rate-hike expectations persist despite easing inflation",
-"src": "Investify",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOVRxem1ZWFBpZDlnNXIxM2lfczVaLW91RTZteHFYRUhrWTZxVnVhOVVzNXNJSi0tU1FPT1pzMW1ndFlqaTE3Nl9LSGJyd0dUbjE2d3BzR2xrYTdNWUIxbG8ybDBnNHM4b3R2WHV3eDdtTU9RQ1FzaXpqZzFzeVFlNjFzdHZjX1ZPR2JRbWFzWlBPT0kwaDVJUGxzaUJ3enByQVBOamhuVXFHdXdRSnVIczdTdU0yaXZZUTNhdzB4MTV6S1NGUUdPV3hkM180Zw?oc=5",
-"tags": [
-"Inflation",
-"Gold price"
 ]
 }
 ]
