@@ -61,7 +61,7 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `big-moves/levels.js` | Price levels near gold and the chance to reach each one in the 4 hours |
 | `research/day17_price_levels.js` | How often price reaches a level and turns there, against made-up prices |
 | `big-moves/marks.js` | EMA 9, EMA 15 and MA 200 for the Prediction page's charts |
-| `scripts/predict.js` | Runs with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the box size (`big-moves/predict/`). `--redo` works out the past days again |
+| `scripts/predict.js` | Runs when every 4 hours begin and with the news refresh. Saves one prediction for every 4 hours, judges it, and after each close adjusts the box size (`big-moves/predict/`). `--redo` works out the past days again |
 | `research/day15_direction_test.js` | How often the trends point the right way over the next 4 hours, 2019 to 2026 |
 | `big-moves/predict/notes.json` | Reasons for a day's move written by hand, by date, each with its source |
 | `big-moves/news/notes.json` | Research notes written by hand after a release, each fact with its source |
