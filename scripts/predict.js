@@ -5,9 +5,10 @@
 //   model.json      the size of the box, which follows how far price really goes. index.json: one line per day for the page
 // One prediction: t start, e end, made when it was written, live 1 = written before the move and never edited after (only `out` is added),
 //   live 0 = worked out later from the candles that were closed at that time. c price, T the Week, Day and 4H trend, d 1 up / -1 down / 0 no side,
+//   m how big the move will be: p chance of more than usual, u the usual high to low in dollars, d 1 big / -1 quiet / 0 no call (big-moves/size.js),
 //   to where, w box half height, f ten readings used only to find p, the past block whose chart looked most alike: d its day, t its start,
 //   x how much to stretch its candles. The page draws the imagined candles from it. out: the result. Without T it was made by the old method, before Dec 25, 2026.
-const fs = require('fs'), path = require('path'), E = globalThis.GoldEngine = require('../big-moves/engine.js'), Y = require('../big-moves/mayank.js');
+const fs = require('fs'), path = require('path'), E = globalThis.GoldEngine = require('../big-moves/engine.js'), Y = require('../big-moves/mayank.js'), Z = require('../big-moves/size.js');
 const BIG = path.join(__dirname, '../big-moves'), DIR = path.join(BIG, 'predict'), H4 = 4 * 3600;
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } }, r1 = (x) => +x.toFixed(1), r3 = (x) => +x.toFixed(3), r4 = (x) => +x.toFixed(4);
 const KEYS = ['h1', 'm15', 'm5'].flatMap((k) => ['pa', 'sr', 'liq'].map((x) => `${k}.${x}`)).concat('lev'), LIKE = [0.18, 0.09, 0.09, 0.14, 0.07, 0.07, 0.08, 0.04, 0.04, 0.2]; // how much each reading counts when looking for a similar chart
@@ -24,9 +25,10 @@ function look(X, H, t) {
   const R = E.analyze(X.slice(i - 1101, i), H.slice(Math.max(0, h - 299), h)), f = KEYS.map((k) => { const [a, b] = k.split('.'); return r3(b ? R.tf[a][b].dir : R.tf.h1.lev.dir); });
   return { f, c: X[i - 1].c, a: R.tf.h1.atr };
 }
+const sizeOf = (H, t, c) => { const q = Z.size(H, t, c); return q ? { p: +q.p.toFixed(2), u: r1(q.usual), d: q.call } : null; };
 function predict(S, X, H, b, made, live) {
   const L = look(X, H, made), q = Y.three(H.slice(0, from(H, made - 3599)), made); if (!L || !q) return null; const w = S.k * (S.reach[b.h] || 2) * L.a;
-  return { h: b.h, t: b.t, e: b.e, made, live, c: r1(L.c), T: q.T, d: q.dir, to: r1(L.c + q.dir * 0.5 * w), w: r1(w), f: L.f };
+  return { h: b.h, t: b.t, e: b.e, made, live, c: r1(L.c), T: q.T, d: q.dir, to: r1(L.c + q.dir * 0.5 * w), w: r1(w), f: L.f, m: sizeOf(H, b.t, L.c) };
 }
 // The predicted candles: the block of an earlier day, same hour, that ended on our side and had the most similar readings. L: the finished day files before it.
 function alike(b, L) {
@@ -47,7 +49,8 @@ function busy(b, X) {
 function judge(b, X) {
   const V = X.slice(from(X, Math.ceil(b.made / 300) * 300), from(X, b.e)); if (!V.length || b.e - V[V.length - 1].t > 900) return;
   const c = V[V.length - 1].c, hi = Math.max(...V.map((x) => x.h)), lo = Math.min(...V.map((x) => x.l));
-  b.out = { c: r1(c), hi: r1(hi), lo: r1(lo), hit: b.d ? ((c - b.c) * b.d > 0 ? 1 : 0) : null, box: hi <= b.c + b.w && lo >= b.c - b.w ? 1 : 0, v: busy(b, X) };
+  const all = X.slice(from(X, b.t), from(X, b.e)), far = Math.max(...all.map((x) => x.h)) - Math.min(...all.map((x) => x.l)); // the size is judged on all 4 hours, also when the prediction was written a bit later
+  b.out = { c: r1(c), hi: r1(hi), lo: r1(lo), hit: b.d ? ((c - b.c) * b.d > 0 ? 1 : 0) : null, m: b.m && b.m.d ? ((far > b.m.u ? 1 : -1) === b.m.d ? 1 : 0) : null, box: hi <= b.c + b.w && lo >= b.c - b.w ? 1 : 0, v: busy(b, X) };
 }
 // After the close the box gets wider if price left it and tighter if it did not.
 function learn(S, day, X, H) {
@@ -75,8 +78,8 @@ function finish(S, day, X, H, file, news, src) {
   return { date: dateOf(day), start: s, close: closeOf(day), src, done: 1, b: L, why, p0, m5: V.map((b) => [(b.t - s) / 300, ...[b.o, b.h, b.l, b.c].map((p) => Math.round((p - p0) * 10))]) };
 }
 function line(F) { // one row of index.json. n: all periods, m: those with a side, hit: right side, box: stayed inside. l..: the same for those saved before the result
-  const J = F.b.filter((b) => b.out && b.T), n = (L, k) => L.reduce((a, b) => a + (b.out[k] || 0), 0), live = J.filter((b) => b.live), V = F.m5, m = (L) => L.filter((b) => b.d).length;
-  return { d: F.date, n: J.length, m: m(J), hit: n(J, 'hit'), box: n(J, 'box'), ...(live.length ? { ln: live.length, lm: m(live), lh: n(live, 'hit'), lb: n(live, 'box') } : {}), ch: V ? r1((V[V.length - 1][4] - V[0][1]) / 10) : 0, big: F.why.range > 1.5 * F.why.usual ? 1 : 0 };
+  const J = F.b.filter((b) => b.out && b.T), n = (L, k) => L.reduce((a, b) => a + (b.out[k] || 0), 0), live = J.filter((b) => b.live), V = F.m5, m = (L) => L.filter((b) => b.d).length, z = (L) => L.filter((b) => b.m && b.m.d).length;
+  return { d: F.date, n: J.length, m: m(J), hit: n(J, 'hit'), box: n(J, 'box'), z: z(J), zh: n(J, 'm'), ...(live.length ? { ln: live.length, lm: m(live), lh: n(live, 'hit'), lb: n(live, 'box'), lz: z(live), lzh: n(live, 'm') } : {}), ch: V ? r1((V[V.length - 1][4] - V[0][1]) / 10) : 0, big: F.why.range > 1.5 * F.why.usual ? 1 : 0 };
 }
 const save = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o) + '\n'); }, dayFile = (d) => path.join(DIR, 'days', dateOf(d) + '.json');
 const files = () => { const D = path.join(DIR, 'days'); return fs.existsSync(D) ? fs.readdirSync(D).sort().map((f) => read(path.join(D, f))).filter((F) => F && F.done) : []; };
@@ -110,12 +113,12 @@ if (require.main === module) (async () => {
     const old = fs.readFileSync(path.join(__dirname, '../data/XAUUSD_H1_2019-2026.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).map((a) => ({ t: chicago(a[0]), o: +a[1], h: +a[2], l: +a[3], c: +a[4], v: 1 })).filter((b) => E.isOpen(b.t)), L = old.concat(H.filter((b) => b.t > old[old.length - 1].t)), done = [];
     for (const F of files()) {
       for (const b of F.b) {
-        delete b.s; delete b.z; delete b.out.s; if (b.live) continue; const q = Y.three(L.slice(0, from(L, b.t - 3599)), b.t);
-        b.T = q.T; b.d = q.dir; b.to = r1(b.c + b.d * 0.5 * b.w); b.out.hit = b.d ? ((b.out.c - b.c) * b.d > 0 ? 1 : 0) : null; delete b.p; const p = alike(b, done); if (p) b.p = p;
+        delete b.s; delete b.z; delete b.out.s; if (b.live) continue; const h = L.slice(Math.max(0, from(L, b.t - 3599) - 3000), from(L, b.t - 3599)), q = Y.three(h, b.t); b.m = sizeOf(h, b.t, b.c);
+        b.T = q.T; b.d = q.dir; b.to = r1(b.c + b.d * 0.5 * b.w); b.out.hit = b.d ? ((b.out.c - b.c) * b.d > 0 ? 1 : 0) : null; b.out.m = b.m && b.m.d ? ((b.out.hi - b.out.lo > b.m.u ? 1 : -1) === b.m.d ? 1 : 0) : null; delete b.p; const p = alike(b, done); if (p) b.p = p;
       }
       delete F.learn; save(dayFile(Date.parse(F.date) / 864e5), F); done.push(F);
     }
-    saveIndex(S, done.map(line)); const I = done.map(line), n = (k) => I.reduce((a, x) => a + (x[k] || 0), 0); console.log('days', I.length, 'periods', n('n'), 'with a side', n('m'), 'right', n('hit'), 'in the box', n('box')); return;
+    saveIndex(S, done.map(line)); const I = done.map(line), n = (k) => I.reduce((a, x) => a + (x[k] || 0), 0); console.log('days', I.length, 'periods', n('n'), 'with a side', n('m'), 'right', n('hit'), 'in the box', n('box'), 'size calls', n('z'), 'right', n('zh')); return;
   }
   const news = recent.concat(read(path.join(BIG, 'news/week.json'), { events: [] }).events.filter((e) => e.impact !== 'Low').map((e) => ({ t: Date.parse(e.date) / 1000, name: e.title }))), I = read(path.join(DIR, 'index.json')).days; let changed = false;
   update(S, X, H, now, news, 'Hyperliquid', (d) => read(dayFile(d), null), (d, F, done) => { save(dayFile(d), F); changed = true; if (done) I.push(line(F)); console.log(F.date, done ? 'closed and learned' : 'saved', F.b.slice(-1)); }, (d) => files().filter((F) => F.date < dateOf(d)));

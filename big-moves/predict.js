@@ -4,7 +4,7 @@
   const E = window.GoldEngine, Y = window.Mayank, { averages } = window.GoldMarks, $ = (id) => document.getElementById(id), esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const tz = window.GM_TZ; // zone.js
   const nowS = () => Date.now() / 1000, M = (x) => '$' + Math.round(x).toLocaleString('en-US'), at = (t, o) => new Date(t * 1000).toLocaleString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit', ...o }), hr = (t) => at(t).replace(':00', '');
-  const UP = '#0c7a3d', DN = '#c81e1e', INK = '#0b1b33', way = (x) => (x > 0 ? 'up' : 'down'), told = (T) => ['Week', 'Day', '4H'].map((n, i) => `${n} ${T[i] ? way(T[i]) : 'unclear'}`).join(', '), pc = (a, b) => (b ? Math.round(a / b * 100) + '%' : 'None yet'), and = (L) => (L.length > 1 ? L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1] : L[0] || ''), cap = (s) => s && s[0].toUpperCase() + s.slice(1);
+  const UP = '#0c7a3d', DN = '#c81e1e', INK = '#0b1b33', way = (x) => (x > 0 ? 'up' : 'down'), sized = (m, e) => (!m ? '' : m.d > 0 ? `<b>Big move likely</b>${e}: more than ${M(m.u)} from low to high.` : m.d < 0 ? `<b>Quiet hours likely</b>${e}: less than ${M(m.u)} from low to high.` : `<b>Size: no call.</b> Usual is ${M(m.u)} from low to high.`), told = (T) => ['Week', 'Day', '4H'].map((n, i) => `${n} ${T[i] ? way(T[i]) : 'unclear'}`).join(', '), pc = (a, b) => (b ? Math.round(a / b * 100) + '%' : 'None yet'), and = (L) => (L.length > 1 ? L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1] : L[0] || ''), cap = (s) => s && s[0].toUpperCase() + s.slice(1);
   const dayNo = (d) => Date.parse(d) / 864e5, iso = (n) => new Date(n * 864e5).toISOString().slice(0, 10), nice = (d, o) => new Date(d + 'T12:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', ...o });
   const SEC = { h1: 3600, m15: 900, m5: 300 }, small = () => innerWidth < 760, up5 = (t) => Math.ceil(t / 300) * 300;
   const L = window.GoldChart($('left'), () => tz, true), R = window.GoldChart($('right'), () => tz, true), feed = window.GoldFeed(onFeed, 200);
@@ -95,7 +95,8 @@
     const head = `<h2>${nice(f.date)}, ${hr(b.t)} to ${hr(b.e)}: what I thought and what happened</h2>`; if (!live) return head + `<p class="say2">${f.done ? 'There are no earlier candles to compare with.' : 'The summary comes with the candles.'}</p>`;
     const { V, c1 } = live, o = b.out, mv = c1 - b.c, flat = Math.abs(mv) < 0.5, lo = M(b.c - b.w), hi = M(b.c + b.w);
     const said = b.d ? `I thought gold would go <b>${way(b.d)}</b> toward ${M(b.to)}.` : '<b>No clear side.</b> The three trends did not agree, so I stayed out.', did = !V.length ? 'It has just begun.' : `It ${o ? 'went' : 'has gone'} <b>${flat ? 'nowhere' : `${way(mv)} ${M(Math.abs(mv))}`}</b>${o ? `, from ${M(b.c)} to ${M(c1)}` : ' so far'}.`;
-    const verdict = `<p class="big">${said} ${did} ${o && b.d ? (o.hit ? '<b>Right side.</b>' : '<b>Wrong side.</b>') : ''} ${o ? (o.box ? `It stayed between ${lo} and ${hi}, as expected.` : `It left the range I expected, ${lo} to ${hi}.`) : `I expect it to stay between ${lo} and ${hi}.`}</p>`;
+    const far = V.length ? Math.max(...V.map((x) => x.h)) - Math.min(...V.map((x) => x.l)) : 0, big = b.m ? `<p class="big">${sized(b.m, '')}${V.length ? ` It moved ${M(far)}${o ? '' : ' so far'}.` : ''}${o && b.m.d ? (o.m ? ' <b>Right.</b>' : ' <b>Wrong.</b>') : ''}</p>` : '';
+    const verdict = `${big}<p class="big">${said} ${did} ${o && b.d ? (o.hit ? '<b>Right side.</b>' : '<b>Wrong side.</b>') : ''} ${o ? (o.box ? `It stayed between ${lo} and ${hi}, as expected.` : `It left the range I expected, ${lo} to ${hi}.`) : `I expect it to stay between ${lo} and ${hi}.`}</p>`;
     const rows = b.T ? `<div class="tb"><table class="blk"><thead><tr><th>What I look at, in order</th><th>It pointed</th><th>Result</th></tr></thead><tbody>${['Week trend', 'Day trend', '4H trend'].map((n, i) => `<tr><td><b>${n}</b></td><td data-h="It pointed">${b.T[i] ? cap(way(b.T[i])) : 'Unclear'}</td><td>${!o ? 'Running' : b.T[i] * mv > 0 ? 'Pointed right' : b.T[i] ? 'Pointed wrong' : ''}</td></tr>`).join('')}</tbody></table></div>` : '<p class="say2">This one was saved before the result with the old method, so it stays as it was and is not counted below.</p>';
     return head + verdict + rows + (V.length > 5 ? `<div class="g2">${cause(f, b)}</div>` : '');
   }
@@ -110,11 +111,11 @@
   function dayView(f) {
     const raw = candles(f), n = nowS(), rows = blocks(f.date).map(([t, e]) => {
       const b = f.b.find((x) => x.t === t), when = `<td class="nw"><button data-t="${t}"${b ? '' : ' disabled'}>${hr(t)} to ${hr(e)}</button></td>`;
-      if (!b) return `<tr>${when}<td colspan="3" class="fl">${n < t ? `Not made yet. It is written soon after ${hr(t)}.` : n < e && n < t + 7200 ? 'Being written now. It comes within the hour.' : 'No prediction was saved in time. It is worked out after the close and marked so.'}</td></tr>`;
+      if (!b) return `<tr>${when}<td colspan="4" class="fl">${n < t ? `Not made yet. It is written soon after ${hr(t)}.` : n < e && n < t + 7200 ? 'Being written now. It comes within the hour.' : 'No prediction was saved in time. It is worked out after the close and marked so.'}</td></tr>`;
       const o = b.out, p = o ? o.c : raw.length ? raw[raw.length - 1].c : b.c, mv = p - b.c;
-      return `<tr>${when}<td data-h="I thought">${b.d ? `${cap(way(b.d))} toward ${M(b.to)}` : 'No clear side'}<small>${b.live ? 'saved before the result' : 'worked out later'}</small></td><td data-h="The market">${o || n < e ? `${cap(way(mv))} ${M(Math.abs(mv))}` : 'Being checked'}<small>${o ? `closed at ${M(p)}` : `now ${M(p)}`}</small></td><td><b>${o ? (!b.d ? 'Stayed out' : o.hit ? 'Right side' : 'Wrong side') : 'Running'}</b>${o ? `<small>${o.box ? 'stayed in the range' : 'left the range'}</small>` : ''}</td></tr>`;
+      return `<tr>${when}<td data-h="I thought">${b.d ? `${cap(way(b.d))} toward ${M(b.to)}` : 'No clear side'}<small>${b.live ? 'saved before the result' : 'worked out later'}</small></td><td data-h="Size">${!b.m ? '' : b.m.d ? (b.m.d > 0 ? 'Big' : 'Quiet') : 'No call'}${o && b.m && b.m.d ? `<small>${o.m ? 'right' : 'wrong'}</small>` : ''}</td><td data-h="The market">${o || n < e ? `${cap(way(mv))} ${M(Math.abs(mv))}` : 'Being checked'}<small>${o ? `closed at ${M(p)}` : `now ${M(p)}`}</small></td><td><b>${o ? (!b.d ? 'Stayed out' : o.hit ? 'Right side' : 'Wrong side') : 'Running'}</b>${o ? `<small>${o.box ? 'stayed in the range' : 'left the range'}</small>` : ''}</td></tr>`;
     }).join('');
-    return `<h2>The whole day</h2><div class="tb"><table class="blk"><thead><tr><th>Time</th><th>I thought</th><th>The market</th><th>Result</th></tr></thead><tbody>${rows}</tbody></table></div>${why(f)}`;
+    return `<h2>The whole day</h2><div class="tb"><table class="blk"><thead><tr><th>Time</th><th>I thought</th><th>Size</th><th>The market</th><th>Result</th></tr></thead><tbody>${rows}</tbody></table></div>${why(f)}`;
   }
   function why(f) {
     const w = f.why; if (!w) return `<p class="say2 mt">Was it a normal day or was there a reason? That is worked out after the close, at ${at(f.close)}.</p>`;
@@ -132,22 +133,22 @@
 
   // ---------- the record: all days, two groups that are never mixed ----------
   function record() {
-    const D = I.days, S = (k) => D.reduce((a, x) => a + (x[k] || 0), 0), row = (name, note, n, m, h, b) => `<tr><td><b>${name}</b><small>${note}</small></td><td>${n.toLocaleString('en-US')}</td><td>${m.toLocaleString('en-US')}</td><td><b>${pc(h, m)}</b></td><td><b>${pc(b, n)}</b></td></tr>`;
+    const D = I.days, S = (k) => D.reduce((a, x) => a + (x[k] || 0), 0), row = (name, note, n, m, h, b, z, zh) => `<tr><td><b>${name}</b><small>${note}</small></td><td>${n.toLocaleString('en-US')}</td><td>${m.toLocaleString('en-US')}</td><td><b>${pc(h, m)}</b></td><td><b>${pc(b, n)}</b></td><td><b>${pc(zh, z)}</b><small>${z.toLocaleString('en-US')} calls</small></td></tr>`;
     // The last two rows are fixed results of research/day15_direction_test.js on spot gold
-    $('record').innerHTML = `<h2>How often it is right</h2><div class="tb"><table><thead><tr><th></th><th>Periods</th><th>Took a side</th><th>Right side</th><th>Price stayed in the range</th></tr></thead><tbody>
-      ${row('Saved before the result', 'the only fair test, counting from Dec 25, 2026', S('ln'), S('lm'), S('lh'), S('lb'))}
-      ${row('Worked out later', 'the last year, each using only the candles before it', S('n') - S('ln'), S('m') - S('lm'), S('hit') - S('lh'), S('box') - S('lb'))}
-      <tr><td><b>2023 to 2026</b><small>fixed test</small></td><td>5,915</td><td>2,517</td><td><b>52%</b></td><td></td></tr>
-      <tr><td><b>2019 to 2022</b><small>fixed test on years not used to pick the rule</small></td><td>5,725</td><td>2,373</td><td><b>51%</b></td><td></td></tr></tbody></table></div>
-      <p class="say2 mt"><b>The side is close to a coin toss, which gets 50%.</b> I tested his other checks too: the pullback, zones, stops taken, 15m close past the EMAs, the EMAs alone, the dollar and MA 200. None pointed the right way clearly more often. <b>The range is the useful part:</b> it is built to hold 8 times out of 10.</p>`;
+    $('record').innerHTML = `<h2>How often it is right</h2><div class="tb"><table><thead><tr><th></th><th>Periods</th><th>Took a side</th><th>Right side</th><th>Stayed in the range</th><th>Big or quiet</th></tr></thead><tbody>
+      ${row('Saved before the result', 'the only fair test, counting from Dec 25, 2026', S('ln'), S('lm'), S('lh'), S('lb'), S('lz'), S('lzh'))}
+      ${row('Worked out later', 'the last year, each using only the candles before it', S('n') - S('ln'), S('m') - S('lm'), S('hit') - S('lh'), S('box') - S('lb'), S('z') - S('lz'), S('zh') - S('lzh'))}
+      <tr><td><b>2023 to 2026</b><small>fixed test</small></td><td>5,915</td><td>2,517</td><td><b>52%</b></td><td></td><td></td></tr>
+      <tr><td><b>2019 to 2022</b><small>fixed test on years not used to pick the rule</small></td><td>5,725</td><td>2,373</td><td><b>51%</b></td><td></td><td></td></tr></tbody></table></div>
+      <p class="say2 mt"><b>The side is close to a coin toss, which gets 50%.</b> I tested his other checks too: the pullback, zones, stops taken, 15m close past the EMAs, the EMAs alone, the dollar and MA 200. None pointed the right way clearly more often. <b>Two parts are useful:</b> the range, built to hold 8 times out of 10, and big or quiet, where a coin also gets 50%. Neither one says up or down.</p>`;
   }
 
   function head() {
     const n = nowS(), o = E.isOpen(n), b = today && today.b.find((x) => n >= x.made && n < x.e), c = feed.ok ? feed.m5[feed.m5.length - 1].c : null, ok = o && feed.ok && feed.fresh();
     $('live').className = 'live' + (ok ? ' on' : ''); $('live').lastElementChild.textContent = !o ? 'Market closed' : ok ? 'Live' : 'Connecting';
-    const H = feed.ok ? E.hours(feed.m5.filter((x) => x.t + 300 <= n), feed.h1, n).filter((x) => x.t + 3600 <= n) : [], q = H.length ? Y.three(H, n) : null, d = q ? q.dir : b ? b.d : 0, moved = b && b.T && q && q.dir !== b.d;
+    const H = feed.ok ? E.hours(feed.m5.filter((x) => x.t + 300 <= n), feed.h1, n).filter((x) => x.t + 3600 <= n) : [], q = H.length ? Y.three(H, n) : null, d = q ? q.dir : b ? b.d : 0, at4 = o ? blocks(iso(E.goldDay(n))).find((x) => n >= x[0] && n < x[1]) : null, sz = b && b.m ? b.m : at4 && c && H.length ? (({ call, usual }) => ({ d: call, u: usual }))(window.GoldSize.size(H, at4[0], c) || { call: 0, usual: 0 }) : null, moved = b && b.T && q && q.dir !== b.d;
     $('h').textContent = !o ? 'Gold is closed' : !q && !b ? 'Reading the trends' : d ? `Gold leans ${way(d)} now` : 'No clear side now';
-    $('s').innerHTML = !o ? 'Pick any day to see what I thought and what gold did.' : `${q ? `${told(q.T)}. ${d ? 'All three agree.' : 'They do not agree, so wait.'}` : ''}${moved ? ' <b>This changed after the last saved prediction.</b>' : ''}${b ? ` Until ${hr(b.e)}, price should stay between <b>${M(b.c - b.w)}</b> and <b>${M(b.c + b.w)}</b>.` : ''}${c ? ` It is ${M(c)} now.` : ''}${d ? ' The side is still close to a coin toss.' : ''}`;
+    $('s').innerHTML = !o ? 'Pick any day to see what I thought and what gold did.' : `${sz && sz.u ? `${sized(sz, at4 ? ` until ${hr(at4[1])}` : '')} ` : ''}${q ? `${told(q.T)}. ${d ? 'All three agree.' : 'They do not agree, so wait.'}` : ''}${moved ? ' <b>This changed after the last saved prediction.</b>' : ''}${b ? ` Until ${hr(b.e)}, price should stay between <b>${M(b.c - b.w)}</b> and <b>${M(b.c + b.w)}</b>.` : ''}${c ? ` It is ${M(c)} now.` : ''}${d ? ' The side is still close to a coin toss.' : ''}`;
   }
   function onFeed(kind) { if (!I) return; head(); if (!feed.ok || !F.length || F[F.length - 1].done) return; const z = feed.m5[feed.m5.length - 1]; if (kind === 'history' || z.t !== lastBar) { lastBar = z.t; render(false); } else if (kind === 'tick' && tf === 'm5') R.tick(z); }
   async function fresh() { // new predictions and results, without a page reload
