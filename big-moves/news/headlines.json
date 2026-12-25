@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T01:50:41+00:00",
+"updated": "2026-12-25T02:39:21+00:00",
 "items": [
 {
 "usd": false,
@@ -8,6 +8,16 @@
 "src": "深潮TechFlow",
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUWNtQkZqXzlGT2hBY0tUVmFndTQ4ZXJSbnNWOXFmSjA3eVJVSXAxSXZsakdFQXhOOFQyQlNBajVIN0VTQTZQUG5HQ2xqWEVVX2IyN0VtdldpbmZqb2FITmJnMHBWMzIxTEYxazNSYVR0SUlwTnJJNm5IeUI5eEVhR3M2YUlveF9PTnZmSzF2Z0xpa05RY0hSYXZSbGZidWRXSkFKLQ?oc=5",
 "tags": []
+},
+{
+"usd": false,
+"t": 1798162008,
+"title": "Gold prices today, December 25th: World gold prices fall for the third consecutive week, while SJC gold prices increase by 1 million VND/ounce.",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS3p4MXh0RHpJanNPSGRCUVhZa1NpYXNTUzFUMjhnZkxjcmZfRGNCc0ZUeVJwSzB4X0RkRFVGNW9nSnYwblpkWFlWVjlOQ1B4aHRFU0J6cG81dFVIVGVWeVRrWFZYX2F5YVNKYmhJaWRLdnpieWRzU0dBNmVBeTM5NE16dmZVM191cy0wRUxlRXl2elJaZHZMRGc3bHI3TkhhdWlHLWF4WjZNWl90RGVqQVVn?oc=5",
+"tags": [
+"Gold price"
+]
 },
 {
 "usd": false,
@@ -21,6 +31,14 @@
 },
 {
 "usd": false,
+"t": 1798160136,
+"title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+"src": "NDTV Profit",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlRUb2VzN1JDQkYwaUx6azdCdWdsanZmVENEd3FKc1NJZW83MjVNR3NmZndQaTkxNHlNSEVkM3FYTjBzRjNCbzRLR3JEaW9yZDBRV2RwR21nR3k4QjZfUUZuVVVjSVFzNS1hcDg3czlld3A3c2RHTjNRTHVyRmYtaERVTzZnYWNIdGFLMElpR1Nra0FUWWJzanZEM3k2LUJxX19icHdHZjRKREXSAbMBQVVfeXFMTU1VY3AyaWhBVnNMVlB5bnc1VHptMGJ4Z1FtT1lqZndreHN4SjJfSDI3b1BtOHdYOGszRENfV21pRWhOVjN2XzRXSEpjSmJyVmJuSkpQeVdRaUxfa1huM0xRak1tRmpid3NDdlFoQ01CQ3RVV29IRHM2R09zMEdaZk0wczJteXdJR1BlMV94N2syM0d3OEpNQlpjUTRtVGNWNS1hY2tNR2RNWWxBSlo1TUIyVkk?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798159500,
 "title": "Gold climbs 0.5% but heads for third consecutive weekly loss",
 "src": "Nation Thailand",
@@ -28,6 +46,14 @@
 "tags": [
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798158717,
+"title": "US stocks rise to the finish of a second straight winning week",
+"src": "Hartford Courant",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MUVJYMGVJb1dxMm1tcnhHa3oyNEIxZk5fZzBZaU9HY3NRR0VCdHFSYXF4MldzcmlTWWp3TmpTQk11TnBqa3N4azM0Qmp1V3psTTNuMUFfUGtfNFBiNC16UFIzNkk2U053c0NrQWNGaGhNQW8?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -79,6 +105,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798155200,
+"title": "US Diesel Prices Fall Below $5 per Gallon, Hit Seven-Month Low",
+"src": "The Hawk",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEh2WUNkT0xyTU93M3VhVFJGTE41aFU2RmpQQmNaRFpPcVlPTFRtdHhyODhqelY3bWtMSGVqZjFrT1dtNm85QTlja2tLalR0NmhXOE43NHNmX0hpaGVtQ19RZVBMWG0wb1VGaGItTnc3ZkYzX0gwNVJEZjlLWG5Cb05MWUtnVXQ3dm5faFhjZ1lJOU1Tcll6aGVR?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798153489,
 "title": "Gold fluctuates as traders weigh Fed rate outlook",
@@ -110,12 +144,15 @@
 ]
 },
 {
-"usd": false,
-"t": 1798151400,
-"title": "S&P 500 climbs 0.71% to 7,430.93 as Nasdaq and Dow extend two-session winning streak",
-"src": "CEO Economy",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IX0Y5QzgzSXhVNGhMajE4TVd4bWNwSnBBbVN6eUY2Sm14Uzh0SWoxN1NwZUg2ODJMeHRGN0ZUVlQyUXB0MXBtZWEyMnlRRlBKR3phUzRHZlY5b2hSVVZpYmpncWhZTWphNC1z?oc=5",
-"tags": []
+"usd": true,
+"t": 1798151214,
+"title": "Gold Prices Rise as Dollar Weakens",
+"src": "وكالة الأنباء العمانية (العمانية)",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MQTlnVmlyVnl6ZzA0RkFvUldXSzRqR3ZxdXh4ME9GZDRyUVoxQVhQYXNjZWNRQU9nbC1kR1NncGVIWFhod3F4OE0ySS0walE4ZFJvbXpLZHQ2TVVOT3c?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
 },
 {
 "usd": true,
@@ -202,14 +239,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798144618,
-"title": "No precious metals market report on Friday, Dec 25",
-"src": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798143420,
 "title": "A Retired Couple, Both 66, Can Turn $1 Million Into About $50,000 a Year for 30 Years, With a Raise Every Time Prices Rise, From Treasury Bonds Now Paying Close to 3% Above Inflation. The 4% Rule Starts Them at $40,000",
@@ -232,14 +261,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798142690,
-"title": "30-Year Mortgage Rate Rises 6 Basis Points in the Week Before Christmas",
-"src": "Norada Real Estate Investments",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk1kS3h0MjhrdjYtSVNqX1pZN2k3YjlJaDR0cTg4bGVkeDYxby1icUdhUm5mQ0xzYk1GV19HbmltNkx2ZS11Ni1MSE9md2hfNUIzcl8xTS1hbVdLNGZTWEVPTmtQREhaVEJSM1FvbHYyeVFJY2doZmZhSW1WOHFkaTRGM29qMkRlcWUyWnpWSW5zaktiY2w5b0NYZ2RmS3gxZ0VBd3VR?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798142400,
 "title": "Falling Rates – Lock In CD Yields Before the Fed’s First Cut, Then Refinance",
@@ -248,16 +269,6 @@
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798140941,
-"title": "U.S. plans $45B in LNG sales to Europe after Russian ban kicks in - FT",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnVGOEU4R0RibU0zT3VWZG13b0ZNWmFXN2VFdnJFZDk3ZUdlU0JJbEliV3lFUGlOZndveEt1TlRfOU54bXlDejBlWHFxOXZxcmlmaEJwMW54Z3dyUUV2YjVCTnFReVhuMTNrMTZyR21LUGNzN0RrTS13OUIyMmgxZVBhSExLM1JQYXJQSGU0UkZPaXA2d2pJRGU5UkRkTUFObzBGT2ZGOHc?oc=5",
-"tags": [
-"Geopolitics"
 ]
 },
 {
@@ -337,6 +348,16 @@
 },
 {
 "usd": true,
+"t": 1798131825,
+"title": "Rupee Falls to 93.01 Against US Dollar Amid Market Weakness",
+"src": "Rediff Money",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0VmenpVU2oxalFkd0ZmcXZkWU5faGwzWVlmUW0wNV9SUE5YMTRpUWdsWWZNZHF3cVZNNFNRQkJINkVGelU2V3padFAwRzNHanBQa2duTVdCRDI3YmNJTGp1QTI4T3hKMWIwbkQ5cnNUU21YTTlCQi1yRkpFQ0ZHRU5RX3V0NW1udE9FRzdlNTdGSm9iNlhsUnVGX1VCN05PbnAtd3ZjREdabU82Vk96TdIBtgFBVV95cUxOSk0ycThYdmJmZjBtN1YybUU2a01mWUE5U0pMM1BiWjR6TTVxWFQ2aFI4T3dQdGtwaVVaQ01kR0xzb3pXYXBOaEs3U0h3QlJPMDhRZVBLQkNzSlo4VUlxMHk0TnZreGlfekJTUjQ4QkFlR19pRVdxTEJnSkN1a0JaM1RJV3diY3FJZjBqYTdhenpiWEJMNjd0R3IxQTk2SDlucTZtU0RaNE5OckhoZkFudlkyR0owUQ?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798131082,
 "title": "5-Year TIPS Yield Rises to 2.712% in December. What Changes for Gold Owners?",
 "src": "GoldSilver",
@@ -368,42 +389,21 @@
 },
 {
 "usd": true,
+"t": 1798128000,
+"title": "U.S. Treasury yields little changed as inflation remains firm",
+"src": "Rich Picks Daily",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ09POUtIamNPbHhQdmpVWG5xdzhQZ2U4S2tUeXJrQ1FrV2Y2b2FRZklxRVdvY24zS1hQV1BHbnZnSGZSVDJVZVBQMDVHM0pXSDhqQ0hYbmJ3NXhKUklhLXlxUGUyQTY5SUg0TWhaZFRVc1pJUFBHbDAyMnQweHFCdUhBVUlwdTNjc1E?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
 "t": 1798127967,
 "title": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says",
 "src": "EnergyNow.com",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA1a0JOZkNidjVKMUdMeFhSZ2dCTFpYbzlER0pmZGRWZUtjMkEtLVVTOUZHSkFwbFQ3cUV5WDNsSldBVVdBdlVqYXpzWllJSTJqNmNVTlpsRVZsU3lOdlNFaE9ZcDVDUHdvdkpjSTl1OFZhTEpmT2hZUGg5cVZ3blpSUFRsODROR3p0TmlnM0habkI3dHZsRm82VVoxY2NOQ20xYjNLTDY?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
-]
-},
-{
-"usd": true,
-"t": 1798127100,
-"title": "Sri Lanka rupee at 335.45/55 to US dollar spot, bond yields steady",
-"src": "EconomyNext",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFU1bVkyUm1OOFJaM0ZTTXJiTXZrLWRsOG5ZQzNrTnYzYlBvSEg1ZFV1eGNiRDd5MGVxR1Jlc1NWUVFTTFdySVd3TkJ5bEZEMWY1R3l6b21Ib3pyc3lqaEY1THJEQkJyd1loMkNkcV8xOG15VWs2Zk9qaV9oQzFSVXhuN1ZnZTVPX3FUQmdxQ0xsYmlKWjZYb1pwSGRZQQ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798126703,
-"title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798126668,
-"title": "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock",
-"src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5",
 "tags": [
 "Oil",
 "Geopolitics"
