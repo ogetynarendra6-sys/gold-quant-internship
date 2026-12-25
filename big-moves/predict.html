@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="home.css?v=20261224p">
-<link rel="stylesheet" href="predict.css?v=20261225c">
+<link rel="stylesheet" href="predict.css?v=20261225d">
 </head>
 <body>
 <header class="hero slim"><div class="w">
@@ -30,7 +30,7 @@
     <figure><figcaption><b>What I imagined</b><span id="capL"></span></figcaption><div class="ch" id="left"><div class="lg" id="lgl"></div></div></figure>
     <figure><figcaption><b>The market</b><span id="capR"></span></figcaption><div class="ch" id="right"><div class="lg" id="lgr"></div><div class="msg" id="msg">Loading.</div></div></figure>
   </div>
-  <p class="key"><i class="k pale"></i>Imagined candles<i class="k solid"></i>Real candles<i class="k box"></i>Where price should stay</p>
+  <p class="key"><i class="k pale"></i>Imagined candles<i class="k solid"></i>Real candles<i class="k box"></i>Where price should stay<i class="k lvl"></i>Price level and the chance to reach it</p>
 </section>
 <section id="detail"></section>
 <section id="whole"></section>
@@ -40,6 +40,7 @@
     <li><b>It looks at the trend.</b> Week, Day and 4H, the first thing Mayank looks at.</li>
     <li><b>It takes a side only when all three agree.</b> Up, down, or no clear side. When a trend changes, the answer at the top changes with it.</li>
     <li><b>It says big or quiet.</b> Gold's speed comes in waves. If the last hours and days were fast, the next 4 hours usually are too. This is our own idea, not Mayank's.</li>
+    <li><b>It watches price levels.</b> Yesterday, last week, Asia, the last 4 hours and round numbers, each with the chance to reach it.</li>
     <li><b>It saves the answer first.</b> Soon after every 4 hours begin, the prediction is written to GitHub. The result is only added later.</li>
     <li><b>It sets a range.</b> How far gold usually goes at that hour. If price leaves it, the next one gets wider.</li>
   </ol>
@@ -54,7 +55,8 @@
 <script src="overlay.js?v=20261224k"></script>
 <script src="mayank.js?v=20261225b"></script>
 <script src="size.js?v=20261225c"></script>
+<script src="levels.js?v=20261225d"></script>
 <script src="marks.js?v=20261225b"></script>
-<script src="predict.js?v=20261225c"></script>
+<script src="predict.js?v=20261225d"></script>
 </body>
 </html>
