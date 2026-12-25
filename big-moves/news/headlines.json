@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-25T06:59:33+00:00",
+"updated": "2026-12-25T07:56:48+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798183138,
+"title": "VGIT: Comparable Yields Available At Even Lower Duration (NASDAQ:VGIT)",
+"src": "Seeking Alpha",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnh0TWo4cm9ET0gzODNFYV9uenN5bHlGVFhRTlJwZVlsbWxhWHozNVNweXJLTlFJYUg1Q0VDclQ3MTAwY012TldYTlZ3TmJzaHE5elZSdzNfd0pVS2tQMkFSVV9PV3ZrV3JiM0FveU80MmtoWURfSHBDMEkwNTB4dXlQREdkZzdTNzl1RVpTa2g0VktlQURiM2NFYi0?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": false,
 "t": 1798178159,
@@ -97,6 +107,25 @@
 ]
 },
 {
+"usd": false,
+"t": 1798173808,
+"title": "Rising Living Costs Force US Families to Cut Christmas Spending",
+"src": "cwibc.co.id",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BNFRUMzFwV3k1eEY0RkdXVHEyVTQ1QXlkMzRzZ2VzeTlCbDJFaXJ5U055QWFmR1otMVQxQVoxUFFjNEwzVU12bXZKME9oVHFFMjlVYlJMVk9GaERTMWc4YklfUVI?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798173261,
+"title": "Inflation eases, as ZiG & US dollar rates moderate",
+"src": "Herald.co.zw",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3JfSlZEaF9VRl9MU29ITV9PdldfWUluRVZCMGVqN084RUdvMnRtWEhCcWgzYXVKcndOVDctaGVCUnoxWHhFcXBQMWZFQXZqVTNZcjNyWS0waVotODVtdGpaUllub0dvcHNvdy1VbFJYSUJpbTVkTTBDOW03OV95RG9jdHBNUQ?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
 "usd": true,
 "t": 1798173104,
 "title": "Gold and Silver Extend Recovery as Dollar Eases: 7 outlets compared",
@@ -151,16 +180,6 @@
 "title": "UAE gold: Prices head for worst year since 2013, will 2027 bring more relief?",
 "src": "Gulf News",
 "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1VuTHNITE9wTEZqUlZrTzdoVndLbjZqaGdLd2hzdjFJczlqeEFXcnYyMklIZHpNRHZEV0lLOTQtZnN6aThxU1hYWDBkTjF6N2E1Mkt6Yl9nTE5hVWJwTEhFRlBCM2hTR3BfdU9YY05qeFNIWHN6THpHc0ZSMG1JME5aaERIdkVlWFlaTTRjclZwNjY1S21Idmg3LXVfeHgzUjlhbXF4RWZaM3JrOU9JMWVrc0FZQXY5RXBmLVdqbHByQdIB1AFBVV95cUxQTkpIUFhOZkhNakpSTlVjbUk4THdQRVZkek00QlE4NkhDU1d4SVIzR2ktQnlZYmZOZGdqT3NNXzYyVG5EMnNJclJxU3kySDZwa084UXJZM2hCdnJDSmN5SHl4ejVfVUdBZXM4RzdIUlNtUXpjOHBsVDZRZnBQMEY1dEJzZE9RTnJKem9HNjJmTndyZGFCQm1SanRBdmtZQTF6cHlxRXA2TU9mcGNCNmdackZsdlFPdDJvY3VxWURQNkhHUV9wRFdkMWxDa2FHc0Iyek1vTQ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798170586,
-"title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 25, 2026",
-"src": "Mitrade",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1NsenRnbEd4TW5SVUVlUmM1YVU2VW01clk4NzVaXy1yNC1ZR2xtejV4bmlLSFBVLVEzcTEtMzdLSzU2cUJ0OTRORkJsR210dU8yMnFjNzMyQ2xhaTVqWTlCYzNuTldsekM0cnhDNXNLeFk5aU9HYXQ3WDRRSm13MzdlTTdDRHpjaldkbUxtY3ZGWFpLOE1sN2lsZk8?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -257,17 +276,6 @@
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2Q0NTVQeUpsU1kwYVpUUVNsZmZsZm5UOTVVRHhjMk5XZjV3b210aHAyN2EzSloyUkdHYUpVU0MtWG84Q3dCQThxVDZ3VGtRYUh4aXpzOUNFdGMzT3ZnQTRNUHc1bmpITVNjY1J2RnJqVmQwYnhFM09KdkpkRG9TMHdOUjVsbE9YeUtoMU9fbEgwWURvSWdSQVdNUlpnYzhuODhyWERTaDFmaTRNU0dJWG4zM1NmZlBQQ2fSAb8BQVVfeXFMUDZ6ZTBST04wT3VVbUxOVm85T01ET0lzdUo4WTd6d0pUS19VZFp0aUFmdkViNXNmTmFqUC1Xc0gySkdkd2tsUHpLbUlrRGhNTThpSGpzcWRDdDFFSnVvX1Zlekw5U3czQkRzRFltTWlCQzB0Rk1yT0lpdkU5RE5xRnEyTFVnMkZiOUNVUWMzUTJVZzBaU3cxeGVZQ1NWMkdXUDh0OHNIbTFGTGJMRVdVaFhfZUk0dnotanZwQV9lOHM?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798149765,
-"title": "Zimbabwe inflation eases, as ZiG, US dollar rates moderate",
-"src": "Herald.co.zw",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZzVjaFNPcUR3eDdQSVItRm9sU1RWdWFGUXVZT3l5MkdNa2g2RmdqSjBqRVNGYUYtVmNfcm96NWs5MFhucXY5b0RwZ3R6aHZPT2hPSWVLNDZmc1ZSLXlLa1Y0YU8yMkNNQ195RWw5YWg1ZWEzT0FuSkV0WlBzcXYyUy1aZkpNeVQzZTRRdlZad0ozZw?oc=5",
-"tags": [
-"Dollar",
-"Inflation"
 ]
 },
 {
@@ -396,17 +404,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798135692,
-"title": "RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit",
-"src": "bfsi.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlZkWlVvcU9Mc1hJSzhOaHBQdEhGUC0xTnRoVk9rRy1qQXJxb2I5WEdVcFlsX05QZGV3SUVPTTlCZlZXeHgyclVTTXlHQWM5bnJGZHJ0bWx6YVhKX3hYVzhaZS1YcHYyTVkwTDI1R3gyNXlIQmcxUGNLSVNMQ05EN1hzaTV1ajlWM1p4aFhud3lEMVZyT0lZOUJmU2xMR0luUG40ZFlncW1RRlB0dlhvNkRxQkt3ZTh6aGJFRFlpeFlDV3NNeFJYaGZn0gHPAUFVX3lxTE5fRGw5TjE2M3dZOEMtY21BalFNRmNTU1RScVNJeHctTENMQ2pMcU1TQ3dUdVNDQnRVdWphUEhzYmkxS3YwcVRmRnQyYkpuZy1HbWNKTGRwdF9JZ05GT05VTVZaSTV3ZWgxalhqSzRYX1hPSE1kX3ZHZGRIa0NFWkdyMU1kVlpES01pRWFmWHJJUl9fNzhBRzR5SHNDMXVzbEVfUDRDQm5hZFR5d2tkWUJta3JkeWl5YjhtQkJ6Z243OHdOTVYxVVJkZTVsTXp2QQ?oc=5",
-"tags": [
-"Dollar",
-"Central banks"
 ]
 }
 ]
