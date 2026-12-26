@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T10:59:55+00:00",
+"updated": "2026-12-26T11:27:27+00:00",
 "items": [
 {
 "usd": false,
@@ -33,10 +33,10 @@
 },
 {
 "usd": true,
-"t": 1798278143,
+"t": 1798277957,
 "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
 "src": "The Globe and Mail",
-"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNcnBYd182enpYT25mMFB4ejktS0xiZnJTbGJoT2g5VG05ODFRZ0ZhbDVySkdzOEZSZ2ppWXIwNFRzZmdtaGVEWEVRV3pzUGxWZDVDOXdNdHE5dDR4Z1F6bVJNM09NRGc5LWo2VHZaQzl4TnJXZ0NCRktaMVdjLVF3UG8wNVh4YkFISGlOQlVnX2xVM212aDQwNU5LMmx3dzBpNlkwdl84SVEtcV91bktjdnlsMU8zOFd0by1LQ3Bpd2lJZG5WZDFTNmtRVThsa2pSUUFfOFBSVDF3bk85M1pUVG1aS3Z5ZjNuOXpmUS1MY0RKYVIxS3JlNlE3SC1ZRDZlYVAzTUpnenQzaDE5NE10dm9PSmdHM0dm?oc=5",
+"link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWJIRDZ0SExpeFhqbFNJeEZQU21TaFF3SVdIX2FhQlB1Z18xdTlyZnJGNHRsc1dVeGQzNnZEc2VodGFrRml0N3NVY29FR3poY1gxenVKem1UVlN4S1J6WThGZnVOT0s4eWV3b0M1azhCTGE4UkprWjFiQ3hMMUJpak44c1VDWnFySVZGV1FMRGl5ZnRpRUVvSjhvcVBIVnZiMjd3WDFoLXl0aThuS2pKY2ZlSS1lVnFFVWFZd0FFN3NPY2dpeG5FYWdLRHFOVExaLXdRQV9STmdOX2xCRGx4VlBmRWpvUVdYNlQ4OFRkWGxnYUlXTjBkQXN2VmNZN2lOaGRaX3FSbE5XZ1RGb2djZWtTd01SSUR6X3MwclRMbTg?oc=5",
 "tags": [
 "Fed"
 ]
@@ -50,6 +50,16 @@
 "tags": [
 "Fed",
 "Inflation"
+]
+},
+{
+"usd": false,
+"t": 1798275431,
+"title": "Gold prices fall in Baghdad and Erbil",
+"src": "وكالة فيديو الإخبارية",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFZFRi1RRmRtMkw4SEZTc1BBNURZc2RBbG1OQ2JZdGdpRDFFRUlhNG9aTXF1Rk5UdzM1SFFzV2lqandxNEdHdzNGQ1NQOUIydkhiN2hJeUFmaVl4V1FDY3FCUEtXN05FdHVPVlhpd09BamJzOHZnaUxCVldQcEE1T1g1OHlwQzQ?oc=5",
+"tags": [
+"Gold price"
 ]
 },
 {
@@ -132,14 +142,6 @@
 "Dollar",
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798266146,
-"title": "Global fixed income rallies",
-"src": "The Globe and Mail",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcW5QTzA3LVRFbXFkV01PUEVhXzZlVzdZRHU4T0Q2TFE2Y2xPRlN6Rk54SHQyMWN6Z0FRMjRHTUdLeEVCMVRBdmJ6eFZUb21zWDVyZktVcHozdXVnRXVtWG5LUDBHYjN3bHhkNWVJbmtUVWcwZWdLbndxaVRsS0Y3V3pXYmNVcjI0Z3BZbTRtcXBqeW91SlRNSjBUZEZoXzFoSjJYdXB3STFqbEMtNGVPR3BobjhSV1U?oc=5",
-"tags": []
 },
 {
 "usd": false,
@@ -331,6 +333,16 @@
 },
 {
 "usd": true,
+"t": 1798235808,
+"title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
+"src": "Stocktwits",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2ZtWXFpMTRJZExjLVRfTnJBbVVXZzJOMzFTcC1TZlVCSUkxY0dQNkdwdm5tSUM4N3JhMl85SUt1YXRlMDN3UzdoWHRMQllDMHQ3N3pNZjhYUVJORkRNU2I3dVdLOEpBclg0V3JSbU43NC1feDJXUmVoWlZvVlhTeUFZRFpsbFNoSndMUTc3WlREazMxUDhlbUhmR20xQWdXUVd0TXMtMy11dzlSRDhiWFAteW5qTGxLd09OQU1oRzdHR2syUUlVT3FjWE1OVzM1cmdYLUllc1pmLUttVmNBeGVSTDl5R0k?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798235524,
 "title": "ADP Employment Report 6 January 2027: Can It Predict NFP?",
 "src": "Admirals",
@@ -400,16 +412,6 @@
 "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnhDYkp0ODBsdHZKb3NOQVdLUTJ6R2ZkQjlpSkdoZzZrVG1CU1lpcjBGeUM0aktXdkRWQldrUkZOdHBTN1NkNGlybnhVZFRfVzNadU1FNE1NeHhnS1ZDS1k3UG0wZTBoM0YwcENDb0JBZTdMaWJMci1KX2xQUnZMclEweWdDQQ?oc=5",
 "tags": [
 "Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798216367,
-"title": "U.S. 10-Year Treasury Yield Back Above 5.02% Reignites Euro Selling; Dollar-Yen Edges Up in Upper 161 Range",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CRjhIS1o2T2JwOFpucFoyb1BuckNvSDIycTZDZ2hNYjQ2VWJCZTNoSjhDOTlqLUtES1c2WGlYUXdGSEFfakhDTG9RWlljcFlsbzNTYzhGUGRWem8xWi1PdC1OSXlPMkVlV1d4YTdVRmFqdjVDcnc?oc=5",
-"tags": [
 "Dollar"
 ]
 }
