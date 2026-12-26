@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:59:03+00:00",
+"updated": "2026-12-26T17:26:14+00:00",
 "items": [
 {
 "usd": false,
@@ -66,12 +66,23 @@
 },
 {
 "usd": true,
-"t": 1798297680,
+"t": 1798297709,
 "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUJ6UnRaVjNzbkp2NGRHa1liUUhPV0ZNWlF6NFZNRWktNC02Q1RyYTFzRzhjWDNUclZGTENBekVXTkFkZGFVN3J1U3Z4ckQwbXlaa0lKWHlPTjVuRmZ0eWxjeHRhbmlYWEVmbk1YRlJrQW1SR1R6Q0ptSTVQRmdZQ1RIVGVBYUxkR0JBMFlFTzZ3SUk4TEQ0SFg5YUtOamRpcGNr?oc=5",
+"src": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDNkVmdhMkZWYjhJbVp5dUxfMlFMdlQ4MHdkYkJKV3FWTGFQSFRMUWlkUzZDalhva2s5bmJzMlFaSm1FdzBGTENaOFpjLWRlVTF0MURoQVFyRG5IaUVvck9fRGVMOXRReTRDbWcxU3hxd25MZmhhdnlOd19vWDBpY2RWQVZKNzQ2UThkblpYb2Y?oc=5",
 "tags": [
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798294397,
+"title": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper",
+"src": "Stocktwits",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQWl1MGZGSXpPNGxpVkZ4dVVFZ2tDd2ZVeGZBSDlMMjRTeFUzVGtHb1FUSzNYSkp5dHdOY1BTRjUySElaSFRTYk44NEN3aUtSa2VxYzk5X0tzNVRrd0tGX05QUEVLTVBPcDh0ck52dGNPR2lLR2dvc3dYRVNqelVqWmRjNkJNTEg3cWRaZ0F0RTJDNngzSHdURXVldWhxTGRWTW43bGhsNDFxenZoUWVlYlJwbmJabjlqNmoxcmx3Nk4wTjUzRzFWeWlmUDh2Z2hWSkQybTNKTU95NEVIRlIyZzJRWm9MclRwUHlLbEhLUHBHYTE3WTBr?oc=5",
+"tags": [
+"Fed",
+"Gold price"
 ]
 },
 {
@@ -285,6 +296,17 @@
 },
 {
 "usd": true,
+"t": 1798267100,
+"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798267016,
 "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
 "src": "www.stonex.com",
@@ -360,17 +382,6 @@
 },
 {
 "usd": true,
-"t": 1798257708,
-"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798255598,
 "title": "Gold prices today, December 26th, are temporarily dormant, while the US dollar has surged to its strongest level in 4 years. Will there be any volatility ahead?",
 "src": "Vietnam.vn",
@@ -396,17 +407,6 @@
 "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears",
 "src": "Forex.com",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUNrMWRlVWEwT0ZpNkdOb2NFalZIWW5oamFfQ2NhdlpDSUx1amlUU2V0ZGl0VUdfZFd2ZlBXeF9JbmxucG4wS09SV1VFSEtjOVJlWFVKTmctcEVTOHZMWUlhTWNqOWlYclo4QnhkUV9SNkRhVFhmLU1YVUFNRUFMY1RRNTBoQkFTSms2czcyUlNNSHBnaU1jWm5salZlMnJNS2xiczZVV2UxaHVkTFE?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798246800,
-"title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets",
-"src": "Howl.link",
-"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uLUdNMlVSMmlKZzNDN0E0bUJmd3k4RXNlU0p4eFcyVEYtdDZIZzNuRk56aHVlUzVJY05B?oc=5",
 "tags": [
 "Fed",
 "Gold price"
