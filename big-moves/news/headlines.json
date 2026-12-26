@@ -1,6 +1,26 @@
 {
-"updated": "2026-12-26T14:56:59+00:00",
+"updated": "2026-12-26T15:24:00+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798297680,
+"title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+"src": "24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUJ6UnRaVjNzbkp2NGRHa1liUUhPV0ZNWlF6NFZNRWktNC02Q1RyYTFzRzhjWDNUclZGTENBekVXTkFkZGFVN3J1U3Z4ckQwbXlaa0lKWHlPTjVuRmZ0eWxjeHRhbmlYWEVmbk1YRlJrQW1SR1R6Q0ptSTVQRmdZQ1RIVGVBYUxkR0JBMFlFTzZ3SUk4TEQ0SFg5YUtOamRpcGNr?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798294175,
+"title": "Wall Street Analysts Expect Gold to Resume Rally in 2027",
+"src": "Sada Elbalad English",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2QlhzQUI3ZWdwQ085SFpwSnJIYVg3SEdvWEZ6N3hPTnJoNzNlMjBobEliTDU3c05oQ0hkQ2VPWXFBcElGSTV5OGx0SVVMZTZZaHFTZDJqT1YtOG4tTG1NaFVLeHZMV3pZMnlvbW83M3VqRU5PUDg2SFBFazN1Zw?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798293828,
@@ -19,6 +39,17 @@
 "src": "Forex.com",
 "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNi1rZ0tOWXVCdkVHNVNJa1VaRDJNR3F1cmtXTms1V0VNOEpVN2dpbTYtWE5Ca05TU2tBZXVUamx3UE5QVlVxaFBGWjdQUlEtQVBkanlra1pORXpBc1UxWC1jbTBhN3FsS0pEc3J5cGhMdHRGQ0stY0kxdUpEY0RIWTMtV1pJSU1MclFQdTRma2JteG9NX1VR?oc=5",
 "tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798291168,
+"title": "Gold forecast: XAU/USD steadies as the dollar loses some momentum",
+"src": "www.stonex.com",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXJNZXo3SGMydDJiZ0xlLVNNeEphdXNreFdZd0g4RnUtdktnNEpZQ0dDUlJNNXZWWkNBV2YyZzFQdElILXF1OUtMaDZZQnpFTHVPUjlEU00zOGd0ZnRzSjB4NUxTRWtMMkp5VHRzUjhYaURLX3BGZi0zY080aFEteVRhZjBTSDdMMVpUS0wyaEV3NkdzY3RVLU83RjQ1YXdrSWl6YVBHaGFZOU9SR1l4ajlR?oc=5",
+"tags": [
+"Dollar",
 "Gold price"
 ]
 },
@@ -241,17 +272,6 @@
 },
 {
 "usd": true,
-"t": 1798267100,
-"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798267016,
 "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
 "src": "www.stonex.com",
@@ -260,14 +280,6 @@
 "Dollar",
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798266146,
-"title": "Global fixed income rallies",
-"src": "The Globe and Mail",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcW5QTzA3LVRFbXFkV01PUEVhXzZlVzdZRHU4T0Q2TFE2Y2xPRlN6Rk54SHQyMWN6Z0FRMjRHTUdLeEVCMVRBdmJ6eFZUb21zWDVyZktVcHozdXVnRXVtWG5LUDBHYjN3bHhkNWVJbmtUVWcwZWdLbndxaVRsS0Y3V3pXYmNVcjI0Z3BZbTRtcXBqeW91SlRNSjBUZEZoXzFoSjJYdXB3STFqbEMtNGVPR3BobjhSV1U?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -335,6 +347,17 @@
 },
 {
 "usd": true,
+"t": 1798257708,
+"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798255598,
 "title": "Gold prices today, December 26th, are temporarily dormant, while the US dollar has surged to its strongest level in 4 years. Will there be any volatility ahead?",
 "src": "Vietnam.vn",
@@ -385,26 +408,6 @@
 "tags": [
 "Dollar",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798241100,
-"title": "US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DSTFaX0dqdzJTUVVKVXlUNTg3UENwWnAwQk1GYTFWcEh1aXdzUUxrQ0lWTGFfUzRrX240a2pDcGFxb2FhTEZ4XzZGZGNPTFVHWmxrN3FRNm1mSjZCOC1WWW43dHJmVThzcHNDMVhibUp3MVctNFE?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798240164,
-"title": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
-"src": "Yahoo Finance",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzlOTm04MzlSMFduR2liSGtBUXRYUkw4bTJGLXZEZWZRQzNmbFNKQ3FTM2t0eHJOSkNqeW9EalB2Vy1DSXRQdnVheW84WjhSZndQVl8wdTgxWEt4Y0FrLWhMem5tOHZhVGNvNDR1NlNvWkJTZUkxYnFmSVNiY2RnbFd2M0laMGlSMXEwd1V1TW5UQ1BQV19ObWlmM0tTRk91R2c?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
