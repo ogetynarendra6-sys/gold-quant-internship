@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-26T11:27:27+00:00",
+"updated": "2026-12-26T11:57:43+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798285592,
+"title": "Gold, silver prices down on weekly basis amid Fed rate hike fears",
+"src": "The Hawk",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzJxRU54TlVjcjhZNTRtczZDa1FnMXkybTlKV2tvd0lZWUh1R2UwelVnR3J2T1Z0TW9jVzBnZGhKNFQxNjFNclpuSktuTjBpYm9iSTFrSlo4ZHc1eDJ3dGdET2NEZWlZVU5HdUFXcS1OV0dpZjNNMUl4YldtUjFZRnQtNVJyVTkwZUd3Mzd6UlBrazY5UjRzTVVOUXAzeDR3ZkNNa1JzR0ZSYVFWcWExZFVyVy1VMGhyZ3RQQg?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
 {
 "usd": false,
 "t": 1798281837,
@@ -42,24 +53,32 @@
 ]
 },
 {
+"usd": false,
+"t": 1798277921,
+"title": "Locked Out BP Workers Picket Outside Indiana Refinery Amid Labor Contract Dispute",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVjNhaklVUmJfbHR5U1pBY0tycUsxbzV6NWh1OEo1eFJmaHdwVk1PNFhUdmRtNjZzeXNkUm5obnVsNG9MbGcwWjhybGd1WDlJWjM4Nml3Vy1IV09wWnZJaVNpLU1FeVlkY2IxMHlzZE9LNjNxcTNEX0RGakIzLVJsSUxoWGduVzB1SDJhWldXWVYzcUM5RV95d0M2VkRMdWItN1ozcXFETVBKbXZLa2Y2UlR3?oc=5",
+"tags": []
+},
+{
 "usd": true,
-"t": 1798275608,
-"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-"src": "The Herald Journal",
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNc2Y5SERHMXZqd05CejlwT25Bam5rV002R1JPeG82Q0RYbG1FUVRVenhaa1E4VkZfWTZ6QkRFTVZsekZpdldiUERFa3JSQkJMYWNsYmliRXhKT2tyNGZreGdSelhWSUpsSnRuTU9fV2tUeEJ0ZXVMY1dqX3dNSjN6OGJ4LWV5Mld0WTYzc1R6LVE2SzVqSmxyM25jTXh6UnR1Y041VWwwQzN5eEZpdGRETnZaZjN4T09yR19CWE1lUWZ3OFRIcEc3UEFZUDRBelVSaHUtUTJWeG5ma24yem5ONXF6ejIyYWRVaTMxNWZ0eGxQOHhkVUlPYjFMZ0pJMk9iTDQzU24yY0s3QzlxU0hWTg?oc=5",
+"t": 1798276847,
+"title": "Given No Choice by Trump – Canada Embraces Asia to Save Auto Heartland Squeezed by U.S. Tariffs",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnVaMlhXOGpTUFFhTzI0a0U2a3Z4ajJ4VVRFamJyVU9DRldSZkhXWFBTN0c5NWp5RkRnNVJsY0k3XzN4MnlYaXJaaDZ6WUtlSGJPaGpHUTU2SHMxX1VlOWNWMk1yWFd0UUdfWGlBS0xIS3AtMWlRLV96eGJDNkRGZ2JOS2U0QWZCbzEyUTBaM2x0NWF2QkYwbGhmRU56V2s?oc=5",
 "tags": [
-"Fed",
-"Inflation"
+"Trade"
 ]
 },
 {
-"usd": false,
-"t": 1798275431,
-"title": "Gold prices fall in Baghdad and Erbil",
-"src": "وكالة فيديو الإخبارية",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFZFRi1RRmRtMkw4SEZTc1BBNURZc2RBbG1OQ2JZdGdpRDFFRUlhNG9aTXF1Rk5UdzM1SFFzV2lqandxNEdHdzNGQ1NQOUIydkhiN2hJeUFmaVl4V1FDY3FCUEtXN05FdHVPVlhpd09BamJzOHZnaUxCVldQcEE1T1g1OHlwQzQ?oc=5",
+"usd": true,
+"t": 1798275608,
+"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+"src": "Bozeman Daily Chronicle",
+"link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMTdVMnYyYVFHRHQtUTRkem9pTFhleEpsZUFtRHFFa1ZBaDdtckNlVzg4VzNRdDB2Q3FjQk42bFVmaE00UkJMQWxwdXNhTHJXeTFQX2IzMV9rRE1OTEVlTXRPeEFQR0pWZDBlQ1VaMHZ1bXM0R2RxaWF1aEc3cG9KNHVJQ25QZXljcGN4dURGbmtSVjllNVlpY2U5R2FYeXp1cW40ZjdNNkNNdFJJZ3lUbDBSbXFieVJsbk1EZUVKZjFWODk4QkxvOU5LM1Q4MWtoZVQ2RjBzNEV5Q1VYMlRQOV9pclRYS1B5eFc4QktGTllmOFpUYndtdU5FTEhCZk96b0w3Y2VxTkVJVWhNcF9wc1J0ZUN4ZnczQmNwWkI1TWFhRUNs?oc=5",
 "tags": [
-"Gold price"
+"Fed",
+"Inflation"
 ]
 },
 {
@@ -196,6 +215,16 @@
 ]
 },
 {
+"usd": false,
+"t": 1798263527,
+"title": "Gold Price Forecast 2027: Will Gold Reach â‚¹2 Lakh per Sovereign or Fall Further? Experts Share Their Views",
+"src": "LiveChennai",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yR21mS3VMWmw4Z0lhamNoSlBDa0FMR1V0U3ljSFNzVmFncU1yTzg4Z2YtUTQydjJIV0JJcnZwdzgxUmhqeTJnNkNTeVJQT0Z3d1JDNk5FVWMwNmI1Y0g4WWxHUWstZnlrTmZCeTRtYVZkNFk?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "usd": true,
 "t": 1798263357,
 "title": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year.",
@@ -218,16 +247,6 @@
 },
 {
 "usd": true,
-"t": 1798262100,
-"title": "Douglas Cohn and Eleanor Clift: Fed’s Warsh dispenses wrong medicine for ailing economy",
-"src": "reflector.com",
-"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVXYyT3hXLUd2RzVUeTc0S0NuT2hmNDJHUDByanAyZnlBcFB3WDhNNHBtT1ZRaERJN2xZMzRxcTFhbXpERXN1SDlPWDlDTWgyTHNZeHJaSzFkT3JYcHFPeHRMUF80LXBHOXNDY2thWGtTUDRuNWlfejVsdTVvTEVLbW9yN1RzWWlrT3F5cGR0VkpCTmZQdjlkT1BVR3A0VVZfVXA4cHZERHFWTldWVmtDbXU4RWx6djJUS0Rha0lQWVdMRGd6V1BMejcwZVpwenFoRHZYbFZxVjIxWVRwd3ZxTUowVk1DbmtmVDNsUW5rOHdsdlVuc01NQnp6cUFQT0xYbkh2eXIyVUtfdjlrSDdsdjBEdkJyWVRUcXdj?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
 "t": 1798261304,
 "title": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
 "src": "Forex.com",
@@ -235,16 +254,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798261200,
-"title": "Dollar rate in Pakistan today, Saturday 26 December: Rs276.11 (interbank)",
-"src": "Investify",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGtpWWFib01vQV9VNDN5R09TTEpSRDRGUkhYcDg4enR6eEJCMndRUjBIdlhVODhxOE5VakZta3NPbHZ1anJhR1V0SndUMEFYRFc5dHlJNEpFRFNFWG41VXF2Q3lsRl9oSFU3R05tTlNnTkJZT3czQmN0SnRvTTVoV0xlTzVqMEZtN0NfY1BKT2tYelpvWkNHRmJCdGU5NlRJbllhVkZ3a282VkRzTHVQTTdR?oc=5",
-"tags": [
-"Dollar"
 ]
 },
 {
@@ -323,6 +332,16 @@
 },
 {
 "usd": true,
+"t": 1798241100,
+"title": "US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DSTFaX0dqdzJTUVVKVXlUNTg3UENwWnAwQk1GYTFWcEh1aXdzUUxrQ0lWTGFfUzRrX240a2pDcGFxb2FhTEZ4XzZGZGNPTFVHWmxrN3FRNm1mSjZCOC1WWW43dHJmVThzcHNDMVhibUp3MVctNFE?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798240164,
 "title": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
 "src": "Yahoo Finance",
@@ -391,28 +410,6 @@
 "tags": [
 "Inflation",
 "Geopolitics"
-]
-},
-{
-"usd": true,
-"t": 1798224054,
-"title": "Gold Bears May Be Running Out of Road Ahead of US PCE",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
-"tags": [
-"Inflation",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798223437,
-"title": "Gold flat with Fed rate hike risk and rising US yields in focus",
-"src": "Traders Union",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnhDYkp0ODBsdHZKb3NOQVdLUTJ6R2ZkQjlpSkdoZzZrVG1CU1lpcjBGeUM0aktXdkRWQldrUkZOdHBTN1NkNGlybnhVZFRfVzNadU1FNE1NeHhnS1ZDS1k3UG0wZTBoM0YwcENDb0JBZTdMaWJMci1KX2xQUnZMclEweWdDQQ?oc=5",
-"tags": [
-"Fed",
-"Dollar"
 ]
 }
 ]
