@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-26T12:34:35+00:00",
+"updated": "2026-12-26T13:35:05+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798289160,
+"title": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow",
+"src": "theopenpress.in",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0hiOWhISDlOY1VvLVczamNCZ19NOFJGQ3gwMkxHRnpRZTZDMEVwZGFfeFdoaml4cVNYZTVkcFFBNnhjelcyenpRaGRIWm80OWNfRDdJRUdsTzlJQldKUnJqa3U4RjlWNjRlWnBIU1lPQnFLdmx2ZWJreklyUTQ2YkxRaFRLQWs0ZkJGeXRxa1pscDNkbHc?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798287071,
@@ -10,6 +21,16 @@
 "tags": [
 "Fed",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798285126,
+"title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run",
+"src": "www.stonex.com",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDAtMndvSkVBNk1TcUQta1FiZ0luQUpLOWwtLUhEbmpvd3Z4UE11NmtCZ2NZY1VVQktkUmRKT1FkT0tfeVVWbUNSQ1JzQnF2bGVyZWtPdkNVU2hJV3N4dVBfbnZYOC1EeGxmZWloajlPcWlWZlRHdGNuZ3ZjOXlfbkhGQi1nMzkzd2htdkRxRzB2NUVxNHc2NDQzeUdMcXBPdGl6SjBmcWFxS1U?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -31,6 +52,14 @@
 "tags": [
 "Dollar"
 ]
+},
+{
+"usd": false,
+"t": 1798281848,
+"title": "Americans’ Relationship With Gas Prices Is Complicated",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3ZzdEdSeFJabzJyMFRXWVQwUmJoa3MzWnl2SzdnN3A0anZ3MTdHQ0JZUUVaRE5vTUVPRW16Y1ROSzZoa3ZhSTRqejV3V0hkN2c2RzhyMzBwN01CcmV2WUZBdDZjMjZNUEp2M0g1SnRvRzRNVXg2YXdVNFhHcUFhUWpLel95VE13bGFIZA?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -103,6 +132,16 @@
 },
 {
 "usd": false,
+"t": 1798275431,
+"title": "Gold prices fall in Baghdad and Erbil",
+"src": "وكالة فيديو الإخبارية",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFZFRi1RRmRtMkw4SEZTc1BBNURZc2RBbG1OQ2JZdGdpRDFFRUlhNG9aTXF1Rk5UdzM1SFFzV2lqandxNEdHdzNGQ1NQOUIydkhiN2hJeUFmaVl4V1FDY3FCUEtXN05FdHVPVlhpd09BamJzOHZnaUxCVldQcEE1T1g1OHlwQzQ?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
 "t": 1798275280,
 "title": "Gold, silver prices decline in Pakistan amid global market uncertainty",
 "src": "ARYnews.tv",
@@ -162,6 +201,17 @@
 },
 {
 "usd": true,
+"t": 1798267100,
+"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798267016,
 "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
 "src": "www.stonex.com",
@@ -173,22 +223,20 @@
 },
 {
 "usd": false,
+"t": 1798266146,
+"title": "Global fixed income rallies",
+"src": "The Globe and Mail",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcW5QTzA3LVRFbXFkV01PUEVhXzZlVzdZRHU4T0Q2TFE2Y2xPRlN6Rk54SHQyMWN6Z0FRMjRHTUdLeEVCMVRBdmJ6eFZUb21zWDVyZktVcHozdXVnRXVtWG5LUDBHYjN3bHhkNWVJbmtUVWcwZWdLbndxaVRsS0Y3V3pXYmNVcjI0Z3BZbTRtcXBqeW91SlRNSjBUZEZoXzFoSjJYdXB3STFqbEMtNGVPR3BobjhSV1U?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798265820,
 "title": "Gold rate today Noida, Greater Noida, 26 December: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams",
 "src": "Livemint",
 "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS0xiSXZpWUVFRXNHSnByNEVHdmVmS1U5ZWVOLTdCOHVBajBVSlFNQWtlMzJab0RHOGJFVTdGZ3RzdVVJOGotaWVPMHprM2ZzenF0RjFDd0xmYjRQaUc1NmV6Y3hLY1dTeXZCSDE3d2lYcW1ySEROX0htNFNVRldyemZKVURKdVhHYU5rcTMxX29HenJNdVIwMzBuNmwtWnVONFRlTXpiWUxhUV9xSWNPblYzdlpjYlpSS3preWNqVjFFcHdfYWlTTEppejZsQUhTT1NoQnR4X1pXYU9KUHVOTU5yS2tsXzjSAewBQVVfeXFMTVNLQU9qMFI4Q0JSMGlTMGszcnBFekdqa3d0M0Y2N2xrU2tSR2FSckI1UUtaYzd2R1Q4aVFuQVM1b1UzX2FBMUxOWE5ZdDJmT0dSQkE3bG90dkdXWWFtZmc1YVRiemc3M2YtYkYzVWpmdkszZ1VHeUowdVZZSTBEUjMxVXd4UlM3NjlOZWhrdWdHby1JWXRXbWpDRzlYeVdEamNQUnlBQ0pVZkptUFM0Yjg2dzlGbUNuVmZnSVMycXhQZUhwM2FGX2RrdzNPWkhCMTd3S1NsTVFJdFdOOUc1VF9ZY0Z0UXY3bWJkUXM?oc=5",
 "tags": [
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798265814,
-"title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run",
-"src": "www.stonex.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDAtMndvSkVBNk1TcUQta1FiZ0luQUpLOWwtLUhEbmpvd3Z4UE11NmtCZ2NZY1VVQktkUmRKT1FkT0tfeVVWbUNSQ1JzQnF2bGVyZWtPdkNVU2hJV3N4dVBfbnZYOC1EeGxmZWloajlPcWlWZlRHdGNuZ3ZjOXlfbkhGQi1nMzkzd2htdkRxRzB2NUVxNHc2NDQzeUdMcXBPdGl6SjBmcWFxS1U?oc=5",
-"tags": [
-"Dollar"
 ]
 },
 {
@@ -214,26 +262,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798264560,
-"title": "100 grams of gold in Uzbekistan fell in price by nearly 11 million soums in a month",
-"src": "Zamin.uz",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWZRX251TzNJQ0Y4dTZRR2NQaER4R1ZwUUJZRlAwblBkR0lyTF9TUk9tY3R2eTEzN3pMX2ExYk81R1dpS19CV1ptUGtqeVl0X19VcVkyajZrcUdrQXVJcFhrOEtLMUxrNlRkWVdiOU9OazdoQ1VLLUtVQk5Qb1FWZHhoX05SbFpWVTk1bm9xcVR3Y0tMWHJoWlRTNFNValFGUVU3M2FwX0N6MFZkeFpJaUItWC1uSWY3MnVoNU9NX0k?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798263527,
-"title": "Gold Price Forecast 2027: Will Gold Reach â‚¹2 Lakh per Sovereign or Fall Further? Experts Share Their Views",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yR21mS3VMWmw4Z0lhamNoSlBDa0FMR1V0U3ljSFNzVmFncU1yTzg4Z2YtUTQydjJIV0JJcnZwdzgxUmhqeTJnNkNTeVJQT0Z3d1JDNk5FVWMwNmI1Y0g4WWxHUWstZnlrTmZCeTRtYVZkNFk?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798263357,
 "title": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year.",
@@ -245,13 +273,13 @@
 ]
 },
 {
-"usd": false,
-"t": 1798263093,
-"title": "Gold prices on the world market fell for the third consecutive week.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRmJvRWMwUGpPS21KVlhYRzBFajZGTkJWT0dGTTgtZ3NkWUNDMGR0RXZORkRobVBLMzFIVmJLRUlLd2JQUnlGZ2o1VmxzSnZCcGx3TmFhSnlNcTZhYnZUR2FMMVQyR0hqc0ppSWVacG8zVm9XQkVEd1ZiMTdGbGlhZHRub2xiUkt6QUtockJ0WQ?oc=5",
+"usd": true,
+"t": 1798262100,
+"title": "Douglas Cohn and Eleanor Clift: Fed’s Warsh dispenses wrong medicine for ailing economy",
+"src": "reflector.com",
+"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVXYyT3hXLUd2RzVUeTc0S0NuT2hmNDJHUDByanAyZnlBcFB3WDhNNHBtT1ZRaERJN2xZMzRxcTFhbXpERXN1SDlPWDlDTWgyTHNZeHJaSzFkT3JYcHFPeHRMUF80LXBHOXNDY2thWGtTUDRuNWlfejVsdTVvTEVLbW9yN1RzWWlrT3F5cGR0VkpCTmZQdjlkT1BVR3A0VVZfVXA4cHZERHFWTldWVmtDbXU4RWx6djJUS0Rha0lQWVdMRGd6V1BMejcwZVpwenFoRHZYbFZxVjIxWVRwd3ZxTUowVk1DbmtmVDNsUW5rOHdsdlVuc01NQnp6cUFQT0xYbkh2eXIyVUtfdjlrSDdsdjBEdkJyWVRUcXdj?oc=5",
 "tags": [
-"Gold price"
+"Fed"
 ]
 },
 {
@@ -260,6 +288,17 @@
 "title": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
 "src": "Forex.com",
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHRPYlpUekhjYm11ZVJnTzhiR29xMk91SlVFRnc2TzZ6OWk0NHBlTXljM2RVTWRJaU9zQ3VhcTRZS1k0MG9YRjhqUHFTeWNvZ2diOWZhanRuWTZLcXhueExoaXJybUgyejVPZURZSzZFNm5LMmxobHdtQ1Z3cUVwMElUbDdFREowaDhscGtMbmhXYl9qN2FfaGhwVGxnQkVyaFBOSU1vR3lDQjg?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798259197,
+"title": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert",
+"src": "LiveChennai",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sTC1jVDBjcmdJaFAxdkhzNTJvMm4zWF82cy1yYzB6eUtpZ3dkWS1OenM3SmJTWkpTaWc5YjBRSmlJTEpJN1MtNjVIS3dOMUlvcE1fUEcydUlUQkFzNUZmOVVjcXJ5cHhlUGhZVjZKTlNrM2dVeVJIZldoMA?oc=5",
 "tags": [
 "Fed",
 "Gold price"
@@ -282,17 +321,6 @@
 "src": "Daily Pakistan",
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRnV6SGwwTlEyZ1BYQ09NY3JIZmtxa2VlMTRITGdrUmNMcXg3Zmhrd1h4UWQ5eU96eHdWOE95aDNZcXlIWWlDbzlDSkE5N1kwR2k2aGlOWjk3a21WR2NCSW4wYm1pd3VNdWJNZXdheGV0M3BiVWJSVXBLQ2NPdU1nRXFMN09NNmQ4ZXhldHlDWHF4YjZBUkRFUTBFQ3MtVW9iTDRob0lVYzhqTHNQVmhGNGlJc05ROEEwbFE0Y3RaTmkxa29t?oc=5",
 "tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798257708,
-"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-"tags": [
-"Fed",
 "Dollar"
 ]
 },
@@ -378,38 +406,6 @@
 "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2ZtWXFpMTRJZExjLVRfTnJBbVVXZzJOMzFTcC1TZlVCSUkxY0dQNkdwdm5tSUM4N3JhMl85SUt1YXRlMDN3UzdoWHRMQllDMHQ3N3pNZjhYUVJORkRNU2I3dVdLOEpBclg0V3JSbU43NC1feDJXUmVoWlZvVlhTeUFZRFpsbFNoSndMUTc3WlREazMxUDhlbUhmR20xQWdXUVd0TXMtMy11dzlSRDhiWFAteW5qTGxLd09OQU1oRzdHR2syUUlVT3FjWE1OVzM1cmdYLUllc1pmLUttVmNBeGVSTDl5R0k?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798235524,
-"title": "ADP Employment Report 6 January 2027: Can It Predict NFP?",
-"src": "Admirals",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGVnRmpqVDZObjE4ODlBN2pINjVrVWg4a0VoTE5fa3IyRWhIWWJfdng5VmlXWm1obTZCUTBuS1FhaE03TmJRZEtrWlVYYlFBT1M1Tm56cW9OZm1SRXRNUHVxNlpic0xBM1Y2NWtlek93SEF5LUFNTWRocEFqcmNzTERzM3MxS2VOcE9ONTY2RQ?oc=5",
-"tags": [
-"Jobs"
-]
-},
-{
-"usd": true,
-"t": 1798235098,
-"title": "Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yNjNiSlBmcHRONzlTRFc4aTdDQWVwNk1YUTdKX25DQTR4RGNHaURNWmctV0RUQWVodFpOWHZQVnMyR2E4ODE0OG83RG50c08xY2R6UG0ySUw3MXNkODJrZXVLWGx3R1FoNWExMFhxTElXZnBELXNCWUR0SQ?oc=5",
-"tags": [
-"Fed",
-"Geopolitics"
-]
-},
-{
-"usd": true,
-"t": 1798232561,
-"title": "Gold faces annual slump as Fed tightens policy",
-"src": "Borneo Bulletin",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObm1WZFlsYTRKODh6OFdyRnVtY0F4d2FVajN0N2FEZkFvbkZjdFo0WHhBRml1VnZ6V2ZiM3V6ZUR2MGp6aEVFaHY2dDhISldTazVRd2dtdU02UlhYYlJJM0VfRFN6UmFobWxRUHgxWk1NU190YlpZdzY4dVgyUVgtZ0tRdw?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 }
 ]
