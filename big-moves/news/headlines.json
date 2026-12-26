@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-26T23:20:49+00:00",
+"updated": "2026-12-26T23:54:02+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798326261,
+"title": "Gold Bears May Be Running Out of Road Ahead of US PCE",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
+"tags": [
+"Inflation",
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798322674,
@@ -158,6 +169,16 @@
 },
 {
 "usd": true,
+"t": 1798299365,
+"title": "🔥 **US Core PCE Hits 3.4%:",
+"src": "Bybit",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMk9veXhZUDRsX3h4TDF2dzQyUzJVaXlpR05jczM1bV9DUjVKOGdFdHZud2RIUEdycU1nTmRneldEaF9BcUwta2dSYU93dVRxbFFVdnFYejhLTURtcFliQk1SeFpvLVlJQTc4?oc=5",
+"tags": [
+"Inflation"
+]
+},
+{
+"usd": true,
 "t": 1798299180,
 "title": "The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach.",
 "src": "24/7 Wall St.",
@@ -272,13 +293,11 @@
 },
 {
 "usd": false,
-"t": 1798282891,
-"title": "Weekly Currency Review: Rupee Faces Sustained Pressure from Rising Crude Oil Prices and Foreign Fund Outflows",
-"src": "The Hawk",
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMmo5QllodjZoRGJhbEZZVzd4YkNDVkpXcWdvM2ZaUF9fNkk2WThoeTBpelFpRmRmdzBZRkJWSWJXQURJekFmRFJuNHlQWWF6UVpWNERFZHRlM1VkTFlGU2hoOGtHbUNYam9LY3R3SGgtMy1fS1p3M0w0cldPUDY1TmlIZmFxdUlTVnRKTU5PWkZOQTJGdEVoNlVCbEQxb3BsdGMtSzNCeFhnQ3VrWW44NjhncldwMmhYaU9iakdacTNjMzRuM3ZIcmJVdTBSQ2JkeFdmaGhPYlE5R1c0NTk5S3FDNno1dGlZZGhOWFdoYVdMMDhqWkJV?oc=5",
-"tags": [
-"Oil"
-]
+"t": 1798281848,
+"title": "Americans’ Relationship With Gas Prices Is Complicated",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3ZzdEdSeFJabzJyMFRXWVQwUmJoa3MzWnl2SzdnN3A0anZ3MTdHQ0JZUUVaRE5vTUVPRW16Y1ROSzZoa3ZhSTRqejV3V0hkN2c2RzhyMzBwN01CcmV2WUZBdDZjMjZNUEp2M0g1SnRvRzRNVXg2YXdVNFhHcUFhUWpLel95VE13bGFIZA?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -392,28 +411,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798265237,
-"title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-"src": "WSJ",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798263357,
-"title": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTVvRFRuQmJuakI0Nl9OV25ibXU1TV9oNUFEby00RS1RajJBc3REYmpPU0ZOZkJwOURjbkI2ZkxjMHFsaEpNZUZBcGJHZXFhRUNBUXV3NFNpLXRrb0dwdE54dDhtbVVlYmdxdTNRVENfRDhBY1B3UTI3NnF4ckNwa3VOaEZWSDFUTG8waQ?oc=5",
-"tags": [
-"Fed",
-"Dollar"
 ]
 }
 ]
