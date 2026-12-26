@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-26T21:57:15+00:00",
+"updated": "2026-12-26T22:24:05+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798322674,
+"title": "Schwab clients feared politics and geopolitics most, but rising Treasury yields appeared to weigh more on stocks.",
+"src": "Pluang",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTHZlcEFFeDFNY3czRVhnYndmRGY0RlBPdmJyWWZmUEhtWkt1d2NSTzZHY3ZacUJjaXQxdG1lcVRMN0ktT3JQc2pCUUh6akxoeWgwNW1XME9KYzhsYUNveWQtTGtKMFd4SGpvZUpHaWFyeDhiWmFWay05cnFjaUFiODlhcEt4ZnRLbTJ5bnVXWGdQUU0?oc=5",
+"tags": [
+"Dollar",
+"Geopolitics"
+]
+},
 {
 "usd": true,
 "t": 1798320078,
@@ -120,7 +131,7 @@
 "t": 1798301520,
 "title": "Gold price could rebound above $5,000 in 2027: Goldman Sachs, UBS and Bank of America share forecasts",
 "src": "Business Upturn",
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZDNfNFpWTEpQM3RkcWlsMGJ5OGRGSkdvNmtwcGo2V2VwOVV1bHJNYzJZMzV3NjVmelVKX2xUUG5oN2t5cUM3ODl5VDQ3ZVVZSGRsNnhjYjJkX05HcklFcTJacDBFWUdXX2x5X0pjcGIwbkV4YW40SVYxQ1h1c05xVnB0SG1kaDJvcmpHXzNXbDhscUFDajZjcTJBYkVJa3h1OFhubjRIdU11YVIxVW8tb2E0T00tZDhSbnZZS3VVZjhkbktoS0VmRGg1eE8wU19NOFBHRXY3R1NaMkFNYnB3RW9GS2JUdw?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajdRR3pDdk53ZnNMRHU1YTR1RUw0WDlkcVRnSnVxNjU4eUN6NC1hX2lVOWdJNU9KWV9tMlFIN2J0QTFBUDBkOXRYeGUxVDF2LWEydEhuVnBlak1qbDJDS0hiUE9mbHh3ZjhJNXVYSXNJMnZqOTE0QmRHNUZzcXpGYWRiNWI5REhld0lpQ21IYWRfVDlGYjlWV2VFRURsbzU0VEJENEFSSnBkTWJUVklJTjM5RzhNbi1uM1lUSmZHd1BFYS1xRnpYR3NfNmlOcTAtZnY0TmJWX0VjblQ4ZVowQg?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -133,6 +144,16 @@
 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdnRtWGI4QzJ4TWVCNnY1RG9ka0JpWTB1em1JM282eFBNUHhtQlREdnV5LVJZWElUazVxa2lyeWR6SGFXV1JaS0JEQ1pvSDFXQzUwazdhMm5TTVZSX21WdWtMX0JjOWpiY0xUbndtWWNKVzZmUWNZY3l0c0M1dDFpcm5manJ1NVljWVBERFctcXotR2dKSmJsYXJlWTd1dXg3ZDM0cDNuT0loSFc5UVhrRE54NzNWYWhheFJFeVJKWmFBSjBvRmFuQQ?oc=5",
 "tags": [
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798299365,
+"title": "🔥 **US Core PCE Hits 3.4%:",
+"src": "Bybit",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xMk9veXhZUDRsX3h4TDF2dzQyUzJVaXlpR05jczM1bV9DUjVKOGdFdHZud2RIUEdycU1nTmRneldEaF9BcUwta2dSYU93dVRxbFFVdnFYejhLTURtcFliQk1SeFpvLVlJQTc4?oc=5",
+"tags": [
+"Inflation"
 ]
 },
 {
@@ -219,14 +240,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798286681,
-"title": "European Midday Briefing: Chip Stocks Fall on AI Doubts",
-"src": "Moomoo",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZkNBbjFfOGttQTNUVUF2ZzZQOUVJMkJqeENpUnJGaTBfVHBzZGhzNFkydEhaSWxsUU00S09ONjcwZmRHR0JPMWNRWlAwMjVTX3RLT3JsNnZlMV85NTJOaTlQZURsbThJZmNfQ2VUVldQbXZFX1hBUG1taXN4Y0ZEdGxnLXQxM1l6MFMtWnJxUW5lbHhRbkEzb2phQlRCRzBPdGVz?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798286577,
 "title": "Gold, Silver Prices Down On Weekly Basis Amid Fed Rate Hike Fears",
@@ -266,6 +279,14 @@
 "tags": [
 "Oil"
 ]
+},
+{
+"usd": false,
+"t": 1798281848,
+"title": "Americans’ Relationship With Gas Prices Is Complicated",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3ZzdEdSeFJabzJyMFRXWVQwUmJoa3MzWnl2SzdnN3A0anZ3MTdHQ0JZUUVaRE5vTUVPRW16Y1ROSzZoa3ZhSTRqejV3V0hkN2c2RzhyMzBwN01CcmV2WUZBdDZjMjZNUEp2M0g1SnRvRzRNVXg2YXdVNFhHcUFhUWpLel95VE13bGFIZA?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -331,16 +352,6 @@
 },
 {
 "usd": true,
-"t": 1798269890,
-"title": "Rupee Falls 65 Paise to 93 Against US Dollar This Week",
-"src": "HDFC Sky",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTRCRHZQSGh6U2JyV1NjYjM1WXhkT2hpZzN5TFVNb2RKM1lyZkZvdTNVZk1sMlhLM0l2WXpaUVpBLUZtY1Z4eXpzSWNYWHdybHBpb0VaZ1dVb3JCWTR2U3RrUlZJejM0NDA2bGtJdkZJZWhfZnh4VFVtUzUwamg5UF9GcldQcy12ZFZWQWpraVRyY01ZbllHODRSandEcEZxd0tUdGl1WWUxMjM0TWY1djAyVHQyMUk0YVhLdg?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798269183,
 "title": "3 Asset Manager Stocks Retail Investors Are Watching After Treasury Yields Topped 5%",
 "src": "Simply Wall St",
@@ -401,17 +412,6 @@
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798261304,
-"title": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHRPYlpUekhjYm11ZVJnTzhiR29xMk91SlVFRnc2TzZ6OWk0NHBlTXljM2RVTWRJaU9zQ3VhcTRZS1k0MG9YRjhqUHFTeWNvZ2diOWZhanRuWTZLcXhueExoaXJybUgyejVPZURZSzZFNm5LMmxobHdtQ1Z3cUVwMElUbDdFREowaDhscGtMbmhXYl9qN2FfaGhwVGxnQkVyaFBOSU1vR3lDQjg?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 }
 ]
