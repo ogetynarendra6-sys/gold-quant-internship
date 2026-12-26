@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-26T15:24:00+00:00",
+"updated": "2026-12-26T15:56:51+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798299180,
+"title": "The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach.",
+"src": "24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTZ2VFNLWnd4MDZJQVVoYjV0TFl6dXlJTGRBNXk1Z1VDcEFIcFI0NXhWNl9VTVFlSDFxOEMyaXlQYWJIZDJ2TmFQck9JZVJ3UGwwazROYU14WDd6N3VJWDd5SmJuOExVSDFHa1pxUGF5dnZkZFdxT0cteTlYRk5LUEV5N2l3Y0JBSDI2cXhwSWlKTDctVlU5ZXFrcnB1V1dIemotX0NiOUhlaUo3SlVJeDZLMTdVZkE4UTlhSkt2ZnpRbTQ1UGg1bEt5ODllam9tNURJQ3JR?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": true,
 "t": 1798297680,
@@ -13,31 +23,10 @@
 },
 {
 "usd": false,
-"t": 1798294175,
-"title": "Wall Street Analysts Expect Gold to Resume Rally in 2027",
-"src": "Sada Elbalad English",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2QlhzQUI3ZWdwQ085SFpwSnJIYVg3SEdvWEZ6N3hPTnJoNzNlMjBobEliTDU3c05oQ0hkQ2VPWXFBcElGSTV5OGx0SVVMZTZZaHFTZDJqT1YtOG4tTG1NaFVLeHZMV3pZMnlvbW83M3VqRU5PUDg2SFBFazN1Zw?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798293828,
-"title": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow",
-"src": "theopenpress.in",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0hiOWhISDlOY1VvLVczamNCZ19NOFJGQ3gwMkxHRnpRZTZDMEVwZGFfeFdoaml4cVNYZTVkcFFBNnhjelcyenpRaGRIWm80OWNfRDdJRUdsTzlJQldKUnJqa3U4RjlWNjRlWnBIU1lPQnFLdmx2ZWJreklyUTQ2YkxRaFRLQWs0ZkJGeXRxa1pscDNkbHc?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798292362,
-"title": "EUR/USD, Gold Forecast: Two trades to Watch",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNi1rZ0tOWXVCdkVHNVNJa1VaRDJNR3F1cmtXTms1V0VNOEpVN2dpbTYtWE5Ca05TU2tBZXVUamx3UE5QVlVxaFBGWjdQUlEtQVBkanlra1pORXpBc1UxWC1jbTBhN3FsS0pEc3J5cGhMdHRGQ0stY0kxdUpEY0RIWTMtV1pJSU1MclFQdTRma2JteG9NX1VR?oc=5",
+"t": 1798291560,
+"title": "PAX Gold (PAXG) - $3,612.40",
+"src": "Bleap",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4cDV4NnN3OFUxT2pXSFcxWXNLdE1lbVNsQlB5bTFRZERwbE4tM3dOYzcxdXA1LURIV01BcVBJa1ZPSWkwSzlPQUlFa3lJaWQzYnl5c1ZfM203QTNGM1E?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -61,6 +50,17 @@
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR1NzeFR6OUpGenFFazZCMUJpMXlUWGZ2enhUR0daLWlpNHEtckxNOENzaTZmeTB1NTRpZUFmeWUyOWJ0blQxU1I2cDc4aVhwbGZ1T0JMWEc4LWpXd1BZbHZldXlsQ2tZRllOOGpDVnZIV0VvVnl1VmpxbTZfc2xqNndXa3lPTTJqSDVKSV95U1VsWk94MUx1bVkyRGpZYUtFS2VEdg?oc=5",
 "tags": [
 "Oil"
+]
+},
+{
+"usd": true,
+"t": 1798289160,
+"title": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow",
+"src": "theopenpress.in",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0hiOWhISDlOY1VvLVczamNCZ19NOFJGQ3gwMkxHRnpRZTZDMEVwZGFfeFdoaml4cVNYZTVkcFFBNnhjelcyenpRaGRIWm80OWNfRDdJRUdsTzlJQldKUnJqa3U4RjlWNjRlWnBIU1lPQnFLdmx2ZWJreklyUTQ2YkxRaFRLQWs0ZkJGeXRxa1pscDNkbHc?oc=5",
+"tags": [
+"Fed",
+"Gold price"
 ]
 },
 {
@@ -174,8 +174,8 @@
 "usd": true,
 "t": 1798275608,
 "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-"src": "The Herald Journal",
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNc2Y5SERHMXZqd05CejlwT25Bam5rV002R1JPeG82Q0RYbG1FUVRVenhaa1E4VkZfWTZ6QkRFTVZsekZpdldiUERFa3JSQkJMYWNsYmliRXhKT2tyNGZreGdSelhWSUpsSnRuTU9fV2tUeEJ0ZXVMY1dqX3dNSjN6OGJ4LWV5Mld0WTYzc1R6LVE2SzVqSmxyM25jTXh6UnR1Y041VWwwQzN5eEZpdGRETnZaZjN4T09yR19CWE1lUWZ3OFRIcEc3UEFZUDRBelVSaHUtUTJWeG5ma24yem5ONXF6ejIyYWRVaTMxNWZ0eGxQOHhkVUlPYjFMZ0pJMk9iTDQzU24yY0s3QzlxU0hWTg?oc=5",
+"src": "Bozeman Daily Chronicle",
+"link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMTdVMnYyYVFHRHQtUTRkem9pTFhleEpsZUFtRHFFa1ZBaDdtckNlVzg4VzNRdDB2Q3FjQk42bFVmaE00UkJMQWxwdXNhTHJXeTFQX2IzMV9rRE1OTEVlTXRPeEFQR0pWZDBlQ1VaMHZ1bXM0R2RxaWF1aEc3cG9KNHVJQ25QZXljcGN4dURGbmtSVjllNVlpY2U5R2FYeXp1cW40ZjdNNkNNdFJJZ3lUbDBSbXFieVJsbk1EZUVKZjFWODk4QkxvOU5LM1Q4MWtoZVQ2RjBzNEV5Q1VYMlRQOV9pclRYS1B5eFc4QktGTllmOFpUYndtdU5FTEhCZk96b0w3Y2VxTkVJVWhNcF9wc1J0ZUN4ZnczQmNwWkI1TWFhRUNs?oc=5",
 "tags": [
 "Fed",
 "Inflation"
@@ -232,16 +232,6 @@
 },
 {
 "usd": true,
-"t": 1798269890,
-"title": "Rupee Falls 65 Paise to 93 Against US Dollar This Week",
-"src": "HDFC Sky",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTRCRHZQSGh6U2JyV1NjYjM1WXhkT2hpZzN5TFVNb2RKM1lyZkZvdTNVZk1sMlhLM0l2WXpaUVpBLUZtY1Z4eXpzSWNYWHdybHBpb0VaZ1dVb3JCWTR2U3RrUlZJejM0NDA2bGtJdkZJZWhfZnh4VFVtUzUwamg5UF9GcldQcy12ZFZWQWpraVRyY01ZbllHODRSandEcEZxd0tUdGl1WWUxMjM0TWY1djAyVHQyMUk0YVhLdg?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798269183,
 "title": "3 Asset Manager Stocks Retail Investors Are Watching After Treasury Yields Topped 5%",
 "src": "Simply Wall St",
@@ -272,6 +262,17 @@
 },
 {
 "usd": true,
+"t": 1798267100,
+"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798267016,
 "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
 "src": "www.stonex.com",
@@ -280,6 +281,14 @@
 "Dollar",
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798266146,
+"title": "Global fixed income rallies",
+"src": "The Globe and Mail",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcW5QTzA3LVRFbXFkV01PUEVhXzZlVzdZRHU4T0Q2TFE2Y2xPRlN6Rk54SHQyMWN6Z0FRMjRHTUdLeEVCMVRBdmJ6eFZUb21zWDVyZktVcHozdXVnRXVtWG5LUDBHYjN3bHhkNWVJbmtUVWcwZWdLbndxaVRsS0Y3V3pXYmNVcjI0Z3BZbTRtcXBqeW91SlRNSjBUZEZoXzFoSjJYdXB3STFqbEMtNGVPR3BobjhSV1U?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -342,17 +351,6 @@
 "src": "Daily Pakistan",
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRnV6SGwwTlEyZ1BYQ09NY3JIZmtxa2VlMTRITGdrUmNMcXg3Zmhrd1h4UWQ5eU96eHdWOE95aDNZcXlIWWlDbzlDSkE5N1kwR2k2aGlOWjk3a21WR2NCSW4wYm1pd3VNdWJNZXdheGV0M3BiVWJSVXBLQ2NPdU1nRXFMN09NNmQ4ZXhldHlDWHF4YjZBUkRFUTBFQ3MtVW9iTDRob0lVYzhqTHNQVmhGNGlJc05ROEEwbFE0Y3RaTmkxa29t?oc=5",
 "tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798257708,
-"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5",
-"tags": [
-"Fed",
 "Dollar"
 ]
 },
