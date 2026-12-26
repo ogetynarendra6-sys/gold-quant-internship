@@ -1,6 +1,26 @@
 {
-"updated": "2026-12-26T19:10:49+00:00",
+"updated": "2026-12-26T19:55:46+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798314546,
+"title": "How Much Money Would You Need in US Treasury Bonds to Earn $1,000 a Month?",
+"src": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkktM3FreGIxSU9oT3ZVTzJodUROOHdIQnJsZU9yWVlsSTl2cndrZ1VlUzBFWTc3NVFQeDZmZjUtamEzeTZSN3dYTnZpLVBWejhlWENjMDVocFM5a2VyelhUVlhkVHpMTnA0SkM1S0VlRlNLeWVsOERMWk1nZE9scmc2LWE4NGZ0eFZ5N1JLRnlmbU1pOFdGcEllQmNTLXVTSFE?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798313110,
+"title": "Gold to bounce back in 2027 after record selloff: FT survey",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzdhRnU0VnVwUFpSZ0tMdEdtWVI1S1RhRUoxSWZtVzNZYzQzM2QzX1I5eW03ejhWUzdZSjJpQ196SnJLbDR4ME5pdXdlYndYQUtCbHRzOGd0cXREUVVSNTkzY0dybnNTd2VBNm9LeEdkOUY3dWllcC1BbDlfRHRhQlhCYUI5MGNNUnU0S0NpS2lGbnpscUNiUHRUcmhIYzN2MW10UjRMdHRBSWlqM3pEYzRoM0lweUwxNWsxaEpR?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798311720,
@@ -283,26 +303,6 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnVaMlhXOGpTUFFhTzI0a0U2a3Z4ajJ4VVRFamJyVU9DRldSZkhXWFBTN0c5NWp5RkRnNVJsY0k3XzN4MnlYaXJaaDZ6WUtlSGJPaGpHUTU2SHMxX1VlOWNWMk1yWFd0UUdfWGlBS0xIS3AtMWlRLV96eGJDNkRGZ2JOS2U0QWZCbzEyUTBaM2x0NWF2QkYwbGhmRU56V2s?oc=5",
 "tags": [
 "Trade"
-]
-},
-{
-"usd": false,
-"t": 1798275431,
-"title": "Gold prices fall in Baghdad and Erbil",
-"src": "وكالة فيديو الإخبارية",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFZFRi1RRmRtMkw4SEZTc1BBNURZc2RBbG1OQ2JZdGdpRDFFRUlhNG9aTXF1Rk5UdzM1SFFzV2lqandxNEdHdzNGQ1NQOUIydkhiN2hJeUFmaVl4V1FDY3FCUEtXN05FdHVPVlhpd09BamJzOHZnaUxCVldQcEE1T1g1OHlwQzQ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798274357,
-"title": "A Contrarian View On Interest Rates - Selectively Add EDV (NYSEARCA:EDV)",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWxwMGoxRjFWbGh4U2ZYdGwzTG4wdmFjLU93cGpUSGI4TVFpU3AzWld2dTdBRWE4UHlVNHRxeVZmdWRIT3dzX1ctbFNmVXBZYjdXNVREMEVvVXQtNDZkaXFLcDJmWlQ4YUZYaVVIQWZQVkVKOXZSYlRGM29HVzRzcERkV3BhNWVJUjhESWtrVVNxVVptYVRwSE1Id18?oc=5",
-"tags": [
-"Fed"
 ]
 },
 {
