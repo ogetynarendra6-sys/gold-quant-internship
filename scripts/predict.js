@@ -106,7 +106,7 @@ function wait(now, max) { const d = E.goldDay(now), b = [d, d + 1].flatMap(block
 // One run: close every finished day, then write the prediction for the block that has just begun.
 function update(S, X, H, now, news, src, load, store, lib) {
   const past = (d) => (lib ? lib(d) : []);
-  const days = [...new Set(X.map((b) => E.goldDay(b.t)))].filter((d) => d > S.last && !NO_GOLD.includes(dateOf(d)));
+  const days = [...new Set(X.map((b) => E.goldDay(b.t)).concat(E.goldDay(now)))].filter((d) => d > S.last && !NO_GOLD.includes(dateOf(d)));
   for (const d of days) {
     const B = blocks(d); if (!B.length) continue; const F = load(d) || { b: [] };
     if (now >= closeOf(d) + 300) { if (!look(X, H, B[0].t)) continue; const Z = finish(S, d, X, H, F, news, src), L = past(d); for (const b of Z.b) if (!b.p && b.d) b.p = alike(b, L); store(d, Z, true); continue; }
