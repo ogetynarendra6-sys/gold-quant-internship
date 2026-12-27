@@ -1,13 +1,50 @@
 {
-"updated": "2026-12-27T19:57:10+00:00",
+"updated": "2026-12-27T20:23:25+00:00",
 "items": [
 {
 "usd": false,
-"t": 1798400985,
+"t": 1798401864,
+"title": "Trump Says Americans Are More Prosperous Than Ever. What Do the Numbers Show?",
+"src": "Time Magazine",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSG9rNVFxNVBpMnh1MVlrUjlveDdoUW8zMXFJX3d3eEJLV3Axd2lpU3QyT2c2aFd1MFdLeFdMWUxza3dEb1ZrUEdCVHNIMUtjZndjU002VWZmTjYtT1hGaENRamVnbFlSWjh1LTFlUjdSV3liUlpXUVdkb2JMUFowMGQtTTQ5WU9lTjZyWUVXeHpzRXQxZW5vOVplVEJTdUZJZ3lIOE0wV2c0S1h6Mjd4YTM4dw?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798401623,
+"title": "Oil steady",
+"src": "The Daily Star",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbE1PanQ3TEFOUFB3MXd3UTNRWWFEWlJmbVMxQTVnOWJRXzA2SlJtWFRFc3BzX1ZQaEhBSUgzM1pheEhROWdSeVNxSXVOYlpQVENiZUFTZmtOM0Z4allzaElTaUs4RnFiX2VCN0RoRl9tVVFUbFNzazdoQUo2cnRZLVdB?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": false,
+"t": 1798401548,
+"title": "US energy reform clears a path for wind—and fossil fuels too",
+"src": "www.dukagjini.com",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZEc29NNFZURnpVbTE4T0F0MURKYmR6TXJmYUREWVp6djlrRkZacmZUWDhtTUg3SEJ0bnh1RXFTYUhvQ1kyNXNJUlJiNlM5ZGJlMkpLNXZBT2RESXNmLUxZY0pFT2g3bi1PVWdBZXBlZmxlbGlMNHJQLVN1ZUYtc2c1cjMyWjdD?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798400957,
 "title": "US population grew at the slowest rate ever recorded",
 "src": "JC Post",
 "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DNVRTVGJEcUJWM0llazBYamJYQ2VOQThzRHFHcGdkTlZxT3ZMWG9PZU5EeEd3ajF3WktIMWg2WXJjWVRDN21lQm9XdW44TURlWHFGUW02cUFxcDR6dWV2Y0VhVUxXLUtjVFlHRUlB?oc=5",
 "tags": []
+},
+{
+"usd": true,
+"t": 1798400136,
+"title": "Gold, silver to remain volatile amid thin holiday trade; investors eye Fed minutes: Analysts",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQNzBFQUV4XzNoT0p3bHZ1WVZoNVZNVFU0XzBpN2xWMWlTOW80d09ZOVEwXzZxN2Z6VGJlZFNqYURkT3NzNUs2LVZueVlPbmxCa1JzanFyT2ZXNy1DTWphSVlZRUdpNm5xdnA4aUVuekhha3FZTWdxZDREZ2Y4UGotbVhYazhTT2pzMndDSjZwMHdTb25yRFdwQUVrQWpWdldQZDFDYVBxa0tiQmVxU3lESjlKdEtvWjZNaG1hUlFILVJYMjlOVGtHT2FrTzc0dEVGemQ5SzlkTElnZkNoMWtwSFRjekVPRnZVNElzT3hSa2NnR3NUelV4YzJXVDJYMzZhVEhVZzF5ekJ3SlhOLXdwWEgwM3RESXkxanlIQjR1NUhKcldC0gGqAkFVX3lxTE5lM083ZzhrYTktR1RJNDJKNlk1TndEOENqWVlrWTZzUFBQc0dTM2RJN1pjZXF6aU83cDFiQWdSQ3l1X2VXc1kwX216anJNeHN6N1VCX29mZFhFd0xxSGxLVmhRc0N5MFhmVlBacTdsS3RkZ0hROXZvYmdLbzM0OWdGNkNmenpYazJvRUJIRGlsaHBkSEhBRUl0empJNGgyc3pUVHRMNTg2VHBQNzVraEsxVFc4SzV1aE5SaDVlZTg4aTFOTV8tNlhxemQ0Tmg5djRvMXdtSHk3Y0VaZWlGMm5Wd0NCMjViUTVvV3FWQkd1MUd4czBxa3V5RlI4SlFvMTRQcHU5cE1TdnBJRHNfX0ZTLVNZYTVBb01wV2xKYktHakdNYkFNcnhiNXc?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
 },
 {
 "usd": false,
@@ -61,10 +98,10 @@
 },
 {
 "usd": true,
-"t": 1798394436,
-"title": "Gold forecast: XAU/USD undermined by US dollar strength",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
+"t": 1798395428,
+"title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak",
+"src": "www.stonex.com",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5",
 "tags": [
 "Dollar",
 "Gold price"
@@ -72,12 +109,12 @@
 },
 {
 "usd": true,
-"t": 1798394429,
-"title": "Gold Bears May Be Running Out of Road Ahead of US PCE",
+"t": 1798394436,
+"title": "Gold forecast: XAU/USD undermined by US dollar strength",
 "src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
 "tags": [
-"Inflation",
+"Dollar",
 "Gold price"
 ]
 },
@@ -150,16 +187,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798390362,
-"title": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVl9ucUl1YW9BY1BPTllrR2RwN3JqNVRuQkFja1ZDcDYxT3ItUUFEV1IzbTZLam9wQ09tckpmWURzd194LW4zYndOSnlaM2p1b0RIcWNzVjdHRUk2QkVRb29sWjJoakZlYlU1WnZjaXRmaXFheVpQdkV2MmN2UlJlRU1JYkN5c1lfbzh0eHh2LTBHdXFQakFwRHNVUEFYVnhxaVlIdXZFamdncll4dGl1OG92dW96NVRQN2FtNThETXVCeTRZWXhFa0RCQ3piWW9kSWlXSEZERU5XWVN6aE5YYjJubTBheENmVVNpbnRYNE05dGVjaXhuYWY3QjkwTGE4Ui1LdVp6X3JTUmdPbkFxaTFR0gGXAkFVX3lxTE9YcGxhZTBtWUhlUV83U1FQbHpwRGh0Nmg0QWhBTldUQy0yb2NtZTNJSUEzWjNucnBxRl9sR1pfdnRSMHViYmVhTHpjVUZxcjdhNmdJWE9fcFZpV1d6YUdkWDRKY0JneGlncVFjMVgyblA4UFBjUmlObVBJamdxNC1zeG9xUldOdDFWUUN2UXk3Z21ubDVNY0hBZG1lVU9qX2F1dEdHZURNbjR0ZGtmUFdUcGxPbVJYaEhOU3EyamhCWVZ2a3NGNHl6eGV5dHNvazNUNDNUZ0h6Qmg2ZTJYMzNsN0hhVUg0QWFqWFV6bmFsMHJoZ3ZzYWJORnZfZWRTWGQxMVJwOUMyNVp1SEZ4QS1oc0hiMHRDQQ?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798389906,
 "title": "Falling yields spur investment optimism—analysts",
@@ -168,14 +195,6 @@
 "tags": [
 "Dollar"
 ]
-},
-{
-"usd": false,
-"t": 1798389900,
-"title": "Markethill livestock sale sees 270 cattle sold at prices up to £370",
-"src": "www.armaghnow.co.uk",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUUdJTGxfUDJ0UTJ5bzhjcUp5aU52eHg0TjczX1lkeUIza1F5dGFvSDFYYlE4X1AtbFNjMXZKVkl2NDdNRDVFYjE3YkI0R045Q2E3YVZkb2Jwa01CekJQdi1KbDJyeG44TW96N0Y1NWEzWVJmZlhlT1ZudFNnRGlfcmNYWFBiSHpBUVdqQ1pUcnlwa3VjU1Q1b3dkZlpTMC04Qmpz?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -283,17 +302,6 @@
 },
 {
 "usd": true,
-"t": 1798374338,
-"title": "Gold, Silver Volatility Expected Amid Fed Minutes, Holidays",
-"src": "Rediff MoneyWiz",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkJnOHlHb29tTFFGc0VnVlVneGx4LXlfb3V3dGpfT2xwRUdYNHQ1QXg1VkhWNFB1UDhucGwxb3BDSU90RldjVUpJU2E4Zm5IWTB1X3o0d0NISVByM3FKMWJLWmdnUG1IbVRTRTFhTTdMOU1fWGFNLUJtTkFKM2VVZTdvb2d5QzFOYUZZRTFwNmNrV0tCUFVZMXFxd1pBNVJoTC1ETmNNcHZJSk5KNmfSAbMBQVVfeXFMT05zTnl5U2x2dFcxMHRWWUdud1UwTU5FbjZJUjZrVHJTamdPc0kxakpLQ3A5Z1Y5UnJIVWl6TUxPSVg2dDBsMlpRNmIydVpVRU1uRWlnMVZIakJJV0FOUnZLcktSN0tlb19XRUhXV1hCa3ZQNU1SVm9UdTFfbHRoTkF2b2UzWnNoRG9wZER2TmdJY2FINEgzUXE3ZlRiMGdtRWU0YncxU2p4YkRhNFUwYVFrbWM?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
 "t": 1798373148,
 "title": "The Week Ahead: Fed December Minutes Due, Tesla Deliveries Poised for Record as US Stocks Wrap Up Year",
 "src": "TradingKey",
@@ -356,34 +364,12 @@
 },
 {
 "usd": true,
-"t": 1798367266,
-"title": "US Revoking License That Authorized Iranian Oil Sales, Official Says",
-"src": "EnergyNow",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnB5d2JYLWxFTFdVYlpsMHZyU0JiUlhIaXV4OEx4MUFKNUp6cmlZY0VRVlM1NjdCZjBFc0hYUC1FMWE5WW9TT19kdWlGMm43SlNGc09aTU43OHRNUXRjWkJzZlNSYkJGRlFUdGExT3ByVXVZTm9hMDhWS1RTaDZyNzVneDdLSnAtY0Q5OWVKaTFuakZQaF9PX1J0VWRxZw?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
-]
-},
-{
-"usd": true,
 "t": 1798361880,
 "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
 "src": "The Business Times",
 "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
 "tags": [
 "Fed"
-]
-},
-{
-"usd": true,
-"t": 1798360902,
-"title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
-"src": "NDTV Profit",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 },
 {
@@ -395,6 +381,17 @@
 "tags": [
 "Dollar",
 "Oil"
+]
+},
+{
+"usd": true,
+"t": 1798358893,
+"title": "Gold Price Forecast: XAU/USD Holds $3,598 Pivot Ahead of Fed Minutes",
+"src": "FXLeaders",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXU2aVVDTkRuVkRtT1ZDaHRJMncxbFRzRWtjekk0LWxTNVJDTml3QkRWaXZiSm9uRmhmejhWMkFOM0pZN0R6d1NYTjZlbW5kY2RncS1UWl9rWEF4cWozei1FUTdLemZCbWlmMFhuQ0pDWXM1eDBsVGhyd1hQQ0JRaFFVbnNCUE9odnRpaEVTTGdfNktNeDlkYmpBV2wzdzhUQlVoX3dXdVR3ZEl6?oc=5",
+"tags": [
+"Fed",
+"Gold price"
 ]
 }
 ]
