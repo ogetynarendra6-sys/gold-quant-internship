@@ -10,7 +10,17 @@
   for (const k in P) P[k].C = window.GoldChart($('c-' + k), () => tz, true);
   const vol = P.m5.C.chart.addSeries(window.LightweightCharts.HistogramSeries, { priceFormat: { type: 'volume' }, priceLineVisible: false, lastValueVisible: false }, 1);
   { const p = P.m5.C.chart.panes(); p[0].setStretchFactor(5); p[1].setStretchFactor(1); }
-  const feed = window.GoldFeed(onFeed, 200); let R = null, calls = [], X = null, key = '', sel = -1, big = [], cal = 0, fixed = [], lim = null, lastBook = 0; // sel: the past signal in view, -1 is now. big: high-impact US news, cal: when the calendar was last read
+  // The averages of Naren's Elefin chart, in its colors. They are only drawn: the signal does not read them.
+  // Blue has no name on that chart. A 200 candle average is within $0.15 of both of its values, on 5m and 15m.
+  const sma = (B, n) => { let s = 0; return B.map((b, i) => { s += b.c - (i >= n ? B[i - n].c : 0); return i >= n - 1 ? s / n : null; }); };
+  const AVG = [['MA 200', '#2f8df5', 4, (B) => sma(B, 200)], ['MA 25', '#f0474f', 2, (B) => sma(B, 25)], ['SMMA 15', '#43a047', 2, (B) => E.smma(B, 15).map((v, i) => (i < 60 ? null : v))]];
+  for (const k of ['main', 'm15', 'm5']) P[k].avg = AVG.map(([, color, lineWidth]) => P[k].C.chart.addSeries(window.LightweightCharts.LineSeries, { color, lineWidth, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false, autoscaleInfoProvider: () => null }));
+  function averages(k, B, tick) { // tick: only the last candle moved
+    if (!P[k].avg) return; const T = P[k].C.candles.data(), V = AVG.map((a) => a[3](B)), i = B.length - 1;
+    P[k].avg.forEach((s, j) => { if (!tick) s.setData(B.flatMap((b, q) => (V[j][q] == null ? [] : [{ time: T[q].time, value: V[j][q] }]))); else if (V[j][i] != null && T[i]) s.update({ time: T[i].time, value: V[j][i] }); });
+    html('a-' + k, AVG.map(([name, color], j) => (V[j][i] == null ? '' : `<span><i style="background:${color}"></i>${name} <b>${M(V[j][i])}</b></span>`)).join(''));
+  }
+  const feed = window.GoldFeed(onFeed, 200); let R = null, calls = [], X = null, key = '', sel = -1, big = [], plan = null, results = {}, fixed = [], lim = null, lastBook = 0; // sel: the past signal in view, -1 is now. big: high-impact US news, plan: all the release dates, results: the official numbers by month
 
   // ---------- what is true now ----------
   function work() { // the candle still open may end a trade, but it never starts one
@@ -27,7 +37,7 @@
   }
   // No new entry from 30 minutes before to 60 minutes after big US news. It is for safety: in our tests it changed the results very little.
   // The minutes are ours. He says to respect the news, but gives no exact time.
-  const BEFORE = 1800, AFTER = 3600, news = () => big.find((e) => e.t > nowS() - AFTER && e.t <= nowS() + BEFORE), known = () => nowS() - cal < DAY / 2; // an old calendar is not trusted
+  const BEFORE = 1800, AFTER = 3600, news = () => big.filter((e) => e.t > nowS() - AFTER && e.t <= nowS() + BEFORE).pop(), known = () => !!plan && Date.parse(plan.until) / 1000 > nowS() + 7 * DAY; // past its last dates the calendar is not trusted
   const zoneAt = (t) => `${at(t)} ${new Intl.DateTimeFormat('en-US', { timeZone: tz, timeZoneName: 'short' }).formatToParts(t * 1000).find((x) => x.type === 'timeZoneName').value}`;
   const clock = (t) => new Date(t * 1000).toLocaleTimeString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' });
 
@@ -47,7 +57,7 @@
     if (nw) t += ` <b>${nw.name} ${nw.t > n ? 'comes' : 'came'} at ${at(nw.t)}. Do not enter before ${at(nw.t + AFTER)}.</b>`;
     if (feed.source === 'backup') t += ' <b>The main price feed is not answering.</b> These are prices of a gold token, which can sit $20 or more away from your broker.'; html('s', t);
     const e = big.find((x) => x.t > n - AFTER);
-    html('nw', !known() ? '<b>News calendar is not up to date.</b> Check Forex Factory yourself before you enter.' : e ? `<b>${e.name}</b> ${zoneAt(e.t)}. No entry from ${clock(e.t - BEFORE)} to ${clock(e.t + AFTER)}.` : '<b>No more big US news this week.</b> The new week loads on Sunday.');
+    html('nw', !known() ? '<b>News calendar is not up to date.</b> Check Forex Factory yourself before you enter.' : e ? `<b>${e.name}</b> ${zoneAt(e.t)}. No entry from ${clock(e.t - BEFORE)} to ${clock(e.t + AFTER)}.` : '<b>None in our calendar.</b>');
 
     const says = (k, T) => { const v = T(Infinity), b = v > 0 ? T.lo : T.hi; return `<b>${v > 0 ? 'Going up.' : v < 0 ? 'Going down.' : 'Not clear.'}</b> ${v && b != null ? `It turns ${v > 0 ? 'down' : 'up'} if a candle closes ${v > 0 ? 'below' : 'above'} ${M(b)}.` : ''}`; };
     html('t-d1', says('d1', X.T.d1) + (d && X.day && X.day !== d ? ` It is against the ${name}, so be careful.` : ' It is the background only. The signal does not need it.')); html('t-h4', says('h4', X.T.h4)); html('t-h1', says('h1', X.T.h1) + (R.h1 === R.h4 ? ' Same as the 4 hour.' : ' Not the same as the 4 hour, so no trade.'));
@@ -84,7 +94,7 @@
 
   function put(k, fit) {
     const p = P[k], B = barsOf(k), sec = p.sec, end = B[B.length - 1].t, fut = []; for (let i = 1; i <= (small() ? 14 : k === 'm5' ? 24 : 16); i++) fut.push(end + i * sec);
-    const v = p.C.chart.timeScale().getVisibleLogicalRange(), add = p.end && end > p.end ? Math.round((end - p.end) / sec) : 0; p.C.data(B, fut, sec); p.end = end; p.B = B; const t1 = fut[fut.length - 1], S = []; let L = null;
+    const v = p.C.chart.timeScale().getVisibleLogicalRange(), add = p.end && end > p.end ? Math.round((end - p.end) / sec) : 0; p.C.data(B, fut, sec); averages(k, B); p.end = end; p.B = B; const t1 = fut[fut.length - 1], S = []; let L = null;
     const zones = () => [X.sup && box(X.sup, true), X.res && box(X.res, false)].filter(Boolean);
     if (k === 'd1' || k === 'h4' || k === 'h1') { const T = X.T[k], v = T(Infinity), b = v > 0 ? T.lo : T.hi; S.push(...steps(B, sec)); if (v && b != null) S.push({ k: 'line', p: b, color: GREY, w: 2, dash: [6, 4], right: 1, text: `Turns ${v > 0 ? 'down below' : 'up above'} ${M(b)}` }); }
     else if (k === 'm15') S.push(...zones(), here(B));
@@ -135,14 +145,28 @@
     const z = feed.m5[feed.m5.length - 1], first = !R, at0 = sel >= 0 && calls[sel] ? calls[sel].t : 0; work(); sel = at0 ? calls.findIndex((c) => c.t === at0) : -1; $('msg').hidden = true;
     const k = JSON.stringify([z.t, feed.m5[0].t, feed.source, calls.map((c) => [c.t, c.r]), X.side, X.own && [X.own.p, X.own.broken], X.near]);
     if (first || k !== key || kind === 'history') { key = k; all(first); }
-    else { for (const n in P) { const L = barsOf(n); P[n].C.tick(L[L.length - 1]); } const T = P.m5.C.candles.data(), i = feed.m5.length - 1; if (T[i]) vol.update({ time: T[i].time, value: z.v || 0, color: z.c >= z.o ? '#1f9d6999' : '#e0454a99' }); flow(); }
+    else { for (const n in P) { const L = barsOf(n); P[n].C.tick(L[L.length - 1]); averages(n, L, true); } const T = P.m5.C.candles.data(), i = feed.m5.length - 1; if (T[i]) vol.update({ time: T[i].time, value: z.v || 0, color: z.c >= z.o ? '#1f9d6999' : '#e0454a99' }); flow(); }
     head();
   }
   $('tf').onclick = (e) => { const b = e.target.closest('button'); if (!b || !R) return; P.main.sec = +b.dataset.k; P.main.end = 0; for (const x of $('tf').children) x.setAttribute('aria-pressed', x === b); put('main', true); };
   const move = (i) => { sel = i; put('m5', true); nav(); list(); };
   $('prev').onclick = () => move(sel < 0 ? calls.length - 1 : sel - 1); $('next').onclick = () => move(sel + 1); $('back').onclick = () => move(-1);
-  const plan = () => fetch('news/week.json?t=' + Math.floor(nowS() / 600)).then((r) => r.json()).then((j) => { cal = Date.parse(j.cal || j.updated) / 1000;
-    const same = {}; for (const x of j.events) if (x.impact === 'High') (same[Date.parse(x.date) / 1000] ||= []).push(x.title.replace(/[<>&]/g, '')); // the title is text from outside
-    big = Object.entries(same).map(([t, a]) => ({ t: +t, name: a[0] + (a.length > 1 ? ` and ${a.length - 1} more` : '') })).sort((a, b) => a.t - b.t); if (R) all(false); head(); }).catch(() => {}); plan(); setInterval(plan, 600000);
+  // ---------- the news calendar: official release dates (news/schedule.json) and results (news/results.json) ----------
+  const ABOUT = { jobs: 'New jobs and unemployment. Often the biggest move of the month.', cpi: 'Prices people pay. It drives what the Fed does.', ppi: 'Prices companies get.', jolts: 'How many jobs are open.', gdp: 'How fast the economy grows.', pce: 'The inflation number the Fed watches most.', retail: 'How much people spend in shops.', fed: 'The interest rate. It moves gold a lot.', press: 'The Fed chair explains and answers questions.', minutes: 'What the Fed talked about at its last meeting.', claims: 'New people asking for jobless pay. Usually a small move.', ism: 'Are factories growing? Above 50 is growth.', isms: 'Are services growing? Above 50 is growth.' };
+  function calendar() { // from 3 days back to 2 weeks ahead
+    if (!plan) return; const n = nowS(), L = plan.events.map((e) => ({ ...e, t: Date.parse(e.date) / 1000 })).filter((e) => e.t > n - 3 * DAY && e.t < n + 14 * DAY), next = L.find((e) => e.t > n), day = (t) => new Date(t * 1000).toLocaleDateString('en-US', { timeZone: tz, weekday: 'long', month: 'short', day: 'numeric' }), num = (rows) => rows.map(([a, b]) => `${a} <b>${b}</b>`).join('<br>');
+    let last = '', out = ''; for (const e of L) {
+      const d = day(e.t), M = results[e.key], prev = e.ref && new Date(Date.parse(e.ref + '-15') - 30 * DAY * 1000).toISOString().slice(0, 7), now = M && M[e.ref], was = M && M[prev]; if (d !== last) { out += `${last ? '</ul>' : ''}<h3>${d}</h3><ul>`; last = d; }
+      out += `<li class="${e.t < n ? 'done' : ''}${e === next ? ' next' : ''}"><time>${clock(e.t)}</time><em class="${e.impact === 'High' ? 'hi' : ''}">${e.impact === 'High' ? 'Big' : 'Medium'}</em><div><a href="${plan.sources[e.key]}" rel="noopener">${e.name}</a><span>${ABOUT[e.key]}${e.impact === 'High' && e.t + AFTER > n ? ` No entry from ${clock(e.t - BEFORE)} to ${clock(e.t + AFTER)}.` : ''}</span></div><div class="nums">${was ? `<p><small>Last time</small>${num(was)}</p>` : ''}${now && e.t < n ? `<p><small>Result</small>${num(now)}</p>` : e.t < n && M ? '<p><small>Result</small>Not here yet</p>' : ''}</div></li>`;
+    }
+    html('cal', out ? out + '</ul>' : '<p>Nothing in the next 2 weeks.</p>');
+    html('cal-at', `Dates checked against the official calendars on ${new Date(plan.checked + 'T12:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}. ${results.got ? `Results last read ${at(results.got)}.` : 'Results are not loaded yet.'}`);
+  }
+  const load = (f) => fetch(`news/${f}.json?t=${Math.floor(nowS() / 600)}`).then((q) => { if (!q.ok) throw new Error(f); return q.json(); });
+  const read = () => Promise.allSettled([load('schedule'), load('results')]).then(([a, b]) => {
+    if (b.status === 'fulfilled') results = { ...b.value.months, got: b.value.got }; if (a.status !== 'fulfilled') return head(); plan = a.value;
+    const same = {}; for (const x of plan.events) if (x.impact === 'High') (same[Date.parse(x.date) / 1000] ||= []).push(x.name);
+    big = Object.entries(same).map(([t, q]) => ({ t: +t, name: q.join(' and ') })).sort((x, y) => x.t - y.t); if (R) all(false); head(); calendar();
+  }); read(); setInterval(read, 600000); setInterval(calendar, 60000);
   setInterval(head, 10000); head(); feed.start();
 })();

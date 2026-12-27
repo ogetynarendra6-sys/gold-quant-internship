@@ -1,0 +1,1079 @@
+{
+"checked": "2026-12-27",
+"until": "2027-12-31",
+"sources": {
+"jobs": "https://www.bls.gov/schedule/news_release/empsit.htm",
+"cpi": "https://www.bls.gov/schedule/news_release/cpi.htm",
+"ppi": "https://www.bls.gov/schedule/news_release/ppi.htm",
+"jolts": "https://www.bls.gov/schedule/news_release/jolts.htm",
+"gdp": "https://www.bea.gov/news/schedule",
+"pce": "https://www.bea.gov/news/schedule",
+"retail": "https://www.census.gov/retail/release_schedule.html",
+"fed": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"press": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"minutes": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+"claims": "https://www.dol.gov/ui/data.pdf",
+"ism": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
+"isms": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/"
+},
+"events": [
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2026-12-30T14:00:00-05:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2026-12-31T08:30:00-05:00"
+},
+{
+"key": "ism",
+"name": "ISM factory index",
+"impact": "High",
+"date": "2027-01-05T10:00:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-01-05T10:00:00-05:00",
+"ref": "2026-11"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-01-07T08:30:00-05:00"
+},
+{
+"key": "isms",
+"name": "ISM services index",
+"impact": "High",
+"date": "2027-01-07T10:00:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-01-08T08:30:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-01-13T08:30:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-01-14T08:30:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-01-14T08:30:00-05:00"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-01-15T08:30:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-01-21T08:30:00-05:00"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-01-27T14:00:00-05:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-01-27T14:30:00-05:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-01-28T08:30:00-05:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-01-28T08:30:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-01-28T08:30:00-05:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-02-02T10:00:00-05:00",
+"ref": "2026-12"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-02-04T08:30:00-05:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-02-05T08:30:00-05:00",
+"ref": "2027-01"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-02-11T08:30:00-05:00",
+"ref": "2027-01"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-02-11T08:30:00-05:00"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-02-12T08:30:00-05:00",
+"ref": "2027-01"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-02-17T08:30:00-05:00",
+"ref": "2027-01"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-02-17T14:00:00-05:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-02-18T08:30:00-05:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-02-25T08:30:00-05:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-02-25T08:30:00-05:00",
+"ref": "2027-01"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-02-25T08:30:00-05:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-03-04T08:30:00-05:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-03-05T08:30:00-05:00",
+"ref": "2027-02"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-03-09T10:00:00-05:00",
+"ref": "2027-01"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-03-10T08:30:00-05:00",
+"ref": "2027-02"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-03-11T08:30:00-05:00"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-03-12T08:30:00-05:00",
+"ref": "2027-02"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-03-16T08:30:00-04:00",
+"ref": "2027-02"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-03-17T14:00:00-04:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-03-17T14:30:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-03-18T08:30:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-03-25T08:30:00-04:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-03-30T10:00:00-04:00",
+"ref": "2027-02"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-03-31T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-03-31T08:30:00-04:00",
+"ref": "2027-02"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-04-01T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-04-02T08:30:00-04:00",
+"ref": "2027-03"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-04-07T14:00:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-04-08T08:30:00-04:00"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-04-13T08:30:00-04:00",
+"ref": "2027-03"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-04-14T08:30:00-04:00",
+"ref": "2027-03"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-04-15T08:30:00-04:00"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-04-16T08:30:00-04:00",
+"ref": "2027-03"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-04-22T08:30:00-04:00"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-04-28T14:00:00-04:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-04-28T14:30:00-04:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-04-29T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-04-29T08:30:00-04:00",
+"ref": "2027-03"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-04-29T08:30:00-04:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-05-04T10:00:00-04:00",
+"ref": "2027-03"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-05-06T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-05-07T08:30:00-04:00",
+"ref": "2027-04"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-05-12T08:30:00-04:00",
+"ref": "2027-04"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-05-13T08:30:00-04:00",
+"ref": "2027-04"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-05-13T08:30:00-04:00"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-05-14T08:30:00-04:00",
+"ref": "2027-04"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-05-19T14:00:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-05-20T08:30:00-04:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-05-27T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-05-27T08:30:00-04:00",
+"ref": "2027-04"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-05-27T08:30:00-04:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-06-02T10:00:00-04:00",
+"ref": "2027-04"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-06-03T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-06-04T08:30:00-04:00",
+"ref": "2027-05"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-06-09T14:00:00-04:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-06-09T14:30:00-04:00"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-06-10T08:30:00-04:00",
+"ref": "2027-05"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-06-10T08:30:00-04:00"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-06-11T08:30:00-04:00",
+"ref": "2027-05"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-06-16T08:30:00-04:00",
+"ref": "2027-05"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-06-17T08:30:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-06-24T08:30:00-04:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-06-25T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-06-25T08:30:00-04:00",
+"ref": "2027-05"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-06-29T10:00:00-04:00",
+"ref": "2027-05"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-06-30T14:00:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-07-01T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-07-02T08:30:00-04:00",
+"ref": "2027-06"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-07-08T08:30:00-04:00"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-07-14T08:30:00-04:00",
+"ref": "2027-06"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-07-15T08:30:00-04:00",
+"ref": "2027-06"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-07-15T08:30:00-04:00"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-07-16T08:30:00-04:00",
+"ref": "2027-06"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-07-22T08:30:00-04:00"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-07-28T14:00:00-04:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-07-28T14:30:00-04:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-07-29T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-07-29T08:30:00-04:00",
+"ref": "2027-06"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-07-29T08:30:00-04:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-08-03T10:00:00-04:00",
+"ref": "2027-06"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-08-05T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-08-06T08:30:00-04:00",
+"ref": "2027-07"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-08-10T08:30:00-04:00",
+"ref": "2027-07"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-08-11T08:30:00-04:00",
+"ref": "2027-07"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-08-12T08:30:00-04:00"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-08-16T08:30:00-04:00",
+"ref": "2027-07"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-08-18T14:00:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-08-19T08:30:00-04:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-08-25T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-08-25T08:30:00-04:00",
+"ref": "2027-07"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-08-26T08:30:00-04:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-08-31T10:00:00-04:00",
+"ref": "2027-07"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-09-02T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-09-03T08:30:00-04:00",
+"ref": "2027-08"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-09-09T08:30:00-04:00"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-09-10T08:30:00-04:00",
+"ref": "2027-08"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-09-14T08:30:00-04:00",
+"ref": "2027-08"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-09-15T14:00:00-04:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-09-15T14:30:00-04:00"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-09-16T08:30:00-04:00",
+"ref": "2027-08"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-09-16T08:30:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-09-23T08:30:00-04:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-09-30T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-09-30T08:30:00-04:00",
+"ref": "2027-08"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-09-30T08:30:00-04:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-10-05T10:00:00-04:00",
+"ref": "2027-08"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-10-06T14:00:00-04:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-10-07T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-10-08T08:30:00-04:00",
+"ref": "2027-09"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-10-14T08:30:00-04:00",
+"ref": "2027-09"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-10-14T08:30:00-04:00"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-10-15T08:30:00-04:00",
+"ref": "2027-09"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-10-15T08:30:00-04:00",
+"ref": "2027-09"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-10-21T08:30:00-04:00"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-10-27T14:00:00-04:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-10-27T14:30:00-04:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-10-28T08:30:00-04:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-10-28T08:30:00-04:00",
+"ref": "2027-09"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-10-28T08:30:00-04:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-11-02T10:00:00-04:00",
+"ref": "2027-09"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-11-04T08:30:00-04:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-11-05T08:30:00-04:00",
+"ref": "2027-10"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-11-10T08:30:00-05:00",
+"ref": "2027-10"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-11-10T08:30:00-05:00"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-11-12T08:30:00-05:00",
+"ref": "2027-10"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-11-16T08:30:00-05:00",
+"ref": "2027-10"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-11-17T14:00:00-05:00"
+},
+{
+"key": "fed",
+"name": "Fed rate decision",
+"impact": "High",
+"date": "2027-11-17T14:00:00-05:00"
+},
+{
+"key": "press",
+"name": "Fed press conference",
+"impact": "High",
+"date": "2027-11-17T14:30:00-05:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-11-18T08:30:00-05:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-11-24T08:30:00-05:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-11-24T08:30:00-05:00",
+"ref": "2027-10"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-11-24T08:30:00-05:00"
+},
+{
+"key": "jolts",
+"name": "JOLTS job openings",
+"impact": "Medium",
+"date": "2027-12-01T10:00:00-05:00",
+"ref": "2027-10"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-12-02T08:30:00-05:00"
+},
+{
+"key": "jobs",
+"name": "Jobs report",
+"impact": "High",
+"date": "2027-12-03T08:30:00-05:00",
+"ref": "2027-11"
+},
+{
+"key": "minutes",
+"name": "Fed meeting minutes",
+"impact": "High",
+"date": "2027-12-08T14:00:00-05:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-12-09T08:30:00-05:00"
+},
+{
+"key": "cpi",
+"name": "CPI inflation",
+"impact": "High",
+"date": "2027-12-10T08:30:00-05:00",
+"ref": "2027-11"
+},
+{
+"key": "ppi",
+"name": "PPI, producer prices",
+"impact": "High",
+"date": "2027-12-15T08:30:00-05:00",
+"ref": "2027-11"
+},
+{
+"key": "retail",
+"name": "Retail sales",
+"impact": "High",
+"date": "2027-12-15T08:30:00-05:00",
+"ref": "2027-11"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-12-16T08:30:00-05:00"
+},
+{
+"key": "gdp",
+"name": "GDP, growth",
+"impact": "High",
+"date": "2027-12-22T08:30:00-05:00"
+},
+{
+"key": "pce",
+"name": "PCE inflation",
+"impact": "High",
+"date": "2027-12-22T08:30:00-05:00",
+"ref": "2027-11"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-12-23T08:30:00-05:00"
+},
+{
+"key": "claims",
+"name": "Weekly jobless claims",
+"impact": "Medium",
+"date": "2027-12-30T08:30:00-05:00"
+}
+]
+}

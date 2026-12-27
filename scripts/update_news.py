@@ -39,7 +39,6 @@ def save(name, obj):
 
 # ---------------- 1. Forex Factory weekly calendar (USD only) ----------------
 old = load('week.json', {'events': [], 'bls_try': 0})
-cal = old.get('cal', '')  # when the calendar itself was last read, the Prediction page does not trust an old one
 oldact = {(e['title'], e['date']): e for e in old.get('events', []) if e.get('actual')}
 try:
     ff = json.loads(get('https://nfs.faireconomy.media/ff_calendar_thisweek.json'))
@@ -47,7 +46,6 @@ try:
                    previous=e.get('previous', ''))
               for e in ff if e.get('country') == 'USD'
               and (e.get('impact') in ('High', 'Medium') or re.search(r'FOMC|Fed Chair|President .*Speaks', e['title']))]
-    cal = NOW.isoformat(timespec='seconds')
 except Exception as ex:
     print('FF feed failed:', ex)
     events = old.get('events', [])
@@ -127,7 +125,7 @@ if pending and time.time() - bls_try > 25 * 60:
     except Exception as ex:
         print('BLS failed:', ex)
 
-save('week.json', {'updated': NOW.isoformat(timespec='seconds'), 'cal': cal, 'bls_try': bls_try, 'events': events})
+save('week.json', {'updated': NOW.isoformat(timespec='seconds'), 'bls_try': bls_try, 'events': events})
 
 # ---------------- 3. Headlines (Google News RSS) ----------------
 TAGS = [('Fed', r'\bFed\b|Federal Reserve|FOMC|Powell|Warsh|rate (cut|hike)s?|interest rates?'), ('Dollar', r'dollar|\bDXY\b|greenback|Treasur(y|ys|ies)|\byields?\b'),
@@ -170,3 +168,10 @@ items.sort(key=lambda x: -x['t'])
 if items:
     keep = [x for x in items if x['usd']][:30] + [x for x in items if not x['usd']][:10]  # the live page shows only the first kind
     save('headlines.json', {'updated': NOW.isoformat(timespec='seconds'), 'items': sorted(keep, key=lambda x: -x['t'])})
+
+# ---------------- 4. Results for the Prediction page's own calendar (official sources only) ----------------
+try:
+    import update_results
+    update_results.run()
+except Exception as ex:
+    print('results failed:', ex)
