@@ -1,6 +1,24 @@
 {
-"updated": "2026-12-27T14:03:31+00:00",
+"updated": "2026-12-27T14:57:32+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798383193,
+"title": "2026 Year in Review: Where the World Stands Today",
+"src": "STL.News",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sd0VWVEplWEhrendiSzQ5a2lhNjM1MTE5aDZhaUNndndFRldaN3BEajkxcWczWXFXWUZuWjg2a1Y4RF93VllLMjFXLW1KLWgxbUp3TU1pUDVtVUw5aEFyOUFkOWhWd1BMaS1tbm84VU10VU82NWNaQUdn?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798382628,
+"title": "Gold prices may climb to Rs 1.53 lakh per 10 grams in 2027: Report",
+"src": "Social News XYZ",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnpEd3JXRUk1cDVGZWRJandlREdMa2tKVHdvYTN6bk02a2dEaVlwRjVremZ0OXZnNXVfQTM4TXM1WHdhWG9uRzNWakE5aHNRN0lWS096WVM1eTljdjRaX0FFUmNlUWxuLTBDTjI0T25Md3BFNGR6VXQyZHlCbUp2WVpkTGlzOVd3QVpjME43Zlg3OU13NTcwX01mdlhVZWFlWEV4TER2Z9IBpwFBVV95cUxOTnpEd3JXRUk1cDVGZWRJandlREdMa2tKVHdvYTN6bk02a2dEaVlwRjVremZ0OXZnNXVfQTM4TXM1WHdhWG9uRzNWakE5aHNRN0lWS096WVM1eTljdjRaX0FFUmNlUWxuLTBDTjI0T25Md3BFNGR6VXQyZHlCbUp2WVpkTGlzOVd3QVpjME43Zlg3OU13NTcwX01mdlhVZWFlWEV4TER2Zw?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798378184,
@@ -34,6 +52,17 @@
 ]
 },
 {
+"usd": true,
+"t": 1798377116,
+"title": "Gold forecast: XAU/USD undermined by US dollar strength",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGl0am9PTnU5R2EyaGRnTlNvQjhaUDdkZGgxMjJyM0dWRUtjWlpSNVA4MzViT0ZtMjdoYlV5ampQbHNFY3BVVVJnX2g5M0Jla2c2YzZqcEdIbl9yU2ctNGdjbXFlSXZrV3lCSjd2eVN6Q0ZGNjNKX0R4TWF3MXlPRHV2ODZTZ0FhVXNWajdnazFjdC0wdDF1WU40Yldwa2s?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
 "usd": false,
 "t": 1798377043,
 "title": "Why Is Wall Street Rising as US Job Creation Stalls?",
@@ -53,13 +82,23 @@
 },
 {
 "usd": true,
-"t": 1798374718,
-"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-"src": "WRAL",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+"t": 1798376003,
+"title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
+"src": "www.stonex.com",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZE1qTTZhdVdyeVQ2aHM1eS1rdVJ1SVdBY1BfTWJRbkl6VnBjc3daMnBYQUhLck9IWWRYWTZ1bkRDTmFqN3ZyNWRTem1JZDluRnhvVnVLRGN0aGo3OU1xTzZaaVZURHF6MjZZbWoySVFsNTBydlVVMGRXaUxzMGtlMEpPQzJHeGdBXzM0Nk9rV2tvU1l0WWJjTVl2LTFLak44Qm9fMi1qV0lyX3c?oc=5",
 "tags": [
-"Fed",
-"Inflation"
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798375678,
+"title": "serbia russia relations strain after suspected drone strike",
+"src": "NewzTodays",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRnIyWThMcU5KaVRQQXVySk9EN3JQQWdxVDFBWExRbnRDSzM3R0s3dzB2WmZ1WGVxSVExWmNoa0JhV2xrT1BQelBET1NHeS1JVU9vWHBXeGdnY2dBTnJsR1o5OFY3clE1Rl9EczVNdU1rb3pGX3dxU3NvYUZTd2NuZkY1dWlNVXZrblllUW5EeFFlRDg?oc=5",
+"tags": [
+"Geopolitics"
 ]
 },
 {
@@ -80,6 +119,16 @@
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkJnOHlHb29tTFFGc0VnVlVneGx4LXlfb3V3dGpfT2xwRUdYNHQ1QXg1VkhWNFB1UDhucGwxb3BDSU90RldjVUpJU2E4Zm5IWTB1X3o0d0NISVByM3FKMWJLWmdnUG1IbVRTRTFhTTdMOU1fWGFNLUJtTkFKM2VVZTdvb2d5QzFOYUZZRTFwNmNrV0tCUFVZMXFxd1pBNVJoTC1ETmNNcHZJSk5KNmfSAbMBQVVfeXFMT05zTnl5U2x2dFcxMHRWWUdud1UwTU5FbjZJUjZrVHJTamdPc0kxakpLQ3A5Z1Y5UnJIVWl6TUxPSVg2dDBsMlpRNmIydVpVRU1uRWlnMVZIakJJV0FOUnZLcktSN0tlb19XRUhXV1hCa3ZQNU1SVm9UdTFfbHRoTkF2b2UzWnNoRG9wZER2TmdJY2FINEgzUXE3ZlRiMGdtRWU0YncxU2p4YkRhNFUwYVFrbWM?oc=5",
 "tags": [
 "Fed",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798373337,
+"title": "Gold vs Bitcoin: Which asset performs better during economic uncertainty?",
+"src": "www.equiti.com",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQTFNTUxLWHg2TkN3ZFRqMktVTkJEYlVIRUo3d0E5Wmp6aVlXYmlyTmxpRlQ0M01UZEJmUUZtSmFaSTFrSkRheS1HaWlvaF9iOW9nUEV5WWd0TmF5YzlEQ0hvcnFrMDFNTGNCRkpXa1A1RVJHSG5OZ0gwSUw0c0FUZklFQTAzQW5GRUtiZFRjckZYMGpXTW5qN0FLLXNTVENZalBmY29JUkRRSnpQbUxDa3JuZXM2bzg2?oc=5",
+"tags": [
 "Gold price"
 ]
 },
@@ -144,45 +193,11 @@
 },
 {
 "usd": false,
-"t": 1798364912,
-"title": "Small cap stock to buy: Why HDFC Securities sees up to 30% returns - check share, target price",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQV0d5V0VTWmF5cVNpQ3ZHM1ZieWYzRmhMRHlkVS1mZGxYWjcySnhHQWxGQzJQNkNkbVh3b3c1SGV6alJPbUJfb05JdTFIVUExRjBZZ3Fza05QWGFfZVdaNXR0bmFmbTdqZWMwbVJVb2UteUpGeW9FeHVLSVRPWlctNEtyekQ5N04xVlhoY2tRT016SWF1czZDYzRJc1RNV1c3ZWFCbHBfclg3X0ltdWhnWlhsazZxeTlwdm9UTG1XdUp4RHEwLUMtcFF2XzFlZERpcHFFWGRoUjBjR19MMEVibmp4V1pHaWdoQU5RMjFLMTNmVERCU0g3a0I5OU1wRXRj0gGAAkFVX3lxTFBXR3lXRVNaYXlxU2lDdkczVmJ5ZjNGaExEeWRVLWZkbFhaNzJKeEdBbEZDMlA2Q2RtWHdvdzVIZXpqUk9tQl9vTkl1MUhVQTFGMFlncXNrTlBYYV9lV1o1dHRuYWZtN2plYzBtUlVvZS15SkZ5b0V4dUtJVE9aVy00S3J6RDk3TjFWWGhja1FPTXpJYXVzNkNjNElzVE1XVzdlYUJscF9yWDdfSW11aGdaWGxrNnF5OXB2b1RMbVd1SnhEcTAtQy1wUXZfMWVkRGlwcUVYZGhSMGNHX0wwRWJuanhXWkdpZ2hBTlEyMUsxM2ZUREJTSDdrQjk5TXBFdGM?oc=5",
-"tags": []
-},
-{
-"usd": false,
 "t": 1798364430,
 "title": "Altria Group's Surge Won't Last (MO)",
 "src": "Seeking Alpha",
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5OXF2NGsxSGJsTnh0SjV6LVRWTEV4YTJBRjllUFRaZEtKekRHUy1GRmpNSFZGaHVTYzE3ampJQXRjMk5NWEFMUURtZzNoS2FxbjZlOFgwclE4cU5tbXpTcWJyOE9Ycy1JVFNLQm40Q0xZVjg2RlRCb1BB?oc=5",
 "tags": []
-},
-{
-"usd": false,
-"t": 1798363800,
-"title": "State gains workers and jobs as nation sees losses",
-"src": "MessageMedia.co",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUhmdUx2VncxTXU1d04ydjVreW10SEhXSWVSdVZfclVjVHlwb3pxb3RiWTJCY1NsRGJBSTc4QTFPS0xQVC1WWVRBMFMzMFdVVlh0UFV1ekRBd2tTaDJzc1cxWXlzTVhsbHNNTkpDRGw2OERxQVRhMGUtTEhyTWhHYUJCRmE2SDVCLTMzYks3bThUV0pFN2JWYlFTZFE2bDh4Y2w0XzBWMkJzQlBEUC1tTDJCQWxENE1mZXEycXRzMFNLa2gtVWtQM3FCanhUZE9yakRIdw?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798363320,
-"title": "A year of market shocks leaves Wall Street split on 2027 trades",
-"src": "The Business Times",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMW9GWG9pYU8yMUE4bHpZc19HUkdCWnlMRThwSTZHc0NnWXk1Xy1jWTkxZTZKQS14T3AzWFB2Y092N1NENHkwUll4Q1RHdHdOcWNiemE1cDdCRTRrZFBvM3kyUnB3NlFWZVNiaWpLWkRFZkRYS0NXSE14TzEzMDlUYVJTbGQ1c2p0eHpTU1FUWnZZLU9ub0lwTUxjVXBsQlZlZWRWRw?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798362129,
-"title": "China securities body urges coordinated market stabilisation measures",
-"src": "China Labour Bulletin",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLUtDTko2Wm1OR3NZaXYtdFF6TG1kN21abEVHVDVvUWxKRHlCS2R2SEs0ZGJhV0xIQllaX0VZdTlKMTZzakFqYkJMMnU0MzZ4TjhJN2V6bEZITGQ5cC1GQ3U0dDRxWGZhX2NkanhMRlVsZlhxeHRBOC1uc0JGejVXaGtCRUY0NlJmc01McUUyb2RFU2E1MFJZa1ZDcw?oc=5",
-"tags": [
-"Geopolitics"
-]
 },
 {
 "usd": true,
@@ -240,6 +255,17 @@
 },
 {
 "usd": true,
+"t": 1798357193,
+"title": "Federal Reserve takes its fight against inflation into 2027",
+"src": "Hürriyet Daily News",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
+},
+{
+"usd": true,
 "t": 1798354877,
 "title": "Will a Fed Pivot Spike Long-Term Yields?",
 "src": "Robin J Brooks | Substack",
@@ -247,6 +273,16 @@
 "tags": [
 "Fed",
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798352858,
+"title": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel",
+"src": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5",
+"tags": [
+"Trade"
 ]
 },
 {
@@ -375,38 +411,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798334064,
-"title": "KOSPI January Rebound Needs U.S. Tech Debt Relief, Fed Rate Hike Concerns to Ease",
-"src": "조선일보",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODlDeHdwVkRkQkpDcXlUdTJnOVRoUzJ6Qi1kRzJNUUczWnZUOVJtVjJfN2JJUE9tUjJ2TVpLdTQwZmthY3g4T1BpX1gyWnh6cF9XNkpZVVRibFpaVU5GN2Y5YVZ5dnltaG10NERxQlZYR19aWkl3R3BqN2RsSlNpaWduTko0M05tVjNNRUZB?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798333525,
-"title": "Gold & silver prices down on weekly basis amid Fed rate hike fears",
-"src": "The Shillong Times",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1BpSkdBaDl2cjNqTzlDd2dZU3Bnb255eTdoX2RWclo4T1IzVEZlVHJ3TlJfMFVNMy05Q3Z2OXhXb3hmT0xVR0NENkg4N3FnNFJkRTVVT2tvb1dmQUlXbW1XVE5RZndaT0M0SDZJMUJzZkduM1NELXpMTVJ0eExxVU9Ed3FUVzZIdHdkZUdjN0ZITllfZUw1dm5tdVdnMzNYcmxfeFpNdVo?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798329796,
-"title": "US jobless claims will test the case for a January Fed rate rise",
-"src": "Antigua News",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWThvaXlBR2d1QXlaenpkWFMzeWJzam42VVBEUWFQeVpUX2xld2xzVnRXLVpYaHkySmtJdWpaVTQ1ZXVHNVlkLWc0RTQ5RjZxQzB6NUc5eDFNMk9YUnoyUFRNMUx2bjVrRFlfOWhnSzhsR2czNVpreFlhdG9xQzJOZXQxaTNXMDRUdV9jNEFibHd0Sk43OWUwTQ?oc=5",
-"tags": [
-"Fed",
-"Jobs"
 ]
 }
 ]
