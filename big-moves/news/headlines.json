@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T22:58:55+00:00",
+"updated": "2026-12-27T23:26:34+00:00",
 "items": [
 {
 "usd": false,
@@ -29,6 +29,16 @@
 },
 {
 "usd": true,
+"t": 1798408531,
+"title": "U.S. employers shed 6,000 jobs in November; unemployment holds near 4%",
+"src": "Mahomet Daily",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWVvQXQ4WGEtMXhCbVdoOWV2cy1kN0JGYlVKOW4ydU1xY2dVbTZjTVhjLWRWZElPRkJ0TVZ0R2hUejNyc0xPblhwQ1RmNnV4U0ZhQVFEMlRjNkF5SXA4MGlQVDBuSENNN0Y3WUUyZHlVUWJDUXNmTkxzUzE0ZzM3VkdUbmcwNVM5VjJvM2hPNTJHMlFQTkZF?oc=5",
+"tags": [
+"Jobs"
+]
+},
+{
+"usd": true,
 "t": 1798408500,
 "title": "US Fed Shifts to Rate Hikes for First Time in Two Years; Falling Oil Prices and Housing Slowdown Key to Easing in 2027",
 "src": "BigGo Finance",
@@ -40,22 +50,22 @@
 },
 {
 "usd": true,
+"t": 1798407196,
+"title": "Trump Calls the Federal Reserve America's Biggest and Most Dangerous Enemy",
+"src": "Howl.link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkel9sUHBpQUlUWk1YR1FsbC1LVlZJbGtXN29BdUljUFBYWERfekZQWGpLYS1pWldmakdF?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
 "t": 1798407024,
 "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’",
 "src": "Crypto Briefing",
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5",
 "tags": [
 "Fed"
-]
-},
-{
-"usd": false,
-"t": 1798406167,
-"title": "Gold Feb 27 (GC=F) stock price, news, quote and history",
-"src": "Yahoo Finance UK",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1makZJRjg2ZzBXd0JVYVdJbWE1amR1ampYcnVBamtVWUtSWlRRQ28zdHB0VFBDTjhyT0g2bWRKT29Ya2hhS2xET093eTdkUW5ObzRzVg?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
@@ -70,13 +80,13 @@
 },
 {
 "usd": true,
-"t": 1798405578,
-"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-"src": "WRAL",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+"t": 1798405207,
+"title": "Gold forecast: XAU/USD undermined by US dollar strength",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
 "tags": [
-"Fed",
-"Inflation"
+"Dollar",
+"Gold price"
 ]
 },
 {
@@ -90,6 +100,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798405200,
+"title": "“Enjoy Prison”: 68 Times Older People Misunderstood The Internet And Gave Us Endless Laughs (New Pics)",
+"src": "Bored Panda",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zY0JpWXp6eEtMczhiUUliemxFeWJhVzNNWlM4TXM5bS1UeGdnZ1h3WHBrdks4LW5LaGEwamczWUhlaGs4VFNqQ2tucHVwVUo2cnltZ1NQaUZKdzZZT3ZvbUNTUkhNeFk?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798404283,
 "title": "US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost?",
@@ -101,7 +119,7 @@
 },
 {
 "usd": false,
-"t": 1798403794,
+"t": 1798403850,
 "title": "Would a Cuba invasion impact mortgage rates?",
 "src": "HousingWire",
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11T3pMd3dvRVZIdFpsa2VOZUhUR1ZnSm5RdEtPZUdHNDFTdC0wYndEOXJJX3FCaDN0ZDVCYVAwSGZnY1RrTFVuQWxmWG5VN0lHaDZ5UlZjU1BWdDJoVE1RWEs2MTByNFZ6T0NUaDNncWJyUVNC?oc=5",
@@ -183,10 +201,10 @@
 },
 {
 "usd": false,
-"t": 1798398420,
-"title": "Retirees Can Buy a Paycheck for Life With an Annuity but There’s an Important Trade-Off",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQWxsc2pQLTJfSi1lQzVieFR2NE9rTlFCWE1DeGZnZy1WS05LS2dEWTdJeDZ5TkRLR3J4RU5QNVR1Nm92LTVLVHp2WXlBenh2Ty1TektZZ1J0ekRHelhLMGZJam5fQUlpRHcxZXZGRWhDY0ExRjdCbUcxZU9hd0JtOGV5a0o0bHZFSFIxUkJJYmhKWThIV2d5Y19SbW01bF9jOHBrOWtaT3c3X0VWMnFGVzRJTTRBaWpESlZLdnN5N0pNakRqcDAxd1FB?oc=5",
+"t": 1798398450,
+"title": "97 Hilarious Memes From 2026 That Are Still Funny No Matter How Many Times You See Them",
+"src": "Bored Panda",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5malFwT2NSODVzSEdMX2tLTFdCSmVlYlRLLVU4b2NtX1YwMEEySGl2aVB0ZzRVakdmbWVQSDBUX3FfU1JHdlRFSTFON3BLZE50TEp6cjdoSExibE5MNUE?oc=5",
 "tags": []
 },
 {
@@ -227,17 +245,6 @@
 "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak",
 "src": "www.stonex.com",
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798394436,
-"title": "Gold forecast: XAU/USD undermined by US dollar strength",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
 "tags": [
 "Dollar",
 "Gold price"
@@ -303,6 +310,17 @@
 "tags": [
 "Dollar",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798385561,
+"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+"src": "WRAL",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+"tags": [
+"Fed",
+"Inflation"
 ]
 },
 {
@@ -376,26 +394,6 @@
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0o1UllpblJBRzJINFM3T0N4YkNwYjItanROZHVIc3pCVGttQmhvMVJFencxLXV1aElTczQtNjZkTUJaakpYSkJqV09TeXVJSWlGeUlYdVlOTzBwd1Zlc21WVHBWeF83MUlMR0RTUzVjWlJPTFBhSUN2RzlxY1Jpd1RYMzVIS3ZDREdScG9Lekt4WEJGNUdZUXdtTnpiM3VX?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798374648,
-"title": "The US government is selling $139 billion of debt Monday. Why treasury auctions you have never heard of ca",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPbkd4ZFQycWh1QVVOa0dDd2lScndwSVZnTnF0a2ZpNHEzSWVod29iN0tqTk9mRHM3NmhZX0dfVUU4ZHprZU9PWnN1Sk9Gc3NZY0EwYkRIekJmNlVMajdXZXJzclpmQVdZUjJma0RZRHdQXzRSc1d4dkN5SzIwTXgxbXdrSlVVWFVkZE1Bb0UyUVdSOGNmQWZkZDFKeGN5SEV1enVScVhUajdEd1YxUGx1TGFkaE03aUljM3Q4ZW1MZEVvLW9uQVRqZUlRb1F3R3FuR2lkOWZaZk9icG1QZ2VVSnZHZlEzdU9iVmZQQWlyS1Vxb3JPSXBPNjJNUXN2YWhYa2tIXzZKUEtjelNxb2h5VklRUUtLNHowaEZrNG9VdVVKXzdmVl9tNThwTTAtSnB0NXJF0gG4AkFVX3lxTFBwR1duakhRLVpSczl6REFlQ2lrMU10XzF5aFJtMXZEczdGOWhGOWJieWwzeXlWQTdpVTJQRWRRcUNLcVk5MmxIUC1CYnd4X3p5bnhWZEFYUkFtLTlDMU9zWGRVYmtyek13LS1hUXN4ZGVHbHNPb3VzYW9XSHBWTnA0Y2FaTXkxeGp6bW1QZkpMTlBfSUVzWWt2UEtRZ3dEc1BLM0hSUWNiVFA4N21zdlItMmpuWTN2ZFdKWjgxeXo5cDNuamJ2OEl0STRnYlgyR19qWDNPTFhjVEY3TE5yT2FFejVPVFJXbV9rZ0R6cnFOazF0TXYtSjBhR1h3WnBJWkRsdUl4Q0J4LUZlU0FfSVg5WFN3b19pMW9tdi1uNnBpWlJGNVNhNkpCemo0UFlIZHU4WkVKSUd4Tg?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798373148,
-"title": "The Week Ahead: Fed December Minutes Due, Tesla Deliveries Poised for Record as US Stocks Wrap Up Year",
-"src": "TradingKey",
-"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT0RSbUtmZTN4al9JdEdIYS1QakxlNVVqck41TnJEMjBkSDMyQm5kcmhPc3g0ck5jU1RyLWo5Tm1PODBwYmVFTF9BME1yQTRZb1k3ZnVlUnZlSGpsRW9IMnR5akd2TGNVVWpHMzJ3dFRjWV82LTBuM3NyOGZKcHB6cTlrVHVaQjJXdW9NQnA5cTFoVkJfbkxocFJURm5Id2p2bkdTWUppSk5wVlM4anFqRG4zSjZDdnoyNXNBVE9obmlldnc2X1NYSWFJdG1KTHozWlExQi1QQXdxa1lKNzZNRmdxY3pSdw?oc=5",
-"tags": [
-"Fed"
 ]
 }
 ]
