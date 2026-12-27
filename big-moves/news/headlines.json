@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-27T20:23:25+00:00",
+"updated": "2026-12-27T20:58:10+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798404283,
+"title": "US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost?",
+"src": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5",
+"tags": [
+"Fed"
+]
+},
 {
 "usd": false,
 "t": 1798401864,
@@ -56,6 +66,14 @@
 },
 {
 "usd": false,
+"t": 1798398450,
+"title": "97 Hilarious Memes From 2026 That Are Still Funny No Matter How Many Times You See Them",
+"src": "Bored Panda",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5malFwT2NSODVzSEdMX2tLTFdCSmVlYlRLLVU4b2NtX1YwMEEySGl2aVB0ZzRVakdmbWVQSDBUX3FfU1JHdlRFSTFON3BLZE50TEp6cjdoSExibE5MNUE?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798398420,
 "title": "Retirees Can Buy a Paycheck for Life With an Annuity but There’s an Important Trade-Off",
 "src": "24/7 Wall St.",
@@ -71,12 +89,44 @@
 "tags": []
 },
 {
+"usd": true,
+"t": 1798398217,
+"title": "Policy rate cut premature with inflation near 8%: Ahsan Mansur",
+"src": "The Business Standard",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzFxODdtMkltQzViQWRPRnRfcFJ3WTlWcUhDdndpTFA0aEdoV2R0ajNFdU5ObUU1TXN2SGoxdDM0aTRFemlkVHJfdnJtd0xRMEJkd2JITTg1Tk1hQ1ZpNHNHVUVEUHYwQjRrRUY1QWFUckdLSzFKZk92dk56d0JDdG9PM2g3X19IcktWUV91WkdZNG5LcWhiTDZkcw?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
+},
+{
 "usd": false,
 "t": 1798397580,
 "title": "Five Paths to $3,000 a Month in Retirement Income and the Upfront Cost of Each",
 "src": "24/7 Wall St.",
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazR6T05BMUVMRE9vSDVlYW9FU2wzTUVyVC1nTWtxc3V0TDBfOUJkcDFxMkRzNThXQU1WazMwSTIzd1p1YmtkcnNIVklfVGF6UE82Sy1BMThXR3MtWFNFQzhsU19JWk5ISWdTd0VNUnhHeVhYNHBkYXo5VzF5N2hrdVhCQnFaS2F5QzdfZ1NoUnhSbkI3U1NUTlpaMWNQWW9RWVBkMGpnaWhLX1kxQTZfbDJ6RTdHak05dGlWRTZsNmpxOUhzcXc?oc=5",
 "tags": []
+},
+{
+"usd": false,
+"t": 1798397506,
+"title": "Insurance Broker Marsh Meets US Officials on Restoring Gulf Maritime Trade Amid Iran War",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHkxODZ1NXE5djdpVHpXTk1wN21Fa2RHQmxYOTVWaXFPZWhWbGhoYzNXc1BZeDBRX3lyWHJBWjFkMjlaT3ZMN29KcWQ4QVdyTXVhOVZEWmtyTExycFNoOUJNZDRwSXRUTUJzQ0oxMWdGb0VYS0lsbWoxeVFUc2RWeHN0azNRdmdCN2VNcU1ydk5QdVQwRzJlR0FuMms1UzMzOHhlQ3haWXRya3RkenBtam5OVXpYdGxqVXUw?oc=5",
+"tags": [
+"Geopolitics"
+]
+},
+{
+"usd": true,
+"t": 1798397473,
+"title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+"tags": [
+"Oil",
+"Geopolitics"
+]
 },
 {
 "usd": false,
@@ -119,20 +169,13 @@
 ]
 },
 {
-"usd": false,
-"t": 1798392916,
-"title": "Invest long term in equities; let specialists do the job: Anand Rathi",
-"src": "Business Standard",
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMmJteXZGX1FUQlFxdzBPcG9rdThTZWZiaktJVENaQ1pFN3I0dTB2TWFiOElpcEdSZEozSGRJd2U1OER5NEZoNEdRM0R0cWE0dW13UVExVVAxZ3BYd0RxZXdyTEQySWR1bWRnQVVoMHFESUo4VlAzanhNM0xrREhzOGRtcTdqSFJpWl9DeTU0OFhTU2N3QVVFLVl4T3JfRHRRcVRuUHYwU2V2WWRxblN6dmJOT3NlbXE1bC1tdjhRYU5VSk50bzhNaHpsSVdZaUJEcW9IbC1nb9IB3AFBVV95cUxOUEVCU2xKRVgtWURHYzJlNjJkRXNZV09lcTFBM2c3WEFYTkhRVUFWM2p1aEJ1Qk83YTJrY19SWVhydk9sN2xYd0wtVzlpZnA1MG5udnNRYzJ5S1hyR2dLd1V6SFRXckZucFpTWTA0S1B4UHJtV0U2NTBlWmwwNE02cFFKOGNvdmRobzdZTTA4UDdBNlZfTWwxbmZJT2hOSXFiNmM3QnYtOHJZb0FEcmUxSTJmZFVCZ21PVURob1dERTU0enZCX0FNQVpOR2hKV3Z3OTZ0S1dENFhjSnJv?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798392035,
-"title": "Gold Forecast: Worst Year Since 2013, Banks Eye 2027 Rebound",
-"src": "Gold Eagle",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmtLZWVEZnFxcFNXZUE0VzRrQmtISnFPOW1MWGdKTlFkUk5jbzBRbTIzNm93S3h0WklxQk11TTJydHg0NExJU2czUGRNSDAyd0h1ZjhwWnRRbnJJTGxDNmR0S3JrUTdtc2xINExXYXlIZXFCTlBWcHVPanNtWTdjRXY1UTZCY1NQYklqSENCWWo?oc=5",
+"usd": true,
+"t": 1798394429,
+"title": "Gold Bears May Be Running Out of Road Ahead of US PCE",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
 "tags": [
+"Inflation",
 "Gold price"
 ]
 },
@@ -168,16 +211,6 @@
 },
 {
 "usd": true,
-"t": 1798391640,
-"title": "Investors Target Double Digit Yields as 2027 Approaches",
-"src": "Demokratis.co.id",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ydzR4ZXFsc2ROVURSZE0wVHZQR2k1eVB1bFowUGhERFlBbTIzZlg5R2JtcEhSUnNaTjhDUl94NEFzYVVaLTliZmRxM0FZTU9aTzJWVEtsdTY0bC1CZFFBNDJkLU5XNDFkYmJXcHdGSXlpZUpCXzBnNg?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798391067,
 "title": "November’s modest jobs growth in Wisconsin overshadowed by inflation, consumer pessimism",
 "src": "VernonReporter",
@@ -205,6 +238,17 @@
 "tags": [
 "Dollar",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798385561,
+"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+"src": "WRAL",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+"tags": [
+"Fed",
+"Inflation"
 ]
 },
 {
@@ -268,16 +312,6 @@
 "tags": [
 "Dollar",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798375701,
-"title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run",
-"src": "www.stonex.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDAtMndvSkVBNk1TcUQta1FiZ0luQUpLOWwtLUhEbmpvd3Z4UE11NmtCZ2NZY1VVQktkUmRKT1FkT0tfeVVWbUNSQ1JzQnF2bGVyZWtPdkNVU2hJV3N4dVBfbnZYOC1EeGxmZWloajlPcWlWZlRHdGNuZ3ZjOXlfbkhGQi1nMzkzd2htdkRxRzB2NUVxNHc2NDQzeUdMcXBPdGl6SjBmcWFxS1U?oc=5",
-"tags": [
-"Dollar"
 ]
 },
 {
@@ -360,38 +394,6 @@
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODIzOTVyVjZTQWNYVE9PZkUwZFRJMHVrTnVaWFlPLWR1NGNmQ19MWl8zWnZwZ3JKQWhNVFhFTXhEb1UxU3NzM0JXSmtabFNDeHFrQ2NNeERZbUpYNmV1LWo2TkN1RmVLS2d1NWozX0xmTVdvRFlVLUtfN1c2RkhLRWxRaVFmSzRXckxydlVjY09LNTdhbUhNS3RtME95clYwSlRSRVFGd2ZZaG1xTjRuNkZ3MS1QRGFHZVRGejFlQzdkOThIZU9weGtNaE50UFRGRjdQZQ?oc=5",
 "tags": [
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798361880,
-"title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-"src": "The Business Times",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798360854,
-"title": "What the Dollar Index Is, and How a Stronger US Dollar Reaches Pakistan Through Oil, Loans and Money Sent Home",
-"src": "UrduPoint",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzNsVERCNi1uY2tGOEg1LVlBUVlpcmhlTWhKaE9fRGtudUY0OG1wRnFNdjZIWV83Q2g4MTkySVZlU05MLTA4S2VwWElHcTZIY1U4MEhZdFlfQ1BEQnhLRUJnSXdCN2I2RXFJQjA1bVZicDBxVGZBeUV6eU1UVTcwQ0FZMXI4NlNNMFNqZlNmZlhwTlVJY2djMXd4bDlSeFRLQ0JLQVNWMGtFY0F5UTljZDhCbXlndw?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798358893,
-"title": "Gold Price Forecast: XAU/USD Holds $3,598 Pivot Ahead of Fed Minutes",
-"src": "FXLeaders",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXU2aVVDTkRuVkRtT1ZDaHRJMncxbFRzRWtjekk0LWxTNVJDTml3QkRWaXZiSm9uRmhmejhWMkFOM0pZN0R6d1NYTjZlbW5kY2RncS1UWl9rWEF4cWozei1FUTdLemZCbWlmMFhuQ0pDWXM1eDBsVGhyd1hQQ0JRaFFVbnNCUE9odnRpaEVTTGdfNktNeDlkYmpBV2wzdzhUQlVoX3dXdVR3ZEl6?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 }
 ]
