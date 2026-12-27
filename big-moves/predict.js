@@ -1,61 +1,138 @@
-// The Prediction page: the live gold chart with our buy and sell signals, and nothing else. All rules are in fakeout.js.
+// The Prediction page: which side it is right now, then the charts from big to small, and a 5 minute chart with every step.
+// All rules are in fakeout.js. This file only draws and explains them.
 (function () {
   const E = window.GoldEngine, F = window.GoldFakeout, $ = (id) => document.getElementById(id), tz = window.GM_TZ; // zone.js
-  const UP = '#0c7a3d', DN = '#c81e1e', INK = '#0b1b33', BLUE = '#1553e0', DAY = 86400, nowS = () => Date.now() / 1000;
-  const M = (x) => '$' + x.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), word = (d) => (d > 0 ? 'up' : d < 0 ? 'down' : 'not clear');
+  const UP = '#0c7a3d', DN = '#c81e1e', INK = '#0b1b33', BLUE = '#1553e0', GREY = '#53617a', DAY = 86400, nowS = () => Date.now() / 1000, small = () => innerWidth < 760;
+  const M = (x) => '$' + x.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), word = (d) => (d > 0 ? 'up' : d < 0 ? 'down' : 'not clear'), html = (id, x) => { if ($(id).innerHTML !== x) $(id).innerHTML = x; };
   const at = (t) => { const d = new Date(t * 1000), o = { timeZone: tz }, same = d.toLocaleDateString('en-US', o) === new Date().toLocaleDateString('en-US', o); return d.toLocaleString('en-US', { ...o, hour: 'numeric', minute: '2-digit', ...(same ? {} : { weekday: 'short', month: 'short', day: 'numeric' }) }); };
-  const C = window.GoldChart($('chart'), () => tz, true), feed = window.GoldFeed(onFeed, 60);
-  let tf = 300, R = null, calls = [], key = '', view = [], sel = -1, lastBar = 0; // sel: the signal in view, -1 is now
+  // The five charts and the main one. n: candles in view, on a computer and on a phone
+  const P = { main: { sec: 900, n: [130, 50] }, d1: { sec: DAY, n: [70, 40] }, h4: { sec: 14400, n: [80, 42] }, h1: { sec: 3600, n: [80, 42] }, m15: { sec: 900, n: [90, 44] }, m5: { sec: 300, n: [110, 52] } };
+  for (const k in P) P[k].C = window.GoldChart($('c-' + k), () => tz, true);
+  const vol = P.m5.C.chart.addSeries(window.LightweightCharts.HistogramSeries, { priceFormat: { type: 'volume' }, priceLineVisible: false, lastValueVisible: false }, 1);
+  { const p = P.m5.C.chart.panes(); p[0].setStretchFactor(5); p[1].setStretchFactor(1); }
+  const feed = window.GoldFeed(onFeed, 200); let R = null, calls = [], X = null, key = '', sel = -1, big = [], fixed = [], lim = null, lastBook = 0; // sel: the past signal in view, -1 is now
 
-  // The last candle can still be open. It may end a trade, but it never starts one
-  function work() {
-    const B = feed.m5, z = B[B.length - 1], open = z.t + 300 > nowS(), shut = open ? B.slice(0, -1) : B;
-    R = F.read(shut, feed.h1, open ? z : null);
-    calls = R.calls.filter((c) => c.t > B[0].t + 3 * DAY); // the levels need a few days of candles before they are complete
-    if (R.open && !calls.includes(R.open)) calls.push(R.open);
+  // ---------- what is true now ----------
+  function work() { // the candle still open may end a trade, but it never starts one
+    const B = feed.m5, z = B[B.length - 1], run = z.t + 300 > nowS(), shut = run ? B.slice(0, -1) : B;
+    R = F.read(shut, feed.h1, run ? z : null); calls = R.calls.filter((c) => c.t > B[0].t + 3 * DAY || c === R.open); // the levels need a few days of candles before they are complete
+    const H = E.hours(B, feed.h1, nowS() + 3600), done = H.filter((b) => b.t + 3600 <= nowS()), D = []; let x = null;
+    for (const b of H) { const t = E.goldDay(b.t) * DAY + DAY / 2; if (x && x.t === t) { x.h = Math.max(x.h, b.h); x.l = Math.min(x.l, b.l); x.c = b.c; } else D.push(x = { t, o: b.o, h: b.h, l: b.l, c: b.c }); }
+    const full = E.isOpen(nowS()) ? D.slice(0, -1) : D, T = { d1: F.trend(full, DAY), h4: F.trend(F.group(done, 14400), 14400), h1: F.trend(done, 3600) };
+    const c = z.c, o = R.open, side = o ? o.side : R.h1 === R.h4 ? R.h1 : 0, L = R.levels, avg = shut.slice(-20).reduce((s, b) => s + (b.h - b.l) / 20, 0);
+    const lo = L.filter((l) => l.s < 0 && (l.broken || l.p < c)).sort((a, b) => b.p - a.p)[0], hi = L.filter((l) => l.s > 0 && (l.broken || l.p > c)).sort((a, b) => a.p - b.p)[0];
+    const own = o ? { p: o.level, b: o.body, s: -o.side, t: o.born, broken: false } : side > 0 ? lo : side < 0 ? hi : null; // the level our side waits for
+    const near = !!own && !o && (side > 0 ? c - own.b : own.b - c) <= 2 * avg, fresh = !!o && nowS() - o.t < 600 && (c - o.entry) * side < 0.3 * o.risk;
+    X = { H, D, T, c, o, side, avg, own, sup: o && side > 0 ? own : lo, res: o && side < 0 ? own : hi, near, fresh, open: E.isOpen(nowS()), day: T.d1(Infinity) };
   }
-  const near = () => { // the closest level on each side of price that is still waiting
-    const c = feed.m5[feed.m5.length - 1].c, L = R.levels; return [L.filter((x) => x.s < 0 && (x.broken || x.p < c)).sort((a, b) => b.p - a.p)[0], L.filter((x) => x.s > 0 && (x.broken || x.p > c)).sort((a, b) => a.p - b.p)[0]];
-  };
+  const news = () => big.find((t) => t > nowS() - 900 && t < nowS() + 3600);
 
+  // ---------- the words ----------
   function head() {
-    const n = nowS(), open = E.isOpen(n), ok = open && feed.ok && feed.fresh(); $('live').className = 'live' + (ok ? ' on' : ''); $('live').lastElementChild.textContent = !open ? 'Market closed' : ok ? 'Live' : 'Connecting';
-    if (!R) return; const z = R.open, c = feed.m5[feed.m5.length - 1].c, d = R.h1 === R.h4 ? R.h1 : 0, [lo, hi] = near(), l = d > 0 ? lo : hi, act = d > 0 ? 'buy' : 'sell';
-    $('h').textContent = z ? `${z.side > 0 ? 'Buy' : 'Sell'} since ${at(z.t)}` : !open ? 'Gold is closed' : d ? `Wait to ${act}` : 'No trade now';
-    const plan = !d ? `The 1 hour trend is <b>${word(R.h1)}</b> and the 4 hour trend is <b>${word(R.h4)}</b>. Both must point the same way.`
-      : `The 1 hour and 4 hour trends are <b>${word(d)}</b>, so only a ${act} counts. ${!l ? `No ${d > 0 ? 'support' : 'resistance'} is close yet.` : l.broken ? `Price broke <b>${M(l.p)}</b>. If a strong ${d > 0 ? 'green' : 'red'} 5m candle closes back ${d > 0 ? 'above' : 'below'} it soon, it is a ${act}.` : `Price must go ${d > 0 ? 'below' : 'above'} <b>${M(l.p)}</b>, then a strong ${d > 0 ? 'green' : 'red'} 5m candle must close back ${d > 0 ? 'above' : 'below'} it.`}`;
-    $('s').innerHTML = z ? `Entry <b>${M(z.entry)}</b>, stop <b>${M(z.stop)}</b>, target <b>${M(z.target)}</b>. Gold is ${M(c)} now.` : `${plan} Gold ${open ? 'is' : 'closed at'} ${M(c)}${open ? ' now' : ''}.`;
-    if (feed.source === 'backup') $('s').innerHTML += ' <b>The main price feed is not answering.</b> These are prices of a gold token, which can sit $20 or more away from your broker.';
+    const n = nowS(), open = E.isOpen(n), ok = open && feed.ok && feed.fresh(); $('live').className = 'live' + (ok ? ' on' : ''); $('live').lastElementChild.textContent = !open ? 'Market closed' : ok ? 'Live' : 'Connecting'; if (!X) return;
+    const { side: d, o, own, c, near, fresh } = X, buy = d > 0, name = buy ? 'buy' : 'sell', zone = buy ? 'support' : 'resistance', past = buy ? 'below' : 'above', home = buy ? 'above' : 'below', color = buy ? 'green' : 'red';
+    // full color only when there is something to do
+    $('now').className = 'now' + (d ? ' ' + name : '') + (d && open && fresh && !news() ? ' hot' : ''); $('h').textContent = d ? (buy ? 'Buy side' : 'Sell side') : 'No side';
+    $('act').textContent = !open ? 'Gold is closed' : !d ? 'Wait' : news() ? 'Wait, big news' : o ? (fresh ? `${buy ? 'Buy' : 'Sell'} now` : 'Running, do not enter late') : own && own.broken ? 'Get ready' : `Wait, do not ${name} yet`;
+    let t = !d ? `The 4 hour is <b>${word(R.h4)}</b> and the 1 hour is <b>${word(R.h1)}</b>. When they do not agree, there is no trade.`
+      : o ? `The break of ${zone} failed at ${at(o.t)}. Entry <b>${M(o.entry)}</b>, stop <b>${M(o.stop)}</b>, target <b>${M(o.target)}</b>.`
+      : !own ? `The market is ${word(d)}, but there is no ${zone} close to price yet.`
+      : own.broken ? `Price broke ${zone} at <b>${M(own.p)}</b>. If a strong ${color} 5 minute candle closes back ${home} it, that is the ${name}.`
+      : `The market is ${word(d)}. ${near ? `Price is at ${zone}.` : `Price is ${M(Math.abs(c - own.p))} away from ${zone}.`} It must go ${past} <b>${M(own.p)}</b> first, then a strong ${color} 5 minute candle must close back ${home} it.`;
+    t += ` Gold ${open ? 'is' : 'closed at'} <b>${M(c)}</b>${open ? ' now' : ''}.`; if (news()) t += ` <b>Big US news at ${at(news())}. Stay out until it is over.</b>`;
+    if (feed.source === 'backup') t += ' <b>The main price feed is not answering.</b> These are prices of a gold token, which can sit $20 or more away from your broker.'; html('s', t);
+
+    const says = (k, T) => { const v = T(Infinity), b = v > 0 ? T.lo : T.hi; return `<b>${v > 0 ? 'Going up.' : v < 0 ? 'Going down.' : 'Not clear.'}</b> ${v && b != null ? `It turns ${v > 0 ? 'down' : 'up'} if a candle closes ${v > 0 ? 'below' : 'above'} ${M(b)}.` : ''}`; };
+    html('t-d1', says('d1', X.T.d1) + (d && X.day && X.day !== d ? ` It is against the ${name}, so be careful.` : ' It is the background only. The signal does not need it.')); html('t-h4', says('h4', X.T.h4)); html('t-h1', says('h1', X.T.h1) + (R.h1 === R.h4 ? ' Same as the 4 hour.' : ' Not the same as the 4 hour, so no trade.'));
+    html('t-m15', !d ? 'Support is where price turned up before. Resistance is where it turned down.' : own ? `<b>${buy ? 'Support' : 'Resistance'} is ${M(Math.min(own.p, own.b))} to ${M(Math.max(own.p, own.b))}.</b> Price turned ${buy ? 'up' : 'down'} there before.${near || o || own.broken ? '' : ' We wait for price to come to it.'}` : `No ${zone} close to price yet.`);
+    list();
+  }
+  function list() { // the steps of one side, in the order a trader looks
+    const z = calls[sel], { near, c } = X, o = z || X.o, d = z ? z.side : X.side, own = o ? { p: o.level } : X.own; if (!d) { $('lt').textContent = 'No side right now'; html('list', `<li class="n"><i>✕</i><div><b>4 hour and 1 hour do not agree</b><span>4 hour is ${word(R.h4)}, 1 hour is ${word(R.h1)}. Wait until both point the same way. Then the steps of that side come here.</span></div></li>`); return; }
+    const buy = d > 0, N = buy ? 'buy' : 'sell', zone = buy ? 'support' : 'resistance', past = buy ? 'below' : 'above', home = buy ? 'above' : 'below', broke = !!o || !!(own && own.broken), Q = o ? F.parts(feed.m5.filter((b) => b.t + 300 <= nowS()), o) : [], nw = news(); let now = false;
+    const st = (ok) => (ok ? 'y' : now ? '' : ((now = true), 'w')), part = (n) => { const q = Q.find((x) => x.n === n); return `${n}%${q ? ` at ${M(q.p)}` : ''}`; };
+    const L = [['y', `4 hour and 1 hour ${z ? 'were' : 'are'} ${word(d)}`, `So we think ${N} only.`],
+      ...(z ? [] : [[nw ? 'n' : 'y', nw ? 'Big US news is close' : 'No big US news in the next hour', nw ? `It comes at ${at(nw)}. Do not enter.` : 'The signal does not read news, so check this yourself too.']]),
+      [st(o || broke || near), `Price comes to ${zone}`, own ? `${buy ? 'Support' : 'Resistance'} is ${M(own.p)}. ${o || broke || near ? 'Price reached it.' : `Price is still ${M(Math.abs(c - own.p))} away.`}` : 'There is no level close yet.'],
+      [st(broke), `Price breaks ${past} it`, buy ? 'People get scared and sell. Do not sell with them, and do not buy yet.' : 'People get greedy and buy. Do not buy with them, and do not sell yet.'],
+      [st(o), 'The break fails', o ? `A strong ${buy ? 'green' : 'red'} candle closed back at ${M(o.entry)}.` : `A strong ${buy ? 'green' : 'red'} 5 minute candle must close back ${home} it within 30 minutes.`],
+      [st(o && Q.length === 3), `${buy ? 'Buy' : 'Sell'} in 3 parts`, `${part(30)}, then ${part(50)}, then ${part(20)}. The first goes at the close back, the second when price moves on, the third on a small step back. Only the first price was tested.`],
+      [st(o), 'Stop and target', o ? `Stop ${M(o.stop)}, target ${M(o.target)}. Risk 1% or less on all three parts together.` : `Stop just ${past} the end of the break. Target is 2 times the risk.`],
+      ['n', `No ${N}`, `If candles keep closing ${past} ${own ? M(own.p) : zone}, the break is real. Also not in the middle, and not late.`]];
+    $('lt').textContent = `${z ? 'Past signal: ' : ''}${buy ? 'Buy' : 'Sell'} side, step by step`; html('list', L.map(([k, b, x], i) => `<li class="${k}"><i>${k === 'y' ? '✓' : k === 'n' ? '✕' : i + 1}</i><div><b>${b}</b><span>${x}</span></div></li>`).join(''));
   }
 
-  function draw(fit) {
-    const B = tf === 300 ? feed.m5 : tf === 3600 ? E.hours(feed.m5, feed.h1, nowS() + 3600) : E.resample(feed.m5, tf), end = B[B.length - 1].t, fut = []; for (let i = 1; i <= 12; i++) fut.push(end + i * tf);
-    view = B.map((b) => b.t); C.data(B, fut, tf); const S = [], z = R.open;
-    for (const c of calls) {
-      const t1 = c.end || fut[fut.length - 1], good = c.r > 0; S.push({ k: 'zone', back: 1, lo: Math.min(c.entry, c.target), hi: Math.max(c.entry, c.target), t: c.bar, t1, color: '#1f9d69' }, { k: 'zone', back: 1, lo: Math.min(c.entry, c.stop), hi: Math.max(c.entry, c.stop), t: c.bar, t1, color: '#e0454a' });
-      const b = B[Math.max(0, view.findIndex((t) => t + tf > c.bar))]; S.push({ k: 'mark', t: c.bar, p: c.side > 0 ? b.l : b.h, up: c.side > 0, big: 1, clip: 1, color: c.side > 0 ? UP : DN, text: `${c.side > 0 ? 'BUY' : 'SELL'}${c.r == null ? '' : good ? ', won' : ', lost'}` });
+  // ---------- the charts ----------
+  const barsOf = (k) => (k === 'd1' ? X.D : P[k].sec === 300 ? feed.m5 : P[k].sec === 900 ? E.resample(feed.m5, 900) : P[k].sec === 3600 ? X.H : F.group(X.H, 14400));
+  const box = (l, sup) => ({ k: 'zone', back: 1, line: 1, lo: Math.min(l.p, l.b), hi: Math.max(l.p, l.b), t: l.t, color: sup ? UP : DN, right: 1, text: `${sup ? 'Support' : 'Resistance'} zone ${M(l.p)}` });
+  const here = (B, up = true) => ({ k: 'mark', plain: 1, up, clip: 1, t: B[B.length - 1].t, p: up ? B[B.length - 1].l : B[B.length - 1].h, color: INK, text: 'Price is here' });
+  const barAt = (B, t, sec) => B.find((b) => b.t + sec > t) || B[B.length - 1];
+  function steps(B, sec) { // one line through the tops and bottoms, so higher or lower is easy to see
+    const W = F.swings(B, sec, 2), Z = []; for (const w of W.sort((a, b) => a.t - b.t)) { const q = Z[Z.length - 1]; if (q && q.s === w.s) { if ((w.p - q.p) * w.s > 0) Z[Z.length - 1] = w; } else Z.push(w); }
+    return Z.slice(1).map((w, i) => ({ k: 'seg', t0: Z[i].t, p0: Z[i].p, t1: w.t, p1: w.p, color: BLUE, w: 2 }));
+  }
+  const trade = (z) => [['Entry', z.entry, INK], ['Stop', z.stop, DN], ['Target', z.target, UP]].map(([n, p, color]) => ({ k: 'line', p, t: z.bar, color, w: 2, right: 1, text: `${n} ${M(p)}` }));
+  const area = (z, t1) => [{ k: 'zone', back: 1, lo: Math.min(z.entry, z.target), hi: Math.max(z.entry, z.target), t: z.bar, t1, color: '#1f9d69' }, { k: 'zone', back: 1, lo: Math.min(z.entry, z.stop), hi: Math.max(z.entry, z.stop), t: z.bar, t1, color: '#e0454a' }];
+  const arrow = (z, B, sec) => { const b = barAt(B, z.bar, sec); return { k: 'mark', t: z.bar, p: z.side > 0 ? b.l : b.h, up: z.side > 0, big: 1, clip: 1, color: z.side > 0 ? UP : DN, text: `${z.side > 0 ? 'BUY' : 'SELL'}${z.r == null ? '' : z.r > 0 ? ', won' : ', lost'}` }; };
+
+  function put(k, fit) {
+    const p = P[k], B = barsOf(k), sec = p.sec, end = B[B.length - 1].t, fut = []; for (let i = 1; i <= (small() ? 14 : k === 'm5' ? 24 : 16); i++) fut.push(end + i * sec);
+    const v = p.C.chart.timeScale().getVisibleLogicalRange(), add = p.end && end > p.end ? Math.round((end - p.end) / sec) : 0; p.C.data(B, fut, sec); p.end = end; p.B = B; const t1 = fut[fut.length - 1], S = []; let L = null;
+    const zones = () => [X.sup && box(X.sup, true), X.res && box(X.res, false)].filter(Boolean);
+    if (k === 'd1' || k === 'h4' || k === 'h1') { const T = X.T[k], v = T(Infinity), b = v > 0 ? T.lo : T.hi; S.push(...steps(B, sec)); if (v && b != null) S.push({ k: 'line', p: b, color: GREY, w: 2, dash: [6, 4], right: 1, text: `Turns ${v > 0 ? 'down below' : 'up above'} ${M(b)}` }); }
+    else if (k === 'm15') S.push(...zones(), here(B));
+    else if (k === 'main') { for (const z of calls) S.push(...area(z, z.end || t1), arrow(z, B, sec)); if (X.o) { S.push(...trade(X.o)); L = [Math.min(X.o.stop, X.o.target), Math.max(X.o.stop, X.o.target)]; } else S.push(...zones()); }
+    else { const M5 = five(B, t1); S.push(...M5.S); L = M5.L; fixed = S; lim = L; volume(B); }
+    if (k === 'm5') flow(true); else p.C.shapes(S, L); const n = p.n[small() ? 1 : 0];
+    if (fit || !v) { if (k === 'm5' && sel >= 0) { const i = B.findIndex((b) => b.t === calls[sel].bar); p.C.chart.timeScale().setVisibleLogicalRange({ from: i - n * 0.5, to: i + n * 0.5 }); } else p.C.zoom(n); }
+    else { const j = add < 3 && !(k === 'm5' && sel >= 0) ? add : 0; p.C.chart.timeScale().setVisibleLogicalRange({ from: v.from + j, to: v.to + j }); }
+  }
+  function five(B, t1) { // everything on the 5 minute chart
+    const old = sel >= 0 ? calls[sel] : null, z = old || X.o, last = z || calls[calls.length - 1], S = []; let L = null;
+    if (last && !z) S.push(...area(last, last.end || t1), arrow(last, B, 300)); if (z) { // the story of one signal: the fake break, the close back, the three parts
+      const buy = last.side > 0, i = B.findIndex((b) => b.t === last.from), j = B.findIndex((b) => b.t === last.bar), W = B.slice(i, j + 1), x = W.find((b) => (buy ? b.l : b.h) === last.end0) || B[i];
+      S.push(...area(last, last.end || t1), arrow(last, B, 300)); S.push({ k: 'mark', plain: 1, clip: 1, up: buy, t: x.t, p: buy ? x.l - X.avg * 1.6 : x.h + X.avg * 1.6, color: INK, text: x.t === last.bar ? 'Break failed, closed back' : 'Break failed' });
+      F.parts(B.filter((b) => b.t + 300 <= nowS()), last).forEach((q) => { const b = barAt(B, q.t, 300); S.push({ k: 'mark', clip: 1, up: !buy, t: q.t, p: buy ? b.h : b.l, color: INK, text: `${q.n}%` }); });
     }
-    let lim = null;
-    if (z) { S.push({ k: 'line', p: z.entry, t: z.bar, color: INK, w: 2, right: 1, text: `Entry ${M(z.entry)}` }, { k: 'line', p: z.stop, t: z.bar, color: DN, w: 2, right: 1, text: `Stop ${M(z.stop)}` }, { k: 'line', p: z.target, t: z.bar, color: UP, w: 2, right: 1, text: `Target ${M(z.target)}` }); if (sel < 0) lim = [Math.min(z.stop, z.target), Math.max(z.stop, z.target)]; }
-    else near().forEach((l, i) => l && S.push({ k: 'line', p: l.p, t: l.t, color: BLUE, w: 2, dash: [6, 4], right: 1, text: `${i ? 'Resistance' : 'Support'} ${M(l.p)}` }));
-    C.shapes(S, lim); if (fit) go(); buttons();
+    if (z) {
+      const l = { p: z.level, b: z.body, t: z.born }; S.push(box(l, z.side > 0), ...trade(z)); L = [Math.min(z.stop, z.target), Math.max(z.stop, z.target)]; if (!old) S.push(here(B, z.side > 0)); return { S, L };
+    }
+    const l = X.own, close = (q) => q && Math.abs(q.p - X.c) < X.c * 0.011, buy = X.side > 0, all = [X.sup, X.res].filter(close); if (X.sup) S.push(box(X.sup, true)); if (X.res) S.push(box(X.res, false)); S.push(here(B, !(l && l.broken && buy)));
+    if (all.length) L = [Math.min(...all.map((q) => q.p)) - 5 * X.avg, Math.max(...all.map((q) => q.p)) + 3 * X.avg];
+    if (l) {
+      const e = l.p - X.side * 4 * X.avg; S.push({ k: 'zone', back: 1, lo: Math.min(l.p, e), hi: Math.max(l.p, e), t: l.t, color: GREY, text: `No ${buy ? 'buy' : 'sell'} if price stays ${buy ? 'below' : 'above'}` });
+      if (l.broken) { const W = B.filter((b) => b.t >= l.from), x = W.reduce((a, b) => ((buy ? b.l < a.l : b.h > a.h) ? b : a), W[0]); S.push({ k: 'mark', clip: 1, up: buy, t: x.t, p: buy ? x.l : x.h, color: INK, text: 'Fake break?' }); }
+      else if (close(l)) { const t = B[B.length - 1].t, h = l.p - X.side * 2 * X.avg; S.push({ k: 'arrow', dash: [5, 5], w: 2, color: buy ? UP : DN, pts: [[t, X.c], [t + 7 * 300, h], [t + 12 * 300, l.p + X.side * 3 * X.avg]] }); }
+    }
+    return { S, L };
   }
-  const buttons = () => { $('prev').disabled = !calls.length || sel === 0; $('next').disabled = sel < 0 || sel === calls.length - 1; $('now').disabled = sel < 0; };
-  function go() { // show the chosen signal in the middle, or the newest candles
-    const wide = innerWidth < 760 ? 48 : 120; if (sel < 0) return C.zoom(wide);
-    const i = view.findIndex((t) => t + tf > calls[sel].bar); C.chart.timeScale().setVisibleLogicalRange({ from: i - wide * 0.45, to: i + wide * 0.55 });
+  function volume(B) { const T = P.m5.C.candles.data(); vol.setData(B.map((b, i) => ({ time: T[i].time, value: b.v || 0, color: b.c >= b.o ? '#1f9d6999' : '#e0454a99' }))); }
+  function flow(force) { // waiting orders move all the time, so they are drawn on their own, at most once a second
+    if (!X || (!force && Date.now() - lastBook < 1000)) return; lastBook = Date.now(); const K = X.open && sel < 0 && feed.source === 'main' ? feed.book : null, S = fixed.slice(), B = feed.m5, b = B[B.length - 1], sz = (x) => Math.round(x).toLocaleString('en-US');
+    if (K && K.bids.length > 1) { const step = Math.abs(K.bids[0].p - K.bids[1].p) || 1; S.push({ k: 'bars', left: 1, width: small() ? 0.2 : 0.15, step, rows: [...K.bids.map((q) => ({ p: q.p, v: q.s, color: '#1f9d6988' })), ...K.asks.map((q) => ({ p: q.p, v: q.s, color: '#e0454a88' }))] }); }
+    P.m5.C.shapes(S, lim); const part = Math.max(60, nowS() - b.t) / 300, usual = B.slice(-49, -1).reduce((s, x) => s + x.v / 48, 0);
+    let t = !X.open ? '<b>Live volume and waiting orders</b> come back when gold opens.' : feed.source !== 'main' ? '<b>Waiting orders</b> are not shown, because the main feed is not answering.' : `<b>Live volume:</b> ${sz(b.v)} ounces in this candle so far${usual && part <= 1 ? `, ${b.v / part > 1.4 * usual ? 'faster than usual' : b.v / part < 0.6 * usual ? 'slower than usual' : 'about usual'}` : ''}. `;
+    if (K && K.bids.length) { const l = X.own, buy = X.side > 0, A = buy ? K.bids : K.asks, far = A[A.length - 1].p, a = l && Math.min(l.p, l.b) - 3, z = l && Math.max(l.p, l.b) + 3, sum = l ? A.filter((q) => q.p >= a && q.p <= z).reduce((s, q) => s + q.s, 0) : 0; t += '<b>Waiting orders</b> are the bars on the left, green to buy and red to sell.' + (!l || !X.side ? '' : (buy ? z < far : a > far) ? ` ${buy ? 'Support' : 'Resistance'} is too far to see its orders yet.` : ` Around ${buy ? 'support' : 'resistance'}: ${sz(sum)} ounces wait to ${buy ? 'buy' : 'sell'}.`); }
+    html('flow', t + ' The bars under the candles are volume.');
   }
+  function nav() {
+    $('prev').disabled = !calls.length || sel === 0; $('next').disabled = sel < 0 || sel === calls.length - 1; $('back').disabled = sel < 0; const z = calls[sel]; $('past').hidden = !z;
+    if (z) $('past').textContent = `A past signal, not now: ${z.side > 0 ? 'Buy' : 'Sell'} on ${new Date(z.t * 1000).toLocaleString('en-US', { timeZone: tz, month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}. ${z.r == null ? 'It is still running.' : z.r === F.SET.rr ? 'It reached the target.' : z.r === -1 ? 'It hit the stop.' : 'It was closed after a day.'}`;
+  }
+  const all = (fit) => { for (const k in P) put(k, fit); nav(); };
 
   function onFeed(kind) {
     if (kind === 'error' && !feed.ok) { $('msg').hidden = false; $('msg').textContent = 'The live price did not load. It tries again every minute.'; return; }
-    if (kind !== 'history' && kind !== 'tick') return head(); if (!feed.m5.length) return;
-    const z = feed.m5[feed.m5.length - 1], first = !R; work(); const k = JSON.stringify([z.t, feed.m5[0].t, feed.source, calls.map((c) => [c.t, c.r]), R.levels.length]); $('msg').hidden = true;
-    if (first || k !== key || kind === 'history') { const v = C.chart.timeScale().getVisibleLogicalRange(); key = k; if (sel >= calls.length) sel = -1; draw(first); if (!first && v) { const add = z.t > lastBar ? Math.round((z.t - lastBar) / tf) : 0; C.chart.timeScale().setVisibleLogicalRange(sel < 0 && add && add < 3 ? { from: v.from + add, to: v.to + add } : v); } lastBar = z.t; }
-    else if (tf === 300) C.tick(z); else { const s = Math.floor(z.t / tf) * tf, L = feed.m5.filter((b) => b.t >= s); C.tick({ t: s, o: L[0].o, h: Math.max(...L.map((b) => b.h)), l: Math.min(...L.map((b) => b.l)), c: z.c }); }
+    if (kind === 'book') return flow(); if (kind !== 'history' && kind !== 'tick') return head(); if (!feed.m5.length) return;
+    const z = feed.m5[feed.m5.length - 1], first = !R, at0 = sel >= 0 && calls[sel] ? calls[sel].t : 0; work(); sel = at0 ? calls.findIndex((c) => c.t === at0) : -1; $('msg').hidden = true;
+    const k = JSON.stringify([z.t, feed.m5[0].t, feed.source, calls.map((c) => [c.t, c.r]), X.side, X.own && [X.own.p, X.own.broken], X.near]);
+    if (first || k !== key || kind === 'history') { key = k; all(first); }
+    else { for (const n in P) { const L = barsOf(n); P[n].C.tick(L[L.length - 1]); } const T = P.m5.C.candles.data(), i = feed.m5.length - 1; if (T[i]) vol.update({ time: T[i].time, value: z.v || 0, color: z.c >= z.o ? '#1f9d6999' : '#e0454a99' }); flow(); }
     head();
   }
-  $('tf').onclick = (e) => { const b = e.target.closest('button'); if (!b || !R) return; tf = +b.dataset.k; for (const x of $('tf').children) x.setAttribute('aria-pressed', x === b); draw(true); };
-  const move = (i) => { sel = i; draw(true); };
-  $('prev').onclick = () => move(sel < 0 ? calls.length - 1 : sel - 1); $('next').onclick = () => move(sel + 1); $('now').onclick = () => move(-1);
+  $('tf').onclick = (e) => { const b = e.target.closest('button'); if (!b || !R) return; P.main.sec = +b.dataset.k; P.main.end = 0; for (const x of $('tf').children) x.setAttribute('aria-pressed', x === b); put('main', true); };
+  const move = (i) => { sel = i; put('m5', true); nav(); list(); };
+  $('prev').onclick = () => move(sel < 0 ? calls.length - 1 : sel - 1); $('next').onclick = () => move(sel + 1); $('back').onclick = () => move(-1);
+  const plan = () => fetch('news/week.json?t=' + Math.floor(nowS() / 600)).then((r) => r.json()).then((j) => { big = j.events.filter((x) => x.impact === 'High').map((x) => Date.parse(x.date) / 1000).sort((a, b) => a - b); head(); }).catch(() => {}); plan(); setInterval(plan, 600000);
   setInterval(head, 10000); head(); feed.start();
 })();

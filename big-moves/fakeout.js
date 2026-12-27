@@ -17,12 +17,12 @@
     for (const b of B) { const t = Math.floor(b.t / sec) * sec; if (x && x.t === t) { x.h = Math.max(x.h, b.h); x.l = Math.min(x.l, b.l); x.c = b.c; } else out.push(x = { t, o: b.o, h: b.h, l: b.l, c: b.c }); }
     return out;
   }
-  // at: when the swing is known, p: price, s: 1 a high, -1 a low
+  // at: when the swing is known, p: price, s: 1 a high, -1 a low, b: where the body of that candle ends, only to draw the zone
   function swings(B, sec, k) {
     const out = [];
     for (let i = k; i < B.length - k; i++) {
       let hi = true, lo = true; for (let j = i - k; j <= i + k; j++) { if (B[j].h > B[i].h) hi = false; if (B[j].l < B[i].l) lo = false; }
-      const at = B[i + k].t + sec; if (hi) out.push({ at, p: B[i].h, s: 1, t: B[i].t }); if (lo) out.push({ at, p: B[i].l, s: -1, t: B[i].t });
+      const at = B[i + k].t + sec; if (hi) out.push({ at, p: B[i].h, s: 1, t: B[i].t, b: Math.max(B[i].o, B[i].c) }); if (lo) out.push({ at, p: B[i].l, s: -1, t: B[i].t, b: Math.min(B[i].o, B[i].c) });
     }
     return out;
   }
@@ -33,7 +33,8 @@
       for (; j < W.length && W[j].at <= x.t; j++) if (W[j].s > 0) hi = W[j].p; else lo = W[j].p;
       if (hi != null && x.c > hi) d = 1; if (lo != null && x.c < lo) d = -1; T.push(x.t + sec); D.push(d);
     }
-    return (t) => { let a = 0, b = T.length; while (a < b) { const m = (a + b) >> 1; if (T[m] <= t) a = m + 1; else b = m; } return a ? D[a - 1] : 0; };
+    const f = (t) => { let a = 0, b = T.length; while (a < b) { const m = (a + b) >> 1; if (T[m] <= t) a = m + 1; else b = m; } return a ? D[a - 1] : 0; };
+    f.hi = hi; f.lo = lo; return f; // the last swings: a close past the other one turns the trend
   }
 
   // B: closed 5m candles. h1: older 1H candles, so the trends start earlier than B. run: the candle still open, it can only end a trade.
@@ -51,12 +52,19 @@
       }
       if (!hit || i <= busy || t1(t) !== -hit.s || t4(t) !== -hit.s) continue;
       let size = 0, end = hit.s > 0 ? -Infinity : Infinity; for (let j = i - 20; j < i; j++) size += (B[j].h - B[j].l) / 20; for (let j = hit.from; j <= i; j++) end = hit.s > 0 ? Math.max(end, B[j].h) : Math.min(end, B[j].l);
-      const side = -hit.s, stop = end - side * 0.1 * size, risk = Math.abs(b.c - stop), z = { t, bar: b.t, side, level: hit.p, entry: b.c, stop, target: b.c + side * SET.rr * risk, risk, r: null, end: null };
+      const side = -hit.s, stop = end - side * 0.1 * size, risk = Math.abs(b.c - stop), z = { t, bar: b.t, side, level: hit.p, body: hit.b, from: B[hit.from].t, end0: end, born: hit.t, entry: b.c, stop, target: b.c + side * SET.rr * risk, risk, r: null, end: null };
       let j = i + 1; for (; j < P.length && j <= i + SET.max; j++) { const x = P[j]; if (side > 0 ? x.l <= stop : x.h >= stop) z.r = -1; else if (side > 0 ? x.h >= z.target : x.l <= z.target) z.r = SET.rr; else if (j === i + SET.max && j < B.length) z.r = side * (x.c - b.c) / risk; if (z.r != null) break; }
       if (z.r == null) busy = Infinity; else { z.end = P[j].t; z.net = z.r - SET.cost / risk; busy = j; } calls.push(z);
     }
     const last = B[B.length - 1], t = last ? last.t + 300 : 0;
-    return { t, calls, open: calls.find((z) => z.r == null) || null, h1: t1(t), h4: t4(t), levels: act.filter((a) => !a.used).map((a) => ({ p: a.p, s: a.s, t: a.t, broken: a.from != null })) };
+    return { t, calls, open: calls.find((z) => z.r == null) || null, h1: t1(t), h4: t4(t), levels: act.filter((a) => !a.used).map((a) => ({ p: a.p, b: a.b, s: a.s, t: a.t, broken: a.from != null, from: a.from != null ? B[a.from].t : null, left: a.from != null ? SET.wait - (B.length - 1 - a.from) : null })) };
   }
-  return { SET, group, swings, trend, read };
+  // The three parts of the entry, 30%, 50% and 20%. He gives only the sizes. Where the second and third go is ours and was not in the test,
+  // which entered everything at the first price. 50%: a candle closes past the end of the signal candle. 20%: the first small step back after that.
+  function parts(B, z) {
+    const i = B.findIndex((b) => b.t === z.bar), out = [{ n: 30, t: z.bar, p: z.entry }]; if (i < 0) return out; const past = z.side > 0 ? B[i].h : B[i].l;
+    for (let j = i + 1; j < B.length && out.length < 3 && !(z.end && B[j].t >= z.end); j++) { const b = B[j]; if (out.length === 1 ? (b.c - past) * z.side > 0 : (b.c - b.o) * z.side < 0 && (b.c - z.entry) * z.side > 0) out.push({ n: out.length === 1 ? 50 : 20, t: b.t, p: b.c }); }
+    return out;
+  }
+  return { SET, group, swings, trend, read, parts };
 });
