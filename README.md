@@ -55,7 +55,9 @@ DATA ──▶ RESEARCH ──▶ BACKTEST ──▶ RISK ──▶ EXECUTION �
 | `big-moves/impact.js` | News impact: live dollar (euro, pound and yen from Kraken and Hyperliquid, weighted like the dollar index) against gold |
 | `big-moves/newscall.js` | The call before each US release: signs for and against gold, one answer, and what is learned after the result |
 | `scripts/update_newscalls.js` | Runs with the news refresh. Collects dated facts before each high-impact release, locks the call one hour before, reviews it after (`big-moves/news/news-calls.json`) |
-| `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: a side only when the Week, Day and 4H trend agree, the candles we imagined beside the real ones, and a summary of every 4 hours |
+| `big-moves/predict.html`, `predict.js`, `predict.css` | The Prediction page: only the live chart with our buy and sell signals. The page before 27 Dec 2026 is on the branch `backup/prediction-2026-12-27` |
+| `big-moves/fakeout.js` | The model behind those signals: a failed break of a 15m level, the 1H and 4H trend, a strong 5m close back, target twice the risk |
+| `research/day19_fakeout_test.js` | That model over one year: 341 trades, 38% won, +30.1R after costs, worst fall 38.3R. Not proven, it can be luck |
 | `big-moves/size.js` | Big or quiet: will the next 4 hours move more than usual? Says nothing about up or down |
 | `research/day16_move_size.py` | The fit and the yearly test behind it |
 | `big-moves/levels.js` | Price levels near gold and the chance to reach each one in the 4 hours |

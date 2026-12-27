@@ -3,63 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gold prediction against the market | Gold Hours</title>
-<meta name="description" content="The gold candles we imagined on the left, the real ones on the right, for any day. What we thought and what happened. For study only.">
-<meta property="og:title" content="Gold prediction against the market">
+<title>Gold buy and sell on the live map | Gold Hours</title>
+<meta name="description" content="Our buy and sell signals on the live gold chart: a failed break of a level, with the 1 hour and 4 hour trend. For study only.">
+<meta property="og:title" content="Gold buy and sell on the live map">
 <meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
 <meta name="theme-color" content="#f7bb0c">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=20261224p">
-<link rel="stylesheet" href="predict.css?v=20261225g">
+<link rel="stylesheet" href="home.css?v=20261225a">
+<link rel="stylesheet" href="predict.css?v=20261227a">
 </head>
 <body>
 <header class="hero slim"><div class="w">
   <nav><b>Gold Hours</b><a class="pr" href="predict.html" aria-current="page">Prediction</a><a class="pr" href="./#chart-now">Live map</a><a href="./#news">Today's news</a><a href="details.html">Research</a><label class="clk" id="clk"></label><span class="live" id="live"><i></i><span>Connecting</span></span></nav>
-  <div class="now"><h1 id="h">Our prediction</h1><p id="s">Loading the saved predictions.</p></div>
+  <div class="now" aria-live="polite"><h1 id="h">Reading the chart</h1><p id="s">Loading the live gold candles.</p></div>
 </div></header>
-<main class="w">
-<section id="eight"></section>
-<section>
-  <div class="bar">
-    <div class="days"><button id="prev" aria-label="Earlier">‹</button><label>From<input type="date" id="d0"></label><label>To<input type="date" id="d1"></label><button id="next" aria-label="Later">›</button></div>
-    <div class="seg" id="quick" role="group" aria-label="Quick dates"><button data-n="1">Latest day</button><button data-n="5">5 days</button><button data-n="22">1 month</button></div>
-    <div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="h1">1H</button><button data-k="m15">15m</button><button data-k="m5">5m</button></div>
-  </div>
-  <div class="chips" id="chips" role="group" aria-label="Period"></div>
-  <div class="two">
-    <figure><figcaption><b>What I imagined</b><span id="capL"></span></figcaption><div class="ch" id="left"><div class="lg" id="lgl"></div></div></figure>
-    <figure><figcaption><b>The market</b><span id="capR"></span></figcaption><div class="ch" id="right"><div class="lg" id="lgr"></div><div class="msg" id="msg">Loading.</div></div></figure>
-  </div>
-  <p class="key"><i class="k pale"></i>Imagined candles<i class="k solid"></i>Real candles<i class="k box"></i>Where price should stay<i class="k lvl"></i>Price level and the chance to reach it</p>
-</section>
-<section id="detail"></section>
-<section id="whole"></section>
-<section id="record"></section>
-<section class="how"><h2>How it thinks</h2>
-  <ol>
-    <li><b>It runs 8 checks.</b> At every 15 minute close, in the same order. It asks you nothing.</li>
-    <li><b>It says buy or sell only when all 8 are yes.</b> One no means no trade. The trend alone is shown small, because it is close to a coin toss.</li>
-    <li><b>It says big or quiet.</b> Gold's speed comes in waves. If the last hours and days were fast, the next 4 hours usually are too. This is our own idea, not Mayank's.</li>
-    <li><b>It watches price levels.</b> Yesterday, last week, Asia, the last 4 hours and round numbers, each with the chance to reach it.</li>
-    <li><b>It sets a range and saves it first.</b> How far gold usually goes at that hour, written to GitHub when the 4 hours begin. More than 10 minutes late does not count.</li>
-    <li><b>It changes when it is wrong.</b> If a 5m candle closes half the range against it, it says so and predicts again from that price. The wrong one stays in the score.</li>
-  </ol>
-  <p class="say2 mt">Checks 1 to 7 are Mayank's rules. Three parts are ours: the Week must agree too, the trap is a must, and check 8. Where he gave no number, such as the size of a zone or how a trend is measured, the number is ours. Imagined candles come from the earlier period that looked most alike and ended on that side.</p>
-</section>
+<main class="w wide">
+  <div class="bar"><div class="step" id="step" role="group" aria-label="Move between signals"><button id="prev">‹ Earlier signal</button><button id="next">Later ›</button><button id="now">Now</button></div>
+    <div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="300" aria-pressed="true">5m</button><button data-k="900" aria-pressed="false">15m</button><button data-k="3600" aria-pressed="false">1H</button></div></div>
+  <div id="chart"><div class="msg" id="msg">Loading live gold candles...</div></div>
+  <p class="note"><b>Not proven.</b> Past test, one year: 341 trades, 38% won, up 30 times the risk of one trade after costs, with a fall of 38 on the way. Buys lost, sells won. It can be luck.</p>
 </main>
-<footer><div class="w">For study on a demo account, not trading advice. Do not enter a trade from this page. <a href="./">Live map</a>. <a href="https://github.com/ogetynarendra6-sys/gold-quant-internship/commits/main/big-moves/predict">Every saved prediction on GitHub</a>. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
+<footer><div class="w">For study on a demo account, not trading advice. The idea comes from the public videos of Anandh Vamshhi (Wall Street Telugu). He did not make or approve this page, and the exact numbers are ours. Prices are a gold contract on Hyperliquid and can differ from your broker. Charts by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>.</div></footer>
 <script src="zone.js?v=20261224p"></script>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
 <script src="engine.js?v=20261224g"></script>
 <script src="feed.js?v=20261225a"></script>
-<script src="overlay.js?v=20261224k"></script>
-<script src="mayank.js?v=20261225b"></script>
-<script src="size.js?v=20261225c"></script>
-<script src="levels.js?v=20261225g"></script>
-<script src="checks.js?v=20261225h"></script>
-<script src="again.js?v=20261225h"></script>
-<script src="marks.js?v=20261225b"></script>
-<script src="predict.js?v=20261225h"></script>
+<script src="overlay.js?v=20261227a"></script>
+<script src="fakeout.js?v=20261227a"></script>
+<script src="predict.js?v=20261227a"></script>
 </body>
 </html>
