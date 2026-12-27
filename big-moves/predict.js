@@ -23,35 +23,31 @@
     const lo = L.filter((l) => l.s < 0 && (l.broken || l.p < c)).sort((a, b) => b.p - a.p)[0], hi = L.filter((l) => l.s > 0 && (l.broken || l.p > c)).sort((a, b) => a.p - b.p)[0];
     const own = o ? { p: o.level, b: o.body, s: -o.side, t: o.born, broken: false } : side > 0 ? lo : side < 0 ? hi : null; // the level our side waits for
     const near = !!own && !o && (side > 0 ? c - own.b : own.b - c) <= 2 * avg, fresh = !!o && nowS() - o.t < 600 && (c - o.entry) * side < 0.3 * o.risk;
-    X = { H, D, T, c, o, side, avg, own, skip: o ? null : R.skipped.filter((q) => nowS() - q.t < 1800).pop(), sup: o && side > 0 ? own : lo, res: o && side < 0 ? own : hi, near, fresh, open: E.isOpen(nowS()), day: T.d1(Infinity) };
+    X = { H, D, T, c, o, side, avg, own, sup: o && side > 0 ? own : lo, res: o && side < 0 ? own : hi, near, fresh, open: E.isOpen(nowS()), day: T.d1(Infinity) };
   }
-  // Stay out from 30 minutes before to 30 minutes after big US news. The 30 is ours: he says to respect the news, but gives no exact time.
-  const HALF = 1800, news = () => big.find((e) => e.t > nowS() - HALF && e.t <= nowS() + HALF), known = () => nowS() - cal < DAY / 2; // an old calendar is not trusted
+  // No new entry from 30 minutes before to 60 minutes after big US news. It is for safety: in our tests it changed the results very little.
+  // The minutes are ours. He says to respect the news, but gives no exact time.
+  const BEFORE = 1800, AFTER = 3600, news = () => big.find((e) => e.t > nowS() - AFTER && e.t <= nowS() + BEFORE), known = () => nowS() - cal < DAY / 2; // an old calendar is not trusted
   const zoneAt = (t) => `${at(t)} ${new Intl.DateTimeFormat('en-US', { timeZone: tz, timeZoneName: 'short' }).formatToParts(t * 1000).find((x) => x.type === 'timeZoneName').value}`;
   const clock = (t) => new Date(t * 1000).toLocaleTimeString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' });
-  function hours() { // our trading hours: open now or not, and when they start and end next
-    const n = nowS(); for (let d = Math.floor(n / DAY) * DAY, i = 0; i < 10; i++, d += DAY) { const a = d + F.SET.from, b = d + F.SET.to; if (b > n && E.isOpen(a + 60)) return { on: n >= a, a, b }; }
-    return { on: false, a: 0, b: 0 };
-  }
 
   // ---------- the words ----------
   function head() {
     const n = nowS(), open = E.isOpen(n), ok = open && feed.ok && feed.fresh(); $('live').className = 'live' + (ok ? ' on' : ''); $('live').lastElementChild.textContent = !open ? 'Market closed' : ok ? 'Live' : 'Connecting'; if (!X) return;
-    const { side: d, o, own, c, near, fresh, skip } = X, nw = news(), h = hours(), buy = d > 0, name = buy ? 'buy' : 'sell', zone = buy ? 'support' : 'resistance', past = buy ? 'below' : 'above', home = buy ? 'above' : 'below', color = buy ? 'green' : 'red';
+    const { side: d, o, own, c, near, fresh } = X, nw = news(), buy = d > 0, name = buy ? 'buy' : 'sell', zone = buy ? 'support' : 'resistance', past = buy ? 'below' : 'above', home = buy ? 'above' : 'below', color = buy ? 'green' : 'red';
     // full color only when there is something to do
     $('now').className = 'now' + (d ? ' ' + name : '') + (d && open && fresh && !nw && known() ? ' hot' : ''); $('h').textContent = d ? (buy ? 'Buy side' : 'Sell side') : 'No side';
-    $('act').textContent = !open ? 'Gold is closed' : nw ? 'Wait, big news' : !d ? 'Wait' : o ? (fresh ? (known() ? `${buy ? 'Buy' : 'Sell'} now` : 'Check the news first') : 'Running, do not enter late') : !h.on ? `Wait until ${at(h.a)}` : own && own.broken ? 'Get ready' : `Wait, do not ${name} yet`;
+    $('act').textContent = !open ? 'Gold is closed' : nw ? 'Wait, big news' : !d ? 'Wait' : o ? (fresh ? (known() ? `${buy ? 'Buy' : 'Sell'} now` : 'Check the news first') : 'Running, do not enter late') : own && own.broken ? 'Get ready' : `Wait, do not ${name} yet`;
     let t = !d ? `The 4 hour is <b>${word(R.h4)}</b> and the 1 hour is <b>${word(R.h1)}</b>. When they do not agree, there is no trade.`
       : o ? `The break of ${zone} failed at ${at(o.t)}. Entry <b>${M(o.entry)}</b>, stop <b>${M(o.stop)}</b>, target <b>${M(o.target)}</b>.`
       : !own ? `The market is ${word(d)}, but there is no ${zone} close to price yet.`
       : own.broken ? `Price broke ${zone} at <b>${M(own.p)}</b>. If a strong ${color} 5 minute candle closes back ${home} it, that is the ${name}.`
       : `The market is ${word(d)}. ${near ? `Price is at ${zone}.` : `Price is ${M(Math.abs(c - own.p))} away from ${zone}.`} It must go ${past} <b>${M(own.p)}</b> first, then a strong ${color} 5 minute candle must close back ${home} it.`;
-    t += ` Gold ${open ? 'is' : 'closed at'} <b>${M(c)}</b>${open ? ' now' : ''}.`; if (!o && skip) t += ` A break failed at ${at(skip.t)}, but <b>we skip it</b>: ${skip.why === 'stop' ? 'its stop is too small, so a normal move would hit it' : 'it came outside our hours'}.`;
-    if (nw) t += ` <b>${nw.name} ${nw.t > n ? 'comes' : 'came'} at ${at(nw.t)}. Do not enter before ${at(nw.t + HALF)}.</b>`;
+    t += ` Gold ${open ? 'is' : 'closed at'} <b>${M(c)}</b>${open ? ' now' : ''}.`;
+    if (nw) t += ` <b>${nw.name} ${nw.t > n ? 'comes' : 'came'} at ${at(nw.t)}. Do not enter before ${at(nw.t + AFTER)}.</b>`;
     if (feed.source === 'backup') t += ' <b>The main price feed is not answering.</b> These are prices of a gold token, which can sit $20 or more away from your broker.'; html('s', t);
-    const e = big.find((x) => x.t > n - HALF);
-    html('nw', !known() ? '<b>News calendar is not up to date.</b> Check Forex Factory yourself before you enter.' : e ? `<b>${e.name}</b> ${zoneAt(e.t)}. No entry from ${clock(e.t - HALF)} to ${clock(e.t + HALF)}.` : '<b>No more big US news this week.</b> The new week loads on Sunday.');
-    html('hr', h.a ? `<b>${clock(h.a)} to ${clock(h.b)}</b> ${h.on ? 'Open now.' : `Next: ${zoneAt(h.a)}.`}` : 'Not known.');
+    const e = big.find((x) => x.t > n - AFTER);
+    html('nw', !known() ? '<b>News calendar is not up to date.</b> Check Forex Factory yourself before you enter.' : e ? `<b>${e.name}</b> ${zoneAt(e.t)}. No entry from ${clock(e.t - BEFORE)} to ${clock(e.t + AFTER)}.` : '<b>No more big US news this week.</b> The new week loads on Sunday.');
 
     const says = (k, T) => { const v = T(Infinity), b = v > 0 ? T.lo : T.hi; return `<b>${v > 0 ? 'Going up.' : v < 0 ? 'Going down.' : 'Not clear.'}</b> ${v && b != null ? `It turns ${v > 0 ? 'down' : 'up'} if a candle closes ${v > 0 ? 'below' : 'above'} ${M(b)}.` : ''}`; };
     html('t-d1', says('d1', X.T.d1) + (d && X.day && X.day !== d ? ` It is against the ${name}, so be careful.` : ' It is the background only. The signal does not need it.')); html('t-h4', says('h4', X.T.h4)); html('t-h1', says('h1', X.T.h1) + (R.h1 === R.h4 ? ' Same as the 4 hour.' : ' Not the same as the 4 hour, so no trade.'));
@@ -60,16 +56,15 @@
   }
   function list() { // the steps of one side, in the order a trader looks
     const z = calls[sel], { near, c } = X, o = z || X.o, d = z ? z.side : X.side, own = o ? { p: o.level } : X.own; if (!d) { $('lt').textContent = 'No side right now'; html('list', `<li class="n"><i>✕</i><div><b>4 hour and 1 hour do not agree</b><span>4 hour is ${word(R.h4)}, 1 hour is ${word(R.h1)}. Wait until both point the same way. Then the steps of that side come here.</span></div></li>`); return; }
-    const buy = d > 0, N = buy ? 'buy' : 'sell', zone = buy ? 'support' : 'resistance', past = buy ? 'below' : 'above', home = buy ? 'above' : 'below', broke = !!o || !!(own && own.broken), Q = o ? F.parts(feed.m5.filter((b) => b.t + 300 <= nowS()), o) : [], nw = news(), h = hours(); let now = false;
+    const buy = d > 0, N = buy ? 'buy' : 'sell', zone = buy ? 'support' : 'resistance', past = buy ? 'below' : 'above', home = buy ? 'above' : 'below', broke = !!o || !!(own && own.broken), Q = o ? F.parts(feed.m5.filter((b) => b.t + 300 <= nowS()), o) : [], nw = news(); let now = false;
     const st = (ok) => (ok ? 'y' : now ? '' : ((now = true), 'w')), part = (n) => { const q = Q.find((x) => x.n === n); return `${n}%${q ? ` at ${M(q.p)}` : ''}`; };
     const L = [['y', `4 hour and 1 hour ${z ? 'were' : 'are'} ${word(d)}`, `So we think ${N} only.`],
-      ...(z ? [] : [[nw || !known() ? 'n' : 'y', nw ? 'Big US news is close' : known() ? 'No big US news right now' : 'We cannot see the news calendar', nw ? `${nw.name}, ${at(nw.t)}. Do not enter before ${at(nw.t + HALF)}.` : known() ? 'We stay out 30 minutes before and after it.' : 'Check Forex Factory yourself before you enter.'],
-        [h.on || o ? 'y' : 'n', h.on || o ? 'Inside our hours' : 'Outside our hours', h.on || o ? `We enter only from ${clock(h.a)} to ${clock(h.b)}.` : `We enter only from ${clock(h.a)} to ${clock(h.b)}. Next: ${at(h.a)}.`]]),
+      ...(z ? [] : [[nw || !known() ? 'n' : 'y', nw ? 'Big US news is close' : known() ? 'No big US news right now' : 'We cannot see the news calendar', nw ? `${nw.name}, ${at(nw.t)}. Do not enter before ${at(nw.t + AFTER)}.` : known() ? 'We do not enter from 30 minutes before to 1 hour after it.' : 'Check Forex Factory yourself before you enter.']]),
       [st(o || broke || near), `Price comes to ${zone}`, own ? `${buy ? 'Support' : 'Resistance'} is ${M(own.p)}. ${o || broke || near ? 'Price reached it.' : `Price is still ${M(Math.abs(c - own.p))} away.`}` : 'There is no level close yet.'],
       [st(broke), `Price breaks ${past} it`, buy ? 'People get scared and sell. Do not sell with them, and do not buy yet.' : 'People get greedy and buy. Do not buy with them, and do not sell yet.'],
       [st(o), 'The break fails', o ? `A strong ${buy ? 'green' : 'red'} candle closed back at ${M(o.entry)}.` : `A strong ${buy ? 'green' : 'red'} 5 minute candle must close back ${home} it within 30 minutes.`],
       [st(o && Q.length === 3), `${buy ? 'Buy' : 'Sell'} in 3 parts`, `${part(30)}, then ${part(50)}, then ${part(20)}. The first goes at the close back, the second when price moves on, the third on a small step back. Only the first price was tested.`],
-      [st(o), 'Stop and target', o ? `Stop ${M(o.stop)}, target ${M(o.target)}. Risk 1% or less on all three parts together.` : `Stop just ${past} the end of the break. Target is 2 times the risk. If the stop is smaller than one normal 5 minute candle, we skip it.`],
+      [st(o), 'Stop and target', o ? `Stop ${M(o.stop)}, target ${M(o.target)}. Risk 1% or less on all three parts together.` : `Stop just ${past} the end of the break. Target is 2 times the risk.`],
       ['n', `No ${N}`, `If candles keep closing ${past} ${own ? M(own.p) : zone}, the break is real. Also not in the middle, and not late.`]];
     $('lt').textContent = `${z ? 'Past signal: ' : ''}${buy ? 'Buy' : 'Sell'} side, step by step`; html('list', L.map(([k, b, x], i) => `<li class="${k}"><i>${k === 'y' ? '✓' : k === 'n' ? '✕' : i + 1}</i><div><b>${b}</b><span>${x}</span></div></li>`).join(''));
   }
