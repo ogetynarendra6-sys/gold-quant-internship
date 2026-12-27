@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-27T10:03:43+00:00",
+"updated": "2026-12-27T10:56:53+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798366721,
+"title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027?",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnVqN2NxWFloUHJHN2FSQm1CRXZsSWFCd3o3eXdhMWEyc2lleklnM2p0QkRJT1pEWlNaZVdtTHlOelhoWVRuTzUzdFF3Tjl4YlJNenkyT2V6aHhKa3U0azFxVHYxOGFBSUhxSkJyLXVlclRLdm84SUVhbHZmbHBtdXdabW90NFJCMWpvdjhBeE8xc0lEQWR2QTlOel93eHM?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798364430,
@@ -16,6 +24,17 @@
 "src": "The Business Times",
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMW9GWG9pYU8yMUE4bHpZc19HUkdCWnlMRThwSTZHc0NnWXk1Xy1jWTkxZTZKQS14T3AzWFB2Y092N1NENHkwUll4Q1RHdHdOcWNiemE1cDdCRTRrZFBvM3kyUnB3NlFWZVNiaWpLWkRFZkRYS0NXSE14TzEzMDlUYVJTbGQ1c2p0eHpTU1FUWnZZLU9ub0lwTUxjVXBsQlZlZWRWRw?oc=5",
 "tags": []
+},
+{
+"usd": true,
+"t": 1798362378,
+"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+"src": "WRAL",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
 },
 {
 "usd": true,
@@ -134,6 +153,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798356660,
+"title": "Growth That People Can Feel: Making Economic Growth Reach Every Filipino Home – Dr. Nirmal Ganguly",
+"src": "Mindanao Times",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZVpOVmdlMzZLa3A4TkFiXzVybjM0TFJYZktyeng0c1lwYUQxTmJWM3FuLTJrMEpXNXdOWFN3QmVrVUswQUpPeExOMXRyRmYweFluN180VmFSTFBjRm90cmNVaDZvS3pCWTQ0ekc2cXU0czJGTlBkZTROcG5CVEJTQ3ZlQW04NXZsUEs1SVlYaWJJcVRsendmbzdDRy0wenhQZWhHb1NHX3B0U2RQZ00ycG95dVNFTjMyOU1KRGsyZmJPRlN0VlBB?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798354877,
 "title": "Will a Fed Pivot Spike Long-Term Yields?",
@@ -155,16 +182,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798354399,
-"title": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In?",
-"src": "NDTV Profit",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1EwT3JuMlNobFhLYVBtdktYcXltN3Fma2syMHd3UE43Sk9BUGdTaHRrUUZBNnpuQ2RpRHBodXB5ZFd1aUk1M3o5RGlMaHJ1ajA4N0JUNVBndzVEVWFPc0tPdmwxYW5CYzc4RlU2REhUS1hSN3BoUVdGNlAxXzdvbnZzTXNtV0ZIU1FyYWI2Z0w2WGt0X0lPQnYyUVE3UnFlOEhBT0FCUnROUk9uR2tKc2czaDJXV2Y4alJsVlQ2UE5ncll0UlJPNlZYZTPSAdQBQVVfeXFMTXQ1Y2IxQkd6MFU4emJrQzM5TUNmTkxFYlhXNWRBTzJDS19TU0VNOEZQSDlra3A2c1l5WUVMWWxka2l0bnhVVUlWdk9NSWlac1o3Y0dpa3NtWXh0eTdnMkVrdDctZDRaTllQd1pWV0R5UXBvelZla1pabGZlTzBTUzlQMWk3aWZMZGZiQzZmb2FxWkZiMG5CQmFyNUdha0Y0cUlpOFZFVG9MdnNJdGkxRU1fc2tjWlk1Q2RuZXdaTUV6TGhyT1VKYVZldklvc2ZTRURmWnA?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798352627,
 "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak",
@@ -172,16 +189,6 @@
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5",
 "tags": [
 "Dollar",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798352400,
-"title": "Gold Rate Today In India: Gold Prices Rise Over 340% in 10 Years, 2027 Outlook and Investment Risks",
-"src": "theopenpress.in",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfQVI4OHBYeW1ZVmt3SjNmWXh3aXgyMmp2VjhDbU12dkszMWxvQjNwdVdBQkkxRTQ3cUp3RFlrTFVGbzlpenlpUHNtc0UwTUw1VW9TUlpIVl9wdmY1QzhTel9sVkZ1RWh4X2RMLTN6UEdZal81cmc?oc=5",
-"tags": [
 "Gold price"
 ]
 },
@@ -230,7 +237,7 @@
 },
 {
 "usd": true,
-"t": 1798346579,
+"t": 1798346967,
 "title": "US Dollar, Euro and Pound Rates in Pakistan: Currency Market Update - 27 December 2026",
 "src": "Daily Pakistan",
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ2otbGdFcHhjS2tkdEtxazUyejJnZ1ZOenpXV3I5bThQYW1Ebml3bzNKam56bERKdHF2d3ZERFNnakkzQnNoYzI3UV92YXBZekI0Rnh3ZjREMTgtT1B1OVl4VUIxSGhzTkxTMk9Sb0VvQzZyTUpGNGRlSEpaZV8tVGIyd05KT1pXMmR1cw?oc=5",
@@ -335,22 +342,22 @@
 },
 {
 "usd": true,
+"t": 1798328761,
+"title": "US Dollar Forecast: DXY Seven-Week Rally Faces Make-or-Break Resistance",
+"src": "www.stonex.com",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmpaYzM1VVhWTjdLUGxEVzR5YWxoQkVNTzAtSWF4dy1EU3JGZ0xiTXVnUlY4Q2txejlmNlYxUXFOdUhVdGF5djRESUpCZVdYMmplOWpiXzlGVXNyU0luYTF1N0N4Z3JZUDg1SWw3U1c3cmxTUUZWWXMzUEk1QVZPMjFQdk1ILS0xM3ZfNVd2WHhQQm93X2V0X2Y3UzFFRXBHUWV4bUZYSEVfN016TnNuSlVIcmdNVTdjRXc?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798328158,
 "title": "Tippah County Unemployment Rate Falls to 2.9% in November",
 "src": "Tippah News",
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVJsV3I0aFIxTE1zMW9yQkVqNTJnNWh3eUlTaFdIdzZ5ZGhXVTY1UFQ3QmpuZ0JBZF9keWxwZWtjZU1vYVJuZGlTOEJZSDZHRl9JeUVzMDFxT0dQcF8yNHFrSzR5eks0SEM2ZzdqWll1bGVFMU14VUtHenB3QnktY0hVaktmTXFISnBz?oc=5",
 "tags": [
 "Jobs"
-]
-},
-{
-"usd": true,
-"t": 1798326900,
-"title": "US Dollar/ Swedish Krona Dec 2027 Overview (KXIZ27)",
-"src": "Barron's",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaRFNiN2dpdUJZV29odjc0cEdkZGs5QzhYdWdRVENORk9TSlFWQ1AzRVdHTXBKWmc3TGtCYU5RaUVUM09MNlNjZ2RWbk1RampHeWdQQzJXbzBqMnFWYXdR?oc=5",
-"tags": [
-"Dollar"
 ]
 },
 {
@@ -366,17 +373,6 @@
 },
 {
 "usd": true,
-"t": 1798325880,
-"title": "The Gold Is Holding $4,400 But CPI Could Trigger the Next Bi",
-"src": "Bybit",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EYnA1NzMyQ2tmWEhUZVYzaWxqcjlsdEVpM3VxckJoQjZTUEt6b1BMaFFsYThicV9Nc3hSZE4wTmtMQ0FpVlhnYThpbWh1aVZpVjFJZjlHWG11MVZtWFo0Y3ZsTWJnTk9OQzI0?oc=5",
-"tags": [
-"Inflation",
-"Gold price"
-]
-},
-{
-"usd": true,
 "t": 1798322674,
 "title": "Schwab clients feared politics and geopolitics most, but rising Treasury yields appeared to weigh more on stocks.",
 "src": "Pluang",
@@ -384,6 +380,16 @@
 "tags": [
 "Dollar",
 "Geopolitics"
+]
+},
+{
+"usd": true,
+"t": 1798320825,
+"title": "30-Year U.S. Treasury Bond Sep 2027 Overview (USU27)",
+"src": "Barron's",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlZkh1dUZYVUR1Nm1pWXpHWk85ZVlhVkpkcFV6S3FYb0gzckhYeEgxUU1TNVlodm81YXhFVHkzcFJDMGdwMmxQZWdSeWtxZ0dMM2o0ZVFPWjVDbGMwSlE?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -404,17 +410,6 @@
 "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
 "tags": [
 "Fed"
-]
-},
-{
-"usd": true,
-"t": 1798316700,
-"title": "Fed minutes dominate holiday-shortened week, providing insight into inflation fight in U.S.",
-"src": "Japan Today",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXZfaWZsbEp5LUpBQmdoS0NfUEZkQ0dxdFJtejMxN0FEQ1NwLWZ5VV9OVzUybFdHT2NoMnNFSlMzZU5UOEJiWUFzYTFXWVJEUk45a05Ka0gzTUFkbG0yek9DVmhLbmxZbmlGOHNnOFJhcDVTQmNPNU91T1p4eFFZZHNkSlZqNUpNTGF5UzBTbUZiUHBUalpoaFAtQ2sza0Q4M2FLRkVrSmN5U01CRmV3TUwxeE55cGZ5LXRlQnNBR3h3NVNsUmNweUx0clo1andyaHpF?oc=5",
-"tags": [
-"Fed",
-"Inflation"
 ]
 }
 ]
