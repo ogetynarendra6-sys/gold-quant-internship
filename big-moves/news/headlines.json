@@ -1,6 +1,22 @@
 {
-"updated": "2026-12-27T19:12:12+00:00",
+"updated": "2026-12-27T19:57:10+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798400985,
+"title": "US population grew at the slowest rate ever recorded",
+"src": "JC Post",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DNVRTVGJEcUJWM0llazBYamJYQ2VOQThzRHFHcGdkTlZxT3ZMWG9PZU5EeEd3ajF3WktIMWg2WXJjWVRDN21lQm9XdW44TURlWHFGUW02cUFxcDR6dWV2Y0VhVUxXLUtjVFlHRUlB?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798399125,
+"title": "22 Parenting Must-Haves To Survive The Rest Of This Winter",
+"src": "Bored Panda",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EbTN4Y3BiLXY1VXNZbHhrcFNTamN1dUg2eWFyZmhya1F6NktkQjRrdUlULUt1cEtwUWxLcmQ4R3JkYkZfU3RVTFBMUG00eGN4TjNaSHRsWDB1Z2NmSHE4el9qMjJBUQ?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798398420,
@@ -44,12 +60,44 @@
 ]
 },
 {
+"usd": true,
+"t": 1798394436,
+"title": "Gold forecast: XAU/USD undermined by US dollar strength",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798394429,
+"title": "Gold Bears May Be Running Out of Road Ahead of US PCE",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5fWjF4M0VQeV9ZQ2QteVVNMFFBdTdReFJhQWdidk5VR1JPRmZITGNvMkZEMXQyWXQ2elR3N3BfU2FNbTZGZ1R6aDRpVWFxdXRxZ3BQdE5xbWF4U1RfV25scGVOZi03d0ZrUmN6dFk0UHFkaHdNYXBtZHBtV091VWZ0eFBONGIxWDMydkp0RWNqbTlscXZ0RFhfT0l1YlBGRFE?oc=5",
+"tags": [
+"Inflation",
+"Gold price"
+]
+},
+{
 "usd": false,
 "t": 1798392916,
 "title": "Invest long term in equities; let specialists do the job: Anand Rathi",
 "src": "Business Standard",
 "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMmJteXZGX1FUQlFxdzBPcG9rdThTZWZiaktJVENaQ1pFN3I0dTB2TWFiOElpcEdSZEozSGRJd2U1OER5NEZoNEdRM0R0cWE0dW13UVExVVAxZ3BYd0RxZXdyTEQySWR1bWRnQVVoMHFESUo4VlAzanhNM0xrREhzOGRtcTdqSFJpWl9DeTU0OFhTU2N3QVVFLVl4T3JfRHRRcVRuUHYwU2V2WWRxblN6dmJOT3NlbXE1bC1tdjhRYU5VSk50bzhNaHpsSVdZaUJEcW9IbC1nb9IB3AFBVV95cUxOUEVCU2xKRVgtWURHYzJlNjJkRXNZV09lcTFBM2c3WEFYTkhRVUFWM2p1aEJ1Qk83YTJrY19SWVhydk9sN2xYd0wtVzlpZnA1MG5udnNRYzJ5S1hyR2dLd1V6SFRXckZucFpTWTA0S1B4UHJtV0U2NTBlWmwwNE02cFFKOGNvdmRobzdZTTA4UDdBNlZfTWwxbmZJT2hOSXFiNmM3QnYtOHJZb0FEcmUxSTJmZFVCZ21PVURob1dERTU0enZCX0FNQVpOR2hKV3Z3OTZ0S1dENFhjSnJv?oc=5",
 "tags": []
+},
+{
+"usd": false,
+"t": 1798392035,
+"title": "Gold Forecast: Worst Year Since 2013, Banks Eye 2027 Rebound",
+"src": "Gold Eagle",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmtLZWVEZnFxcFNXZUE0VzRrQmtISnFPOW1MWGdKTlFkUk5jbzBRbTIzNm93S3h0WklxQk11TTJydHg0NExJU2czUGRNSDAyd0h1ZjhwWnRRbnJJTGxDNmR0S3JrUTdtc2xINExXYXlIZXFCTlBWcHVPanNtWTdjRXY1UTZCY1NQYklqSENCWWo?oc=5",
+"tags": [
+"Gold price"
+]
 },
 {
 "usd": true,
@@ -83,13 +131,12 @@
 },
 {
 "usd": true,
-"t": 1798391160,
-"title": "Gold forecast: XAU/USD undermined by US dollar strength",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNamYzOFJnVkV2SDFkRldKbF9NcFhkZEo0Sks3SnF6b29vOFdXLTNsbVJXMUdkTXdmZEUxZEZCZUxsLUpxMGJhLUZfUzJ5RDQtM1hjbmpEZ054V3JuRmg3WHU2aElSUWtWU0wzdFVxbTRhNXNNbFdCZTBWd3VTUEtBQlVncW9WYl9hZWduUEo0LS1wbk9aNy1GYzJpRlA3Sno3MmJR?oc=5",
+"t": 1798391640,
+"title": "Investors Target Double Digit Yields as 2027 Approaches",
+"src": "Demokratis.co.id",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ydzR4ZXFsc2ROVURSZE0wVHZQR2k1eVB1bFowUGhERFlBbTIzZlg5R2JtcEhSUnNaTjhDUl94NEFzYVVaLTliZmRxM0FZTU9aTzJWVEtsdTY0bC1CZFFBNDJkLU5XNDFkYmJXcHdGSXlpZUpCXzBnNg?oc=5",
 "tags": [
-"Dollar",
-"Gold price"
+"Dollar"
 ]
 },
 {
@@ -142,24 +189,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798386780,
-"title": "A Bond Ladder Built to Pay $50,000 a Year for a Decade, Rung by Rung",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlgwdjlESUJYR0FzQV93cnlVRkxKYkE1d3FtenprOFRfY2NlTHBiUWg1N3RQTjRnNENNbXZsSDVzM3ZCaTRseGFrS2VXTWxDUVYzMzVtNEN5MjJfZUQ2bnMxU0FWd2ViSU92R2U1dllzSHp4MXBjeF9iNjUzeVNaZjlhVi13akh4WUVPZFQ2Rmh2dzNfeGVJdUdPTEFiSzJkUmxCcExUU2ZLSHdyenJiZmVlVXJYNWM?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798385618,
-"title": "Canada’s Oil Pipeline Plans: The Decisions and Deadlines to Watch in 2027",
-"src": "Around Prague",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTdBWkpvbU9XRThyZUxlRVFfdUo0ZndtbVFaZmpjSEVWdWVxV3d4bG5LeDlmeUpmUURBV3g4ZUkxNVVHMENtZnZWOHBWMTd6VHdMV0dRUmlSWmNCMGNKaHJiSnFlWEtEOTVJQm8zbkpMeDNmTFFPMVQ0S09EZEFPeEx4RDZYSG41MDBLWl8zbDlNSElPYWkyUjhIb3VWN0hqTWpreTRaZTZBOHR2eDVVZw?oc=5",
-"tags": [
-"Oil"
-]
-},
-{
 "usd": true,
 "t": 1798385207,
 "title": "Gold prices continued to fall today, December 28, 2026, with the Fed limiting its room for further increases, giving reason to believe the precious metal will rise.",
@@ -167,16 +196,6 @@
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeDkzMC1lRFROcUkxaUZyWUEzbE5IcU1IVmNNUGR5RTdKWjZJQzB4NElrcFR0QU5CZ1VsNVNDYjFLZHFFOGYzV2lSazFTbUlEMGRyT3phV2U1VE8zMTFyM3J3UVpyLUlxVTZLczZpM095RUlMNU1Uak5sbXBpZEZaY3VSNmI5cGRyX1ptZ0dDQ1hLZG4wVEhMQmdxYmlHRlVSVGVpSkFva1RYcExram9YdzdkT05aT3NJV1VjUzNlS2hYbjd4dUl2WWZJRTJSSkdp?oc=5",
 "tags": [
 "Fed",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798384457,
-"title": "Gold Prices May Climb To Rs 1.53 Lakh Per 10 Grams In 2027: Report",
-"src": "Ommcom News",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmgxU2dBc1FrQmo0ZzZtS1Yzaks0NHUyT2FQbjlPeUJ2M0tOdkpKM2F2NEltbWEtcFhIbEJNQmVhdHZ3QzNaMmRjQkNfdDctR2JEeEE3YklSMVhOcEZSRkhyY3cxLVpLNmdNd3kwSkxrcE83c3RlZU9GUmN3SE9zNnZuaTBPRVFNZC1QNGFtZXIzbE44S0dYaVZsclo3Y3ZSeDM5bE5n?oc=5",
-"tags": [
 "Gold price"
 ]
 },
@@ -264,7 +283,7 @@
 },
 {
 "usd": true,
-"t": 1798374043,
+"t": 1798374338,
 "title": "Gold, Silver Volatility Expected Amid Fed Minutes, Holidays",
 "src": "Rediff MoneyWiz",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkJnOHlHb29tTFFGc0VnVlVneGx4LXlfb3V3dGpfT2xwRUdYNHQ1QXg1VkhWNFB1UDhucGwxb3BDSU90RldjVUpJU2E4Zm5IWTB1X3o0d0NISVByM3FKMWJLWmdnUG1IbVRTRTFhTTdMOU1fWGFNLUJtTkFKM2VVZTdvb2d5QzFOYUZZRTFwNmNrV0tCUFVZMXFxd1pBNVJoTC1ETmNNcHZJSk5KNmfSAbMBQVVfeXFMT05zTnl5U2x2dFcxMHRWWUdud1UwTU5FbjZJUjZrVHJTamdPc0kxakpLQ3A5Z1Y5UnJIVWl6TUxPSVg2dDBsMlpRNmIydVpVRU1uRWlnMVZIakJJV0FOUnZLcktSN0tlb19XRUhXV1hCa3ZQNU1SVm9UdTFfbHRoTkF2b2UzWnNoRG9wZER2TmdJY2FINEgzUXE3ZlRiMGdtRWU0YncxU2p4YkRhNFUwYVFrbWM?oc=5",
@@ -376,28 +395,6 @@
 "tags": [
 "Dollar",
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798358893,
-"title": "Gold Price Forecast: XAU/USD Holds $3,598 Pivot Ahead of Fed Minutes",
-"src": "FXLeaders",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXU2aVVDTkRuVkRtT1ZDaHRJMncxbFRzRWtjekk0LWxTNVJDTml3QkRWaXZiSm9uRmhmejhWMkFOM0pZN0R6d1NYTjZlbW5kY2RncS1UWl9rWEF4cWozei1FUTdLemZCbWlmMFhuQ0pDWXM1eDBsVGhyd1hQQ0JRaFFVbnNCUE9odnRpaEVTTGdfNktNeDlkYmpBV2wzdzhUQlVoX3dXdVR3ZEl6?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798358007,
-"title": "Gold prices in the final week of 2026: The US Federal Open Market Committee (FOMC) may create volatility amid dwindling liquidity.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT1BPMXI1Q3dKRndpd2I5RmkyRUJ6eHc5d3U3UUllUWlFNWR5OXhCeW5EMWg4T3lPb0dfRGVuTEEtZWUtUEszNS1COUwxOXZyb1RGUnJ1TkxQeTgwSmlPQktQcFVRNEp4QmIxMHU0Y21WTVdabHZoZ3paaTVLY29TVlgxOTZyLU9uSEF0MXI1YnM1UGhIc0FTeXpfSWxkQUs0SGhqaXZuc0x6RU4tZ2ZxSVE3RERrWTZ2Z0pJcWZxSk9udHduTjduOG1jVDBIMEk?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 }
 ]
