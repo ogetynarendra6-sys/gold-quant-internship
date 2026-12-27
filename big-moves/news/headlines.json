@@ -1,6 +1,27 @@
 {
-"updated": "2026-12-27T21:26:01+00:00",
+"updated": "2026-12-27T21:57:54+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798407024,
+"title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’",
+"src": "Crypto Briefing",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
+"t": 1798405207,
+"title": "Gold forecast: XAU/USD undermined by US dollar strength",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
 {
 "usd": false,
 "t": 1798405200,
@@ -10,6 +31,14 @@
 "tags": [
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798405200,
+"title": "“Enjoy Prison”: 68 Times Older People Misunderstood The Internet And Gave Us Endless Laughs (New Pics)",
+"src": "Bored Panda",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zY0JpWXp6eEtMczhiUUliemxFeWJhVzNNWlM4TXM5bS1UeGdnZ1h3WHBrdks4LW5LaGEwamczWUhlaGs4VFNqQ2tucHVwVUo2cnltZ1NQaUZKdzZZT3ZvbUNTUkhNeFk?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -22,15 +51,12 @@
 ]
 },
 {
-"usd": true,
-"t": 1798403049,
-"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTZ4UjZ3Y2pLSUwwRDUzYTYyaDg5Wmg4LVFPUFgtNE12VUdzNHBjdG9rcUFjc0ZZY2RVZUp2eXk1YnFRc3JOTFd1ZFNGbEllSmcwRGxDOUt6WW80UEN3TVB5dEJwbDBwZnM5SVI0d1l3VXZuUWQxLUtkekN6YlNNOW0tTDhNMU1BWlB2UXdMNlJfaGVXOGtjTFJ3US1GelhaZXQwX3Nn?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
+"usd": false,
+"t": 1798402322,
+"title": "Bitcoin Jumps Nearly 10% Toward $50,000 as Quantum Fears Ease: BTC Price Prediction for 2027 | Weekly Market Report",
+"src": "MEXC",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOblhsbWVveWUyWWExZ1NmSmpSTDVNNVI3S2daUHh0SjBIR3JOSTdJNmNIN3JpZUd5WDNVdDlRWjBQU3pGb25FUU5kMXN6M3Y0WEN3VktLTlg0MTBJQl9uQWNZSVU0ZS1qUlp4bmlKanM0bWFYb0dKMnh4dUp5SVNxUS1oZ2lwVHdMWlVlMlJST1pMbldBR1JSNWRIaW55LTNfMmEzSHo3VWxNc21UZzg0M2JRcUQyN2E4T0RWaEFOTTFWNmhERzBmRW5OeFN1QS1Pb0E?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -79,7 +105,7 @@
 },
 {
 "usd": false,
-"t": 1798399125,
+"t": 1798399344,
 "title": "22 Parenting Must-Haves To Survive The Rest Of This Winter",
 "src": "Bored Panda",
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EbTN4Y3BiLXY1VXNZbHhrcFNTamN1dUg2eWFyZmhya1F6NktkQjRrdUlULUt1cEtwUWxLcmQ4R3JkYkZfU3RVTFBMUG00eGN4TjNaSHRsWDB1Z2NmSHE4el9qMjJBUQ?oc=5",
@@ -121,20 +147,13 @@
 "tags": []
 },
 {
-"usd": false,
-"t": 1798397526,
-"title": "US Drivers Face Highest Pre-Christmas Fuel Prices Since Y2K, Data Shows",
+"usd": true,
+"t": 1798397473,
+"title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
 "src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaFhCTndraFdoWUlUOXhDZVNNOHJWUDdqZF91UXFncXNTWGxpTmptNHVDUjYtZ1RxTmZwRGJLUlN2aGRPWkkzdi1jRUxTZEcyWXYyNlJ6YWRZXzV0MGNmaEJwYzlrSUc2Rm1leVB6MzhWZWNudFNyZDdWT2tVMjRLNjRLZy14NU1nMUg4cHNIbTlpX0lyeDJNdmVqNGwwekZUSXVz?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798397506,
-"title": "Insurance Broker Marsh Meets US Officials on Restoring Gulf Maritime Trade Amid Iran War",
-"src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHkxODZ1NXE5djdpVHpXTk1wN21Fa2RHQmxYOTVWaXFPZWhWbGhoYzNXc1BZeDBRX3lyWHJBWjFkMjlaT3ZMN29KcWQ4QVdyTXVhOVZEWmtyTExycFNoOUJNZDRwSXRUTUJzQ0oxMWdGb0VYS0lsbWoxeVFUc2RWeHN0azNRdmdCN2VNcU1ydk5QdVQwRzJlR0FuMms1UzMzOHhlQ3haWXRya3RkenBtam5OVXpYdGxqVXUw?oc=5",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
 "tags": [
+"Oil",
 "Geopolitics"
 ]
 },
@@ -154,17 +173,6 @@
 "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak",
 "src": "www.stonex.com",
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798394436,
-"title": "Gold forecast: XAU/USD undermined by US dollar strength",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRk8yUFhDM0V1Rnd6ck9iYmFSMzMwekNMVkY5Z0Q4dnd0Z3BST0R1UWp5SkN2OWtDYWUtOWpheUQ4ZEU5bW9GWHNjRkhhQTlHYV9DUHVBQ2VIcE9ZUFBQaS1JeUtRZlkzUVd2blR1R2tjN0ZiZEFRa3pETTZtRlU2NEVQdFlMR2oxQWc1MVNGdXZ1eEFDUkRYeGJVQkJFNFJHMjlB?oc=5",
 "tags": [
 "Dollar",
 "Gold price"
@@ -386,16 +394,6 @@
 "tags": [
 "Oil",
 "Geopolitics"
-]
-},
-{
-"usd": true,
-"t": 1798367810,
-"title": "Chevron, Shell Closing in on First Big Oil Production Deals in Venezuela Since US Captured Maduro, Sources Say",
-"src": "EnergyNow",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODIzOTVyVjZTQWNYVE9PZkUwZFRJMHVrTnVaWFlPLWR1NGNmQ19MWl8zWnZwZ3JKQWhNVFhFTXhEb1UxU3NzM0JXSmtabFNDeHFrQ2NNeERZbUpYNmV1LWo2TkN1RmVLS2d1NWozX0xmTVdvRFlVLUtfN1c2RkhLRWxRaVFmSzRXckxydlVjY09LNTdhbUhNS3RtME95clYwSlRSRVFGd2ZZaG1xTjRuNkZ3MS1QRGFHZVRGejFlQzdkOThIZU9weGtNaE50UFRGRjdQZQ?oc=5",
-"tags": [
-"Oil"
 ]
 }
 ]
