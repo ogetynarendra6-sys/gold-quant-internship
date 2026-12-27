@@ -5,6 +5,7 @@
 .now small{display:block;font-size:18px;font-weight:600}.v{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px}.now h1{max-width:none;font-size:clamp(40px,6vw,84px);line-height:1.05}
 .v strong{background:var(--ink);color:#fff;border-radius:12px;padding:9px 20px;font-size:clamp(20px,2.2vw,30px);line-height:1.25}.v strong:empty{display:none}
 .now p{max-width:72ch;font-size:20px;line-height:1.45;font-weight:500;margin:14px 0 0}.now p b{font-weight:800}
+.now dl{display:flex;flex-wrap:wrap;gap:14px 48px;margin:20px 0 0;padding-top:16px;border-top:1.5px solid rgb(11 27 51/.18)}.now.hot dl{border-color:rgb(255 255 255/.45)}.now dt{font-size:16px;font-weight:600}.now dd{margin:2px 0 0;font-size:18px;line-height:1.4}.now dd b{font-weight:800}
 main section{padding:30px 0 14px}main h2{max-width:none;font-size:clamp(25px,2.8vw,38px);margin:0}main .top{align-items:center;margin-bottom:14px}main h3{margin:0;font-size:22px;line-height:1.25}
 .ch{position:relative;height:320px;border:1.5px solid var(--line);border-radius:14px;overflow:hidden}.ch.big{height:min(62vh,600px);min-height:380px}
 .four{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px;margin-top:18px}figure{margin:0;min-width:0}figcaption p{margin:3px 0 10px;font-size:17px;min-height:3em}figcaption p b{font-weight:800}
