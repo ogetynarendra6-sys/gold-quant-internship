@@ -1,6 +1,27 @@
 {
-"updated": "2026-12-27T21:57:54+00:00",
+"updated": "2026-12-27T22:27:02+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798409084,
+"title": "US Treasury Auctions $183 Billion in Debt: Could Yields Pressure Tech Stocks?",
+"src": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhrTlBQZGtNSk5LeUFWRFAyb25tSjc3MERubUJZeWxCLWM3QWw5U056ZmpLWmt3MTJWWEptb0hseTU1Q2FxTzFVcUstQW8xeVVZRExyTTdYNEFZQmM3Zmc1UWtabzd5S0VyUEdlZ19jQkctdXE2WlZiV2JBMndiSGFBN1d1VkpQUWRZdklQNFpvczd6OE05S0ZGVVdEd0hyOFhRdw?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798408500,
+"title": "US Fed Shifts to Rate Hikes for First Time in Two Years; Falling Oil Prices and Housing Slowdown Key to Easing in 2027",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xenJWRmgtTnZTNmlWMWdLY1Z4ZEtRTWN5X3E4eFZZUFhEdDZrMjliQnlfZ2dTM1Fyakt1Mk9JMnJTY1FOeHFHWlJDZmhtd1dSbTNOZXRycGNiY0htQWllcU9QX29Rd1UybEV3NXlnempwX0JSNmc?oc=5",
+"tags": [
+"Fed",
+"Oil"
+]
+},
 {
 "usd": true,
 "t": 1798407024,
@@ -51,12 +72,15 @@
 ]
 },
 {
-"usd": false,
-"t": 1798402322,
-"title": "Bitcoin Jumps Nearly 10% Toward $50,000 as Quantum Fears Ease: BTC Price Prediction for 2027 | Weekly Market Report",
-"src": "MEXC",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOblhsbWVveWUyWWExZ1NmSmpSTDVNNVI3S2daUHh0SjBIR3JOSTdJNmNIN3JpZUd5WDNVdDlRWjBQU3pGb25FUU5kMXN6M3Y0WEN3VktLTlg0MTBJQl9uQWNZSVU0ZS1qUlp4bmlKanM0bWFYb0dKMnh4dUp5SVNxUS1oZ2lwVHdMWlVlMlJST1pMbldBR1JSNWRIaW55LTNfMmEzSHo3VWxNc21UZzg0M2JRcUQyN2E4T0RWaEFOTTFWNmhERzBmRW5OeFN1QS1Pb0E?oc=5",
-"tags": []
+"usd": true,
+"t": 1798403049,
+"title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTZ4UjZ3Y2pLSUwwRDUzYTYyaDg5Wmg4LVFPUFgtNE12VUdzNHBjdG9rcUFjc0ZZY2RVZUp2eXk1YnFRc3JOTFd1ZFNGbEllSmcwRGxDOUt6WW80UEN3TVB5dEJwbDBwZnM5SVI0d1l3VXZuUWQxLUtkekN6YlNNOW0tTDhNMU1BWlB2UXdMNlJfaGVXOGtjTFJ3US1GelhaZXQwX3Nn?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
 },
 {
 "usd": false,
@@ -104,11 +128,21 @@
 ]
 },
 {
+"usd": true,
+"t": 1798399570,
+"title": "County unemployment below 5% in November",
+"src": "Chinook Observer",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTF9xS24zMHlaQ2xxUHk0QnFIVURjOUZrdWhsdENUQlFEcGM5TnB2eHgyTjlmMEpMQTB6NGl5OFN6MHh4ZGNxMlVJLXZtUkl3by1XcVBQQmdkZ2lMdnJ4RGxFR3ZURUM4Vmpvb3hBRk1HREIzRXl3RTZ6YnlHY0hQNS1qZ0RiUQ?oc=5",
+"tags": [
+"Jobs"
+]
+},
+{
 "usd": false,
-"t": 1798399344,
-"title": "22 Parenting Must-Haves To Survive The Rest Of This Winter",
+"t": 1798398450,
+"title": "97 Hilarious Memes From 2026 That Are Still Funny No Matter How Many Times You See Them",
 "src": "Bored Panda",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EbTN4Y3BiLXY1VXNZbHhrcFNTamN1dUg2eWFyZmhya1F6NktkQjRrdUlULUt1cEtwUWxLcmQ4R3JkYkZfU3RVTFBMUG00eGN4TjNaSHRsWDB1Z2NmSHE4el9qMjJBUQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5malFwT2NSODVzSEdMX2tLTFdCSmVlYlRLLVU4b2NtX1YwMEEySGl2aVB0ZzRVakdmbWVQSDBUX3FfU1JHdlRFSTFON3BLZE50TEp6cjdoSExibE5MNUE?oc=5",
 "tags": []
 },
 {
@@ -117,14 +151,6 @@
 "title": "Retirees Can Buy a Paycheck for Life With an Annuity but There’s an Important Trade-Off",
 "src": "24/7 Wall St.",
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQWxsc2pQLTJfSi1lQzVieFR2NE9rTlFCWE1DeGZnZy1WS05LS2dEWTdJeDZ5TkRLR3J4RU5QNVR1Nm92LTVLVHp2WXlBenh2Ty1TektZZ1J0ekRHelhLMGZJam5fQUlpRHcxZXZGRWhDY0ExRjdCbUcxZU9hd0JtOGV5a0o0bHZFSFIxUkJJYmhKWThIV2d5Y19SbW01bF9jOHBrOWtaT3c3X0VWMnFGVzRJTTRBaWpESlZLdnN5N0pNakRqcDAxd1FB?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798398326,
-"title": "Mortgage Rate Predictions for 2029 and 2030: What Forecasters Expect",
-"src": "Norada Real Estate Investments",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXdmTUZWUUszWFFJNjM5eUtLaWlKRk51djVwQkxfd2djZnlXaEE2VWw4dW9jV2g3Tm42Z3ZQRlh4OU1HMTBaaTYzWkx1ZmZNcW5vSW5FanFVT2lkMTVyY0Flc2tZOVpBd00zb0wwN25YNmNvQ3dfYm9Cc2c0NlhNMGdJUTdFWjQxd2RqNE9OTm1HdlV0eDJTM08yd3kwMHlpbWZDTVZ6Um1sUQ?oc=5",
 "tags": []
 },
 {
@@ -144,6 +170,22 @@
 "title": "Five Paths to $3,000 a Month in Retirement Income and the Upfront Cost of Each",
 "src": "24/7 Wall St.",
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazR6T05BMUVMRE9vSDVlYW9FU2wzTUVyVC1nTWtxc3V0TDBfOUJkcDFxMkRzNThXQU1WazMwSTIzd1p1YmtkcnNIVklfVGF6UE82Sy1BMThXR3MtWFNFQzhsU19JWk5ISWdTd0VNUnhHeVhYNHBkYXo5VzF5N2hrdVhCQnFaS2F5QzdfZ1NoUnhSbkI3U1NUTlpaMWNQWW9RWVBkMGpnaWhLX1kxQTZfbDJ6RTdHak05dGlWRTZsNmpxOUhzcXc?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798397526,
+"title": "US Drivers Face Highest Pre-Christmas Fuel Prices Since Y2K, Data Shows",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaFhCTndraFdoWUlUOXhDZVNNOHJWUDdqZF91UXFncXNTWGxpTmptNHVDUjYtZ1RxTmZwRGJLUlN2aGRPWkkzdi1jRUxTZEcyWXYyNlJ6YWRZXzV0MGNmaEJwYzlrSUc2Rm1leVB6MzhWZWNudFNyZDdWT2tVMjRLNjRLZy14NU1nMUg4cHNIbTlpX0lyeDJNdmVqNGwwekZUSXVz?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798397519,
+"title": "US Refiner Margins Hit New Records as Fuel Shortage Concerns Grow",
+"src": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTUyckRMcEduclZ3dTQzMjd5NWhqeC16Sm5FY2Uxb203cTVtbFdyaUZiZE1LZVBMU3V3ZlAwRGVTbGc1NDhBWGE2dzZWXzZNcEpfQXhZTFhNWGprMGhDSzI3a3AzNFZOcjZ4ZlNBQ0wydHFRQkxGOE81OGZsQzVOVGxKZk5lX3NuZThlc09PT3hpWTFJR09sZmNGYXc?oc=5",
 "tags": []
 },
 {
@@ -316,16 +358,6 @@
 },
 {
 "usd": true,
-"t": 1798375701,
-"title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run",
-"src": "www.stonex.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDAtMndvSkVBNk1TcUQta1FiZ0luQUpLOWwtLUhEbmpvd3Z4UE11NmtCZ2NZY1VVQktkUmRKT1FkT0tfeVVWbUNSQ1JzQnF2bGVyZWtPdkNVU2hJV3N4dVBfbnZYOC1EeGxmZWloajlPcWlWZlRHdGNuZ3ZjOXlfbkhGQi1nMzkzd2htdkRxRzB2NUVxNHc2NDQzeUdMcXBPdGl6SjBmcWFxS1U?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798374771,
 "title": "US Dollar Rate Against Bangladeshi Taka | Dollar crosses Tk 125 in interbank trade for the first time",
 "src": "The Daily Star",
@@ -362,38 +394,6 @@
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdFdYdGwxbmxoUXBPMG4wc21QMmhnSmZjTDUzSGFfSVVFRE56bVJmNlh0eTFCMVlQVkE0VUxDMXdjRXp5dlptakdzcmV3ZXFHRzRZT2xOWDAwOTZyNFBpbV96Ym9qNmg2SGZBMDVLbWJJZnZTRXVYZnk2WFk4aVZZZVFwdlMyajAwQWc0SnYySQ?oc=5",
 "tags": [
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798370460,
-"title": "Gold Futures Gain 0.91% as Dollar Weakens, but Rate Bets Limit Recovery",
-"src": "JournalArta",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWdTWDZoTldTZjFaUDctS0ktT3lYNGhyQ25kamFBb0hKWXBrcHRsblhsNkdwaDJlX29IRE9IYmljZGRTNGNIVVNTX1dZU1gwWmNfOF9Dd0pmOTVVZFdxbWlTR3B2VzN0VzVvQjNibFhhQ2NBXzRwWFI5ZEJKbzc0M29hb3dlbzhNZUs1T29VLUlBTUxxNzlVcEw5SlZCTDdlbHNIOEVmVVU0bk9W?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798370074,
-"title": "Discount on Western Canada Select Widens as US Crude Soars",
-"src": "EnergyNow",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlpNQXNjRDBUUU0yVVVuMXpVZmtNT3JUXzI3UnB5ejJoa3ZDeXVVcVVRV2lUeTk0R3Q3c3RRcV9tM0Z5NWNsQ2wtR2IxTmp0RWRsQzJZcFZ1SXJjQnMxcXlpUEVrSmk4ZGg4TUN6MWVrYko0WWtMWEZyUVZIS3A1azdERVdzaDlqT25wMnNwVTZXUQ?oc=5",
-"tags": [
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798369149,
-"title": "Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States",
-"src": "EnergyNow",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUVFbXlwMlkxTDJjOEZMcHFaNkNxamJzVFhhOUx2cEdQYzhVSVdKMHlmbzdfdUo5ZW1BRlhLXzR2bDVPU2FDYnAxSlpYMmVzYXBlYjVQeloyVXp2Rk1fTjJCcEpYMlYyeGRCSWRCSVVOeUw1UXZtbkxyWjZRSXB6Ym0tTllrTFBPMXZQaVR5STl0VTdGcGVaRkdwbWk0UVRxMW5qZnlFLWFDNERYNDZRSQ?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
 ]
 }
 ]
