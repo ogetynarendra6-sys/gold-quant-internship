@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-27T15:58:11+00:00",
+"updated": "2026-12-27T16:28:14+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798387726,
+"title": "Gold drifts higher as dollar rally pauses",
+"src": "The Edge Malaysia",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUzhSOUlMdnAtSnhfWTdEUVNUWldPR1V3SGVnNFNzTkxqbDYtaXd1Rk1QRlZ2UUw4Zk1RcmhZd1E3TTcwUjZSaTRjMGJxNnFB?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
 {
 "usd": false,
 "t": 1798386780,
@@ -20,11 +31,22 @@
 ]
 },
 {
+"usd": true,
+"t": 1798385207,
+"title": "Gold prices continued to fall today, December 28, 2026, with the Fed limiting its room for further increases, giving reason to believe the precious metal will rise.",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeDkzMC1lRFROcUkxaUZyWUEzbE5IcU1IVmNNUGR5RTdKWjZJQzB4NElrcFR0QU5CZ1VsNVNDYjFLZHFFOGYzV2lSazFTbUlEMGRyT3phV2U1VE8zMTFyM3J3UVpyLUlxVTZLczZpM095RUlMNU1Uak5sbXBpZEZaY3VSNmI5cGRyX1ptZ0dDQ1hLZG4wVEhMQmdxYmlHRlVSVGVpSkFva1RYcExram9YdzdkT05aT3NJV1VjUzNlS2hYbjd4dUl2WWZJRTJSSkdp?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
 "usd": false,
-"t": 1798384405,
-"title": "Gold prices may climb to Rs 1.53 lakh per 10 grams in 2027: Report",
-"src": "tennews.in",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzc1VU1YQVY3c2lRaTlTN3FXU2pKNmNQd3NRSUVfTUlXaHFDWDI0bXdHWWhIamJvSFdMdW9HODRtWDFaZHFidjQtWGFwcVlYaTMzUU52TGQ1WnpDTzNyWGV3UFRXOFVhbHNuWk5aSGV1X3E4R3Q5NkNEX0hhWU1RZXZWRDhPT3JMaERfcW9R?oc=5",
+"t": 1798384457,
+"title": "Gold Prices May Climb To Rs 1.53 Lakh Per 10 Grams In 2027: Report",
+"src": "Ommcom News",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmgxU2dBc1FrQmo0ZzZtS1Yzaks0NHUyT2FQbjlPeUJ2M0tOdkpKM2F2NEltbWEtcFhIbEJNQmVhdHZ3QzNaMmRjQkNfdDctR2JEeEE3YklSMVhOcEZSRkhyY3cxLVpLNmdNd3kwSkxrcE83c3RlZU9GUmN3SE9zNnZuaTBPRVFNZC1QNGFtZXIzbE44S0dYaVZsclo3Y3ZSeDM5bE5n?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -61,6 +83,16 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWIyWUZWeGdTZldtY2VXT21mV3dhVjg4aHgyVy1jR2U1YjVMdkFBakx3UjZ4VS1MSlVkZG9xcHphaDRhZExTQzdENDJmek81aTZJTjNudjJocXhmdFFxcDJscEJuTmdVeWgtS2JPdl9LbW5mS1ZpRE9qV2FFY0lTMUkycWRzVFNXTGREMGJHVXNUalNRZVVfNldnaGRfbkE?oc=5",
 "tags": [
 "Fed",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798377780,
+"title": "Gold Price Today $3,639: Four Sessions Left in a Down Year",
+"src": "FinanceFeeds",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbnVKY0F3NlJuSEhaLXZwdHM3cWlxdkFhd0k4UzJ6Zzg1V05BSW5fYjU3UFJsYTFKMHNaWWc4UE15WkdsQUtESVJBVERRdXFJcE9yU0FFWWcxam5JcmZ1Qm9US2tXTlFvSmZWWjJtamRablZQMUtkT0xxTmdXZjctOFdvTkVJeWpPRjF2cnpuRGFKZmtKOW8zdXgwbGVuWllaYldzSkVZTnFxR2JaemR6YUJyRFNwOEdqblkw?oc=5",
+"tags": [
 "Gold price"
 ]
 },
@@ -147,6 +179,16 @@
 },
 {
 "usd": true,
+"t": 1798374771,
+"title": "US Dollar Rate Against Bangladeshi Taka | Dollar crosses Tk 125 in interbank trade for the first time",
+"src": "The Daily Star",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0o1UllpblJBRzJINFM3T0N4YkNwYjItanROZHVIc3pCVGttQmhvMVJFencxLXV1aElTczQtNjZkTUJaakpYSkJqV09TeXVJSWlGeUlYdVlOTzBwd1Zlc21WVHBWeF83MUlMR0RTUzVjWlJPTFBhSUN2RzlxY1Jpd1RYMzVIS3ZDREdScG9Lekt4WEJGNUdZUXdtTnpiM3VX?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798374648,
 "title": "The US government is selling $139 billion of debt Monday. Why treasury auctions you have never heard of ca",
 "src": "The Economic Times",
@@ -187,16 +229,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798372103,
-"title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdGMxR0FXeXR3YW9fWWluMjNGcUJJcjVVQ1NmYlpzb3lTWTljeGZveERvNXFuQThzVjZuQmgtU0JtVWtuSDRTWDhEUFQ3ZjBnSkpqTGFnVzE4VkhKZnV6WERFTjJucEota1lmZXh6YzVOQ1pLd044ZWJNZWRVckpTREhRQ29WZTVYbEtVcDZwak9kWEpvUVJEWEU2WmlfdGpHdFBlUUxSTU8wUWRsekFlQ2NtYjNCZkNwdExONERrVXU4LW1SbXFJWDNha0JPU0NTbGJyd0V1WU9yeUdyd0gxWk9ta2s3ejI2bkp1X3B5QkZOMG1Qa3oxTkhEUDBsNHgxQUZDekdtYWZhQdIBjwJBVV95cUxPSGtTRXZqWF9GWjcwZENrNWNqVENJb0lsVElsQXdUT1JyVlBtSlhTMEgxWXhKbHlFR1o4aTV4NmwwZENWaXlWVVNNdk1CUFZtdWMxM2RtYjVTOGFsbUVmNnBDdVJES1JhQ2d3Uk9VS05sMTNyOXJIN3IyVHo5cG1iWHhOYUt1LTBxRUlMQUdDZHh1dFRzZ1kyYWZRdDNEZ0dScjI0R183cWFNY0ZsaTNXZlhYTWwwbko3REV6N01jaVRxWXVramo5M1R6a29YVmRRV3lSbjRVZ0gzSTRWNkJzb2tmYXU4cnZvSDVMbUwwd3pLRWlpdkFYTmh6dDQ3WDhqM0JwZklkaE9uaWp0ZFkw?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798370839,
 "title": "Oil Prices Fly Blind as the Hormuz Enigma Deepens: Bousso",
@@ -225,6 +257,27 @@
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlpNQXNjRDBUUU0yVVVuMXpVZmtNT3JUXzI3UnB5ejJoa3ZDeXVVcVVRV2lUeTk0R3Q3c3RRcV9tM0Z5NWNsQ2wtR2IxTmp0RWRsQzJZcFZ1SXJjQnMxcXlpUEVrSmk4ZGg4TUN6MWVrYko0WWtMWEZyUVZIS3A1azdERVdzaDlqT25wMnNwVTZXUQ?oc=5",
 "tags": [
 "Oil"
+]
+},
+{
+"usd": true,
+"t": 1798367810,
+"title": "Chevron, Shell Closing in on First Big Oil Production Deals in Venezuela Since US Captured Maduro, Sources Say",
+"src": "EnergyNow",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODIzOTVyVjZTQWNYVE9PZkUwZFRJMHVrTnVaWFlPLWR1NGNmQ19MWl8zWnZwZ3JKQWhNVFhFTXhEb1UxU3NzM0JXSmtabFNDeHFrQ2NNeERZbUpYNmV1LWo2TkN1RmVLS2d1NWozX0xmTVdvRFlVLUtfN1c2RkhLRWxRaVFmSzRXckxydlVjY09LNTdhbUhNS3RtME95clYwSlRSRVFGd2ZZaG1xTjRuNkZ3MS1QRGFHZVRGejFlQzdkOThIZU9weGtNaE50UFRGRjdQZQ?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798367266,
+"title": "US Revoking License That Authorized Iranian Oil Sales, Official Says",
+"src": "EnergyNow",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnB5d2JYLWxFTFdVYlpsMHZyU0JiUlhIaXV4OEx4MUFKNUp6cmlZY0VRVlM1NjdCZjBFc0hYUC1FMWE5WW9TT19kdWlGMm43SlNGc09aTU43OHRNUXRjWkJzZlNSYkJGRlFUdGExT3ByVXVZTm9hMDhWS1RTaDZyNzVneDdLSnAtY0Q5OWVKaTFuakZQaF9PX1J0VWRxZw?oc=5",
+"tags": [
+"Oil",
+"Geopolitics"
 ]
 },
 {
@@ -353,59 +406,6 @@
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HeUNoQzhjc2l1QnduSHoydXpxRUt5cl8xcVZRYVFxbHR2VFd4QTRndXVEMFE3UXZ3TzJuVmNyWTJ3RmNualJhVFZRamtQeko3V1dCUg?oc=5",
 "tags": [
 "Fed"
-]
-},
-{
-"usd": true,
-"t": 1798349015,
-"title": "Gold forecast: XAU/USD steadies as the dollar loses some momentum",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN05GX1hBYXNVa090d1pVVzQ0Q2JaaG1VZGtYbnZ0NnZkUDdNVk9XN1JNZ0YtVkJIVi15RVBveW1DNlM3aXlkaEtsUHdRZ1lwdUVYUnZ6NWgwNnI0ZFFsTDRfR01qNnNmeWltU0xydnZOc2xyWmZjUXdScENvYTFVRzFvTk5uc1lTM29pV2dYS3c3V0NrLWxlU0xpMjd1TkVielo1a3VjQnZVYUdr?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798348698,
-"title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks",
-"src": "www.stonex.com",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVJlRHA4TnpGOHZoOThmdnpyRDM0c2txcm1rZXVTQzYtQ2N1NXI1TlN0dkk3UGlaSzM4SVV1dmxYcnZXZWdCbkdSMVB6ZFBFd1QyOVdpbVo4dkNGUUVjMUxONmszY1U4R08yUlF0SGRFX0hpUWQ2QzR2Slc3NXpoNGdDNzQ3UFJEZmhjbGpSLTZYYmw4NkRDS1FucDMxcU1SVThNb2tFSmNrNFY5MURzSVltYw?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798346967,
-"title": "US Dollar, Euro and Pound Rates in Pakistan: Currency Market Update - 27 December 2026",
-"src": "Daily Pakistan",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ2otbGdFcHhjS2tkdEtxazUyejJnZ1ZOenpXV3I5bThQYW1Ebml3bzNKam56bERKdHF2d3ZERFNnakkzQnNoYzI3UV92YXBZekI0Rnh3ZjREMTgtT1B1OVl4VUIxSGhzTkxTMk9Sb0VvQzZyTUpGNGRlSEpaZV8tVGIyd05KT1pXMmR1cw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798342240,
-"title": "Gold's Recovery Rests on a Softer Dollar While Forecasters Look Past a First-Quarter Squeeze",
-"src": "AD HOC NEWS",
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS3JzR21TaXpYbWxIY0dnblhhc0MtYjk2SDJVQUhLOVBhcWpRLV9jdDJjSms0TW91ZGhqYl9RUWJwZU9FSldhUDZHUmxCdHEtbkd0X0pfRjZIZlNvQzZSZEh0V051X1h1Q2lJTkNQZHpOVmotR1Vhbm1HdFZjdUdvNFA5NWpyVUstcHZLTzRfUHNUQnlGRXhXNlB1cDRpQXZUb3k5bG8xNlNYSy0yTnNwcFJsRDZ4bl9idGpxcTNWcWNpTEU5VEhQQnM3a2hhUVBCVy1wU1VTV0t6LXMwUGpLQ0Y3LUZuVkJabHZsREJNdW8yN2dwa2R3?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798342080,
-"title": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZWljMFFzSXdDN05ueElYRE1wYl9nRm5TRDlBUEVocVNzZmxvbEtVRjAyX0ZpNEFBM0k1UDNVLWswZWdVZW16anRjcXV5Tm9vYzVyaVhvTVRvOXFRTU9xdHZWMVFDVjVhVlJvdUVCR2pvSzZ1ZldyOUNNMzN6VjhoSV9JdUxidXZFSzdKVHM4Tmdzd01oalVzaU9PRXB4WEhTeVR6THZCMUtJZlotZmpMOFRYZ3YwVmxxMXYzQ0M0dDhGYWZHWkJuRUlqNlBka2hmNFIyeHZLdWM5R1ppRVoxMEFOYndaNFRIZzNyUFdpTVNXNno3QkttMzc2YldDNmNDVmc?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
