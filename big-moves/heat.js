@@ -1,5 +1,5 @@
 // The order heat map and the volume profile of the Prediction page. Both are only drawn: the buy and sell signals do not read them.
-//   Heat map: the orders waiting at every price, averaged over each 5 minutes. No free source gives old order books, so it records
+//   Heat map: the orders waiting at every price, averaged over each 5 minutes. Our feed gives only the orders of this moment, so it records
 //     what this browser sees while the page is open, and keeps the last two days on this device.
 //   Profile: how much was traded at every price. A candle does not say where inside it the volume was, so its volume is spread evenly
 //     from its low to its high. That is an estimate.
