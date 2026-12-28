@@ -1,17 +1,6 @@
 {
-"updated": "2026-12-28T20:27:01+00:00",
+"updated": "2026-12-28T21:06:08+00:00",
 "items": [
-{
-"usd": true,
-"t": 1798488707,
-"title": "Firm dollar and Fed rate hike bets pressure gold",
-"src": "Arab News",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEFiRFdfUk9MSExNUWNXSzRNbUZaVWJUVUMzZkZtcnZ0Z0hJcGQwOXZaSVVGU1FZd095SGpvZ3JaZTVKZmtYMlgzd3Fnak9sVE5pV2otRS13WmtiekNkS0ZUOGFlUHRxeFhsYUl0RUJ4Z1RMWFc4U3g4VXlFUWEyRnpHdUFMU1RwYWp0a20xYzFVMHhL?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
 {
 "usd": true,
 "t": 1798488450,
@@ -44,14 +33,6 @@
 },
 {
 "usd": false,
-"t": 1798486174,
-"title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks",
-"src": "Idaho State Journal",
-"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVkp0RnVRamczQmNGN0czYXdNRDBnVWtaU2w5U0poRlVyTGtzVVlaR043SS1EZ3U0Z3AxNnlMZF9Cdi1NZURKb1J2WS12TXplYjhlRVROZTUzMTlpaE4wR3NPMFA4R2poTUVOa3h2QzZWeDVqZjZNZE40SWRHZ1VHc1RKVWMtdm9aY2JSdEtrNmU5cFlMNjNwWjJCbmtNYkc0SzEtdTFGd1B0NTJ5eUh5c2FFMGdyYTRtN3pod21jcmFwUmNKUTBwUjFHTzFxRTRUcUpaYmFrMG93OFpOQTVqSkRra3paS3VrQmdCVnZTWVFVLUY0ZWlSM242R3cxaDA?oc=5",
-"tags": []
-},
-{
-"usd": false,
 "t": 1798485430,
 "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
 "src": "TradingView",
@@ -72,12 +53,12 @@
 },
 {
 "usd": true,
-"t": 1798484400,
-"title": "Opinion | Trump’s tariff report card: It’s ugly",
-"src": "The Washington Post",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
+"t": 1798483391,
+"title": "Rupee falls 57 paise to 93.58 against US dollar",
+"src": "MillenniumPost",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUhMQURpQW1ieTlGekhrOFFzTWdYX3RtRmpqejdWM0VZWEkzUlpZNFA0a2NNZGNYODBaSWkxeGdVWjljR0t5LXpWeUhnOXAzZmF0UE5hN0djS2xSMzdnTGhSeGxnTzNneUpzSl96MXQxYmRCZmZhYUJQVWUwbEx5WVpiV21fYVNYbHI2QUQzWVlxaFBUSks00gGcAUFVX3lxTFA4X3pjM2NTUXdObWd1djl4VFBZeU5PLUxNazA2VGZzWDAyNHJ1Z1ozbjh0ZDJFRFhXbjhXaFl2dUR2ZU1UWGhQY2VsbkVTZ24wMVdkMXIzWlVmSXZUcEZyR1VfM3hqMGp6RVpRUURuLWcxc1o3b3ZzS0RYZnVRNUhDXzFyYTRTeDdBWnlXb0tuM2JUZWdGczNiOFloNg?oc=5",
 "tags": [
-"Trade"
+"Dollar"
 ]
 },
 {
@@ -134,14 +115,6 @@
 },
 {
 "usd": false,
-"t": 1798481345,
-"title": "60 Minutes Showed America the EV Race. Now Let’s Win It.",
-"src": "Howl.Link",
-"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51a1NqT3Axa2MtTEVEcXlPSldhZFFWQ0tuWkNRcXd4RnNXTHA1bG1xNXpuRGJkRkNVcXk0?oc=5",
-"tags": []
-},
-{
-"usd": false,
 "t": 1798481272,
 "title": "China’s November net gold imports via Hong Kong fall 17.8% m/m",
 "src": "Mining.com",
@@ -149,6 +122,17 @@
 "tags": [
 "Geopolitics",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798481085,
+"title": "Firm dollar and Fed rate hike bets pressure gold prices",
+"src": "Mining.com",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHVZanRMa0tlUC1xZ2ItU3Y3R2tXSXhPcHIzM255a2NHaW4wbFNBQkUyVTc4cXIzNnBHRVBPSEJwa1RES2pWU0V5SkhjanhRNFBlakFsLWhET19ab3lXUWNtSlJrNmFyMXJuczdQRUJ2eWpaam9XTzNjaGF4ek1KS01DSVNFdE1jY18w?oc=5",
+"tags": [
+"Fed",
+"Dollar"
 ]
 },
 {
@@ -217,6 +201,14 @@
 "tags": [
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798475397,
+"title": "Hawks, Bubbles, and the Long Game",
+"src": "ETF Database",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OOGhYZ09UQldhWS1waWZrYmhmRDZaWXRIWEVVNFlhY3V6cEVmdWt3SktNY1ZhMVBwUmhVTDRzZjV0Q285OFZVdS16VThERDVTQXdUZEh0eG83X3YzcFU4Q1N6bjJQeDdZSW52Q0V0NFhNQ3VBbkd2X0ZjTVd3UQ?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -291,6 +283,16 @@
 ]
 },
 {
+"usd": false,
+"t": 1798473244,
+"title": "Gold's 2026 slide from a record high to its worst year since 2013",
+"src": "qz.com",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZ214emt0eGF1UFVpWDBpSnBTODFRRFZqOVJpaUpnelpqQWpabzFhNWJqZkNxOE9CRmE1Zlh4Q3hqeUVzcGFabHhwQlVqSmxXNGNYYm9Wd01XckVTLUE2WDVaVlBxdGtQX29tT3VaVjVzRlQ0cG9iRXRqcTlRRlU?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "usd": true,
 "t": 1798472575,
 "title": "Gold heads for a dismal end to 2026 amid hawkish Fed outlook, strong US Dollar",
@@ -356,10 +358,10 @@
 },
 {
 "usd": true,
-"t": 1798470675,
-"title": "US Dollar Rises Amid Fed Rate Bets, Chip Tensions",
-"src": "Forbes Middle East",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm1temFaN3NlQlBMQlpHOHpVazRJRmxwRDVRT0RUV3pfS0xTR3BLYmRzZGdLVnFTM2RDcmdLQWtlRDlLS2tGeEEzdGVvUUZZSzVQM2NsVUlmOFhUVEs1ZkJ4WDNJaTZvNmlBSWNOajAtLVRjZmFJaV9ucnJMMXBZdnYxSWRKbFhCVmdSYmdSX2NacU5US0h2Z1NsTTRGQVJDdUEyajRKalpIVlE5NzBVYnh3?oc=5",
+"t": 1798470720,
+"title": "Firm dollar and Fed rate hike bets pressure gold",
+"src": "Forex Factory",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFJMRUxrR0ZJS1dOQVJXdnZ4REVCZm1DTlhQb3A3RlJHUHVqQWljRHYydE1DbXlIakZrNU5seXF1YlVRWHhiSFpEMTJNT3ljOFdSQ29vTkhOM3FpdWZWNG1SOGFaQUFrN1Vtd1FTUndIeFZSTms5VU12WXIzcnBDdjJSUlEzSVRPTGRXMzRn0gGTAUFVX3lxTE9jUXg1QnNXMFBFTktaTGJ6dGVialcwMVlUeThCRU42eVdMWjhtUUVRdkxwZy1Tekg1aktJcE5CTHBKcHF0aE1FQ3g5aXY0MGhnWlNRaUllNFNHeWF3c2I1WndMcXRJT2I5NUgwQ2lWaU04b3otcjlUcVdrdTFkUG1BZnlVUU02UWlTeVV1Tjl4Z21Ncw?oc=5",
 "tags": [
 "Fed",
 "Dollar"
@@ -367,13 +369,13 @@
 },
 {
 "usd": true,
-"t": 1798470608,
-"title": "Trump and Iran Signal No Quick End to War as Oil Tankers Burn in Iraqi Waters",
-"src": "EnergyNow",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWpHZkhPU0lEZVV5SU93RFd0TDhUZktMZ0t1Sk01NXZpWmJYV2JTZWpWNUdBczVBQ1N6QTBHT1oyclhyUHU2QXpyRF9JZkY1dlpyZzFIdmRYRnVwRndBX2FSZVVWVTZ3cnltMElpc2JYQkRwdFctaWdRRWc4WDBJMXV2dHJSU2JVMHJQYU9sQndCQ1NiUHpHaWd0S1JvdHM4N2laNnU2a1ozV0E?oc=5",
+"t": 1798470675,
+"title": "US Dollar Rises Amid Fed Rate Bets, Chip Tensions",
+"src": "Forbes Middle East",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm1temFaN3NlQlBMQlpHOHpVazRJRmxwRDVRT0RUV3pfS0xTR3BLYmRzZGdLVnFTM2RDcmdLQWtlRDlLS2tGeEEzdGVvUUZZSzVQM2NsVUlmOFhUVEs1ZkJ4WDNJaTZvNmlBSWNOajAtLVRjZmFJaV9ucnJMMXBZdnYxSWRKbFhCVmdSYmdSX2NacU5US0h2Z1NsTTRGQVJDdUEyajRKalpIVlE5NzBVYnh3?oc=5",
 "tags": [
-"Oil",
-"Geopolitics"
+"Fed",
+"Dollar"
 ]
 },
 {
