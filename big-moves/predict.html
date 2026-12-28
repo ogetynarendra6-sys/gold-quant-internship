@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="home.css?v=20261225a">
-<link rel="stylesheet" href="predict.css?v=20261227h">
+<link rel="stylesheet" href="predict.css?v=20261228a">
 </head>
 <body>
 <header class="hero slim"><div class="w">
@@ -21,8 +21,10 @@
 <main class="w wide">
   <section>
     <div class="top"><h2>Main chart</h2><div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="300" aria-pressed="false">5m</button><button data-k="900" aria-pressed="true">15m</button><button data-k="3600" aria-pressed="false">1H</button><button data-k="14400" aria-pressed="false">4H</button></div></div>
-    <p class="avg" id="a-main"></p><div class="ch big" id="c-main"><div class="msg" id="msg">Loading live gold candles...</div></div>
-    <p class="note"><b>Not proven, so use a demo account.</b> Past test, three years of gold: 1,008 trades, 37% won. The two older years (667 trades, 36% won) made about nothing. The last year (341 trades, 38% won) made 30 times the risk of one trade after costs, with a fall of 38 on the way. So the good year can be luck. Buys and sells took turns, so neither side is stronger. The news wait is for safety, it does not add profit. The three averages are the ones from the Elefin chart. They are only drawn, they do not decide a buy or sell.</p>
+    <div class="st"><div id="st-tf"></div><p id="st"></p><p id="st-us"></p></div>
+    <div class="row"><p class="avg" id="a-main"></p><button id="st-on" aria-pressed="true">Swings</button></div><div class="ch big" id="c-main"><div class="msg" id="msg">Loading live gold candles...</div></div>
+    <p class="note" id="st-key"><b>Purple line:</b> the swings. HH is a higher high, HL a higher low, LH a lower high, LL a lower low, EH and EL equal ones. <b>Brown dots:</b> two highs or lows at the same price. Many stops probably sit just past them. We guess that from candles, he checks real orders on a heat map. The idea is from <a href="https://www.youtube.com/watch?v=qIwDeSM-vS0" rel="noopener">Part 3 of his course</a>. How we measure it is ours. It does not change our buy or sell signal, because waiting for his confirmation did not do better in our test.</p>
+    <p class="note"><b>Not proven, so use a demo account.</b> Past test, five years of gold: 1,537 trades, and it lost 54 times the risk of one trade after costs. The first two years (529 trades, 31% won) lost 84, but those prices are thin, so that part is less sure. The next two (667 trades, 36% won) made about nothing. The last year (341 trades, 38% won) made 30, with a fall of 38 on the way, and that can be luck. The news wait is for safety, it does not add profit. The three averages are the ones from the Elefin chart. They are only drawn, they do not decide a buy or sell.</p>
   </section>
   <section><h2>How we get there, from big to small</h2>
     <div class="four">
@@ -49,7 +51,8 @@
 <script src="engine.js?v=20261224g"></script>
 <script src="feed.js?v=20261225a"></script>
 <script src="overlay.js?v=20261227a"></script>
-<script src="fakeout.js?v=20261227h"></script>
-<script src="predict.js?v=20261227h"></script>
+<script src="fakeout.js?v=20261228a"></script>
+<script src="structure.js?v=20261228a"></script>
+<script src="predict.js?v=20261228a"></script>
 </body>
 </html>
