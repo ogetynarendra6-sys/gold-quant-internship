@@ -1,6 +1,55 @@
 {
-"updated": "2026-12-28T19:37:45+00:00",
+"updated": "2026-12-28T20:27:01+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798488707,
+"title": "Firm dollar and Fed rate hike bets pressure gold",
+"src": "Arab News",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEFiRFdfUk9MSExNUWNXSzRNbUZaVWJUVUMzZkZtcnZ0Z0hJcGQwOXZaSVVGU1FZd095SGpvZ3JaZTVKZmtYMlgzd3Fnak9sVE5pV2otRS13WmtiekNkS0ZUOGFlUHRxeFhsYUl0RUJ4Z1RMWFc4U3g4VXlFUWEyRnpHdUFMU1RwYWp0a20xYzFVMHhL?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798488450,
+"title": "US Treasury Yields Rise After Weak Auction Demand",
+"src": "Finimize",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798488357,
+"title": "US Treasury yields rise after weak auctions revive supply worries",
+"src": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelhsNGttN0Z3R09aRjYyYnJsRkRqeGt2b2xBM3ZpdzBHZWRsY21RQm9XSmxtMVg5NHRTQ0JkSlRMNmZNMEFzQzJNVWQ5Vk13NWw2dm1FUlNtX0ZMOGdYaDlJNWdHaGxMbllCQV9WakRzU3BteFpFdGpIVEhHelVhUmF1MkxaT1Z5LTlPSXlxOTUzeFJJWmpiZ1NmQ1p5YWFqSGZhMGQzNFBqQ29jT3gxZ0FSdmdxcm9V0gG-AUFVX3lxTE82dGg5WGp6RXZnV0VDNkhUNHNTVzg5SXAxSjFXOEN4R2FyWnhtUGVqTUNnUFpZaEZWTE5kN0dkeExRcFVIa3l3TmNVRGJBSGlDc211ZmlVVDlYdHd6d0l4UHEwS1dMU2JuX1pNUVR0dk5VdHA3RUJKUkRFQUhIdTZaNDByUnRoZWMyX3IzTy1va05WMkZDaDRGSS1BM29nTi1FMWphQkxtTHpCdHgwZ0theGVha0FRcWFXaUxZS1E?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798486680,
+"title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027",
+"src": "New York Post",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYTZYcU5SWTlsWXpuZlN0N3hIc0tObWVIQVNNLUhqY2hfejducVFUM1B6VTNLQVhLdTIyWVhKMFVRUlQxbFNmYkNteGJVUUtUYy14b2MwU3BCanZmNno1LTF5U3QzODBXek04ajdpcnZ3Z3NwSW1hWmxfUTlfUzN4VzBoSF84d0dGZS1vSmxpV29DbVJBQjd5YnNGck1jZUhxTE9hQnJEa0pLWV9CZVFvZHM2ZkM2bWtMemp2M0pJM1JHdUFS?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798486174,
+"title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks",
+"src": "Idaho State Journal",
+"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVkp0RnVRamczQmNGN0czYXdNRDBnVWtaU2w5U0poRlVyTGtzVVlaR043SS1EZ3U0Z3AxNnlMZF9Cdi1NZURKb1J2WS12TXplYjhlRVROZTUzMTlpaE4wR3NPMFA4R2poTUVOa3h2QzZWeDVqZjZNZE40SWRHZ1VHc1RKVWMtdm9aY2JSdEtrNmU5cFlMNjNwWjJCbmtNYkc0SzEtdTFGd1B0NTJ5eUh5c2FFMGdyYTRtN3pod21jcmFwUmNKUTBwUjFHTzFxRTRUcUpaYmFrMG93OFpOQTVqSkRra3paS3VrQmdCVnZTWVFVLUY0ZWlSM242R3cxaDA?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798485430,
@@ -12,23 +61,34 @@
 ]
 },
 {
-"usd": true,
-"t": 1798483391,
-"title": "Rupee falls 57 paise to 93.58 against US dollar",
-"src": "MillenniumPost",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUhMQURpQW1ieTlGekhrOFFzTWdYX3RtRmpqejdWM0VZWEkzUlpZNFA0a2NNZGNYODBaSWkxeGdVWjljR0t5LXpWeUhnOXAzZmF0UE5hN0djS2xSMzdnTGhSeGxnTzNneUpzSl96MXQxYmRCZmZhYUJQVWUwbEx5WVpiV21fYVNYbHI2QUQzWVlxaFBUSks00gGcAUFVX3lxTFA4X3pjM2NTUXdObWd1djl4VFBZeU5PLUxNazA2VGZzWDAyNHJ1Z1ozbjh0ZDJFRFhXbjhXaFl2dUR2ZU1UWGhQY2VsbkVTZ24wMVdkMXIzWlVmSXZUcEZyR1VfM3hqMGp6RVpRUURuLWcxc1o3b3ZzS0RYZnVRNUhDXzFyYTRTeDdBWnlXb0tuM2JUZWdGczNiOFloNg?oc=5",
+"usd": false,
+"t": 1798484940,
+"title": "Gold Price Today on December 28, 2026",
+"src": "USA Today",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZG5hQzVuU2hQQkwybzFpdDVud05Nb2NJb2pMdkk1LWw4ZnhIMk5teU9vakdud1VQQkI4dGxQMERJWGZBdDUzUzEySlFEN3ZXMTJqRTh1bTlHY0RkbVNYMXp2U3JpcS1pOFYzQ3NRWUVzdEw5LUhsUVQyRFV5N2tPb0lQRFBLZm5pTnYxemFRb3J0QzJoV3ZEVGZIMjlqcXoxc0tJ?oc=5",
 "tags": [
-"Dollar"
+"Gold price"
 ]
 },
 {
 "usd": true,
-"t": 1798483179,
+"t": 1798484400,
 "title": "Opinion | Trump’s tariff report card: It’s ugly",
 "src": "The Washington Post",
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
 "tags": [
 "Trade"
+]
+},
+{
+"usd": true,
+"t": 1798483380,
+"title": "Gold Prices Slump Amid Increase In Value Of U.S. Dollar",
+"src": "Nasdaq",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObDlRM09OLUVXek5CSTBsSGt1bGRNeW5peDRadjJwZlJObTVSZ0ZoUjFFa0UySVNFRFJvRVlqVVcwRUNQd2xpTXFFanFtcnVZZ2dYcFJjWUJYZUZnd2oyY0tieUVNTzJVSndqb3hrMGIweG9lSlFfdHZXM24xSXloNjlxX3BLQQ?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
 ]
 },
 {
@@ -44,7 +104,7 @@
 },
 {
 "usd": true,
-"t": 1798481964,
+"t": 1798482325,
 "title": "US Dollar Forecast: Can DXY's 8% Rally Push Bitcoin Below $40,000?",
 "src": "Coinpaper",
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0hEZzJEYWNRbXY5SHJsLTFzVWg4OFI4bmdiR0V3YjllR0xhT3gzalhoQ2laRDlFWjY4cUs2QTJlR3RTU2pRZFA1RGYxcWhlZ1BCMFFBNmpaUWZoSWpPeXoyUkZ1Z001X09TUmVxMnRCN2VmQWdDSmh3SGJoTzc4emE0aEdPd1pqN0Z5NGNoX0s1Ml9Q?oc=5",
@@ -159,14 +219,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798475397,
-"title": "Hawks, Bubbles, and the Long Game",
-"src": "ETF Database",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OOGhYZ09UQldhWS1waWZrYmhmRDZaWXRIWEVVNFlhY3V6cEVmdWt3SktNY1ZhMVBwUmhVTDRzZjV0Q285OFZVdS16VThERDVTQXdUZEh0eG83X3YzcFU4Q1N6bjJQeDdZSW52Q0V0NFhNQ3VBbkd2X0ZjTVd3UQ?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798475378,
 "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
@@ -198,14 +250,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798474800,
-"title": "An Independent Shop Won’t Void Your Car Warranty – Use the Dealer for Free Repairs",
-"src": "Money Crashers",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HT1hxVmhWVGhieXY0Vm83TlVEdkkxa2tLZTNIZFZxOEpaYzNEMDZZTVdJZWdJX2pvUzA4ckR4TTdtZ2pHRU5lQ2VxZjhWOWYxLVlWMVVIQzRPbDhISVRiLWEtaWFiRGRic1ExY3B3?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798474764,
 "title": "FX weekly: Greenback holds firm amid global policy divergence",
@@ -235,14 +279,6 @@
 "tags": [
 "Dollar"
 ]
-},
-{
-"usd": false,
-"t": 1798474020,
-"title": "German carmakers are cutting jobs and moving production abroad as costs climb",
-"src": "www.marketplace.org",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGw2Qk9kUnJSbU5hTkJmNmdYb1o2cnAxM2NoYXlHczVLa3Itb0t2bmhBbmY5d0ZwZi1YLWFDSzRmTFNxTHRmZVloRlkxeWVfYkhEWkRJOWNwUTBMNDFoZmpIbU5wbFBodVlCaE1NR0VKQ2Q5dXFYdldYOUM2VGw5LVVXYmZyckFxVXNMT3lucjRxQVZ6MkNQSDRlUFgzSklXWFpqY196RQ?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -342,17 +378,6 @@
 },
 {
 "usd": true,
-"t": 1798470000,
-"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-"src": "Hagadone News Network",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1NmQ09lX1dOWjJTN0dXMFFxcUhkSVVBU2FBUi1yUVhPa0lXNnZxNXlwNDFpWDcwOGVZcU1XcFZTaVBVWWh6ZDM4ZjItMkUxV09fWjJ2aUo3dFdBSDFObXVkMDZJcE83OUItU0xZSHZvaXlUcXFrTXNPLTZzMGluRzVCaDY2OGtmV2ZRNE8yM3VkZ0JiOEtabzU0cWljWGFDaDBpY0V2bzA0MmVIQmJ3SW5MWVhNV0dfOHN0aTFpMXhjNU95dWtIejdHeXdNejZYWW1GRHFwVm5pb2RJdUVZ?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
 "t": 1798469594,
 "title": "A 5% 10-year Treasury yield reaches mortgages, car loans, and savings",
 "src": "qz.com",
@@ -381,28 +406,6 @@
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798468242,
-"title": "Firm dollar and Fed rate hike bets pressure gold",
-"src": "Somoy News",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KSmFnSkZtdC0wMkNEc3NKMmFzSDhvQkR5MmxZVHZ4NU1YMDg2bXg0bEM5bWRWbmxjLUFYUzg4cEtqa0oyLUh4Vkd0N00tT0NxVGY2SU9xc1BObktDNlJNM2tWdjVzY3JEakk0?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798467239,
-"title": "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ Over China and Russia — Why He Wants Rates Slashed Now",
-"src": "The Union Star",
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUERZcFJUcW1HOVd1ZkN4aGx6WlljOV9oUll6SS1VWWw3NjRBeXhSdVk4TlNvaFJSS2h1eUQtM1Ytbk00enNON1djQUZQT1dRb3ZuQWpLOGFCODd3c2Fyc1QyajhEWnR0YkhvVU4xZmtoWXBBNk1EOXJnVktQMkFMMzhqc1owV0NzNDByRFh0V1RBYVhxdFpZNmFOVFI3RWt4QlpCd05faWtzYVpteHM2a2tiZ2J2QTRiWWNYLTdhdUlMbEJIVW84SmNtMjdEQWZfanhXeWJGbw?oc=5",
-"tags": [
-"Fed",
-"Geopolitics"
 ]
 }
 ]
