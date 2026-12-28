@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gold buy and sell on the live map | Gold Hours</title>
-<meta name="description" content="Our buy and sell signals on the live gold chart: a failed break of a level, with the 1 hour and 4 hour trend. For study only.">
+<meta name="description" content="Buy and sell signals on the live gold chart from market structure: sell the lower high, buy the higher low. For study only.">
 <meta property="og:title" content="Gold buy and sell on the live map">
 <meta property="og:image" content="https://ogetynarendra6-sys.github.io/gold-quant-internship/big-moves/og.png">
 <meta name="theme-color" content="#f7bb0c">
@@ -17,14 +17,16 @@
 <header class="hero slim"><div class="w">
   <nav><b>Gold Hours</b><a class="pr" href="predict.html" aria-current="page">Prediction</a><a class="pr" href="./#chart-now">Live map</a><a href="./#news">Today's news</a><a href="details.html">Research</a><label class="clk" id="clk"></label><span class="live" id="live"><i></i><span>Connecting</span></span></nav>
 </div></header>
-<section class="now" id="now"><div class="w wide" aria-live="polite"><small>Right now</small><div class="v"><h1 id="h">Reading the chart</h1><strong id="act"></strong></div><p id="s">Loading the live gold candles.</p><dl><div><dt>Next big US news <a href="#news">See all</a></dt><dd id="nw">Loading the calendar.</dd></div></dl></div></section>
+<section class="now" id="now"><div class="w wide" aria-live="polite"><small>Right now</small><div class="v"><h1 id="h">Reading the chart</h1><strong id="act"></strong></div><p id="s">Loading the live gold candles.</p><dl><div><dt>Next big US news <a href="#news">See all</a></dt><dd id="nw">Loading the calendar.</dd></div><div><dt>Past test of this rule <a href="#record">See all</a></dt><dd><b>It lost money.</b> 3,296 trades in 5 years, 32% won. Use a demo account only.</dd></div></dl></div></section>
 <main class="w wide">
   <section>
     <div class="top"><h2>Main chart</h2><div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="300" aria-pressed="false">5m</button><button data-k="900" aria-pressed="true">15m</button><button data-k="3600" aria-pressed="false">1H</button><button data-k="14400" aria-pressed="false">4H</button></div></div>
     <div class="st"><div id="st-tf"></div><p id="st"></p><p id="st-us"></p></div>
     <div class="row"><p class="avg" id="a-main"></p><button id="st-on" aria-pressed="true">Swings</button></div><div class="ch big" id="c-main"><div class="msg" id="msg">Loading live gold candles...</div></div>
-    <p class="note" id="st-key"><b>Purple line:</b> the swings. HH is a higher high, HL a higher low, LH a lower high, LL a lower low, EH and EL equal ones. <b>Brown dots:</b> two highs or lows at the same price. Many stops probably sit just past them. We guess that from candles, he checks real orders on a heat map. The idea is from <a href="https://www.youtube.com/watch?v=qIwDeSM-vS0" rel="noopener">Part 3 of his course</a>. How we measure it is ours. It does not change our buy or sell signal, because waiting for his confirmation did not do better in our test.</p>
-    <p class="note"><b>Not proven, so use a demo account.</b> Past test, five years of gold: 1,537 trades, and it lost 54 times the risk of one trade after costs. The first two years (529 trades, 31% won) lost 84, but those prices are thin, so that part is less sure. The next two (667 trades, 36% won) made about nothing. The last year (341 trades, 38% won) made 30, with a fall of 38 on the way, and that can be luck. The news wait is for safety, it does not add profit. The three averages are the ones from the Elefin chart. They are only drawn, they do not decide a buy or sell.</p>
+    <p class="note" id="st-key"><b>Purple line:</b> the swings. HH is a higher high, HL a higher low, LH a lower high, LL a lower low, EH and EL equal ones. <b>Brown dots:</b> two highs or lows at the same price. Many stops probably sit just past them. We guess that from candles, he checks real orders on a heat map. The idea is from <a href="https://www.youtube.com/watch?v=qIwDeSM-vS0" rel="noopener">Part 3 of his course</a>. How we measure it is ours.</p>
+    <p class="note"><b>The rule.</b> Bearish: a 15 minute candle closes below the old low. Price comes back up but does not touch the old high. That is a lower high. When a strong red candle closes there, sell. Bullish is the same, turned over: old high broken, higher low, strong green candle, buy.</p>
+    <p class="note" id="record"><b>It lost money in our test, so use a demo account.</b> Five years of a gold token, after costs: 3,296 trades, 32% won, and together they lost 340 times the risk of one trade. Average for each trade, in risk: 2022 minus 0.13, 2023 minus 0.18, 2024 minus 0.26, 2025 minus 0.05, 2026 plus 0.02. The rule on this page before 28 December lost less on the same candles: 1,544 trades, minus 58. He has not taught his exact entry, stop and target yet, so those numbers are ours, and his own way can do better or worse. The news wait is for safety and was not in this test. The averages from the Elefin chart are only drawn.</p>
+    <p class="note" id="tally"></p>
   </section>
   <section><h2>How we get there, from big to small</h2>
     <div class="four">
@@ -52,7 +54,9 @@
 <script src="feed.js?v=20261225a"></script>
 <script src="overlay.js?v=20261227a"></script>
 <script src="fakeout.js?v=20261228a"></script>
-<script src="structure.js?v=20261228a"></script>
-<script src="predict.js?v=20261228a"></script>
+<script src="structure.js?v=20261228b"></script>
+<script src="structure_rule.js?v=20261228b"></script>
+<script src="signal.js?v=20261228b"></script>
+<script src="predict.js?v=20261228b"></script>
 </body>
 </html>

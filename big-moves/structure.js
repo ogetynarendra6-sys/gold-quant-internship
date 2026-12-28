@@ -1,5 +1,5 @@
 // Market structure as taught in Part 3 of the Wall Street Telugu course: which way the swings go, and what a break means.
-// It is only drawn on the main chart. The buy and sell signals (fakeout.js) do not read it. Closed candles only.
+// It is only drawn on the main chart. The buy and sell signals have their own code (structure_rule.js), with the same swings on 15m. Closed candles only.
 //   Swing: a high or low that is the most extreme of itself and the k candles on each side. Two highs in a row: the higher one stays.
 //   Break: a candle closes past the last high or low against the trend. That is a warning, not a new trend.
 //   Confirmed: after the break, the next swing holds. Down needs a lower high, up needs a higher low. A close past that old swing ends the break.
@@ -11,7 +11,7 @@
   'use strict';
   // k: candles on each side of a swing. flat: how far apart, in parts of the range, the last two highs (and lows) of a sideways market may be.
   // same: how far apart, in average candles, two equal highs may be. gap: candles between them, at least
-  const SET = { k: (sec) => (sec < 3600 ? 4 : 2), flat: 0.3, same: 0.2, gap: 5 };
+  const SET = { k: (sec) => (sec < 900 ? 4 : 2), flat: 0.3, same: 0.2, gap: 5 };
 
   function read(B, sec) {
     const k = SET.k(sec), W = F.swings(B, sec, k), Z = []; let hi = null, lo = null, dir = 0, wait = null, since = null, j = 0;
