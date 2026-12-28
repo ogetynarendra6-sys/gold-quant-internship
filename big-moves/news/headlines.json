@@ -1,6 +1,70 @@
 {
-"updated": "2026-12-27T23:56:31+00:00",
+"updated": "2026-12-28T00:35:58+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798417764,
+"title": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations",
+"src": "Sahi",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzNvVXVCOGFxbWZCVVI4QnpGZE1pdUlxeDVYSmlyNU04ZFJXNWNPZjZjMFBFYzFWaXp1NnBOQXpoNTJQQzJnOXNNSDJzcWhoOEJpbDNhLTZITGFfcHVtd1htMkFrTHduMHMtd3JieXo2aURGbUo2OWZCbDRLcU1hMlE5R1JQYTNTd0lLZF81OWxZcG40ZzdjYnNUcU1FY3ZsOTN4V19tbVRWQQ?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798416300,
+"title": "Oil holds steady as war risk eases",
+"src": "Bangkok Post",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWlMUTVHRWlyLWFrUDIzVTNmcHo3V2RtQVA3bDRNVGZPOVB0R2lLb1ItSDhtYnIzNlQwYXFVTkNyQ2dVT290VDM3dDBTTzJDem15U0JMc1ZuaHVnWXJuRUNTaU42ZUt4V2pVU3BkWHRQOFl3T05SeS1yNkJkWUswYWNZaUdqblVkc3l6a3JHNXo?oc=5",
+"tags": [
+"Oil",
+"Geopolitics"
+]
+},
+{
+"usd": false,
+"t": 1798416057,
+"title": "Gold prices today, December 28th: ​​What are the forecasts for 2027?",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUNWNUxYOWxVcUNoeTRSOHZZUVNiekhqc0o2Ylphbk5yTmdCandZZ3d1QzNQMjVrSTR3RnkyMjdMZ19Wc0pxY3o1b2RKR0lDVnhnTWVYYWIweDhLMERObXNBZlZvYTV5MW1xTmR1TlRHUUtUQmlmWUZLWnhEb0t5Mw?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798416005,
+"title": "Gold Price Outlook 2027: Interest Rates Hold the Key to Recovery",
+"src": "Industry Odisha",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2hyb2h4MzVJREpiX0pwWUJwMzNoZmsySGJYREVSU0pCTkVJNENuczFXTUtJdndfdDREcllORDk2WVRiRUVhQ1dXSVhmbGxncVRpaTE2WEpsM2Z0czdmUng0amhwS19SVGFUUmx4TWdQM3VoeFNSX240VG1SVGpuMjBpZkRWaHFWQ0NYWUVFR01sa0NubUdCMmdYTU0xa0MzYnl0OEtn?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798415577,
+"title": "Tokyo inflation exceeds 3%, BoJ on track for hike",
+"src": "KLSE Screener",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSm44UEhwemlCbW4zU2lsM1pNd0ZEdzNURUdSVzFzN1ZBdmdsTDJnTElGVnd6a1NhMlM4UHkzbHpDZTNoWkktZkxOYTBpbkkxdG1lNV9xQS1uWGxFV1BpSUZ5cERtc0h0T2ZXbEFSdWVuYTF4R2I5djlzSm4zcER1eE95WHEwbjJRWkJiSlNTbkRKUjlYWlFRTERwTHpTQQ?oc=5",
+"tags": [
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798415384,
+"title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+"src": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+"tags": [
+"Oil",
+"Geopolitics"
+]
+},
 {
 "usd": true,
 "t": 1798414948,
@@ -23,19 +87,33 @@
 },
 {
 "usd": false,
-"t": 1798414650,
-"title": "Philippines slips to 7th in global remittance rankings despite continued growth in overseas transfers",
-"src": "Philippine Canadian Inquirer",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaWtpRkFSeVlFNHdUaGMzcVdMZzNvWllhRGlMUGZtMUt0Nmw2SG03cGxLTmh5MWdKaXpFMnY0eDlzaV9URms5REVvd2pCN3BwSU5ZUFRfNEF0V29BMjBSeTdsYWlJa2V5QmhWWHRnZ2w1VHlOWkxrZW15QXBBVy12alFkeFpXd1l3QzRTUEpwcWdyMlMzTTdpWDVaZzZYOTB3ck5UV1QzbjgtS0lSbS1hY3hFUWU4UXQ1bGV0SXdKaTJNTU1TWjI1a3k5Z2QyYjVpSU1YUmRkcVZnQQ?oc=5",
-"tags": []
+"t": 1798413812,
+"title": "Gold Rate Today in Lalitpur, 28 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+"src": "Kotak Neo",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUWZuU0tRcTNackpsOVJiMlpvenZPNnRRalF5OW5qcUlsdEFXaDNwdkZpR19sRHhyNVZQWFZyY1pNcDduWWd6TGs0c1RFVkpQTmxpT1VUTVNKT0h6cUNDRXQyOHphU2tSeTNLVFAzZUhkQQ?oc=5",
+"tags": [
+"Gold price"
+]
 },
 {
 "usd": false,
-"t": 1798414344,
-"title": "Gyeonggi Job Foundation, Siheung Win Minister's Award for Young Engineer Program",
-"src": "Seoul Economic Daily",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaG9UTnljS1B0YlRCZUJoS0M3OERJN3cxZ0dmaXZOc2I5NmJUaGhSSjhCZDFiY3VBV0h2NTlwUTNPajFkdmZnTUs4aXdzYzJ4U3Bqa21jcjBINHdHOV91b0owOXdqV3NNS05uWm53eHBnLWVBYlRTaGdwOWpIVm9oUWJWZm95WEpUQTF6WmptRFFtTHZHWmozNnUwTm9fQQ?oc=5",
-"tags": []
+"t": 1798413433,
+"title": "Gold Rate Today in Dimapur, 28 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+"src": "Kotak Neo",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QWjZKa2N5QmgwUTBmWFRfek5iM0FFMEEwaVpMY1NKQW1MbURGRTRjb0RPU0NqRDZ0aVVsZ25laDF3US0tYXZWYkVIQU5FVUdYaS10b1RMMG5RWEJWVjJIUlFjVTdtNUFaLW1PWGF4dVU?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798412400,
+"title": "Gold price update morning of December 28th: Continuing to struggle",
+"src": "Laodong.vn",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHN0bzFmSG1Fc2pLeTR3NERhUmlfNEE4VnNoQ3FIUXhZRjd1T09CT0I3ejdQWVNFbjVRWVZUa1liWHQwaGRHU2pYNHd3SXRjNW9iQWtNUWx3LUcxYzg1R0c3SGJnQkxjdVhPbDR4WFhJNktHYlB1eEJpbUxqcE52ZWM5Zm5fSkNnVGJiVUw1bzRfZXpJT2MwTDZ0dGM?oc=5",
+"tags": [
+"Gold price"
+]
 },
 {
 "usd": false,
@@ -46,6 +124,26 @@
 "tags": []
 },
 {
+"usd": false,
+"t": 1798409642,
+"title": "Gold Rate Today in Surendranagar, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+"src": "Kotak Neo",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoSXA4YVNJcjFNWXcwdTBYSkxuZGx3X01FNndIM3dUSHROb292ZEh6d3p3RWFORlVaR0dZZFFZTlB4OXR5Mk1sOUw1Y2FvNHZuVi13V3diSV9JNHNNS3BvYnJpUjhpVVZYUTd1Wkl6T2pSM0UxSmVGZQ?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798409613,
+"title": "Gold Rate Today in Golaghat, 28 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+"src": "Kotak Neo",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UY1lpVkRVTWhRanhwRE92WDZvU0NSQkZCR24tRVN3cXJTSDJBNFBhclo1NmhsN2c1cVIzMm9jVFN4NnV4ME5DZXpad0NHRV96YXdYbS1OTkVOMFlMVllVelZUdTF5amprVi1LUlFObXZndw?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "usd": true,
 "t": 1798409084,
 "title": "US Treasury Auctions $183 Billion in Debt: Could Yields Pressure Tech Stocks?",
@@ -54,6 +152,14 @@
 "tags": [
 "Dollar"
 ]
+},
+{
+"usd": false,
+"t": 1798408637,
+"title": "Philippines slips to 7th in global remittance rankings despite continued growth in overseas transfers",
+"src": "Philippine Canadian Inquirer",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaWtpRkFSeVlFNHdUaGMzcVdMZzNvWllhRGlMUGZtMUt0Nmw2SG03cGxLTmh5MWdKaXpFMnY0eDlzaV9URms5REVvd2pCN3BwSU5ZUFRfNEF0V29BMjBSeTdsYWlJa2V5QmhWWHRnZ2w1VHlOWkxrZW15QXBBVy12alFkeFpXd1l3QzRTUEpwcWdyMlMzTTdpWDVaZzZYOTB3ck5UV1QzbjgtS0lSbS1hY3hFUWU4UXQ1bGV0SXdKaTJNTU1TWjI1a3k5Z2QyYjVpSU1YUmRkcVZnQQ?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -97,16 +203,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798406167,
-"title": "Gold Feb 27 (GC=F) stock price, news, quote and history",
-"src": "Yahoo Finance UK",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1makZJRjg2ZzBXd0JVYVdJbWE1amR1ampYcnVBamtVWUtSWlRRQ28zdHB0VFBDTjhyT0g2bWRKT29Ya2hhS2xET093eTdkUW5ObzRzVg?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798406112,
 "title": "Final Three Sessions of 2026: Eyes on U.S. Yields, Chip Curbs",
@@ -139,16 +235,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798405200,
-"title": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026",
-"src": "Yahoo Finance",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXB5c283QWtPc09oa3Vucmo4LUJ1bjN3bDRzekNRb2xoSUN6U0YwRHdKYkxGd1dnVTJYeWpQV1ZXSjVqeXBLTHVvalNQX29PRHBCcl8wNmZKOVlNc0JsUHlHOVpqSVAwdnhmaTI4WWh0TmlsU3BwQi1iRXBGQVM3akt2a3hURHpRc0JKVlFZSGhId3F5Wkln?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798404283,
 "title": "US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost?",
@@ -157,22 +243,6 @@
 "tags": [
 "Fed"
 ]
-},
-{
-"usd": false,
-"t": 1798404184,
-"title": "Would a Cuba invasion impact mortgage rates?",
-"src": "HousingWire",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11T3pMd3dvRVZIdFpsa2VOZUhUR1ZnSm5RdEtPZUdHNDFTdC0wYndEOXJJX3FCaDN0ZDVCYVAwSGZnY1RrTFVuQWxmWG5VN0lHaDZ5UlZjU1BWdDJoVE1RWEs2MTByNFZ6T0NUaDNncWJyUVNC?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798403520,
-"title": "Prices are set to skyrocket in 2027 — and companies expect you to just suck it up",
-"src": "New York Post",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY1l5RTZzYjFaLTNjZWo0MHBLY1FEdG13SkU2anZEQzl1NThVUVVsRmhieEx2d1RPQTFfZXRNYVV2NVFXNXVacUhoeXAyc29tOVZxaV9wUHRhaFFLeVpsUFJOSHBUVU5rVHdNWjY0YndXS09xRWlWSXVZRVpDRFpTaUZlN0FMcU1qVDdiYkx4VDFuMXBkTy10QlJMeFhBNUlfLWdZNHBWY0l2dXV0bkd1dGFfRHRUYTc3bUE?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -186,14 +256,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798402322,
-"title": "Bitcoin Jumps Nearly 10% Toward $50,000 as Quantum Fears Ease: BTC Price Prediction for 2027 | Weekly Market Report",
-"src": "MEXC",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOblhsbWVveWUyWWExZ1NmSmpSTDVNNVI3S2daUHh0SjBIR3JOSTdJNmNIN3JpZUd5WDNVdDlRWjBQU3pGb25FUU5kMXN6M3Y0WEN3VktLTlg0MTBJQl9uQWNZSVU0ZS1qUlp4bmlKanM0bWFYb0dKMnh4dUp5SVNxUS1oZ2lwVHdMWlVlMlJST1pMbldBR1JSNWRIaW55LTNfMmEzSHo3VWxNc21UZzg0M2JRcUQyN2E4T0RWaEFOTTFWNmhERzBmRW5OeFN1QS1Pb0E?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798401623,
 "title": "Oil steady",
@@ -202,14 +264,6 @@
 "tags": [
 "Oil"
 ]
-},
-{
-"usd": false,
-"t": 1798401548,
-"title": "US energy reform clears a path for wind—and fossil fuels too",
-"src": "www.dukagjini.com",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZEc29NNFZURnpVbTE4T0F0MURKYmR6TXJmYUREWVp6djlrRkZacmZUWDhtTUg3SEJ0bnh1RXFTYUhvQ1kyNXNJUlJiNlM5ZGJlMkpLNXZBT2RESXNmLUxZY0pFT2g3bi1PVWdBZXBlZmxlbGlMNHJQLVN1ZUYtc2c1cjMyWjdD?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -277,6 +331,16 @@
 },
 {
 "usd": true,
+"t": 1798395257,
+"title": "U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices",
+"src": "EnergyNow",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON0hZZVF2LXNBd2pLeHNGRlZnUFJWOHRMX2Q4aWtvbVltWXo2NmFZb2QtQXRMS2U2STFBM2RBMmRTWFB2clUwY1Z2UXVtdkhZQ1pQLUZyU0dKaTdfZzNtQXpQTTljRjFXWXFvS1prbkNvVWFiTTBlZTA3V1gtR25oTU5WNWRjekpDQzNSQ1BNOWViZkV4LUE?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": true,
 "t": 1798394429,
 "title": "Gold Bears May Be Running Out of Road Ahead of US PCE",
 "src": "Forex.com",
@@ -329,6 +393,17 @@
 },
 {
 "usd": true,
+"t": 1798387054,
+"title": "Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?",
+"src": "Livemint",
+"link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOFdoM194dXhkOU5pNjlQcFhkanVrdW1DaGx4Z2xYT3F3ZGJhLTl0eEJ5UzZURV8tVjZuT2M5NVM3TkJIV0lDTThIbk1xbG03LUVVYk9KdFhBVVQteFNJWVhOaUlwcktPVURveDZUX2lRWWx1NFl5MTBfVUlVNldGV285dC1iNkgxbzB5Nmp1aXN4TTFtdm82SkplRUcwWGVUXzJNMzRjTHhkcGJNUGpmYVZLZE1tdW4tWV9YcHlZVU9sX0dNczdEZEZqWGpxZVIwY1JHWEZ1TVNObzVQVl9MV1FFU2VFUXgtMEdsR0FnWjI1RTM1RmpJZzdOalkza0s3dTVYSGJqSUJLOFpYQWdINVFR0gGXAkFVX3lxTE1EcWVuNzhqNWROb2tPMVl6Y0JtaVZjNzZvVWp6TURmOXBYY3BJazhYNFlUbW1LWmNveVgzVk1RVktYZzBFM1VsWkFqOGo3OWVneks5cFRIQzVxdGZVR3RFbXdLdk03ZTZTWF9xdnRpRng0SVU0cGdTTm1EOWtQdFFfQ0Nvd050dWxwVFJOSVFTc1hjUU0yTGxDMFlKYUo4anpTaVc5eXRHLVdsMGJaNDZvTTJuWFBPaERtNW9lRWE0Y1NVeW9jbTN2dlZHdHJ5S0ZCR29sWHNUUy1ZLWE5UkxIZ3NFWmZRV3V4MWNDM09icksxNmlIOHRYN1p1MS1rMlhzeGUzbnFRWGtOMl93UFV5UEdUejI0QQ?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
 "t": 1798385207,
 "title": "Gold prices continued to fall today, December 28, 2026, with the Fed limiting its room for further increases, giving reason to believe the precious metal will rise.",
 "src": "Vietnam.vn",
@@ -336,68 +411,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798378184,
-"title": "Gold prices in the final week of 2026: Holding our breath awaiting signals from the Fed and employment data.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWIyWUZWeGdTZldtY2VXT21mV3dhVjg4aHgyVy1jR2U1YjVMdkFBakx3UjZ4VS1MSlVkZG9xcHphaDRhZExTQzdENDJmek81aTZJTjNudjJocXhmdFFxcDJscEJuTmdVeWgtS2JPdl9LbW5mS1ZpRE9qV2FFY0lTMUkycWRzVFNXTGREMGJHVXNUalNRZVVfNldnaGRfbkE?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798377124,
-"title": "KCCI Seeks SBP Clarification on Banks’ Dollar Selling Rates",
-"src": "UrduPoint",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWDVNc1dyeUR0cWxIUXJpNDRxbXNMc3RJN2Ffbk1Ua21raTk0ZndCcXc0VFdRSENNaXZvZV9CclJCOE11aDlLbl9Hd2dWaGlkczRYZlpqLW13T29mbndUbGpQYjRpa3F5blk4N2hVMDZTSlQ1UUpNcndPdjdjcVBQV3ZGU0dMcU56clNfNl9fUHBpLW9mbEtGV0U5bGZSY0tucFpHMnJuVWpONzdrY0JF?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798376603,
-"title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
-"src": "Stocktwits",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2ZtWXFpMTRJZExjLVRfTnJBbVVXZzJOMzFTcC1TZlVCSUkxY0dQNkdwdm5tSUM4N3JhMl85SUt1YXRlMDN3UzdoWHRMQllDMHQ3N3pNZjhYUVJORkRNU2I3dVdLOEpBclg0V3JSbU43NC1feDJXUmVoWlZvVlhTeUFZRFpsbFNoSndMUTc3WlREazMxUDhlbUhmR20xQWdXUVd0TXMtMy11dzlSRDhiWFAteW5qTGxLd09OQU1oRzdHR2syUUlVT3FjWE1OVzM1cmdYLUllc1pmLUttVmNBeGVSTDl5R0k?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798376400,
-"title": "2026: The year in inflation protection",
-"src": "https://tipswatch.com/",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzWkFoOUQwYnNKTFJXV2FjbEdYTTFJbEh1cG5XUzNfSnB6Wk9LTWlIbmQyamJXekdCTnhmendjM2tfcko5VUg2ZmF5cGRwWDM3b3NzamN2Tko0Z3JjNXNVNkxteTV4Sk9KZTgtel9rbGp4dEYtZ1JNWHhKTQ?oc=5",
-"tags": [
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798376003,
-"title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again",
-"src": "www.stonex.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZE1qTTZhdVdyeVQ2aHM1eS1rdVJ1SVdBY1BfTWJRbkl6VnBjc3daMnBYQUhLck9IWWRYWTZ1bkRDTmFqN3ZyNWRTem1JZDluRnhvVnVLRGN0aGo3OU1xTzZaaVZURHF6MjZZbWoySVFsNTBydlVVMGRXaUxzMGtlMEpPQzJHeGdBXzM0Nk9rV2tvU1l0WWJjTVl2LTFLak44Qm9fMi1qV0lyX3c?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798374771,
-"title": "US Dollar Rate Against Bangladeshi Taka | Dollar crosses Tk 125 in interbank trade for the first time",
-"src": "The Daily Star",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0o1UllpblJBRzJINFM3T0N4YkNwYjItanROZHVIc3pCVGttQmhvMVJFencxLXV1aElTczQtNjZkTUJaakpYSkJqV09TeXVJSWlGeUlYdVlOTzBwd1Zlc21WVHBWeF83MUlMR0RTUzVjWlJPTFBhSUN2RzlxY1Jpd1RYMzVIS3ZDREdScG9Lekt4WEJGNUdZUXdtTnpiM3VX?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
