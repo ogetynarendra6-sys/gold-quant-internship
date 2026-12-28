@@ -1,6 +1,56 @@
 {
-"updated": "2026-12-28T22:00:37+00:00",
+"updated": "2026-12-28T23:03:18+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798498254,
+"title": "Gold, silver slide as firm dollar, US rate hike jitters weigh",
+"src": "Daily Excelsior",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb21ieE04ZjFZc0lXVWh1a053REZvMGo3SzA4R0lJTW53aDR3WnBfVXZiRkxZZUJ1RWNmbTlxcTdzWmRJWVZjUGdGakJKUHV1TXpTcVJIaHJsUkZTX1BuMzZmT3VLYlFJbGo4ejBWQ3FBNmFMeDdzT3BYaXZQOXlhYS1jMVE4amtocUZSbF9sbXdScEZvcHpCYmlud9IBmwFBVV95cUxNb21ieE04ZjFZc0lXVWh1a053REZvMGo3SzA4R0lJTW53aDR3WnBfVXZiRkxZZUJ1RWNmbTlxcTdzWmRJWVZjUGdGakJKUHV1TXpTcVJIaHJsUkZTX1BuMzZmT3VLYlFJbGo4ejBWQ3FBNmFMeDdzT3BYaXZQOXlhYS1jMVE4amtocUZSbF9sbXdScEZvcHpCYmludw?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798497446,
+"title": "Treasury Auctions Raise $139 Billion as Note Yields Approach 5%",
+"src": "TOKENPOST",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FVHdZTDZtRHNpZnVrNmg5ck5CbzBvd2dINEJDbE5fQ29tSEI2RG1rZ01jYmROUUlleUtfTkc4OGUtQV8xcEJYUllMcHBxbjFKVzdtTmRtSkcxZw?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798496998,
+"title": "Hawks, Bubbles, and the Long Game",
+"src": "ETF Database",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OOGhYZ09UQldhWS1waWZrYmhmRDZaWXRIWEVVNFlhY3V6cEVmdWt3SktNY1ZhMVBwUmhVTDRzZjV0Q285OFZVdS16VThERDVTQXdUZEh0eG83X3YzcFU4Q1N6bjJQeDdZSW52Q0V0NFhNQ3VBbkd2X0ZjTVd3UQ?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798496871,
+"title": "Gold Price Falls Below $3,600 After the US Strike on Cuba as the Dollar Gains",
+"src": "FinanceFeeds",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1FqV1F2MWktNDhKZDJVdEJ4YXdIc3NSUWc4Wk9LVWVlNWVjRkR5aWRRVEdPV0xfOG5wNEQwSzBGbUZlSGRPZFRrR2NDeXprblphdGpGa0dEa3Z4RTZVRk5mYUVLcjB5OUlQeWtqQU91Mi1QOTl0ZEl3YjVVbnZ0SVprYTlmR3lfamdXMFJrWHVVRjNNSDZza25qRjNEajFKTFo0?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798494287,
+"title": "Gold loses Rs3,600 amid global selloff",
+"src": "The Express Tribune",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4cE5EdVVLTFp1VExIQWVaMVZtVzctR3lkVTlGa0N1WVRKV0VOUlN0Vl84UUJBWG56Tm9xbTRPRjcyWmFiS0F3Mndnd0w3aDkycGdxNDlYRVQ3OC1yNnhXM3k3cF9LOGt2aFI3RWZka09GQ0xIck44TlFWX1pOWVnSAYcBQVVfeXFMT3EtcVFDbFFSWXRFODM4VjVIQ1htRGQyMHR1dkVlZGQwenZSRFJva2VDM0NXdThhMjFsYTFveHh2VWNFTDhkckExREk3UnFpWnZLVmU0ODg1OUtSVjBFOTdmUk9IUnlvWnBLYUlVb3oxcUVaVnpvWWhEN2NrbzRBYksxUDM0S1Rn?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798492879,
@@ -28,6 +78,14 @@
 "tags": [
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798491600,
+"title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks",
+"src": "WCTV",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmplX0pTT0huTmdMMmhIdEtQbWp1QUczbTRKQzE5SE5VWE96Q0s1UUVPV1RmcEZaTXRLak1XdUptLXdZZ1FSRUYza0pVSlhoSGFORElJbnBMeEdUUDlHXzZLRC1EVk9KOWJCM1RvMWI3a1lOa3gxalBDVXREdzFEZEZsbXhneUtlb1pYekpKb2JZTnpGTDBtS3p3N3NKb2ItR1JWcVVNNTdpSHJRVEtJQ05ja9IBswFBVV95cUxOSmplX0pTT0huTmdMMmhIdEtQbWp1QUczbTRKQzE5SE5VWE96Q0s1UUVPV1RmcEZaTXRLak1XdUptLXdZZ1FSRUYza0pVSlhoSGFORElJbnBMeEdUUDlHXzZLRC1EVk9KOWJCM1RvMWI3a1lOa3gxalBDVXREdzFEZEZsbXhneUtlb1pYekpKb2JZTnpGTDBtS3p3N3NKb2ItR1JWcVVNNTdpSHJRVEtJQ05jaw?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -125,20 +183,22 @@
 },
 {
 "usd": false,
-"t": 1798486140,
-"title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks",
-"src": "RiverBender.com",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2lXM1pZdmNZNVJlM1hGZXJTeGZwMWNOOUxQcXpQUUZja2FrRXN1N3RmQVNZU0Z0amE0bjVnVllVeWJFVk15bEtqN09Hb2xzZGpDVW50bC1kVXp1aERvMnR6aUJ2VzFfUk1aOW44T3hHR0VMbHo0eVlXSnRWSURCUGlkbFh6NzhIeXEtMnVkOFFQYkVvaFhPV2ZlNW93RXdkSWNrU1plZXFnWjJY?oc=5",
-"tags": []
-},
-{
-"usd": false,
 "t": 1798485430,
 "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
 "src": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY2Q2N25UZ3VEY1BCamZsMFQtWHVXVkszSlJSLUhzTmlqYTM3dHI2aU9yc1kwVVlWWFpzdDI1MWJCd1U4OUxtUWxXVDBoXzRQVFpNZFhfUUhhOUh4VEtrb0RvNy0xSU54ZkYwNWczVGlmejM2RmZGQmNQSW9NNU94SjZ0MGZKcTk0WTZOQVA2T2NseXRsQmpWTE02aDhCd0piZGp2NnN0MTNHdFNibzVhb1V1VkdLZFJjaUVpbnNpbG9qd2cybGJMMW9YajRFVDlSRXN0S1E2aEhIQQ?oc=5",
 "tags": [
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798484418,
+"title": "Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart’s Newsom",
+"src": "Kitco",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGdHU2dONzVwTkJkVTQ4QmpFWGg5X052ZzhUdGJpcEVybHR4VXA1QU5nS0hPR1FmLXloaWxfeTlVaVBZZVFDRlJPWWlReGRfTkdzdFNtMDlQeWw4TEEwY1lMaHg3MVRJaHVpR2xuLU1WQzQyN2FYWDJOVF9jMmdBSlFETmJkTVFqWDFBdnd3eHYwTWpxQTJ6eDhmdTNBdFRBOVNqcS1VcVVBZm10YXRnaEs4Y3VVOXhjenpj?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -190,6 +250,17 @@
 "src": "Coinpaper",
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0hEZzJEYWNRbXY5SHJsLTFzVWg4OFI4bmdiR0V3YjllR0xhT3gzalhoQ2laRDlFWjY4cUs2QTJlR3RTU2pRZFA1RGYxcWhlZ1BCMFFBNmpaUWZoSWpPeXoyUkZ1Z001X09TUmVxMnRCN2VmQWdDSmh3SGJoTzc4emE0aEdPd1pqN0Z5NGNoX0s1Ml9Q?oc=5",
 "tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798482205,
+"title": "Gold Price Forecast — XAU/USD ($3,595) $3,850 Upside Target on 5.03% Yields and 85% Fed Hike Odds",
+"src": "TradingNEWS",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNV9uMnFmSm5jSEM5dWZNU3BmbldoME96dXFHcWF2YWRETHhGc2s5eXZIUlVrZ2dBRUc2SGlLbnotVFBwRFZFT1Y1WG5JQkpLbElZampGWWo4T21LNTYtT3R1Y1VTV1hGcVFYempFVEswVTNwTTE1MW1kRHhWZC03ejJRY3hrcm5nMDFYTmQzaXlXdjM3MVd6Ums2SHBxVmd6Q2VZSkVNWURKYTVoUFJFTzFrakFEZEk1Z1ZRRUE5cw?oc=5",
+"tags": [
+"Fed",
 "Dollar"
 ]
 },
@@ -265,30 +336,14 @@
 },
 {
 "usd": true,
-"t": 1798478333,
-"title": "Gold Price Forecast — XAU/USD ($3,595) $3,850 Upside Target on 5.03% Yields and 85% Fed Hike Odds",
-"src": "TradingNEWS",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNV9uMnFmSm5jSEM5dWZNU3BmbldoME96dXFHcWF2YWRETHhGc2s5eXZIUlVrZ2dBRUc2SGlLbnotVFBwRFZFT1Y1WG5JQkpLbElZampGWWo4T21LNTYtT3R1Y1VTV1hGcVFYempFVEswVTNwTTE1MW1kRHhWZC03ejJRY3hrcm5nMDFYTmQzaXlXdjM3MVd6Ums2SHBxVmd6Q2VZSkVNWURKYTVoUFJFTzFrakFEZEk1Z1ZRRUE5cw?oc=5",
+"t": 1798475700,
+"title": "Gold Falls 1.2% to $3,596 as Dollar Rallies and Traders Bet on January Rate Hike",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uenU1T3RfazN4Ty1JYTVXOGk1SFlZekFQaXh2ZU9CdGlDWEliZm8xdVRldUVLOTJJdlEyWm1QeF9FTU9ZeGF6ckE1aWRTaHJTeW9nUzhUaF9DVVJJcC1haDNvaUhqZlY5WXdRTXYtRmM0elQwVGc?oc=5",
 "tags": [
 "Fed",
 "Dollar"
 ]
-},
-{
-"usd": false,
-"t": 1798478087,
-"title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks",
-"src": "WOWK 13 News",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWklMUTB6Zmw5elJzcmJ1N1FOaHRMakpFZDN1cU8wVG5QN3ZRamNreGdxSU5aSzVhdnhDRjlrazA5X3dhNVpUUXlhdWRmS3pqTHNXUVd0eFBxYWpsY0xnWndfVXFhZllUMXpYSzJnbzFaYjM2cGxhT1dHcEhmTEIwWk41VWdmR3dMaUFMeVBFeUx0ZXlWZkdpd2JkUXl0OFVKVDRsb3lMZ3ZRMklrZ0xDTE96T3hxNWNlNWFDU2lyZ3NqNVFMWnRj0gHMAUFVX3lxTE8taWtKN1B6MzhRVWt0MXNqbEZZcnVqaUU1dUlFOG5CMTBXeDFqM1UzQ3VkYVczMzdKUmZDckdzYXlxTzdMOXVHdV9GcnBQVThCQloydVRYX0hjalEtY3NDRld1QXg3ZENBb0JPNlhjSV83MzVYdDBVX0JFaUZVMy00THdUYzUwYXNuSFEzU0VWalVoaGd3M3JpNVRNd2M2alJTUWhtaEJSZGJaaUJEUFhKZXNZYUFVcm90RDlrTUJaNW9pZnIxT0Z3ZTV6dw?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798477740,
-"title": "America’s National Debt Grew $8 Billion a Day in Q4. It Could Hit $45 Trillion Before Trump Leaves Office.",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeGptNktIWUw5VHNDbWtWVWRDTTByZ2g4c0V0TTB5WXY5OWFuSnR0aDZxSHE1TWo1LUtQVVVwWE9DdlFITVVrRDFBWnAwb2JGY2NlR3BhbE9XZ2J0aU4zUHloQ2lkb3drc1l6Zm94U2JXTlB0Mk5kWVhTMjZEMXB3cEhYMGF1OFlOTGh2Y0lndWxUMzRhbVFLY0tPSnZXcTQ3cU42Y0hneDNoV2JnNjR0SzkzU3ctR1E2UUFSZnFuVEhYbUZVVDZPcEwtYXdrRF8tS3BhM2V6amVyQ1pLRmc?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -349,58 +404,6 @@
 "src": "24/7 Wall St.",
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM09qZFlLcW0xdVZJdnp5REpEN0NIOG85eFd6bXhIWkMyWEVicFFlNU9ydmd4UF94TFZIa243YUxaaVZpYnM2OXJlSUUxS1hNYzZUY3NpcjRVWkpDSmVHM1puNm9VNVB5YWVqeHZVaG95VHBpZFN5UHJuazB1b2xSaVRQSXctU2hsR2dlcDJUNkRWZ1o1M2NBSXdZcDEzTXFnTTFwNWFWQ1BzcHY4SVJFUzdISHhSYVZVUXdhc3NJQ0UtNnNfbEFKMTlNcWk?oc=5",
 "tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798473740,
-"title": "Treasury Yields Edge Lower After Cuba Attack",
-"src": "Finimize",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45WXF6QVhQWDRMS0NIcUdESnBKZ3ZTb202Z3cxdnZzUVJaeFdCNjRibXJKdjNxcGEwUjFva1dtMlFyNFhzM2xSUDdiM0ttX0FUZzZ3ZG5lTTZscmNxTHBESmxhT3ZtdGU2ZE1QU2xySXhTTmI1V2JJVHk2bWNYdw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798472575,
-"title": "Gold heads for a dismal end to 2026 amid hawkish Fed outlook, strong US Dollar",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2FsMS1WVmRIVWFwclo4SzdzMzc0VU83TjhnRmFfTHlQM1FsMFFMS29ZSHpuUTcwbzYzWHRxeUNPZG9CSHdhQ3BtV2htd0g3UmRRcDJndFlRZzAzNDQ4c1FqRHJES0tTR3NSUzVlX1V5ZFlTN24wZkl4NlVLQ0pMVXVwZnNOU3ZTWnJQRnJJM0t4VEotcHdqUW5RWEJmUTJMLWo3enpzOWZGX2NKN0ZjSHRxbWxoQ3BFWHJlNA?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798472460,
-"title": "Trump Calls the Fed America’s “Most Dangerous Enemy,” but His Own Policies Are Pushing Rates Higher",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemNIMEZLb3h3djdWbkQweGliM1FZdXBPMDRxVzFyNXczZENOVHV5Qk1xNzlKWHBnS3dNY0JsSmFOWDBqOGY4NWgwN1l3SUNxTmZBT01fS0ltUGYyanNNdXRKak9BcExtbllYeTA2dWpzVDQtazZ3Z3hzRWJWdUh5U0xuYWE1aDlQajhoTUtQOUt4Wkk4NjNlMlhleERCTUdVX0pqYzE4LWFUWVNobnJXbC1qUzc2VzJQYzhDTjZCcURSclVnS3RjckUzazI4VEJJdDBzUHVB?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798471553,
-"title": "Mortgage Rates May See Limited Relief as 10-Year Treasury Yield Slips | Today, December 28, 2026",
-"src": "The Mortgage Reports",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUo5N0JkX3B1bWtva3JvdHBsakpJUEZ3NElhb09fUXNmXzVHSEdUNTV1ZlV0WkZYMjk3QU1iMTVwVlJLSUxVM01Ya2x6SVE2cldQRF95NXhpbFJydHp3S1ppVVpTVUNPekZHbXF4SU9vbHREMWctY2NUUEdqZjZLd04tV2VFWWd3VUh2WGMzREg?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798470874,
-"title": "Gold miners fall as bullion prices slip on firm dollar, Fed rate hike bets",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUTVwNkI5OHlocjZUeUQyOEQ1aDRaOUJpcjRtU1ZqQTFTNUJHUEpIdG40UkhvajZfWFVKSVQzUFpWZVpuOXpPNnBONWtxLW12b0dCWV9uYTB1UDAteHBQMjFUaWJOU0d4VzlXUVVTMDVmVElXM2JaWGRLeWRvSzExeXN5MUVvQzBfcDlUSGxhQi1yUU05QW0yLVp1MlpzbXFVZlRrRkxFTUl1TFpZWXgtdzhSOWt5ZFhpQUd3bGFiVDNQRVVCakg3MTlrQkNmZU9UOGUzWk9EUlBLTE0?oc=5",
-"tags": [
-"Fed",
 "Dollar"
 ]
 }
