@@ -16,7 +16,7 @@ window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and st
   });
   const pale = { true: { color: '#c3e8d6', borderColor: '#4fb387', wickColor: '#4fb387' }, false: { color: '#f8cfd0', borderColor: '#e67f83', wickColor: '#e67f83' } }; // g: a candle that is imagined, not real
   const candles = chart.addSeries(L.CandlestickSeries, { upColor: T.upFill, borderUpColor: T.up, wickUpColor: T.up, downColor: T.dn, borderDownColor: T.dn, wickDownColor: T.dn, priceLineColor: INK, autoscaleInfoProvider: (orig) => { const r = orig(); if (r && r.priceRange && fit) { r.priceRange.minValue = Math.min(r.priceRange.minValue, fit[0]); r.priceRange.maxValue = Math.max(r.priceRange.maxValue, fit[1]); } return r; } });
-  let shapes = [], fit = null, times = [], sec = 900, extra = [], redraw = () => {};
+  let shapes = [], back = [], fit = null, times = [], sec = 900, extra = [], redraw = () => {};
 
   const X = (t) => { // any time to a pixel: snaps to its candle, clamps to the left edge
     if (t == null || !times.length) return null; const k = Math.floor(t / sec) * sec; let i = lower(times, k); if (i >= times.length) i = times.length - 1;
@@ -37,7 +37,7 @@ window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and st
       const pills = [], label1 = (text, x, y, align, bg) => { if (y > -4 && y < H + 4) pill(text, x, y, bg || INK, align); };
       const pill = (text, x, y, bg, align) => pills.push({ text, x, y, bg, align, at: y }); 
       if (layer) for (const s of shapes) if (s.k === 'zone' && s.text) label1(s.text, s.right ? W - 4 : 4, (Y(s.hi) + Y(s.lo)) / 2, s.right ? 'right' : 'left', s.color);
-      for (const s of shapes) {
+      for (const s of layer ? shapes : back.concat(shapes)) {
         if ((s.back ? 0 : 1) !== layer) continue;
         if (s.k === 'zone') { const a = Y(s.hi), b = Y(s.lo); if (a == null) continue; const x = Math.max(0, X(s.t) || 0); g.fillStyle = rgba(s.color, solid ? 0.2 : 0.13); const w = (s.t1 ? Math.min(W, X(s.t1) ?? W) : W) - x, h = Math.max(s.line ? 8 : 3, b - a), y = a - (h - (b - a)) / 2; g.fillRect(x, y, w, h); if (s.line) { g.strokeStyle = s.color; g.lineWidth = 1.5; g.strokeRect(x, y, w + 4, h); } }
         else if (s.k === 'line') { const y = Y(s.p); if (y == null) continue; const x = s.t == null ? 0 : Math.max(0, X(s.t) || 0); g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash || []); g.beginPath(); g.moveTo(x, y); g.lineTo(W, y); g.stroke(); g.setLineDash([]); if (s.text) label1(s.text, s.right ? W - 4 : 4, y, s.right ? 'right' : 'left', s.color); }
@@ -46,6 +46,9 @@ window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and st
         else if (s.k === 'mark') { const x = X(s.t), y = Y(s.p); if (x == null || y == null || (s.clip && (x < 0 || x > W))) continue; const d = s.up ? 1 : -1, y0 = y + d * (s.plain ? -5 : 7); g.fillStyle = s.color; g.beginPath(); g.moveTo(x, y0); if (s.plain); else if (s.big) { const z = s.big; g.lineTo(x - 8 * z, y0 + d * 10 * z); g.lineTo(x - 3 * z, y0 + d * 10 * z); g.lineTo(x - 3 * z, y0 + d * 20 * z); g.lineTo(x + 3 * z, y0 + d * 20 * z); g.lineTo(x + 3 * z, y0 + d * 10 * z); g.lineTo(x + 8 * z, y0 + d * 10 * z); } else { g.lineTo(x - 5, y0 + d * 8); g.lineTo(x + 5, y0 + d * 8); } g.fill(); if (s.text) label(s.text, x - g.measureText(s.text).width / 2 - 5, y0 + d * 18, solid ? s.color : INK); }
         else if (s.k === 'bars') { const top = Math.max(...s.rows.map((r) => r.v)) || 1, x = s.left ? 0 : Math.max(0, X(s.t) || 0), w = s.width * W; for (const r of s.rows) { const a = Y(r.p + s.step / 2), b = Y(r.p - s.step / 2); if (a == null || b == null) continue; g.fillStyle = r.color; g.fillRect(x, a, Math.max(1, r.v / top * w), Math.max(1, b - a - 1)); } }
         else if (s.k === 'heat') { const x = X(s.t) || 0; for (const r of s.rows) { const a = Y(r.p + s.step / 2), b = Y(r.p - s.step / 2); if (a == null || b == null) continue; g.fillStyle = rgba(r.color, 0.06 + 0.8 * r.v); g.fillRect(x, a, W - x, Math.max(2, b - a - 1)); } }
+        else if (s.k === 'heatmap') { // cols: [{ t, rows: [middle price, height, 0 to 1] }], the last one runs on to the right edge
+          const w = chart.timeScale().options().barSpacing; s.cols.forEach((c, n) => { if (!times.length || c.t < times[0]) return; const last = s.live && n === s.cols.length - 1, x = Math.max(0, X(c.t) - w / 2), r = last ? W : X(c.t) + w / 2; if (r <= 0 || x >= W) return; for (const [p, h, v] of c.rows) { const a = Y(p + h / 2), b = Y(p - h / 2); if (a == null || b == null || b < 0 || a > H) continue; g.fillStyle = `hsla(${46 - 30 * v},96%,${64 - 22 * v}%,${0.02 + 0.76 * v})`; g.fillRect(x, a, r - x + 0.3, Math.max(1, b - a + 0.3)); } });
+        }
         else if (s.k === 'cone') { const pts = (q, f) => s.t.map((t, i) => [X(t), Y(s.p0 + f * s.a * q * Math.sqrt(i / (s.t.length - 1)))]); for (const [q, al] of [[s.p80, 0.1], [s.p50, 0.14]]) { const u = pts(q, 1), d = pts(q, -1).reverse(); g.fillStyle = `rgba(224,150,0,${al})`; g.beginPath(); [...u, ...d].forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.fill(); } }
         else if (s.k === 'arrow') { const P = s.pts.map((p) => [X(p[0]), Y(p[1])]); if (P.some((p) => p[0] == null || p[1] == null)) continue; g.strokeStyle = g.fillStyle = s.color; g.lineWidth = s.w; g.lineJoin = 'round'; g.setLineDash(s.dash || []); g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke(); g.setLineDash([]); const [x1, y1] = P[P.length - 1], [x0, y0] = P[P.length - 2], an = Math.atan2(y1 - y0, x1 - x0), z = 8 + s.w * 2.2; g.beginPath(); g.moveTo(x1 + Math.cos(an) * z * 0.6, y1 + Math.sin(an) * z * 0.6); g.lineTo(x1 + Math.cos(an + 2.5) * z, y1 + Math.sin(an + 2.5) * z); g.lineTo(x1 + Math.cos(an - 2.5) * z, y1 + Math.sin(an - 2.5) * z); g.fill(); if (s.text) label(s.text, x1 + 4, y1 + (y1 > y0 ? 16 : -16), INK, 'right'); }
       }
@@ -65,6 +68,7 @@ window.GoldChart = function (box, tzOf, solid) { // solid: filled candles and st
     data(bars, future, s) { sec = s; times = bars.map((b) => b.t).concat(future); candles.setData(bars.map((b) => (b.c == null ? { time: b.t + off } : { time: b.t + off, open: b.o, high: b.h, low: b.l, close: b.c, ...(b.g ? pale[b.c >= b.o] : {}) })).concat(future.map((t) => ({ time: t + off })))); },
     tick(b) { if (times.includes(b.t)) candles.update({ time: b.t + off, open: b.o, high: b.h, low: b.l, close: b.c }, true); },
     shapes(list, range) { shapes = list; fit = range; redraw(); },
+    under(list) { back = list; redraw(); }, // drawn first, below everything else
     lines(list) { // moving averages and the delta pane
       extra.forEach((s) => chart.removeSeries(s)); extra = [];
       for (const l of list) {

@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="home.css?v=20261225a">
-<link rel="stylesheet" href="predict.css?v=20261228a">
+<link rel="stylesheet" href="predict.css?v=20261228d">
 </head>
 <body>
 <header class="hero slim"><div class="w">
@@ -22,7 +22,9 @@
   <section>
     <div class="top"><h2>Main chart</h2><div class="seg" id="tf" role="group" aria-label="Timeframe"><button data-k="300" aria-pressed="false">5m</button><button data-k="900" aria-pressed="false">15m</button><button data-k="3600" aria-pressed="true">1H</button><button data-k="14400" aria-pressed="false">4H</button></div></div>
     <div class="st"><div id="st-tf"></div><p id="st"></p><p id="st-us"></p></div>
-    <div class="row"><p class="avg" id="a-main"></p><button id="st-on" aria-pressed="true">Swings</button></div><div class="ch big" id="c-main"><div class="msg" id="msg">Loading live gold candles...</div></div>
+    <div class="row"><p class="avg" id="a-main"></p><div class="tg"><button data-show="heat" aria-pressed="true">Heat map</button><button data-show="vp" aria-pressed="true">Volume profile</button><button id="st-on" aria-pressed="true">Swings</button></div></div><div class="ch big" id="c-main"><div class="msg" id="msg">Loading live gold candles...</div></div>
+    <p class="note"><span id="vp-main"></span> <span id="hm"></span></p>
+    <p class="note"><b>Heat map (yellow to dark orange):</b> orders waiting at each price. Darker means more. Old order books are not free anywhere we found, so it fills up only while this page is open, and keeps 2 days. <span id="hm-at"></span> <b>Volume profile (grey bars on the left):</b> how much was traded at each price in the candles you see. The dark bars hold 70%, the black one has the most. It is our estimate from the candles. Both come from one gold contract on Hyperliquid, a much smaller market than the COMEX futures he looks at. They do not change the buy or sell signal, and we have not tested them.</p>
     <p class="note" id="st-key"><b>Purple line:</b> the swings. HH is a higher high, HL a higher low, LH a lower high, LL a lower low, EH and EL equal ones. <b>Brown dots:</b> two highs or lows at the same price. Many stops probably sit just past them. We guess that from candles, he checks real orders on a heat map. The idea is from <a href="https://www.youtube.com/watch?v=qIwDeSM-vS0" rel="noopener">Part 3 of his course</a>. How we measure it is ours.</p>
     <p class="note"><b>The rule.</b> Bearish: a 1 hour candle closes below the old low. Price comes back up but does not touch the old high. That is a lower high. When a strong red 5 minute candle closes there, sell. Bullish is the same, turned over: old high broken, higher low, strong green candle, buy. There is no fixed target. Each time a new 1 hour lower high (or higher low) forms, the stop moves just past it, and the trade ends when price hits the stop.</p>
     <p class="note" id="record"><b>Not proven, so use a demo account.</b> Five years of a gold token, after costs: 1,842 trades, and 85 of every 100 lost. The few winners were big, but all together it still lost 83 times the risk of one trade. The first three years lost, the last two made money. At its worst it fell 310, with 30 losses in a row. We tried eight versions and chose this one after seeing the results, because it is closest to his words. None passed our check.</p>
@@ -40,7 +42,7 @@
   <section id="five">
     <div class="top"><h2>5. 5 minute, with everything</h2><div class="step" role="group" aria-label="Move between signals"><button id="prev">‹ Earlier signal</button><button id="next">Later ›</button><button id="back">Now</button></div></div>
     <p class="past" id="past" hidden></p>
-    <div class="five"><div><p class="avg" id="a-m5"></p><div class="ch" id="c-m5"></div><p class="note" id="flow"></p></div><aside><h3 id="lt"></h3><ol id="list"></ol></aside></div>
+    <div class="five"><div><div class="row"><p class="avg" id="a-m5"></p><div class="tg"><button data-show="heat" aria-pressed="true">Heat map</button><button data-show="vp" aria-pressed="true">Volume profile</button></div></div><div class="ch" id="c-m5"></div><p class="note" id="vp-m5"></p><p class="note" id="flow"></p></div><aside><h3 id="lt"></h3><ol id="list"></ol></aside></div>
   </section>
   <section id="news">
     <div class="top"><h2>US news calendar</h2><a class="ff" href="https://www.forexfactory.com/calendar" rel="noopener">Forecasts on Forex Factory ↗</a></div>
@@ -52,12 +54,13 @@
 <script src="zone.js?v=20261224p"></script>
 <script src="vendor/lightweight-charts-5.4.0.js"></script>
 <script src="engine.js?v=20261224g"></script>
-<script src="feed.js?v=20261225a"></script>
-<script src="overlay.js?v=20261227a"></script>
+<script src="feed.js?v=20261228d"></script>
+<script src="overlay.js?v=20261228d"></script>
 <script src="fakeout.js?v=20261228a"></script>
 <script src="structure.js?v=20261228a"></script>
 <script src="structure_rule.js?v=20261228c"></script>
 <script src="signal.js?v=20261228c"></script>
-<script src="predict.js?v=20261228c"></script>
+<script src="heat.js?v=20261228d"></script>
+<script src="predict.js?v=20261228d"></script>
 </body>
 </html>

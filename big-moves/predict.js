@@ -20,7 +20,7 @@
     P[k].avg.forEach((s, j) => { if (!tick) s.setData(B.flatMap((b, q) => (V[j][q] == null ? [] : [{ time: T[q].time, value: V[j][q] }]))); else if (V[j][i] != null && T[i]) s.update({ time: T[i].time, value: V[j][i] }); });
     html('a-' + k, AVG.map(([name, color], j) => (V[j][i] == null ? '' : `<span><i style="background:${color}"></i>${name} <b>${M(V[j][i])}</b></span>`)).join(''));
   }
-  const feed = window.GoldFeed(onFeed, 200); let R = null, calls = [], X = null, key = '', sel = -1, big = [], plan = null, results = {}, fixed = [], lim = null, lastBook = 0; // sel: the past signal in view, -1 is now. big: high-impact US news, plan: all the release dates, results: the official numbers by month
+  const feed = window.GoldFeed(onFeed, 200, true); let R = null, calls = [], X = null, key = '', sel = -1, big = [], plan = null, results = {}, fixed = [], lim = null, lastBook = 0; // sel: the past signal in view, -1 is now. big: high-impact US news, plan: all the release dates, results: the official numbers by month
 
   // ---------- what is true now ----------
   // Vamshhi's Part 3 (structure.js), drawn: Daily, 4H, 1H, 15m and 5m, each worked out again when one of its candles closes
@@ -121,6 +121,30 @@
   // ---------- the charts ----------
   const barsOf = (k) => (k === 'd1' ? X.D : P[k].sec === 300 ? feed.m5 : P[k].sec === 900 ? E.resample(feed.m5, 900) : P[k].sec === 3600 ? X.H : F.group(X.H, 14400));
   const here = (B, up = true) => ({ k: 'mark', plain: 1, up, clip: 1, t: B[B.length - 1].t, p: up ? B[B.length - 1].l : B[B.length - 1].h, color: INK, text: 'Price is here' });
+  // ---------- heat map and volume profile (heat.js), under the candles of the main and the 5 minute chart ----------
+  let store = null; try { store = window.localStorage; } catch (e) { store = null; } const rec = window.GoldHeat.recorder(store), show = { heat: true, vp: true }, vps = {}; let lastRec = 0;
+  setInterval(() => rec.save(), 60000); addEventListener('pagehide', () => rec.save());
+  function heat(sec) {
+    const cols = rec.columns(sec), all = cols.flatMap((c) => c.rows.map((r) => r[2])).sort((a, b) => a - b), top = all[Math.floor(all.length * 0.98)] || 1, last = cols[cols.length - 1]; // the darkest color starts at the biggest 2%
+    return cols.length ? [{ k: 'heatmap', back: 1, live: X.open && feed.source === 'main' && nowS() - rec.last < 60 && last.t + sec > nowS(), cols: cols.map((c) => ({ t: c.t, rows: c.rows.map(([p, h, v]) => [p, h, Math.min(1, v / top) ** 0.8]) })) }] : [];
+  }
+  function volumes(k) { // the profile of the candles in view: from 5m candles, or from 1H candles further back
+    const B = P[k].B, r = P[k].C.chart.timeScale().getVisibleLogicalRange(); if (!B || !r) return null; const a = B[Math.max(0, Math.ceil(r.from))], z = B[Math.min(B.length - 1, Math.floor(r.to))]; if (!a || !z || a.t >= z.t) return null;
+    const t0 = a.t, t1 = z.t + P[k].sec, m = feed.m5[0].t, id = [feed.source, t0, t1, z.v].join(); if (vps[k] && vps[k].id === id) return vps[k]; const cut = Math.ceil(m / 3600) * 3600;
+    const v = window.GoldHeat.profile(t0 >= m ? feed.m5.filter((b) => b.t >= t0 && b.t < t1) : [...X.H.filter((b) => b.t >= t0 && b.t < Math.min(t1, cut)), ...feed.m5.filter((b) => b.t >= cut && b.t < t1)]); return (vps[k] = v && { id, ...v });
+  }
+  function under(k) {
+    if (!X || !P[k].B) return; const v = volumes(k), S = show.heat ? heat(P[k].sec) : []; // no volume profile where the candles carry no volume
+    if (show.vp && v) S.push({ k: 'bars', back: 1, left: 1, width: small() ? 0.26 : 0.18, step: v.step, rows: v.rows.map((r) => ({ p: r.p, v: r.v, color: r.p === v.top ? '#0b1b33cc' : r.in ? '#53617a99' : '#53617a4d' })) }, { k: 'line', back: 1, p: v.top, color: INK, w: 1.5, dash: [2, 3] });
+    P[k].C.under(S); html('vp-' + k, show.vp && v ? `<b>Most volume at ${M(v.top)}.</b> 70% of it was between ${M(v.low)} and ${M(v.high)}.` : '');
+  }
+  const wait = {}; for (const k of ['main', 'm5']) P[k].C.chart.timeScale().subscribeVisibleLogicalRangeChange(() => { clearTimeout(wait[k]); wait[k] = setTimeout(() => under(k), 120); });
+  function heatText() {
+    const K = X.open && feed.source === 'main' ? feed.book : null, big1 = (L) => L.reduce((a, b) => (b.s > a.s ? b : a)), sz = (x) => Math.round(x).toLocaleString('en-US');
+    html('hm', !show.heat ? '' : feed.source !== 'main' ? '<b>Heat map:</b> not recording, because the main feed is not answering.' : !X.open ? '<b>Heat map:</b> it records again when gold opens.' : K && K.bids.length && K.asks.length ? `<b>Biggest waiting orders within $20:</b> ${sz(big1(K.bids).s)} ounces to buy at ${M(big1(K.bids).p)}, ${sz(big1(K.asks).s)} ounces to sell at ${M(big1(K.asks).p)}. They can be taken away at any time.` : '<b>Heat map:</b> waiting for the first orders.');
+    html('hm-at', rec.since ? `On this device it starts at ${at(rec.since)}.` : '');
+  }
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-show]'); if (!b) return; const n = b.dataset.show; show[n] = !show[n]; document.querySelectorAll(`[data-show="${n}"]`).forEach((x) => x.setAttribute('aria-pressed', show[n])); if (R) { under('main'); under('m5'); heatText(); } });
   const barAt = (B, t, sec) => B.find((b) => b.t + sec > t) || B[B.length - 1];
   function steps(B, sec) { // one line through the tops and bottoms, so higher or lower is easy to see
     const W = F.swings(B, sec, 2), Z = []; for (const w of W.sort((a, b) => a.t - b.t)) { const q = Z[Z.length - 1]; if (q && q.s === w.s) { if ((w.p - q.p) * w.s > 0) Z[Z.length - 1] = w; } else Z.push(w); }
@@ -159,10 +183,9 @@
   function volume(B) { const T = P.m5.C.candles.data(); vol.setData(B.map((b, i) => ({ time: T[i].time, value: b.v || 0, color: b.c >= b.o ? '#1f9d6999' : '#e0454a99' }))); }
   function flow(force) { // waiting orders move all the time, so they are drawn on their own, at most once a second
     if (!X || (!force && Date.now() - lastBook < 1000)) return; lastBook = Date.now(); const K = X.open && sel < 0 && feed.source === 'main' ? feed.book : null, S = fixed.slice(), B = feed.m5, b = B[B.length - 1], sz = (x) => Math.round(x).toLocaleString('en-US');
-    if (K && K.bids.length > 1) { const step = Math.abs(K.bids[0].p - K.bids[1].p) || 1; S.push({ k: 'bars', left: 1, width: small() ? 0.2 : 0.15, step, rows: [...K.bids.map((q) => ({ p: q.p, v: q.s, color: '#1f9d6988' })), ...K.asks.map((q) => ({ p: q.p, v: q.s, color: '#e0454a88' }))] }); }
     P.m5.C.shapes(S, lim); const part = Math.max(60, nowS() - b.t) / 300, usual = B.slice(-49, -1).reduce((s, x) => s + x.v / 48, 0);
     let t = !X.open ? '<b>Live volume and waiting orders</b> come back when gold opens.' : feed.source !== 'main' ? '<b>Waiting orders</b> are not shown, because the main feed is not answering.' : `<b>Live volume:</b> ${sz(b.v)} ounces in this candle so far${usual && part <= 1 ? `, ${b.v / part > 1.4 * usual ? 'faster than usual' : b.v / part < 0.6 * usual ? 'slower than usual' : 'about usual'}` : ''}. `;
-    if (K && K.bids.length) { const l = X.own, buy = X.side > 0, A = buy ? K.bids : K.asks, far = A[A.length - 1].p, a = l && Math.min(l.p, l.b) - 3, z = l && Math.max(l.p, l.b) + 3, sum = l ? A.filter((q) => q.p >= a && q.p <= z).reduce((s, q) => s + q.s, 0) : 0; t += '<b>Waiting orders</b> are the bars on the left, green to buy and red to sell.' + (!l || X.o || (buy ? K.bids[0].p < a : K.asks[0].p > z) ? '' : (buy ? z < far : a > far) ? ` The ${buy ? 'buy' : 'sell'} zone is too far to see its orders yet.` : ` In the ${buy ? 'buy' : 'sell'} zone, ${sz(sum)} ounces wait to ${buy ? 'buy' : 'sell'}.`); }
+    if (K && K.bids.length) { const l = X.own, buy = X.side > 0, A = buy ? K.bids : K.asks, far = A[A.length - 1].p, a = l && Math.min(l.p, l.b) - 3, z = l && Math.max(l.p, l.b) + 3, sum = l ? A.filter((q) => q.p >= a && q.p <= z).reduce((s, q) => s + q.s, 0) : 0; t += (!l || X.o || (buy ? K.bids[0].p < a : K.asks[0].p > z) ? '' : (buy ? z < far : a > far) ? `The ${buy ? 'buy' : 'sell'} zone is too far to see its orders yet.` : `In the ${buy ? 'buy' : 'sell'} zone, ${sz(sum)} ounces wait to ${buy ? 'buy' : 'sell'}.`); }
     html('flow', t + ' The bars under the candles are volume.');
   }
   function nav() {
@@ -172,18 +195,18 @@
   function tally() { // the signals this page can see now, win or lose
     const L = calls.filter((z) => z.r != null), n = L.filter((z) => z.r > 0).length, sum = L.reduce((s, z) => s + z.r, 0); html('tally', !L.length ? '' : `<b>On this chart since ${new Date(L[0].t * 1000).toLocaleDateString('en-US', { timeZone: tz, month: 'short', day: 'numeric' })}:</b> ${L.length} finished signal${L.length > 1 ? 's' : ''}, ${n} won, ${L.length - n} lost. Together ${sum < 0 ? 'minus' : 'plus'} ${Math.abs(sum).toFixed(1)} times the risk of one trade, after costs. A few days prove nothing.`);
   }
-  const all = (fit) => { for (const k in P) put(k, fit); nav(); tally(); };
+  const all = (fit) => { for (const k in P) put(k, fit); nav(); tally(); under('main'); under('m5'); heatText(); };
 
   function onFeed(kind) {
     if (kind === 'error' && !feed.ok) { $('msg').hidden = false; $('msg').textContent = 'The live price did not load. It tries again every minute.'; return; }
-    if (kind === 'book') return flow(); if (kind !== 'history' && kind !== 'tick') return head(); if (!feed.m5.length) return;
+    if (kind === 'book') { if (Date.now() - lastRec > 1000 && X && X.open) { lastRec = Date.now(); rec.add(feed.book, feed.far, nowS()); rec.last = nowS(); if (show.heat) { under('main'); under('m5'); } heatText(); } return flow(); } if (kind !== 'history' && kind !== 'tick') return head(); if (!feed.m5.length) return;
     const z = feed.m5[feed.m5.length - 1], first = !R, at0 = sel >= 0 && calls[sel] ? calls[sel].t : 0; work(); sel = at0 ? calls.findIndex((c) => c.t === at0) : -1; $('msg').hidden = true;
     const k = JSON.stringify([z.t, feed.m5[0].t, feed.source, calls.map((c) => [c.t, c.r, c.last]), X.side, X.own && [X.own.p, X.own.b], X.leg && X.leg.p, X.w.step, X.w.low, X.w.high]);
     if (first || k !== key || kind === 'history') { key = k; all(first); }
     else { for (const n in P) { const L = barsOf(n); P[n].C.tick(L[L.length - 1]); averages(n, L, true); } const T = P.m5.C.candles.data(), i = feed.m5.length - 1; if (T[i]) vol.update({ time: T[i].time, value: z.v || 0, color: z.c >= z.o ? '#1f9d6999' : '#e0454a99' }); flow(); }
     head();
   }
-  $('tf').onclick = (e) => { const b = e.target.closest('button'); if (!b || !R) return; P.main.sec = +b.dataset.k; P.main.end = 0; for (const x of $('tf').children) x.setAttribute('aria-pressed', x === b); put('main', true); story(); };
+  $('tf').onclick = (e) => { const b = e.target.closest('button'); if (!b || !R) return; P.main.sec = +b.dataset.k; P.main.end = 0; vps.main = null; for (const x of $('tf').children) x.setAttribute('aria-pressed', x === b); put('main', true); story(); };
   $('st-on').onclick = () => { drawn = !drawn; $('st-on').setAttribute('aria-pressed', drawn); $('st-key').hidden = !drawn; if (R) put('main', false); };
   const move = (i) => { sel = i; put('m5', true); nav(); list(); };
   $('prev').onclick = () => move(sel < 0 ? calls.length - 1 : sel - 1); $('next').onclick = () => move(sel + 1); $('back').onclick = () => move(-1);
