@@ -1,7 +1,14 @@
 {
-"updated": "2026-12-28T12:39:24+00:00",
+"updated": "2026-12-28T13:52:47+00:00",
 "bls_try": 1797588174.903021,
 "events": [
+{
+"title": "President Trump Speaks",
+"date": "2026-12-28T09:30:00-05:00",
+"impact": "Medium",
+"forecast": "",
+"previous": ""
+},
 {
 "title": "FOMC Meeting Minutes",
 "date": "2026-12-30T14:00:00-05:00",
