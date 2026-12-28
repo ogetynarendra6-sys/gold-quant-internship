@@ -1,6 +1,65 @@
 {
-"updated": "2026-12-28T17:35:22+00:00",
+"updated": "2026-12-28T18:32:37+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798481964,
+"title": "US Dollar Forecast: Can DXY's 8% Rally Push Bitcoin Below $40,000?",
+"src": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0hEZzJEYWNRbXY5SHJsLTFzVWg4OFI4bmdiR0V3YjllR0xhT3gzalhoQ2laRDlFWjY4cUs2QTJlR3RTU2pRZFA1RGYxcWhlZ1BCMFFBNmpaUWZoSWpPeXoyUkZ1Z001X09TUmVxMnRCN2VmQWdDSmh3SGJoTzc4emE0aEdPd1pqN0Z5NGNoX0s1Ml9Q?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798481940,
+"title": "Billionaire Ken Fisher's Firm Went From $3.8 Million to $4.6 Billion in This Treasury ETF in Just 3 Months",
+"src": "24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTEhNV2w3LTNTNmNrdjdVSEhUakhZTFlPdURYeU1pbGZNWGZJb2xObDF4RFRQVnZ2bFdkUzFaVGMtRXcxdWtrb3JBOGZaRXNPY21fbm9uRGp6LU5ZdkdIYXpZMjNOcHZiWGpfS2pNNGRRTHZ0bEpFYk1oNWRWLWFLaTNlc1dPeFdRMVJlZ0Y2ZW1ocGFqRjVvcTFxbGJfTG92S2NFWm9VeDE1YlM5YXpLT21UNndiT2l1aWNqV0wxRTNaU05lX3l6SjVzQVlQd045NW04eWNIV1NzeFN2QkgwUw?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798481345,
+"title": "60 Minutes Showed America the EV Race. Now Let’s Win It.",
+"src": "Howl.Link",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51a1NqT3Axa2MtTEVEcXlPSldhZFFWQ0tuWkNRcXd4RnNXTHA1bG1xNXpuRGJkRkNVcXk0?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798481272,
+"title": "China’s November net gold imports via Hong Kong fall 17.8% m/m",
+"src": "Mining.com",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2IydWtOUTZnd3d5TWM3QnVndXBRY1VpcV9JWlY5WTN2bEl3YkYxNGYwNWpveXc2ZnJSTDhOX1lFNFZkWW5VY3JRaFJvRjA5eGVzQTBCclV4VHVsUVdqa0hPY2VDbEE3dE1aVTJGLXFhZU1Xb0hWLTFUMERSR083RjlOT21uX182czlFVEYyVUttZw?oc=5",
+"tags": [
+"Geopolitics",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798479823,
+"title": "Opinion | Trump’s tariff report card: It’s ugly",
+"src": "The Washington Post",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
+"tags": [
+"Trade"
+]
+},
+{
+"usd": true,
+"t": 1798478790,
+"title": "Two-Year Treasury Auction Yield Rises to Highest Since May 2024",
+"src": "TOKENPOST",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NenIzbVE1ZWR0V0xxZVl2V3lHemY4dUc5eWRqMkw5LUJ1MXF4U3pkMERtM0kzbTdpNTg5QzFqM0RWckE4QmFQdngwbk9HTFlka2hydjZxcTBJUQ?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": true,
 "t": 1798478333,
@@ -26,19 +85,9 @@
 "usd": false,
 "t": 1798478087,
 "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks",
-"src": "KDVR",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUlCTWt0V1hQYVpEUXFlQWxvdlhFRTdqREV6WmJEeTc3N25Wc3ZOWWtrRXd3TzdYcWx6ZF9mQkxwWUtidFplX1ozUWpUTklMTG9tTjlQZDYtQVZXZU5RaUFmYlQ2Q1lpbk8zSVlEUUNQaDFRSzV1ek5NSkRNTUVIOHhQdFBBYXhmSG83WUhBTGtfQkJIZzkxQklLaFItVkxGTWttZGtsbFRjOVc0M3Bhc3J5cDhteEd0ZmfSAb8BQVVfeXFMUFlSOUMtZjc0cWs0elhUeWRZLXdOVWlkcVZYT05sdVRQdGlxUlJObUpvNEdEblBuU0xfSjlCWmVaa1B0b2dnV3hjR1BWSUpaZWNGT0RscjQzc2gwVVpnTnBnN1ZKMDZkQXFldnp5TDd5Vmp0alhlaGRCZ1FqTUlmalNHMHNFVGpfNFNXa2gwdzhPZGNNdmdFS3A2VERoV0ZPd2ZGZGllUDhVY3MtN0ktdzFnVFV5Vll2UWF3eUdpLUE?oc=5",
+"src": "WOWK 13 News",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWklMUTB6Zmw5elJzcmJ1N1FOaHRMakpFZDN1cU8wVG5QN3ZRamNreGdxSU5aSzVhdnhDRjlrazA5X3dhNVpUUXlhdWRmS3pqTHNXUVd0eFBxYWpsY0xnWndfVXFhZllUMXpYSzJnbzFaYjM2cGxhT1dHcEhmTEIwWk41VWdmR3dMaUFMeVBFeUx0ZXlWZkdpd2JkUXl0OFVKVDRsb3lMZ3ZRMklrZ0xDTE96T3hxNWNlNWFDU2lyZ3NqNVFMWnRj0gHMAUFVX3lxTE8taWtKN1B6MzhRVWt0MXNqbEZZcnVqaUU1dUlFOG5CMTBXeDFqM1UzQ3VkYVczMzdKUmZDckdzYXlxTzdMOXVHdV9GcnBQVThCQloydVRYX0hjalEtY3NDRld1QXg3ZENBb0JPNlhjSV83MzVYdDBVX0JFaUZVMy00THdUYzUwYXNuSFEzU0VWalVoaGd3M3JpNVRNd2M2alJTUWhtaEJSZGJaaUJEUFhKZXNZYUFVcm90RDlrTUJaNW9pZnIxT0Z3ZTV6dw?oc=5",
 "tags": []
-},
-{
-"usd": true,
-"t": 1798477779,
-"title": "Opinion | Trump’s tariff report card: It’s ugly",
-"src": "The Washington Post",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
-"tags": [
-"Trade"
-]
 },
 {
 "usd": false,
@@ -59,6 +108,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798475397,
+"title": "Hawks, Bubbles, and the Long Game",
+"src": "ETF Database",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OOGhYZ09UQldhWS1waWZrYmhmRDZaWXRIWEVVNFlhY3V6cEVmdWt3SktNY1ZhMVBwUmhVTDRzZjV0Q285OFZVdS16VThERDVTQXdUZEh0eG83X3YzcFU4Q1N6bjJQeDdZSW52Q0V0NFhNQ3VBbkd2X0ZjTVd3UQ?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798475378,
 "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
@@ -67,6 +124,16 @@
 "tags": [
 "Fed",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798475184,
+"title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
+"src": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
+"tags": [
+"Fed"
 ]
 },
 {
@@ -203,16 +270,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798469838,
-"title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
-"src": "The Globe and Mail",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRDJITGJPZmNyQTZBMG9SeXVxRUphYlFSaHZxaGNEcE0xZXlwMEJ6VXRCWUJ4dU96RzJidEpvcHFiWlhJVDFSbGFCNXVMNWRVendjOVZJVWppc1pwUFZwcExleWR3QkhSYWMtcm1GZGtDZVp3Und4WDdHakQtaXJQSXMtcDRBY0lFZWxYcUZjSkFzZTNOXzM2NzNxVGxLVThNZ0VNdVVkSkZkN0hZTHdFWmZSWjBzR2twWVg0Q0wwWHJBNi13Wi1ZQV9UdDFuQ1VzRWlWTTRnZk9pMVVwbFotZ0dHNzlZSC1X?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798469594,
 "title": "A 5% 10-year Treasury yield reaches mortgages, car loans, and savings",
@@ -241,24 +298,6 @@
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
 "tags": [
 "Fed",
-"Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798468500,
-"title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTnNPNkVaQV9oNE0zQlZ3UHlQa3kyaWozTjdFZlJKOG5haTREM2N5aHd1cHY2RlE0WkZ4WGNBQkhac1hUQXBnVm9mYkczZnRWVE82ZFNxcUZkTlc5NU5uaUtZOWR4dmhxb2szdmZNaU5sVFd0aVFrWHdUclZ4UHF4Y0Q5dk4zZTJwM0RhTmdULWtpclpZTkNmTUNJYU93Z1FqX2QyTnVEWktnRVhuZkVVTF9fbFNJX3hVclRzeg?oc=5",
-"tags": []
-},
-{
-"usd": true,
-"t": 1798468401,
-"title": "Euro zone bond yields edge up as markets weigh US strikes on Cuba",
-"src": "China Labour Bulletin",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWhCczBXQW5KenBrTlVnd3lIQ1RCVDBUSTEwcEpVT1ZxZksyM20zaVM4ZU9hdmludUhqdVZJbmRUcnhyQ2pPOFh3Q3pMU2xuWVV0STg0R0x5OGh3UDBnazI5M1l1NHZuXzhTTXR1OU9MXzltOVN1a3gwVElSSVpvSGhtS3dqVzFFYmF3VmhPSzNaWF9URFZhenEzY1ZocUU?oc=5",
-"tags": [
 "Dollar"
 ]
 },
@@ -293,14 +332,6 @@
 "tags": [
 "Dollar"
 ]
-},
-{
-"usd": false,
-"t": 1798466400,
-"title": "Louisiana leads nation in key economic measurement",
-"src": "Shreveport Times",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaV90cWhRV1ItUnlLcXZfV3dvUWlfNDhkYmlNbGdJd3hWcFY1MkFSRkNpTUdsZVFDVFg2M2pLcVhjYXQtWGVTZ2VKUllLRVpKMzZFcmhQeFZRTlU1SlpSUXhKdUcxeXA4Z04za1FFV2F2bzV6TUY5dFQ4YUpzNW1Uc0tFMFdrZDdhVHp5eUItLTNEWVB6RTA5Rk82UEdVX3pUR1RaSXpSS1BfZXhRTm1LZHNNZTNDaElvN0s1ekxpWUZrQTFCT3QwVVhIRklqTm5GQzRGd2MyTU9XODc3QUE?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -373,36 +404,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798463332,
-"title": "Bitcoin Decline Could Pressure Stocks as Treasury Yields Rise",
-"src": "bsinews.id",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LQlB3REluZmxuNVNkZmxLRlB2dGw2WVFwT1pUUDNYenZEamNkeVlLUWNjUTFZZUs4eGZtNVdaMWVnTDdsa2NTZnF6QmRUWk1tNnh6by1BVGQ1c1hTZ1AweDZicFdLOFp4NGVB?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798463314,
-"title": "Bitcoin Slide Raises Market Risks as Treasury Yields Top 5%",
-"src": "BeritaJejaring.co.id",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UNXljNVlHX1VpT2FiOGtiQUZ6WHZVbElnN0pkSG42SU84Z2owdXlRelMxMThNeHlGdUpldWViVEh0clhFbU5GNXB1dzNQT0Q2Y1UzdUhzVThjbmdOSXI2X3RWSHJlVWdXbVI2VlY4R05EdmdU?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798463100,
-"title": "Brent Crude Crowned With 105% Annual Surge, Silver Plunges 42% at the Bottom, 2027 Allocation Shifts Toward \"Rebalancing\"",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMzFZMHlsYlR6a2s1TmhzcEN3SmJCeWZsaUNTZlF4X3JxQXdDU05sVHV5UGNnZHJjazNPZjI1R2g0elozeTl3VkFtMWs2UjBoS0pXQWpiQzlxeXFvbTRBbzAweWpoZTFqdFdpYnNzYkZHdGpqWXc?oc=5",
-"tags": [
-"Oil"
 ]
 }
 ]
