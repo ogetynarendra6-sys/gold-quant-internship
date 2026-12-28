@@ -1,15 +1,26 @@
 {
-"updated": "2026-12-28T23:03:18+00:00",
+"updated": "2026-12-28T23:59:09+00:00",
 "items": [
 {
 "usd": true,
-"t": 1798498254,
-"title": "Gold, silver slide as firm dollar, US rate hike jitters weigh",
-"src": "Daily Excelsior",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb21ieE04ZjFZc0lXVWh1a053REZvMGo3SzA4R0lJTW53aDR3WnBfVXZiRkxZZUJ1RWNmbTlxcTdzWmRJWVZjUGdGakJKUHV1TXpTcVJIaHJsUkZTX1BuMzZmT3VLYlFJbGo4ejBWQ3FBNmFMeDdzT3BYaXZQOXlhYS1jMVE4amtocUZSbF9sbXdScEZvcHpCYmlud9IBmwFBVV95cUxNb21ieE04ZjFZc0lXVWh1a053REZvMGo3SzA4R0lJTW53aDR3WnBfVXZiRkxZZUJ1RWNmbTlxcTdzWmRJWVZjUGdGakJKUHV1TXpTcVJIaHJsUkZTX1BuMzZmT3VLYlFJbGo4ejBWQ3FBNmFMeDdzT3BYaXZQOXlhYS1jMVE4amtocUZSbF9sbXdScEZvcHpCYmludw?oc=5",
+"t": 1798500120,
+"title": "Gold Falls as Fed Hikes, Strong Dollar Bite",
+"src": "Briefs Finance",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUVOTkFmRmo4RW8ycG53YWJXUGdycjUzS1hnRHRyTDBkNXdTOHRkNklEeHBVelZRYnd1V09sNGlXYWhFeHdQRnJfQXRQLWdtMkROdlNKM0RlaUJUZnRFb0hZUVdQdV80LXROTHptbXpWU3k1ODk1S1FKQk5yZ1FkWEcwZ2JHUC1VcnkyTFlrRnE4QQ?oc=5",
 "tags": [
 "Fed",
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798497945,
+"title": "Gold, Silver Retreat as Dollar Strengthens and Rate Bets Rise - News and Statistics",
+"src": "IndexBox",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVc5Ukt0aUpBazV0dzFMcmVtQ1AyZ0w2cXRnQlQtQktlbE9zRHVHa1lveDBYb2F5M2NDNXhLVU53Q2lveWluUHNKYnJzZzY0UmtTb2JaRFJocWF4Tkdza1pJRW1lMFhhTHNvbnN5ZW50WkFXeGJ6NEpidkJjUFFBVGNiRFc5cjQ1eFE4OUdRVEhmcDlnaFA4S09wbm0?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
 ]
 },
 {
@@ -43,6 +54,14 @@
 },
 {
 "usd": false,
+"t": 1798494477,
+"title": "Cheshire's November Employment Data Released, Here's What The Numbers Reveal",
+"src": "Patch",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3pGOHN2a3NvZHRBMWs3U3RQZHc3ZThjakdTZjZySndNQjZSaHBoZE5XU0JoUDItbWJfZ3NIRFpEWjNWdnF6cmtuQkc4TVljYlo0MW9mRGI3QTVTdi1KckpsQ0tjTHpWVHdCVVNHZzdSMEwxOHpzZThpNFRQenJGcVNISWJkU3I3b1VOU1dhV3QtLVZRUlUxVkNHdi03QjF1a3BDdlh4bnpwRXJOZUHSAcQBQVVfeXFMTmVRYjBpTXIzdUZWOXZkeVF6ekk4RjV0enhDV1ZZVWJPM09DTkEyUEJNc2tjLTdnWGpGRjkyRDJsQ2lCMzJTaXQyWkQ0VExQX1ozVjR6RGdCOGJwckY0eTBXTjNDZFdmT3czMGRSODhacDZubzhyRVJIeEtPSzhKY2FscDA0RnVwYVRMYmRrWXRYZVB0MkZQYXlGbnREVzZ2SjVnSEpNV1NsZHo5N25LTUsycHowZ0kyaExvTnV3dXlJeWVwcQ?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798494287,
 "title": "Gold loses Rs3,600 amid global selloff",
 "src": "The Express Tribune",
@@ -52,11 +71,19 @@
 ]
 },
 {
+"usd": false,
+"t": 1798494176,
+"title": "West Haven's November Employment Data Released, Here's What The Numbers Reveal",
+"src": "Patch",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFRVOTdGbDVHR3lFRjdaQWJXcFBfdkJmZzVzNDVUSUN4NWJTNU5TV1A3UmVsNHozQkllZHR2cG9janA5X01Qbm15RDE5b1NNeDJaVlJWM1FYOF8xa1dxX2F0VGctNkpHNEdvLUFVdHdZbGxMMzJsSnBxWFVBWUxmVGRGQXlWdUdwYXlVUHptd2FqNzlya0wtMnRDLVZUOElDclZUN1hyR2VzNnB3b1l0V2hn0gHIAUFVX3lxTE4yS0l1M0t5amVWQ2VPc2U0enpxSVB3Y2NZU3l5ZmN4SlhON1FUSDdYZ1VWUzZDRXBPNXdUdEdVaWV5eHUyMUpyWWZyZUIybkFKWU5tRDg2XzBZWUdla2wxemZVTW9kQnF0MmUtZjRzQVN4aVpvMzd4U1hzZG5ZaklDeXA1b0ZLRDBnd0Y0VjRWODV5Mm43eWdlNkk1bmU1akVBc1lzNk9Bck1HZV8xVFRuaWl5clU2Vm1Fam1COUZCVHhheFZwS1dx?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798492879,
 "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
-"src": "www.marketscreener.com",
-"link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQWWdOSnNaNUdvM1gwOFE2U0dKclNKeHRyRjhhWjI1Vnd1QTJ0VlVpNUlIUTBIaU9mdndQc0VTS1RfSUZCNEtsYXpzN0pPTGZYRnlBcWZrRjZ2UlZZVnR2dm9PM1czaDU2dFByNjNnUDJSV1ZjcDctRDdOVXhybGsyTnNRMjZsdVozSVowd3FiZXkwbmNHWE53ODAzLThVOGY2YUpvN1hoUUczTWVQS25vZU40dlo0MzEzSHFLVG05UzhhLUlCazk5aTRkemxlU05lS3doRl9SNGduQ3drdU5oZnhsU2FtZ2o5aHVteFBHa2JUWTZMb2VBWmEtTUp4bk9JOE1kVlVtR0pkb3BtVGRQTzVfU0E4elFOWFFZ?oc=5",
+"src": "marketscreener.com",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaU85WG9Oek1CblB4SmhueTFwVExRSjFJMnRyTC1FQkNaVmpTV0ZwVENOeklyYTMzUmRaUzI3NmNvcUgwMHpkY1hMREhGUjJWMG5NYzI2dm92aXZVY2N1d0RyeHl4SWRqclRqajUxamJiSHFXeUFxblRYeFdIdTVxMmQyTnF2djltdmhhXzNqLXNXN0NkRlpmN3pESzN4SHY3cGx2M0Nn?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -71,7 +98,7 @@
 },
 {
 "usd": false,
-"t": 1798491600,
+"t": 1798491830,
 "title": "Gold’s 2026 Reversal Creates Opportunities In 2 ETNs",
 "src": "ETF Database",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2F0SktVLWl3WnM2bnRZTGFPMzFDcDlpS1JPcm9laWFNZElTbnoxc3JwVlZLMGt6OTgwVGtGeWs4UkhmQi1BYThXaVBqV0J2bjV1amU1VjZlamhlR2JwQk1JUnVJQ2tObXV1TnIyMXNxUHlfYjlKUTJabFFoa21RZno5UTI0UEFueXF1RTZYbGRad093TmtBUC1uOA?oc=5",
@@ -99,10 +126,10 @@
 },
 {
 "usd": true,
-"t": 1798488765,
+"t": 1798488707,
 "title": "Firm dollar and Fed rate hike bets pressure gold",
-"src": "Arab News PK",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa0tXUUk1V0xEZmdsaUZsU3c1b2g5OHNjaXAzZGU3NGtnTlJ0NDREZjFSYmpMSHl0THBBVkJRSUpYYkJ6X2ZWMElrTVpEdTZHN2F1RnZoOUtaYmVuMkY0WXBXUXc5U0NIeGdIUlVEMk9fQmhSeGM0cUE0VHZlN0UyLVh0bDQ1OEVvZFRDMnFwWWFQRWM?oc=5",
+"src": "Arab News",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEFiRFdfUk9MSExNUWNXSzRNbUZaVWJUVUMzZkZtcnZ0Z0hJcGQwOXZaSVVGU1FZd095SGpvZ3JaZTVKZmtYMlgzd3Fnak9sVE5pV2otRS13WmtiekNkS0ZUOGFlUHRxeFhsYUl0RUJ4Z1RMWFc4U3g4VXlFUWEyRnpHdUFMU1RwYWp0a20xYzFVMHhL?oc=5",
 "tags": [
 "Fed",
 "Dollar"
@@ -138,6 +165,14 @@
 "Fed",
 "Gold price"
 ]
+},
+{
+"usd": false,
+"t": 1798487218,
+"title": "RPLS Global Reports India Driving 60% of Global Net Job Growth as Hiring Slows",
+"src": "Revelio Labs",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80MWxQWm9FN0VnaXIzTGJ4Rm8yeXo1V0ZFVGVva2p4UkpZbnQtUE9Zam1xczVra0xjaktoMnVEc1VpSVhndWtWeGRPOF9HOUdXZDNLSTNzRUJpdW10NXYwWXFBSTU4bmpHYXc?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -182,13 +217,14 @@
 ]
 },
 {
-"usd": false,
-"t": 1798485430,
-"title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY2Q2N25UZ3VEY1BCamZsMFQtWHVXVkszSlJSLUhzTmlqYTM3dHI2aU9yc1kwVVlWWFpzdDI1MWJCd1U4OUxtUWxXVDBoXzRQVFpNZFhfUUhhOUh4VEtrb0RvNy0xSU54ZkYwNWczVGlmejM2RmZGQmNQSW9NNU94SjZ0MGZKcTk0WTZOQVA2T2NseXRsQmpWTE02aDhCd0piZGp2NnN0MTNHdFNibzVhb1V1VkdLZFJjaUVpbnNpbG9qd2cybGJMMW9YajRFVDlSRXN0S1E2aEhIQQ?oc=5",
+"usd": true,
+"t": 1798485038,
+"title": "Trump demands lower rates, says the Fed – not China or Russia – is the country’s ‘most dangerous enemy’",
+"src": "Deseret News",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWXFDamFZZ3NsSTluOFBwUExFT19HdGVib3hiVVhGR1RZMGppTVBNNHlQeUc4TTc1alNIazU1bG1ucjBLMWhmOXdOOGxnMlUzTDFucW5wczFVX1JvVFZqOGFHN0FZbk9LNlYzV2NOa3BiSEwzUS1YRkwtWjJjS0g5ZGY4cHJiX2UwUndLcjI3S19GRElHNlRUQl9JSXN2OXdRdjc4ODBTR0JfdUlWblRtSXJyWnpoWjlyRVZRMVVMTjlSU0ljNm9DY19TQm9YU2tKc3d3eFNZVWtSQm5ZdjdySkx2bDlUaXEwZHA2SzNYc2ZZSUdLb1hV?oc=5",
 "tags": [
-"Gold price"
+"Fed",
+"Geopolitics"
 ]
 },
 {
@@ -204,7 +240,7 @@
 {
 "usd": true,
 "t": 1798484400,
-"title": "Opinion | Trump’s tariff report card: It’s ugly",
+"title": "Opinion | Trump’s tariffs report card is even worse than you think",
 "src": "The Washington Post",
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
 "tags": [
@@ -285,36 +321,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798481345,
-"title": "60 Minutes Showed America the EV Race. Now Let’s Win It.",
-"src": "Howl.Link",
-"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51a1NqT3Axa2MtTEVEcXlPSldhZFFWQ0tuWkNRcXd4RnNXTHA1bG1xNXpuRGJkRkNVcXk0?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798481272,
-"title": "China’s November net gold imports via Hong Kong fall 17.8% m/m",
-"src": "Mining.com",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2IydWtOUTZnd3d5TWM3QnVndXBRY1VpcV9JWlY5WTN2bEl3YkYxNGYwNWpveXc2ZnJSTDhOX1lFNFZkWW5VY3JRaFJvRjA5eGVzQTBCclV4VHVsUVdqa0hPY2VDbEE3dE1aVTJGLXFhZU1Xb0hWLTFUMERSR083RjlOT21uX182czlFVEYyVUttZw?oc=5",
-"tags": [
-"Geopolitics",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798481085,
-"title": "Firm dollar and Fed rate hike bets pressure gold prices",
-"src": "Mining.com",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHVZanRMa0tlUC1xZ2ItU3Y3R2tXSXhPcHIzM255a2NHaW4wbFNBQkUyVTc4cXIzNnBHRVBPSEJwa1RES2pWU0V5SkhjanhRNFBlakFsLWhET19ab3lXUWNtSlJrNmFyMXJuczdQRUJ2eWpaam9XTzNjaGF4ek1KS01DSVNFdE1jY18w?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
 "usd": true,
 "t": 1798479003,
 "title": "Traveling abroad or buying imported goods soon? How the Dollar's rise after the Cuba strike could help you",
@@ -358,6 +364,17 @@
 },
 {
 "usd": true,
+"t": 1798475288,
+"title": "Gold faces a dismal close to 2026 as hawkish Fed outlook and strong US Dollar weigh on prices",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYS1nNTFZUVVqODBRbnU0YXhhTUstRDl1eEkya1VlZ1JnOHV2b0xNdjhISEdNZVdyXzlGb2RxeHh3RWg3c1ZXOWRiYUc5R1MxODkzSVNTdkZKdFloZUlPamI3b0tiLU1LbFRnemtza0IwcG1sbTJfWjFzYTlhZGlUV1ZBOWtMN243ZEJBc1BHcEdiYVlDTDV2czdwdVFpNjFrZndHdFM2ekhGVEJGRFNUNnl5dklEWHg1RzZnZnlPenVoVi14UFdjTlpVQVRCVHRvN0xUdWpCM2NSbjV0LW5j?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798475184,
 "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
 "src": "Yahoo Finance",
@@ -382,27 +399,6 @@
 "title": "FX weekly: Greenback holds firm amid global policy divergence",
 "src": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdEQtYmF1NVpETGRKU1Y2ZEFvUkZMLWV4bG1uRUs2eHNobFRab281cXNEbjF3RVI0NkhscVJoQlJ6N0hoUW81VTNXQWVmZFRKMld6ZzU3N3VVLWJ6QUk0T21jSlFJeGZuZnlVbDA1N19NZVB2R2U0ZFJ5TENnYUJJOXg3TDZUWVIxbHRWRHNsMGR1YVdMajJ5MjBfdlNBeDVlN3M2MXBmbWY5VDZya0ZDVmxuR3RhT1Jibk1peFF3Ums?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798474694,
-"title": "Gold falls over 1% as rate hike expectations boost dollar",
-"src": "Sharjah24",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WQW9CdGM4NkU5dnp5NzM3NHJaanFfZ0JNMVFaS2Fqd2pqb25DdWYyVmt0M05qeVVIVG1Mal95d3JRWEJTYktEZlIxSzFJck10cUlfd1ZTTTQwUjJM?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798474620,
-"title": "Long-Term Treasuries Yield Nearly Twice as Much as Utility Stocks but There’s a Trade-Off",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM09qZFlLcW0xdVZJdnp5REpEN0NIOG85eFd6bXhIWkMyWEVicFFlNU9ydmd4UF94TFZIa243YUxaaVZpYnM2OXJlSUUxS1hNYzZUY3NpcjRVWkpDSmVHM1puNm9VNVB5YWVqeHZVaG95VHBpZFN5UHJuazB1b2xSaVRQSXctU2hsR2dlcDJUNkRWZ1o1M2NBSXdZcDEzTXFnTTFwNWFWQ1BzcHY4SVJFUzdISHhSYVZVUXdhc3NJQ0UtNnNfbEFKMTlNcWk?oc=5",
 "tags": [
 "Dollar"
 ]
