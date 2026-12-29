@@ -1,12 +1,54 @@
 {
-"updated": "2026-12-29T23:26:30+00:00",
+"updated": "2026-12-29T23:58:20+00:00",
 "items": [
 {
 "usd": true,
-"t": 1798586408,
+"t": 1798587806,
+"title": "Gold holds decline as Treasury yields rise on inflation risk after US airstrikes",
+"src": "Crypto Briefing",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVhfVFppVGVpTm9wd0ZpcXRsUnZ3NVlkWS1JNHlsOWNsU0lRclcwMVAzVWZhaXlKbTVMVnhSUjJtWnRiZTRaQlJPX19qQi1lNU9BcVpNMVVmU3dYMHZuUzlJZG1aM2hQNktGS05SN1RMSVAxREQtb2d1Wk1lcFdORU1DUTBIeGJRcWhiSGxJd0lnVm5icDUtTy1Zalp1Z1RlTXgyRnY5elA3ZS02?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798587600,
 "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
-"src": "The Motley Fool",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+"src": "Nasdaq",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRkRWSXJHSHRFZW5lV0NhaVdVUDJrMEJieU1rMkg2QVVMOVl4UURfVXNvT2w2dUl2dzJvRlJoM3AzS3RXWWtVelZJVFM1LUNmaUNkS0Zld2VhVjA2WkhqZFoxc1NhNHRMQzF2YmN3QXptaHdTdlh1X0w4MTZzaFJWQmx5VlVKTllPWEpuckwyYUMyWHR6akotSnNlZjl5ZkRrQl9fVTJNdG1Ud3dxdnpPSGtrelVzNnE0NXVB?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798587300,
+"title": "Dead Cross in New York Stocks and 5.1% Treasury Yields: South Korea's KOSPI Semiconductor Stocks Hit Hard on Final Trading Day",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibXQxdUFPeGNJaTZTMVJzejNJZ1FwWm93RVRoT1BTRHVocVd1Yy1nZmtESUItVzZEbjBueUhtcUdvRWItY2tBYVUyd2VObGdYVVJQSEUyOUNaNlkyU2xNeGxSaHNZTndQLVE5NmUwUnhtMnpveVE?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798587152,
+"title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+"src": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798586520,
+"title": "Bitcoin Eyes $45K as Yields Push Higher",
+"src": "Briefs Finance",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnp0Z2NRME9UV2d6VUJVQUFHZjkyc0FFV2dpdnlTUGtydTRTOU1PWEpEZzh0bHdhOGlJakUtYzhjd1IxZ0gzVGg3MnM0M2FaeDcwOWVlVDI0TlhfLUxsWkNGQ0dwRUpVSGxGOVRPZzF1c0xOSzc1bDFlSU5VZWFPd0VpTU5wOVNEdklHaHdDRW9Qdw?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -86,6 +128,16 @@
 },
 {
 "usd": true,
+"t": 1798584389,
+"title": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
+"src": "China Labour Bulletin",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTVmd1RReGpOa2pob25VNkYyZV9BWWlJcXRsTS15TFBRc1EyVmhJUUZQQ3NEWHlpY3pIdFJrbmVlWFJfRk9IY01xdVhmLUtiWWtJNTNVNlk5anBOcmpkUW85bXNvdUJWdGdJMXd4NjAxTjNiQV9jdlVyZXhQWF9DWHdqVHpmbnF3UUNtNU50MTZGQ2hSa0VhSm90VWk4X1E?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798583875,
 "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
 "src": "Kitco",
@@ -104,16 +156,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798583700,
-"title": "Google AI Model Code Stolen, 10-Year Treasury Yield Hits 5.1% as US Stocks Fall for Second Straight Day",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MTmJCV0NVV1VpZldjNUU4ZTdHWkJ3YVNyUHJUTGtuN0hqX2hzZXVyalZCVHZpZmFhcnZSTXpubXJzOG5YT1JpQU9pb0NIblZLaXltYVJzVV9LWTlJMUphV2xybHp0dHlUTlVJTENHM3BGbG10amc?oc=5",
-"tags": [
-"Dollar"
 ]
 },
 {
@@ -237,6 +279,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798580014,
+"title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+"src": "BNN Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYU9uNWlBYUJELXFUWHpwc3I0Um1vem00Q1Q3em1BQWI3OXNJU25tV185T3lHTkpWeF90NHFlQmw3VGNjUTBOcDRuMzdiaTZCVEFXeTNMamtTekpaeXpHSDZveWN4bkM0cWZmNFh1cWpiNDVwZnZ6VzcxWml6c0M3S1lFXzJLMW9sbVJTWnF5WmU1WDBfeWVHWkl1YWlwVldGaDgwQnJscXFkOHBWUjNveER3d2wzdkQySG1MTTV0UV9RbUFQR2pCRjdoMXhINnEzdEVlWUdR?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798579746,
 "title": "EURUSD, Gold Forecast: FOMC Was Priced In, US CPI Is Next",
@@ -249,6 +299,16 @@
 },
 {
 "usd": true,
+"t": 1798579675,
+"title": "Fed minutes preview: three things to watch as markets bet on a January rate hike",
+"src": "investingLive",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQck9jNkdrLVhfTnRVbDZoZjV4Q00yQ21qakRDTVBVU1FuR0ZvRm9qc3luSTROSjhQcUNkV2xXRG1UOFUtT1p5UkktX19mUE85TUdsTklESXhCNVBmUkFKbjg0UkhsaU9lTGF2Y01zR3Aza2lhUUJpLXFhbm1wTlBMVGp4Z1pxVmw3OTV2Q2xOam5lRzJrX0VmNENnMl85b1NRZFpmS2pnbU55ZjlfemxZaHNuaGU4QWVOdHpGbQ?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
 "t": 1798579554,
 "title": "Mortgage Rates May Edge Up as 10-Year Treasury Yield Rises | Today, December 29, 2026",
 "src": "The Mortgage Reports",
@@ -256,14 +316,6 @@
 "tags": [
 "Dollar"
 ]
-},
-{
-"usd": false,
-"t": 1798579500,
-"title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
-"src": "WHEC.com",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWo4djhGdThKaHkyTTZlUTV1TXJTVC00djZUYzRKaHNKTEVOVFZ2RzBCcU1pNzNFTTI3WEJwMndXQmpfbTZoR0RDcVZVNm45dmRJbG1uUEpDUHo5QnBtM1BBcVJ0UXRHb2VuT0E4RTlsRW8wM3g3V2VUYmxZSkJsOGRRWjRsN2dfbWdoNjMwX0YzTGdHcHZ3LWc3UUZITU43ZmVrdFpEZEQydnAzcGloSTJ6QjNoWXhhUlVvTFl2cjQ?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -296,63 +348,12 @@
 ]
 },
 {
-"usd": true,
-"t": 1798579163,
-"title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-"src": "The Standard (HK)",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFVoaGR4VTRBa1JWb3FyT0ZScVJEZmtVZF83dUg5SGkzSWVCNnNYQVhGSF80bFFNQ3Y1Nm1yVHZTQjhOZzQxdkN4NGN1WGt6UTQzaWFYVnZhN0ZkRzJXemJrVTQ5Y1VJYmxCTlY2eE1DT1Q1Q19sNWU0VWgzWjhoWTNnMGNwU0gtRFRWUWk3dzNRN3ZnTlJoOW4xTWJuNzM5dGlFZVVtaF9kTjZkMEZZSDl4dG4yUHNjMnc?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798578885,
-"title": "U.S. Stocks Close Lower amid Rising Treasury Yields and Renewed AI Worries",
-"src": "TipRanks",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3FhbUxlM1ZsVnZDZVBLOHViQm8xdkFUM2oxOVR3amhBT19mRmNJTUF1UVhRUVo2ZE5Kc1VkX1lmU1VWM21xcWF4NHZ4dXlQRnBYcTFQTkxONlY5SUd5Rnc1TEU0OWp6cFFTejl2OEtncU0tWEpkQVVXelNkWS1UcTRnYXoxRFowZVBPVVgweTdHQUs2WlN0VmlNU2tIVTlqbHdMWWVB?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798578879,
-"title": "US stocks end lower as AI concerns and rising Treasury yields weigh",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSEgybkZ4b3FZdU1odzZNWjg3c1A3cUY0NktYLVUydjlqZmUybEs0YWdZaVpsSE9pWkdsY2NleHdrTDhjcWdadGhwYUZvME1nUnFuMXF4NjZISVpMYjhhRWxrejg0cm5yUzFLMW9GZG9mMVU2VGh4ZE5hVmt0SXdkLVhVZlROUlZPLVZ0MVhXN3Yyc3Bpc1ZYRU5RQnY2N1pZY0c0bnZKamMyRUZoak1aS0docFBEclMyRWgtSk1FX0gwQXJpWTNOcHZPaHdnSFVQSnkzb2Nta1BEMk5taUlrWTltVkNTT0FkUnk3VVp30gHzAUFVX3lxTE9qTU95Vy1XS2VUZ2UyNF9yS2xCY2Y2UVcxa04zOGZJX21zTENnQVJ3dGdEUGtYZE4xOGEzWjlMTy1PbEJ6XzQ3OGtDdnRNcXBmYWRWQ01UU2VFZi12cklsUE1NSXRxOFBha19RYXpOOVNfYk9YYnI5Uk0zeERJdnlDUUlObG16MExoSkhYX3J2X3Q5dERiSVFDb2VGVXRYSWtWR1NFOFJTdWZkY1JJVS1xa2xpN0JicVNIcEhiaEtXWFJYYkJkUlpicG1HU0FPUi1icXVPNGdZanljTmkwVnducHY4M0xnNW9vaEJFRktENndkOA?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
 "usd": false,
 "t": 1798578813,
 "title": "Canadian Natural Resources — Energy company",
 "src": "Energynews.pro",
 "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBablNwVC1xNmVpajE5Wm9nUnUtVGRYWjViRUk5NS1HOGZnYWRfcGpqTDA3dERJbzNVRVZ4ZE51T3pFMURrWnV6T1BXU3ZxeXBkQVAxbDMzU1pPY0RWU2pWQjlIRkZ0SjYt?oc=5",
 "tags": []
-},
-{
-"usd": true,
-"t": 1798578805,
-"title": "The Federal Reserve’s 2027 test: inflation, interest rates and jobs",
-"src": "dukagjini.com",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVNiUFBib05zbmQ1UGE1NU9yYTlBNVlrTkRaNkJaYm4wUWtoRFV1NUpHUTVYSVpuc1NsQVlXRk5yQV9zVzJsQW44X3VablZiZ2h2YmhRa2szcUJjOUlCaHpPZmRtcU9ZRWVVVUFZQmVNT3NBM19MUmJ3Wk5LQkRtSTEyek91bU0?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798578626,
-"title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
-"src": "Kiplinger",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUxYeDE2ZTdScTVYWGRKQ0gtNUlvY1JhZ0xjWHZPN2p1TFVzQXdBOWMweGtRTEhCbmdibk56Mm9fTlg2b05DR0hFdkNPOTJ4WXNIcm9HSHdZSExLbWZ4Q0JEc0M4eVpFY20ybFFtaFZ4MjZUME51b2RXdnl4ZTVPRkF3cHg3NkE4Tk50N2FfUWJGeG9NUzFvcWM4QnhYZw?oc=5",
-"tags": [
-"Dollar"
-]
 },
 {
 "usd": false,
