@@ -1,6 +1,89 @@
 {
-"updated": "2026-12-29T22:57:48+00:00",
+"updated": "2026-12-29T23:26:30+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798586408,
+"title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+"src": "The Motley Fool",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798585624,
+"title": "Australian Shares Set To Follow Wall Street Lower",
+"src": "Finimize",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXdweDRLVXVZUEh1amIxQ3VoNUx1SGpmS0JiV3VlbjNucUc2Xy1WZV80V3UzZWZKYnZ5NTlBTE1pdG1pWWVXamNORVExQUxDZmc3dC1LUTBncUwwd2FaQS13Y2tBZ1hxNjdsUUNJMzlXcXFOeHhOX1RtUlpYNkt2cEtxbUc?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798585433,
+"title": "Gold drops below $3,550 ahead of Fed Minutes, on course for worst year since 2013",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON0stRnRMcXo1YXhqOHBYbzhsaXZGM1NTMXBvVjhWN01WNDVZNGVqNEhQNDdHWmEtaWFnUVlHak0wZlRVbXBTZUY4NjhUTUF0ZWc1X2VfM2c1bHBWQ25XZzRVYXd2QUdQM2lad3F3NzVxcmJBT1JFUnkxQVA5NGFETW9JSVJWQnNYb29ZWmhVMTdFWmVCWkhPaVBHOXZxOXYyemVvSzBZcGhzanhwaEhHS3RRVEsyRkNtU3ZoSWx5czR3NFh2cXFrNGo3d1dXSkVMX0RlOUdKTHBFMHY5dGc?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798585432,
+"title": "Gold slides below $3,550 ahead of Fed Minutes: Weakest year since 2013 in sight?",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEhtazhvdkFYRHhyZHJvVHBJUFRLM0FrY1NIa2hPMzR0NnpOaW9iQ3dxbkxvMlFCeXAyNFNnRVA0V0I3RDJiRDZLdGh0VWQ1RjNwOFJMWnQtNU1OZXRTVkhBdTVEX1RtY1hlM2F0TGZjTGlfRFpYc3dHNVh1VTZhdkU2Y0FUTUsyN1lpTDJPYVFpQk5kWmVrSmN1QW81YkItYktXU2V0QXlYQlhxOE40MUtXNVFneFJVMTM0TC1Qd3ZKanFKbExaUWphbEpKTVU1VjJ3NUF1MlRUR0lMTHc?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798585428,
+"title": "$3,550 gives way: gold tumbles, on course for worst year since 2013 ahead of Fed Minutes",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTWtuNTkxZ1RfRHIyb0h0VzFzbkJBNWxNbXdSamZTblFpVjJaS2RaZ3E3N1V1a291anFveEtZTklZZ0FPa3o4bE9uOThGWU10WURiUGk3RkljLWtCU0N1UFcwV09UVy01SE1tLWIySEJ3ckVLRkM3XzUyVFNoWGVZM1RRaUxOOGFLdk1UUXZGNGh1SXZHSzZBaTF0dWFyYUEwNzJPSGw0WmdIRHZBQ2QxclN2MGl2OXh4ZUhRVXBCbElSSXdEQ1pRRVlqOGhPTVpJV3JKQU45aVEzdWs?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798585139,
+"title": "Gold slumps below $3,550, set for weakest year since 2013 ahead of Fed Minutes",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVE9ZQjQ5cmpfTU8wYkVGVUNPVnczQnR1bDBmdElJbFhEYkpqdGtEY3lya2I4ZjV1QVJUVWVZR3R5OVBNS0Q0X3d2MEZ2ZXl1Rlc4bDMzQV9JQ1lKWG5lSlZ1YjUzZEpwRmk3N3Q1eFF5SnhnVkpnNXp0cEFmVjFwaU1yRGhSZEVtU0syWG1TcWdkZWg3TkE5SGY1cWZKY2ZIenhjUVBkZjRBTlJhNGpJSkw4OVFWVEVmSDFV?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798585057,
+"title": "Gold News: Dollar Pauses, but 10-Year Yield Above 5% Keeps Buyers in Check",
+"src": "FXEmpire",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkhHc0VVc29ZUTJGamJrTlMwMm5vU2FwdzZ1WVpHOHZSYkFwNGQ5QmZhcVM1UkRlb2RJY1c4eGwwSUxsaUxQYko5aVctWG85ZXd0WUl4ZVpyWmdKSXhZb2o0QmN6d1BGWTk4QmZydWpkUlY3dmg4ZkdhTUZYWUxLQ21jcEt1eTdyMmhjQXNoREtnT1I3Z2xCVlVnb2xzVkZiTldSem5qeVg5anZLZG9kY1loQ3pLeGU0VDNpNEJYWQ?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798584960,
+"title": "Indexes Extend Losses As Treasury Yields Rise; SpaceX Leads These Four Stocks To Watch",
+"src": "Investor's Business Daily",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmtUdEItS0xvb1NKWGE0NzlNc2ZKTXpKblBDNGJNSGlhTi1TdlRpd2loaV9vckZKS3FHU1F6R093UE9fNmhkelBybVc3bE8xdzhRQWg0bEZvRTBKSFBfVFgxd2JiX0ZSUnpINmVrZmgzdHp1YVNZSnRWVWpHNGV4WEhGY3VtaW5LYXhTNnpCY25Hd2JUWVRlRERiWEhRbXlvT2J3Ng?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": true,
 "t": 1798583875,
@@ -25,13 +108,12 @@
 },
 {
 "usd": true,
-"t": 1798582944,
-"title": "Gold News: Dollar Pauses, but 10-Year Yield Above 5% Keeps Buyers in Check",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkhHc0VVc29ZUTJGamJrTlMwMm5vU2FwdzZ1WVpHOHZSYkFwNGQ5QmZhcVM1UkRlb2RJY1c4eGwwSUxsaUxQYko5aVctWG85ZXd0WUl4ZVpyWmdKSXhZb2o0QmN6d1BGWTk4QmZydWpkUlY3dmg4ZkdhTUZYWUxLQ21jcEt1eTdyMmhjQXNoREtnT1I3Z2xCVlVnb2xzVkZiTldSem5qeVg5anZLZG9kY1loQ3pLeGU0VDNpNEJYWQ?oc=5",
+"t": 1798583700,
+"title": "Google AI Model Code Stolen, 10-Year Treasury Yield Hits 5.1% as US Stocks Fall for Second Straight Day",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MTmJCV0NVV1VpZldjNUU4ZTdHWkJ3YVNyUHJUTGtuN0hqX2hzZXVyalZCVHZpZmFhcnZSTXpubXJzOG5YT1JpQU9pb0NIblZLaXltYVJzVV9LWTlJMUphV2xybHp0dHlUTlVJTENHM3BGbG10amc?oc=5",
 "tags": [
-"Dollar",
-"Gold price"
+"Dollar"
 ]
 },
 {
@@ -68,6 +150,16 @@
 "title": "Nasdaq closed lower as AI trade concerns, Treasury yields and Cuba strikes weigh",
 "src": "Invezz",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUE2VDdDeGRscGtvbnZ4a203dUp2ZWlLQzg5YkpGXzB0UV9mbVJvdGpZbzh5LVRqVXFZSmJGWFRLS1FqMExEUUkxMUFIX3VVamtWN0RlVUY4TFI0YUpwajhZcU1rSGRBQTRXUzczeWZKN183OUxEbTlMaUt5bTl2ZWwycW8zWmo1N3ozcnNRT2d2eVRaM1VidTRQclZfY2JtMWJUdWpPSGtmd3EwNjl4YXMwMkdMdHRYQnc?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798581300,
+"title": "US 10-Year Treasury Yield Breaches 5%, AI Code Leak Weigh on New York Stocks for Second Day; Nasdaq Falls Below 25,000",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83ZTBPZjRqMVZSaFVPWmJEb3RxSFJBVGxHeFRsMWZia1EtX21sQUJhTk9TR04ydHRMb0VHem1fNGJ5S2xZRWFFZGFNMWE3OWxiNmc3aVJBUHdKYk1HVHdqQXRfVVlSMXlyQWNkWHJ3Vlp0cmI1Q1E?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -126,29 +218,21 @@
 {
 "usd": true,
 "t": 1798580100,
+"title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+"src": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798580100,
 "title": "Silver Stuck Near $42 as 5% Treasury Yields, Fed Minutes Loom Over Metals",
 "src": "BigGo Finance",
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jSXZKYXNoVmUwTXVBeXltYXFhOUlPcFk4VlBpeWtBaV9VdXRtTmp5WXFyS21zalJ4dS02bFM4ZFlwRXhEQ0RPLVByU3B5dVRLanhpZWw1MUc5VDhhZDZHNV9kMHIzSkUxU1BOcVRTczRuQ0FMSmc?oc=5",
 "tags": [
 "Fed",
-"Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798580014,
-"title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
-"src": "BNN Bloomberg",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYU9uNWlBYUJELXFUWHpwc3I0Um1vem00Q1Q3em1BQWI3OXNJU25tV185T3lHTkpWeF90NHFlQmw3VGNjUTBOcDRuMzdiaTZCVEFXeTNMamtTekpaeXpHSDZveWN4bkM0cWZmNFh1cWpiNDVwZnZ6VzcxWml6c0M3S1lFXzJLMW9sbVJTWnF5WmU1WDBfeWVHWkl1YWlwVldGaDgwQnJscXFkOHBWUjNveER3d2wzdkQySG1MTTV0UV9RbUFQR2pCRjdoMXhINnEzdEVlWUdR?oc=5",
-"tags": []
-},
-{
-"usd": true,
-"t": 1798579800,
-"title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-"src": "WSJ",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
-"tags": [
 "Dollar"
 ]
 },
@@ -172,6 +256,14 @@
 "tags": [
 "Dollar"
 ]
+},
+{
+"usd": false,
+"t": 1798579500,
+"title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+"src": "WHEC.com",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWo4djhGdThKaHkyTTZlUTV1TXJTVC00djZUYzRKaHNKTEVOVFZ2RzBCcU1pNzNFTTI3WEJwMndXQmpfbTZoR0RDcVZVNm45dmRJbG1uUEpDUHo5QnBtM1BBcVJ0UXRHb2VuT0E4RTlsRW8wM3g3V2VUYmxZSkJsOGRRWjRsN2dfbWdoNjMwX0YzTGdHcHZ3LWc3UUZITU43ZmVrdFpEZEQydnAzcGloSTJ6QjNoWXhhUlVvTFl2cjQ?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -263,89 +355,6 @@
 ]
 },
 {
-"usd": true,
-"t": 1798578405,
-"title": "New York Stocks Fall for Second Day as Treasury Yields Surge, AI Angst Pulls Nasdaq Below 25,000",
-"src": "bloomingbit",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91RDNJdjdlQnhyNXU4YW5YN0JZdzNJWjl3YWJheEc5VDhFNmVrSVdJUVNVNFBMcXN4bUhGclE1bWhFSTJNYVNGUmVzdm41amdrcDN6cw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798578151,
-"title": "S&P 500 slips as long-dated Treasury yields rise and tech stocks extend losses",
-"src": "PrimeXBT",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT19FRXJVdjhxQkVYU1ZTWnZEOVktUkJPS1dDS29qaExNWnVUM21kOTFGYlRLTnNhblRMTldPczVkVkNPbmc2eTZpTl91V09pTXJKalZmQWhYalhFSk1SMWJ2LU5SakF4VE1ZTEk1eldzY1pfa1R2WEdlUnc5RXdscU0zVkFBYm1pWHBLaUFldlJrMHJ1SzJQMTJiSFJ2SEZrNDd3V1BERQ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798578120,
-"title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
-"src": "WSJ",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWFSbjFFamhMYmY0bzBkLThIWEd1ZDBCaEtRaExOT0ZFX3haeFNFVlJ3WlZjQ0d0UkNiN2JteWZEVEozNWVxNlU4MHNrMmFrNTgxUF9VN1lyc09CNzdORXRQd2U2ZHlvbHcwQTd2WkJsUTdEM29GZzRxcm1BaFNJRjFSZVVYeEkyNm56MmRCQ3FpdGhsZXBJaXozTjVmeWQ0VS12RlNLTU9NR1pRa090N09fMFBjUQ?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798578060,
-"title": "Wall Street closes mostly lower as Treasury yields rise",
-"src": "Breakingthenews.net",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEVveGZUb2ZmU3FhV1dTcElkV2ZZY2oyS2FOSVBObElyNmRTbnZhV1hvdF82X3pTVktnMFZYTHB0TnVfMWduUmZZZlVXTjJiOXl6UXV1b0lFbWFTSWVTVlk4UUc2SWtjT21RbjllYU9RemlUdWxha0xYZUFWMTVmckhqbFdBVzVaOHp0OF8zc25QTTVWMXZwVjR0cDdLelRCYlE?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798577623,
-"title": "U.S. Stocks Slip as Yields Rise and AI Shares Face Pressure",
-"src": "Eurasia Business News",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHhvb3FId0JxRVF4elhqQWJzMWk1VzNScEpoLU1xSlhhMEhoMTdpWWpZOGFpay0wQnppWUxVMXZwc0tqVDduX0tRWUd3VU9RVE1jRjktLUtRamxiXzJSNFlPZHIwemhXaE5NSGNGV0p5YldxNExiZUU5Ujh5S3VxUHlfRXhCTnFTamh5N0VtQjFpV1Q4STIxQ0ZmcXQza1dORDg5WmpZaG9LYWxZWWhldk9NOTlmLUplTFh5dHVnQktlb3dQeEpyNEh2WWZyTEN4X0pmZmdYYWdBdw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798577100,
-"title": "Gold News: US dollar Pauses, but 10-Year Yield Above 5% Keeps Buyers in Check",
-"src": "Forex Factory",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXpyMFE4UmVMWWJkMzBlQXdiTl8tbkw0bFZiOHZMNlphT3Boa3hmZm9OVHBxX253Y1hydHlsNGtGc1UtUlZTcUhNejZzdktGQWxuRmxCVnkzWmtYZXROeGY5ampKUGtRcXdPMzVlRGVPTGJBWWxSb2dnakdTYlhqVVQwSnlVakdKUW4tLXpQWdIBlAFBVV95cUxOZVU4RzNzbDFHMzBLaDBFMWtTZFh3dVZuclV2Zld0M2s0YjkzTjJYNU92cmJzdWJpOTJLTFBJcHpKeGVyb3VWUG4wY0dKNTF5YXNuUjR4d0IySS1IN0FEeGdpMnJGYXpBd1J2b0hSZGJrNC1aMjNRV1I0OVhQT1d6OUtHeGUxSU5iTXJ3b3JNWnNENzBV?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798576023,
-"title": "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFp4Mmg3dm9YaFpoMXJRNDYzQmNZZzllUDB2RVZRaXJOOXJLMHA1SmVVbGxJd1ZSNWowRjl6MDhtaXpzVmhVVElxT2gzVjkzbU1vY21vZmRKZkNRaWZKWkJNLXJERlUxZFJmSFR2QXZTdHoxcmxES0E1cUtzSTJjQ1hnTndJS3FSeGYzMFduQUNJdXFpZXVKQXRXWW1OTklGMVdlRERnRHNqaG94Tk9pVERNT0NnRW8?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798573368,
-"title": "Gold falls as dollar firms, traders eye Fed minutes",
-"src": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
 "usd": false,
 "t": 1798573152,
 "title": "US Economy 2026: GDP Up 4.3%, Hardship Hits Record 42%",
@@ -357,7 +366,7 @@
 "usd": false,
 "t": 1798571656,
 "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
-"src": "Bloomberg.com",
+"src": "Bloomberg",
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjE1LVRXbTdCaF9YbFgzeXQ1YWRPX0dWMGF2UkFndGFZOGZYZjRsRFU0QjNrMzRaeXQ4b1pESXo1MGR3bVpiS3FSdjU0NndhNzNGZjFZWmJiaV9sejVXd1JKUjhidkNISk9ySTF0SkJUUjdScGNZeWFzeUNHNlJ3Y1k2V2RoempFTjZ6NnI4SWFzeU5CbnBTVXVmelY4X3hkYTJwYzZTR3RpeHhXanU1cHhBSQ?oc=5",
 "tags": [
 "Gold price"
@@ -387,16 +396,6 @@
 "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027",
 "src": "AOL.com",
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DeFNtWVNMdHQzMHhnMzFjVDB5THY4b1ZPSktUV0RhdkVKVC1BVHR0aklKZ2pUUWFKSWtUa05NbVQtaTZPcURJM1ktelU4dmJSMjdsQVlFWHJISHRiaHBwS0hGelQzc2M2U1JVSU96dEc5bkhhME8xaW9jeWg?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798565877,
-"title": "Gold price forecast 2027: Could gold rebound more than 25%?",
-"src": "Chase Bank",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlZqMmNLQl9hUzJEN3c3U2FlV25WSElVaXlzQTQyN1VTRndiaGs2dk5BYVpadF80SDBReHd3WlVZVUl5UnBGQVE4S2sybTFmbnJjVTNwYks4YmRpMlhsRHlBOHpBVmNPcDN0TUNUaUdfSmxHTmlVU2FhWGhzY1o5U1lxV1YwWldJNnZ6YWVnTjRabUk4MVNHRlkxVGl3dw?oc=5",
 "tags": [
 "Gold price"
 ]
