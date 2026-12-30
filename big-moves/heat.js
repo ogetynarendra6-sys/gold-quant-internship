@@ -40,7 +40,13 @@
     };
   }
 
-  // B: candles with volume. Returns rows from low to high, the price with the most volume, and the band around it that holds 70%
+  // The day profile he uses is of gold futures (COMEX). Their live volume is not free for a page, and our own feed is a small market whose busy
+  // prices are elsewhere. So a candle gets the futures volume that is usual for a candle of its size at its hour in New York: contracts for each
+  // dollar of range, from 20 Oct to 14 Dec 2026. On the 10 days after that, the middle distance of the POC to that of the real futures was $1, with our feed's volume $14.
+  const USUAL = [87, 90, 97, 114, 113, 115, 111, 132, 173, 183, 196, 181, 159, 196, 126, 116, 82, 82, 71, 72, 84, 86, 79, 72];
+  const futures = (b, hour) => ({ ...b, v: USUAL[hour] * (b.h - b.l) });
+
+  // B: candles with volume. count: the most rows it may have. Returns rows from low to high, the price with the most volume, and the band around it that holds 70%
   function profile(B, count = 60) {
     const L = B.filter((b) => b.v > 0); if (L.length < 5) return null; const lo = Math.min(...L.map((b) => b.l)), hi = Math.max(...L.map((b) => b.h)), step = [0.5, 1, 2, 5, 10, 20, 50].find((s) => (hi - lo) / s <= count) || 100;
     const a = Math.floor(lo / step), V = new Array(Math.floor(hi / step) - a + 1).fill(0);
@@ -49,5 +55,5 @@
     while (sum < 0.7 * all) { const d = i > 0 ? V[i - 1] : -1, u = j < V.length - 1 ? V[j + 1] : -1; if (u < 0 && d < 0) break; if (u >= d) sum += V[++j]; else sum += V[--i]; }
     return { step, all, top: (a + m + 0.5) * step, low: (a + i) * step, high: (a + j + 1) * step, rows: V.map((v, k) => ({ p: (a + k + 0.5) * step, v, in: k >= i && k <= j })) };
   }
-  return { recorder, profile };
+  return { recorder, profile, futures };
 });
