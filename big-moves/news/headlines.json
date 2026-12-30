@@ -1,6 +1,48 @@
 {
-"updated": "2026-12-30T10:35:57+00:00",
+"updated": "2026-12-30T11:30:20+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798628567,
+"title": "Gold Rebounds From December Low as Fed Minutes Come Into Focus",
+"src": "PrimeXBT",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONWlIUkxiajdJNlJaejN3Mk9WSWFrWnBTZmV1M3lBUU9YUEVHV2RuMWFDRWVjelBiY2ZKR1lMVnFUSjlTcHlEeUJmNURRaUtzMFhtUV80bms4SDN5RG9BOTkxMG9IVlFJZktUUTBJd05HLXN3UmhWWDEyd2t4VGJLNEJaLWg3T0h2elhDZHpYRXNrQnM?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798627770,
+"title": "Gold struggles near monthly lows ahead of Fed meeting minutes",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3V3MUFxOEVtYkh4VW5JVnRoWE1nbmhGMDQ3c1BBdllYV2hIUDBlSmt3Sk83SC1vaGIxRi11bXN4ek5Jd240ZEh3dWRRd0RTSzM0RHlBX1hTYkRhTmo3LVVHWTU5anR3UWNtTkI2bjBER2hTZUpqLUtFcm9ONnpzaFA3M01jLWdlc3VzSU11dUNfTDZVN25Hb0l0RjlOZmJYYW9jMHFjVQ?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798627251,
+"title": "Gold faces two-way risk in 2027, could decline 15% or gain 20%: World Gold Council",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUzA0ZXItNEpSVVpFMDFJWFhoODVEVFZCX1FGMDJSa1R5T0d0ZHBCT0lBNmh0VTk1ZDhzd2NaLWxNTE01ZmpFWGlXU1loYlhCSlpHZ25yNjdBSFdpUUIzaDY3RVlmeFduVm5JV2d5S3QwaV9ud0h5QXVydnZWUzU0ZF9JTzJpMHhtSzVHZklNSWtEVUdJRm10eGNfMkhWMnpEMERPcUwxaEU5bE9EMHpTY1ViaTBUZ2dWaUN0ZnNDQjRocFlGQldSZ19YUVlaZmRWMkZCNTV3OXJiekxBN0Q0Y0h5OTB1VmI1Y2kzNUJQWDZRUmgtdUNNaGR1cHdWZWpzUWZkUEVuQ05MZ1ZjZlR6UGUwR1M2Z9IBmwJBVV95cUxNY3V4OE5LdlM1WVVDM2dMdVRNLXBjUXBhSmhVX3J3SmtWbUtseGphY0FxWmJBX0RZaFpFUWpYY1ZKYW5kWnozMTgxQ0JsdVdWV2pZc1ladUZrVEFNZFJTVU81MTVSMjh5VHlfOE9BWGpDRU9QOE0xZFBobWNkejZRN2dmRnZPLVBiOVhVTmlFR0VLUmpSc0tRUmxkY3VwRWlTaG9Md3R6dHhfcDFRZzZjaWNVcHlPSUVoM3FyenB6Nk9UMGJaVDA2RXgyU01XaWJVdURVMVdGRnFzMFZ1VkNyb1dYYklHU05oTzVMWEZxdEZJNTFrMFVFNHU2Zm15OWpob3hZblYyMGs3dHhiQ0VnaGg3OHZmd2ttZ2Q4?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798627182,
+"title": "Brent Falls to $88.15 as US Stockpiles Overshadow Geopolitical Risks",
+"src": "Energynews.pro",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFhQWkFyZXVXMzk0Zmw2SUhPcmJHUkZscldwWDJhVU5XX0xVRFl3TFZrcHVMU1FHcC1ER1NYLWFMSVNIVEJpY0IxczFPNjVuWi1vQkdlUVpFc2lVUGx4ZVpuM2dqZXVWdWdnYkwxVG13ZFRTRXlSZE1oT0J3UjNuanAwZElwUGwxQ0xPRlljZkllQ2c?oc=5",
+"tags": [
+"Geopolitics"
+]
+},
 {
 "usd": true,
 "t": 1798625957,
@@ -18,6 +60,16 @@
 "title": "Gold outlook 2027: Will the yellow metal shine brighter or stumble? Key indicators to watch",
 "src": "The Times of India",
 "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQTnF0VDNwTEJSS2NTWHVoSUVRSFhpSXlSTmFoY2dZbHp1bzdVb2FuLVFTa2MwOUtFcDY0TnlBLU9VNnV6VFI3UWhuZ2pQdzdBQlF5bENzcUc2REhvRGxHUjloam9pWVRLY2VfcXBxbVdJSkMzZjBuTUpOSFhCZ1Jvb0ZmUElJNG9CSjdWcU1QcU9UczFoRkpLTEtKMmxrWk1xZG9uYnFval94MjJaTm5VeHRpOXdIZ2dqZC1aQmxfbF9LdXVsN1NaNUMyVjg4ZjdQclBTV051ZlZuWmc5azBfcmNxaG1JOFpxT2p0T2JjSXFBTGFhclV1N08yak5tdFBYZ01NenhB0gGLAkFVX3lxTE9WWGxHQW51clpMbXZsTmN3S1ozRXBVVTZPNGp6bjRtR3Z5dGplOVhYOVpxdFVBWUVPbnBFc0V2SUM4WEN1bWpUOTlqQ3g1dU1ob0xNc1RaemtLRjJkM0ZNWlFpN0dnRmZ5dlRLeDR3cEduMFVfOG0wRk5fdWcySDRYcEFjaDRCR2E3cnFqanB1WWtfTGVpSkYwZXRsSmlSRW02bDc1ZDNqdWN2TkhYeUltelNjM3ZWLWpKMUtyQlRKd1FidEFpZmpMc3B4UDdSa0NMekpGRGNBTm03UllDTjJlODdOUEljaXRNUi02ZGJKeU1WQVU3UGFRa0hFSE0wdmVvSXMxcmJPdzd3OA?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798625177,
+"title": "PAX Gold price today, PAXG to USD live price, marketcap and chart",
+"src": "CoinMarketCap",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWUU2dGdpNWpLcHVsbXNYU1RUSXVJVGg1bmtBdy1vV0wtTXJCUnRRWGJacmV4YWRHM3dCd1MwX2xteWw2eVBQc1g5YmVtNjVtRTVmZjdsVWlDQQ?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -87,6 +139,14 @@
 },
 {
 "usd": false,
+"t": 1798623600,
+"title": "Chinese EVs could give Americans cheaper cars—and Detroit an ‘extinction-level event’",
+"src": "Fortune",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUhJei1UYWQ3dFRMN3owLTdidGtrcjRReGR6Zno4WnZ4ZE5sRHJEM2g1bGJWd1RkSnI1ZmJPMjhOS0JWSVdpRjYteU1BaUhjemY1YzFybHhDQ25IZ3VnWDVGWENUWWxORmpKSzh5Tm9oeEJSUF8xRm4zdEVtVVpZWU1KU0s?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798622473,
 "title": "Syrian gold prices fall as global bullion faces annual decline",
 "src": "سانا",
@@ -127,12 +187,12 @@
 },
 {
 "usd": true,
-"t": 1798621678,
-"title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
-"src": "Bloomberg.com",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+"t": 1798621687,
+"title": "Stock futures mixed as investors await Fed minutes",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamdhVTNQODFGMEMtN241cGRHTGQ1RXRjMTlLRTBTdThfalhwN1dVVG8yZExBQzBaQldmcjFhVm5neUNNcW5pb1pGOEdCakFucGo2dHVlWHFXdVJiczhONlFOUFc5YzFqcUZoTkVPTTVyOXRRQnNqMDRHTmlsSldLWG1yWl93UHRGVzVuWWJFMWhtMXNwclZLaFNhaHkzd05WOG4wVjV6UDNzV2Q4NFl0UlQwcw?oc=5",
 "tags": [
-"Dollar"
+"Fed"
 ]
 },
 {
@@ -262,26 +322,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798617694,
-"title": "Gold Feb 27 (GC=F) Stock Price, News, Quote & History",
-"src": "Yahoo! Finance Canada",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCLWFGVVBHUGF5Q2c0b1o5UTFKT0M1RWtfQS14aDl1SDdPR2t6eHFLQnkzbWU3MFhGTHQ1Mk1tWmpjVk9zYWpvMGRKVUhmeFk0NFhoUg?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798617645,
-"title": "Time to sell your gold? Prices forecast to bounce back in 2027 after rocky year",
-"src": "South China Morning Post",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTnBYeXhCMURyOTUxUE1KYjBsdHBHbE5BWTM2UjlNMzE0SGtRc1FvN0VLUmI4U2ZRT2lkbUd3Nzg0NkkwVWc4ckZmS2N6SU9JZGhyZWZ2MHRva0NoUHB5Skd1S3lDWlQ1QXd2QVFNc0VmcGg5TVY5LTF3WExjaWcwX0JnUWxRaC1tTWZMWXAzVkJ5SWtXMC14RW9uN2VzNUN3UVJKT2Rubm1RbkF3OW9VQWJkcWltc0FQY0HSAboBQVVfeXFMT3JnREllakp1Wk5VS0hQbThpYzdFTUpVdFlfZV84dC1wNHZrbGZjTTRZNElJS3BzOFBlekNxVmIyVzdQTDdZTW9MN0UySHdKSGZjVFFJeUxNRGRpRzJNQlI2ZTliWDRGZkZVZzlPTnZGY0VkTGhIaHdOWVhpNERVYUt3Y3hVZDdUVFhXTG1nM1FXWHRXZDgtRXRRcUpQUmVXQjJCM2lsa2tGbDByYU81SWVUNmY5YmJxa3FB?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798617400,
 "title": "SBI Mutual Fund sees gold rising 15% over next year, advises buying on dips amid risks from US yields and",
@@ -312,26 +352,6 @@
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798616663,
-"title": "SJC gold bar prices hit their lowest point since the beginning of the year, with buyers at the peak temporarily losing nearly 64 million VND per ounce.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEhlQkxkQ1N4ZDVqaGoxMHViY2lNT1FRV19mWGIzWUE2NWpzWkVTVmo2eE9VcGxwZnM3d1BSR2QtTUFYYjRKTEUyMFREbVpjaW5wa0c3dkhTd3NTTDFtUGZsNVZSUE9ESGpLeXRxWVhydmZWS1psRnZ1STctMHYtNW1lZThJeXhNRU1lbGhuaV90OUFNT01TSUF5NHl5M1JLeXZacmJ2VGtzcUZxNHVaZg?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798616404,
-"title": "Gold, silver today: Check latest MCX rates, market outlook",
-"src": "CNBC TV18",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2RtaGJJNjdXY1A4NzI1SU5fUUw2Y3p0UmlEQkpoY0x4TkpLV3RIZXJ6bHJFTmhlMmpnaVJDZHZQY0ctZ0pDOUdCMEFYY2Q3Tnl5ZGFFUkR4UklBcjNyajJNaUxRUE9TMGVPX0hzclg4ZGh5cHVwZldodmpRbHV3R0xGTlU3UDR6U1dMRWlSbGRTemdDczZWX0FpMEtSV0hOUkZzbXZPN1plb0JMMmViZkZB0gG3AUFVX3lxTFBJazJ2dk5QV2ZaU3JOcVBDcmRtZWtzSEl5WUZzZ0RQSVpvVGtSLUJJcjBheUttSzg5eVFrTDk2NWcwN2hwdFMyUU9CaW9xOUdZTDZqTDJlZ3lyWTZlaXdkdnhkaTIyQXd1N2xvVWFOTXVMVzBnanRyUXUtdHNnUXMySFJ5aWRkNXBiMHNrZHVzWFZmN3YycXBtQncxeTl1dDhPZlNXNVN5VUZ0dXJFWHhpM1MybDhiQQ?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
@@ -394,28 +414,6 @@
 "tags": [
 "Dollar",
 "Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798614527,
-"title": "Gold ticks up from more than one-month low before US Fed meeting",
-"src": "Business Day",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkRwTWxsdkhTb2hIWUQ0NzVoZmN5UVhlUXh6UTZZaW5TTHRyM3VMb0c0X05IeG1GWXBYWWYyY0FJWk5mc1g1cGJjNjhCczJRUEl1MWpoOXVKeFRNeUdEeElJRGI3M2Z6alRmbVRMLXRVaWJpOG1IenJteEFhbnhHWmUtUmgtYjlsYWxLSkV0YXduRUxyc2llVDY2OWlUYXVhUnFIekRUUjRocV9YN2Y0bWhfTjY?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798614157,
-"title": "Gold edges up to $3,565 after two-day slide as investors await Fed minutes",
-"src": "PrimeXBT",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjlXMlJNUFU4djRPX0o1andQaGRmdU5ZckpqRmV4aW1EdkF1Nkh3Y0J5dnFQZ0h1ZXV2blUwa081X3NrZGFHYjRCVW13Y1JVMmtmdHY3eU5aUVROZkpOUkx6SW9aYmlXejdBY1R3ZFM5YnllNmYtSVVzbzhGYmlfUHpxX1dTYTJERDJkcHVSMzZjNF85WWJaTWZQRFFiMHNF?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 }
 ]
