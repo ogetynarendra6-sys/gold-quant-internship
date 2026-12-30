@@ -1,19 +1,17 @@
 {
-"updated": "2026-12-30T19:39:46+00:00",
+"updated": "2026-12-30T20:30:47+00:00",
 "items": [
 {
-"usd": true,
-"t": 1798659297,
-"title": "Evening digest: Cybersecurity stocks rally, Fed Minutes signals rate hikes for 2027",
-"src": "Invezz",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaUZxRmZycEVYOHE5ZjRRaXRkcWluQjBaR2VWRWVQcWJIMndyenRDR1hlajAwMlpoWlM3ejYzNjE1bkRLWFl5aXNCdHdWaU9RY1NkS05tdHd2TFpVMkRIaVFtb0hla2lNZUZ1MmNNaG9SVFFOVldLMFM3aUhrSmJ3blZlUXpaeGs0UVV5UmxEd3BmWk1RMGR2R3lqczUtcU9iVldST0tiNlZKSWc3ZG8wbjJ2bm9wNVJMZlIxdA?oc=5",
-"tags": [
-"Fed"
-]
+"usd": false,
+"t": 1798661860,
+"title": "US Futures Steady After Two Days of Losses Spurred ‘Death Cross’",
+"src": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
+"tags": []
 },
 {
 "usd": true,
-"t": 1798659177,
+"t": 1798661841,
 "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes",
 "src": "FXEmpire",
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
@@ -21,6 +19,111 @@
 "Fed",
 "Dollar"
 ]
+},
+{
+"usd": true,
+"t": 1798661700,
+"title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+"src": "Fortune",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkE5RnRQdEZyMmdXeW5EZEtidTVSajZRR0R4UU1EZkhtaVZ5WDdpUjd1dm1raDZaeC1nOXJad21xc2VRc1VaV012Ui01NWZ6ZnlIZWtWcVpNVTBLQnYwMFB2S0VpcWlLdXFpeXM5eWpYODRCaVV5UnRBRWpobHdCT1lNMnBzdw?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798661025,
+"title": "Gold falls as strong U.S. dollar and rate bets weigh",
+"src": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFFkcjctX0tKS0s4WXFfV0tYWjAwSUtWT2k3empzUEFDbC1BanRhRUR3NXM1bTloUlktbG9CNDFlVWVVclg4aTNWVnRuV0VjLXBsSnctWFFBa0hWTlE4RmIxMUZSNnM4V3N4X3NyOFM0Slk0R2JCNkloZXFHM2phZmU4Wm5IOUE?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798660956,
+"title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+"src": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798660954,
+"title": "Gold holds losses as Fed minutes show more rate hikes likely",
+"src": "PrimeXBT",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR1JncE42dE1mOWRnX1RfeEhwd2FnOGxVMUxfVGRTeUJOaHNaMUJnOG9kUDRsekFLWFNKR011RDdySWVwc0pRZmRla25menl3eUpQLWg1MkQyYzN0OEo4cnRZd2tSY3phVDk4SF9YWEplMS1VRzFXQVFyWmY2eVZaWlhTQjJYSXBiLVZEV0R1VQ?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798660800,
+"title": "Fed signals more US interest rate rises to keep inflation in check",
+"src": "The Times",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798660379,
+"title": "Evening digest: Cybersecurity stocks rally, Fed Minutes signals rate hikes for 2027",
+"src": "Invezz",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFRyM2tjVFJ0UHU0N2tFMnNmSGNaajJyMkUxVms3TUpkSElRTmpMMlcxNGlDb0NvMTcxUm1XRjBSODVUWlBWWF9oZ0xQeXJ3bDNlVjVEVVE5NllkWFJfQklkVEJteTNtMmpVbjVhY2hRbnp3ZlRoQm54Z2hrOE5CWEVqYko4a3JTb1FGVTJ6ZkdPckJsUkpwWTJfSmFyRGJVc21TWW50c19OU2VvTmRBQndfNTU4dW8xY1NNNEhxY0U?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
+"t": 1798659796,
+"title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+"src": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+"tags": [
+"Fed",
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798659660,
+"title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+"src": "MarketWatch",
+"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS0JqLVlfMm5IYWFQeTQwYXZDQnpEaFhyanFhVlpIQjhYNnFpaVF3ZnBZOTZJZlhvSFlCVUFzZWI3R19pTURHMzNhblJNa0p5RDhBYWNzUS04MU8tQ1o5dlNJWmhMbEJxZHBNajZqNU1oVnJVVTB1RkZ3WFc0VXZYMWlXSEtMN2dGODdUdjhXZjFBano0Z3VPbkZ3bFBkb3l4Z2FXVWFNWkNsWXNrZFZnaHFTMXlkSVRobG1TQXNBOUg2ejQtUk5GSWRpajQxSU5DRjRKSE4wWEdhazVkMFRMR2dZOGVUd3BNZFl2V1hyTjlrd2dLRjJDS2lFZnE5VS14d1JtYkdHWndUeU1v?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798658379,
+"title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbm5aazlHNzBnR1ctR0JYSkNoMzZES1p6aE5qZkRPaTlIUmE3a2dJWHZzQWVsWE9BN2tyaHJRaEU5T2hHcjl2SVpZeWVrdm9DSlpQdDVxLS0tVHllSVJNemtjZzdnR1RSNFNwcC0yalJnRVN0TWxURlQ4S0dhY0duUVA0OFI5amdTOTJxWVFkWUtQa1pxSGl1VnNtUVBHSnpJTWlIMVhLd043TmhaQlFCVnJjQXU1ZElEdTBjLTJsUDhVcFNEenZySkMtdGlKMzU5U3lWR2J4MFdtZVFtUEdkQ1dqSkwxdXR5Yjk0Z2htd2pRSW01V09QMTVQdE82X1BPa0k0TWdHQ015RUVIdUE?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798658338,
+"title": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026",
+"src": "Boston Herald",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jbGI5bjZIcVc4c1JCZmoxVTVtNm9xU2ZrTlpNZkxzUG0zNi1ROXctZkZkel9EdlhMbFhGSThZZ2k0cDBHUnJkSHdlRXQxT3hXYVNQaFdjczlGT3pWSmUwcVJiZE03M0Rfd0RpMktRaS0zNXdmQ2M2d05n?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -71,19 +174,20 @@
 "t": 1798655700,
 "title": "The 30-Year Treasury Is Headed for a Sixth Straight Year of Price Losses, the Longest Run Since the 1960s",
 "src": "RealMoney Pro",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbV9uemtNNUxFWTR0My03MHVUdmYxSzlMUzBLRy1QVDR6Y1FvWG1LbTY0NnEzUUc1LTZNbDFqRTl0RXNhR1dvdVlHbmR0OHVWT1JJNG9fQXJOSnVncnl2RjZUdlpXR25PUGd5a2xNWFRHTC1WV0FiV0xoNXdJREpyd2JBazd2aUJDcDQ3c25zd3Aza2hHNExmNERYdGU4TEtTVGs4Z2NWUkNxRl9EX21nR2NmdG1Oel9lZnFxb2c4aUxMSDdSUXQ5SG5fVmJVLXF2YlZTRVhGYUJaQm1UaWZEZmdn?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNDcyMld3SVZIc3VWTEtFQklSaTBDT3JvN0dRelRPODQ0YlJncWxCWjBDTmtmUlU5LWZIYi0zX2t5Tl9oZnhWUG1MbzZQbXRCaFNyaFdkT0hQZWVleVYxUFEwTzhNaGd0MzlyUm9Qal9UVFFqNU9MX2JwcDVRMnpraDI2aHZqbURvbjI3ZVQ4STRsa25xZU5XM19zSENZdVpnRWtlYkI3d0JNUXNsQ3A0czNCbDduSXItZW5NQTN6WWZqd3ZVZ0dJdTR3ZFdWV3BaVUFkOEt6bzl6MVNQUXBsbTNiZEF3SERkc1E?oc=5",
 "tags": [
 "Dollar"
 ]
 },
 {
 "usd": true,
-"t": 1798655640,
-"title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-"src": "MarketWatch",
-"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS0JqLVlfMm5IYWFQeTQwYXZDQnpEaFhyanFhVlpIQjhYNnFpaVF3ZnBZOTZJZlhvSFlCVUFzZWI3R19pTURHMzNhblJNa0p5RDhBYWNzUS04MU8tQ1o5dlNJWmhMbEJxZHBNajZqNU1oVnJVVTB1RkZ3WFc0VXZYMWlXSEtMN2dGODdUdjhXZjFBano0Z3VPbkZ3bFBkb3l4Z2FXVWFNWkNsWXNrZFZnaHFTMXlkSVRobG1TQXNBOUg2ejQtUk5GSWRpajQxSU5DRjRKSE4wWEdhazVkMFRMR2dZOGVUd3BNZFl2V1hyTjlrd2dLRjJDS2lFZnE5VS14d1JtYkdHWndUeU1v?oc=5",
+"t": 1798655659,
+"title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak",
+"src": "www.stonex.com",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5",
 "tags": [
-"Dollar"
+"Dollar",
+"Gold price"
 ]
 },
 {
@@ -102,6 +206,16 @@
 "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
 "src": "24/7 Wall St.",
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTBqbmd3Ml9uR1ZQM2ZxWFFSaGxFMlZSU0pGRFFFc0t3Rk44anZqV2o5NXBiWGNQUlNfbWtrb0xXWFNybEw4R3FCUDlTbnZhVU9sVjEtVThUTnBLR2JoT2QzVGtvTlhlUkxoanlrREN3U3E4TmdvRnBSMlRTWndtdWZGX21WWkNKb2RxUUc4Z29IbThmWW94WVJSQXdjMXhndUFPTUJ3MWdGTUJyVlI1Q3BfNnVrakRYdU5EQnNYdjRrLU1HMnV0Ql9ENUoyQTg?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798653712,
+"title": "Australian Dollar Technical Outlook: AUD/USD Plunges Toward Major Support—Bears Face Critical Test",
+"src": "www.stonex.com",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMk9icnRHRllFbXA4dzVtYkxJSl96RmZ1RXA4cUl2bHRvWGI4MnJEY2JmalV6cXBQRmFpeHVTdVlqRUpMMUtyVHlPY21kOWJBSDVxaDJRbzN6ajNMMHVfQThGX0xoS2ExWUZab3pLNC13ZEVuTHR0ZWYwZkV4U0FDZjQyQ0V1MFhhYldDVExXMHY5NXdiVzY5dFUzYWV0ZzFjeDVnZzQ1V3A2djlXdjdybHZuQjh3LXRoanlQTzRySzN4VzVKM0E3Tk1QMjhqUmpCTXhuS3liTDI3N3Z3WHc?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -193,6 +307,16 @@
 ]
 },
 {
+"usd": false,
+"t": 1798649760,
+"title": "UNITED GOLD RESERVE (AU79) - $0.000007595",
+"src": "Bleap",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rVUlWcXFobXhndTFEb0tvUEtlZ00tVXVDNWR6QmJzdVBFVjB0cVc2elRpY0wwMUg5cmk1Vjl0aUVibExLMlVCQ2M0TjV5dFkzWW9CS0dhZkUxZmVmUmY3WGxiTkJkTEJqaU5tRGlRMU5OUQ?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "usd": true,
 "t": 1798649671,
 "title": "Santa Claus rally hopes fade as AI trade slumps, Treasury yields hit 5.1% and global tensions rattle Wall Street",
@@ -225,87 +349,20 @@
 ]
 },
 {
-"usd": true,
-"t": 1798648500,
-"title": "Gold edges up from one-month low as traders await Fed minutes",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wQ3VkcEZzaGxJSzZ1ejFPWGRQVzRBdFQ5OEhJSTRaNjlNMC1ENmxYM1ZrVHlrVW52cEZTTUhOaTBidUtUN0txeGxBa2tEUEZveU9DN3F3bTJFYWpBQXZQVTJDRTZvZUZYTjlMOGxaUEs2NDF0MVE?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798647330,
-"title": "US stocks slide for third straight day ahead of the release of Fed minutes",
-"src": "WTOP News",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEttMXlocGlSekwxUE1KdkhCaHlxMERUY0I3VHQxQy1wQzJRTlNRM3NyNTVkbFdWRlpZLVAxMFZ2ajg2U2dDdDF4UThOSmR6bEs0azZaVFFhb2h2ZjhNQjlvVVFvdk1RQXpBQmRibTRRUHdFYVpyb0VvVzRoTlgxa1dzTDhPZVhyZTFSaFZIenplWU1RM09JZ2ZYaTRINkNmVkQyWmxMai1sQXlaeEpWd0hR?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798647229,
-"title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-"src": "Bloomberg",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-"tags": [
-"Dollar",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798647083,
-"title": "Gold slips to fresh monthly low ahead of Fed meeting minutes",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3V3MUFxOEVtYkh4VW5JVnRoWE1nbmhGMDQ3c1BBdllYV2hIUDBlSmt3Sk83SC1vaGIxRi11bXN4ek5Jd240ZEh3dWRRd0RTSzM0RHlBX1hTYkRhTmo3LVVHWTU5anR3UWNtTkI2bjBER2hTZUpqLUtFcm9ONnpzaFA3M01jLWdlc3VzSU11dUNfTDZVN25Hb0l0RjlOZmJYYW9jMHFjVQ?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
 "usd": false,
-"t": 1798646970,
-"title": "Mortgage rates today, December 30, 2026: Key points to know for home buyers in New Year",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTXJuWXpsMWlKaUdPbDF1WmpmNzAwTlRrRnpRdWRPVW52UUxsbldjWG5OX19CeTRBM1FhNUtWR0E0SXNnYjNOQ3Q4VTAwM3hqMlFmeThXSURJQWpoVGo0ZVVmZzZicUtLakEtLVkwQVBxUHhIbmVxX1JvSVoweWI4X1c2ZVN6aE8zYnBTdXFiN1QzMXdSOHZjTU5Mb21iZHpkTXBRbmhDVTBtd1dieWFJZFhNaUI1OWNJT2dYbHhxTzdVNU5BN3lwUXd1V3J0ZGYtTDZhcTM4VG56NEJJSG5XSjlGM09obC1N0gHuAUFVX3lxTE4tVFFEQ3dHYnJqalUyUVpob3lqWWVtampYTHVha1NudXFHOURQcVhBRnZGU3VYbUp0dWQzeVRId0FiRTRDZnJJbDU1UUVST3phZ0JOMnJqbFI5dHhfQlZtcmpCeXJJMlp2THg3dVhxMkpxUndSVzh1YjdsdGRZZldCZER0dUI5SXpKUFFPNllzQjlKb2xBQ0xYeUhReDh2dUZ5QTZReEp4UXNRZlZ2dDRvVTBtcGVhQTJIdm9EMTY5dTdJR0xxcDJHWmIzY2w0S2NLUWdRNWJ4SzhlRWh0QjdBZUJYdks0U3gtWk40ZXc?oc=5",
+"t": 1798648083,
+"title": "US stocks slide for third straight day in final days of 2026",
+"src": "The Korea Times",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkxNMGxrX1JxYVZINzlJZmoyXzd5anBDMFlHa0xGMjlvMVZUWmlkbXV6TU9sblJ3Rm9RU3JaZjFrb21ja3EtT2hUcUo2TDhzbXJSRVJJd0xfbjRNcHEtNEZXZS1NVkhtUjd5aHRzNEQxX1g5cHNYRFdYNFNidnZTUUdlRjFmTHFKVEJSX3N0VGFFdG9qZFZNRWJLengxbFpSU2d2cmFtLW9GUzlWbFNXTU9XcVFRbTB3QjhTVTk3Y9IBvwFBVV95cUxQQkxNMGxrX1JxYVZINzlJZmoyXzd5anBDMFlHa0xGMjlvMVZUWmlkbXV6TU9sblJ3Rm9RU3JaZjFrb21ja3EtT2hUcUo2TDhzbXJSRVJJd0xfbjRNcHEtNEZXZS1NVkhtUjd5aHRzNEQxX1g5cHNYRFdYNFNidnZTUUdlRjFmTHFKVEJSX3N0VGFFdG9qZFZNRWJLengxbFpSU2d2cmFtLW9GUzlWbFNXTU9XcVFRbTB3QjhTVTk3Yw?oc=5",
 "tags": []
 },
 {
-"usd": true,
-"t": 1798646888,
-"title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
-"src": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNMzhzaEE4N0ZXd1U4bEdYb2ZIMVlIM3RQNTRCdktHclA2SDc4VGJHbkhqN3FBSFZqWnBlTlpqd19odXRiYm9BSmlINjYwcnBHTURRckIyX0RsYXEyVG1YTV9qMDNyVkxHVWpua29pVDFjcmZCek9TRUlwdXIwZzEtSnQ2V0YxS0hrZHVSVDdQVUVzOVIwV3A0cDBXNnZiR0lhNl9xSlE0czRJelZkQkhFem5HUDRfWVdYUG5jN2c5cXdpMFlEcS1SYkZRZ1pMYldUMWt2dlV4TjJJM3ZtOUU3YTJORkhWQmZUUXF0eGJ0S2J2aGtGMFNVdU8xa29Rb3ZCcEFhdmc2RGpVOW5LcGl2ME5DWXFOQnNsS0l6eEFQQ0VUUkJp?oc=5",
-"tags": [
-"Fed",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798646816,
-"title": "30-Year U.S. Treasury Bond Sep 2027 Overview (USU27)",
-"src": "Barron's",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlZkh1dUZYVUR1Nm1pWXpHWk85ZVlhVkpkcFV6S3FYb0gzckhYeEgxUU1TNVlodm81YXhFVHkzcFJDMGdwMmxQZWdSeWtxZ0dMM2o0ZVFPWjVDbGMwSlE?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798646700,
-"title": "CompareBroker.io Publishes New Analysis on Why a Fed Rate Cut Can Leave Gold Investors Disappointed",
-"src": "www.newswire.com",
-"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVlg0V1RVTGNQeXZmYm9tanZtM3ZmOExQNEcwMjZzWUxLRnRZV1BTUG5qZ2YxV2xHcXE5dWNIRWRLTWtiMnJrNktGd1E3NXRJTUhUQWxmNzhoZHdFb3laQ0VuZk9SVXRCdHZxZEpocllXaUFtd2Z3YXNzcVlFTzJRV3c2WXU1UWxqTlJaQTlNXzk3TjAwY0NtQThETWxrS3QzbkY1NmNIdnZuTTNuWHlDb1k5a1c1Z2ZnWjdfc2hFMU04N2Y1Mm5pRUdmWkluTk1sVTdPOXJkQ21rX20xc1hIOVp3Tlg?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
+"usd": false,
+"t": 1798647330,
+"title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+"src": "WGN Radio 720",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaFlJTEhOVzVLTTlpMFdFQk5kOXNHQ2trYUdCRFdwcmdEemtjWGg3MkF3elctV254VlZrLWVTeTVlVEhpYnlZcjRhUzlGbU5SNFZEd00wVTl0Wk9Ma2pOSWdBTXk2QklyaWlidW5mUC1fei1QQmhwUG83Umh0a0VRVFhKVU9tY1d5bGE4anhVOWl1NmE0OUhXcEVEbnFlOXQxeVFKbWtkN0k5c18wSkRsdjBhVUpYWW1pSXFRZ0VMWkxHd9IBxwFBVV95cUxPUWNtUzlWanBjZHgwVjVQWkhOYXRJTUlNbXd1SktpVU4tSlpQbkR0UHFxQ2EtZnIzOG96bGhfTmVoenVSLXJLenRSRmJzU0ppMUNrQ0J1RWxiUGJPT3RwQUhROWVUcWV0MGtSc1YwUTU1U05rbXh3Rkc3WGlDUlVNOFFvQ2J4Q1Q0UVJVZEZVLTlIeDZLNllaYnNYVmpEMHV6UG5HUUxMdU5EZUhTT2JJcU9XcV9LV2JqakJBcWJLelYtRHk5SlRz?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -316,29 +373,8 @@
 "tags": []
 },
 {
-"usd": true,
-"t": 1798645704,
-"title": "Treasury Yields Split As Investors Await Fed Minutes",
-"src": "Finimize",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOXzBPSkNlT1FFU3AwSUdFbDhmRW9pMXFfVnJEWGZGTF9uUEs0UjNjTTRkRXBnbEJaSm9XSEdWLTFVX1N5VU9TSGpRUHd6UFliUXBNaXpkOXdwV1BMTF9qc2R1T2FQTVJJaFhjb21jT0ZHX3c1cVJDaTd4TFByRG45YVNISDE4THMz?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798645620,
-"title": "Ford Yields Over 6% but Retirees Can Earn More Than 4% Without Taking Stock Market Risk",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXZxTU8tS3hmczAxR3JmdUhnbnlQaXE2dllRSWludjdESFdQc0lHWURENTJBVEFaZ3JqM0xTSnN3SUYtblZudTlhY3FFbGh1a2lWNnhOTUxqeUdPUnJvcjhfUG1sclZRcWZiRTYzdGJfNlAxcEZkY1B1MENHbk82amJxa2pXRk82R2JyZTlaUlI3UUE4b3BRX1VCdDdsNUY4Wkd6MXV5VE03ZEtXNldCN1BBLVpaSUZzZS1mMnJ0QkFQalEtVjJYOA?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
 "usd": false,
-"t": 1798644568,
+"t": 1798644749,
 "title": "News | 5 things to know for Dec. 30",
 "src": "CoStar",
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KVEJCcFZsYU9PaGozaGt4T3BCNDVldEh0MXhRSzRyZHB1RFZJRVlRanRaZm5QUEJ3YVJvZF9BZ0NfSlJOWmdBSWctY1RycWdjUzRTWEd3NklqeGlIRTA2aWhpcVlNa1VHM2dFSEZ1TnhFaW5wb0E?oc=5",
@@ -371,38 +407,6 @@
 "tags": [
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798640287,
-"title": "Starter homes lose buyers as price growth stalls",
-"src": "Ticker News",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798638042,
-"title": "Locked Out BP Workers Picket Outside Indiana Refinery Amid Labor Contract Dispute",
-"src": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVjNhaklVUmJfbHR5U1pBY0tycUsxbzV6NWh1OEo1eFJmaHdwVk1PNFhUdmRtNjZzeXNkUm5obnVsNG9MbGcwWjhybGd1WDlJWjM4Nml3Vy1IV09wWnZJaVNpLU1FeVlkY2IxMHlzZE9LNjNxcTNEX0RGakIzLVJsSUxoWGduVzB1SDJhWldXWVYzcUM5RV95d0M2VkRMdWItN1ozcXFETVBKbXZLa2Y2UlR3?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798637390,
-"title": "Op-Ed: A year of thrills and spills leaves LME metals floored",
-"src": "Mining.com",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYlFjMUcxMllnT3IwUVZxTS1FWlBDbkpBeTc0dWU5T2V1WGNxVWE5V0NrUy05TDNDaFQ2NUpYeHJDZ3pPNFNHUzcxMGo0NnJYcm1fTWdtMVRHMDN1bUx3dUxGWnpjTndMZGJNSnRwb2NtdlJncHUweTBKOGpqNU1QMVkxb1RmZUN6QVJOamVjT0VFUQ?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798636267,
-"title": "Minnesota Adds Jobs and Workers in November, Outpacing National Trends",
-"src": "North Shore Journal",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNWV1cDROSjRFM2h4Qmh2Wk85em53NkxXYjY3Q2YzN1VjYlFRYWs4SlNUQXVHeDZMY3BkRHlqUVJudGFrRjhVQnRkajBqMHlyZkM5TmZoNFk5Y0RHeHZxS1hXN1oyR25NVWs3U1VqbE5mMi1mVEpYdWJEZ2xOSWRYd2c1eEk1MC1EN3NpYl9rN3JpSzl3VWN5WlBLYllXeUI0ZW85dDNYX3FUVE1h?oc=5",
-"tags": []
 }
 ]
 }
