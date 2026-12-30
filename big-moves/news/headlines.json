@@ -1,15 +1,59 @@
 {
-"updated": "2026-12-30T23:00:00+00:00",
+"updated": "2026-12-30T23:31:18+00:00",
 "items": [
 {
 "usd": true,
-"t": 1798670803,
+"t": 1798672771,
 "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes",
 "src": "FXEmpire",
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
 "tags": [
 "Fed",
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798672735,
+"title": "Below $3,550: gold hits lowest level in more than a month as Fed Minutes strike hawkish tone",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckpCSDhCOHdYT1ZnX1NvQzZpYXFPNXp1YjczMEtzVmllT1k4aTRFNmxCb2ZpcEhjUXV5T1QxaUl2YUFfVHBOQXV5b3BmT09qR3NwQnZYRERTbUx3LWE2RHdXMUI4RG9YeFVTdGRkM0U5TjZXU2pfLTByQnljbHNaZzZYSEx4ejdMZVRsenh4Q0pVOGF5YzJocVpaTFZoN2Z1VnBNVm9rNEg0aVo0b2x2dGZDWGtVcGRtc2RlU3NydXRNTHZqQ24xM3NEY2xzWE5lN19TZUZn?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798672513,
+"title": "Gold falls to more than one-month low below $3,550 on hawkish Fed Minutes",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODd3UzlMVVVXU003dzVjSEtlRDZzalE0YjZzQkE3a3E2SFNYc3Jsd1RhSEhIaHNTWVJLZXFuMHBNWFJmcGdVWTJPRE5ramtwdGhhZThKRXduaDU5cFc2U3RXRjBxSjlSMG45dHM1RFl2UkN3SWwzZmZZeGs5dkJkQkR6MU80Q0tjWXBpeEowOXlUQWxWUThLMTZRTTBhZ1lOYVhNZUVfX0I0RWVsckRFazd6VEVLZw?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798672251,
+"title": "Gold lower as firm dollar limits upside",
+"src": "Business Recorder",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYXdaeS15UFZ0R1pHcl82Y1gzRXJtVE1GX2ZQQ0NTekZ3alRaRXNqUmtkcUZPRVU0N2x5MEZSUFBJZ2VZLWV0N0RoRVNLamNGX0tuSUtVZklUYkNoWjctSVBINkZtUmtBaGN0cWFNbEhLYV9wV3ZyTHBiUnhLRk9uNE9zX3FoQdIBVkFVX3lxTFBrT01MejlNdUpfcm82cmg2MlhvUXpiT1JZcUxSRWkxbjFfQy1JZ000Ml94Uk1NT2tndHFicDdDTUtGSzF5SDY2ZVJDaFE5Q3JSQXBuM0J3?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798671862,
+"title": "Gold Price Forecast: XAU/USD Falls to $3,525 as Fed Minutes Back More Hikes",
+"src": "FXLeaders",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHlRRE9SUTAtTlhKOTZ5ZmlxYjdPODgyVVR5WHpqNjkyMGctSXdFaUZXb3FnSEVpQnFSUHhzay1ITjRKZEc5Y0M1bkdxdGNESDk0QVhJNFlnNkdkUnNCN2UwY2hYUUVuNTJ6MFYxYldpU3RRa3lfb3ItZU5ZeTNUamRxNk5MSktLbVlHZmE1ckVxSk5HbGZMczVpcUg5YVphTDFF?oc=5",
+"tags": [
+"Fed",
+"Gold price"
 ]
 },
 {
@@ -57,6 +101,17 @@
 },
 {
 "usd": true,
+"t": 1798668296,
+"title": "World shares stay down after hawkish Fed minutes, oil drops",
+"src": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+"tags": [
+"Fed",
+"Oil"
+]
+},
+{
+"usd": true,
 "t": 1798668000,
 "title": "Treasury Yields Inch Lower as Fed Minutes Point to More Tightening",
 "src": "Briefs Finance",
@@ -82,7 +137,7 @@
 "t": 1798667333,
 "title": "US Bonds down: 10-year Treasury note, 2-year yield fall, 30-year rises after Fed minutes",
 "src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUdQOVRvTlMzNktQWFZNMTJtaU5abnpNaGF5UU0yUFBwaE9oQzJjWEhpWWZ5c3dtdDA5UFVrMEV0X0JBRTEwbG5iYXJ3STBZZGtESlJCQXRyVENWanhIRzZTdktVLTJTOFI2bEpjdHU5aHVaLU5HWkZqNFFnLU5Id3NSMThscENZWUVJdURSMXJRVkFLTXN1bzd2Q0VsRjhSbXkxS0lfMjJWMUNhUUVlSEJxYlhHTF82ckJsM3FpNEhoUmp2STVsU0pvMlc1SnhQSnJKUlBlWUJaVjduVlZTaGdfQ1BYZ18zY2c?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUdQOVRvTlMzNktQWFZNMTJtaU5abnpNaGF5UU0yUFBwaE9oQzJjWEhpWWZ5c3dtdDA5UFVrMEV0X0JBRTEwbG5iYXJ3STBZZGtESlJCQXRyVENWanhIRzZTdktVLTJTOFI2bEpjdHU5aHVaLU5HWkZqNFFnLU5Id3NSMThscENZWUVJdURSMXJRVkFLTXN1bzd2Q0VsRjhSbXkxS0lfMjJWMUNhUUVlSEJxYlhHTF82ckJsM3FpNEhoUmp2STVsU0pvMlc1SnhQSnJKUlBlWUJaVjduVlZTaGdfQ1BYZ18zY2fSAe8BQVVfeXFMTjJNM1E0TFBSVVc5Mk1mSjBTc3VYNEQzSVdNeVpBWWFybEZaTEQ4Z0RFYmVDWmlTaTRaYzlRUzZCMktlTEJTMnJnZFhNZ29Edy1jY3BEUGFhVjZReDBURDBVaER6dFRqdVRyZFhsd3pWU2lRT2hVTWpCd29IZ2tUeEd1Skd2N1RlT1c1TWdmaTZwaW5YQldwWGpqRzBsQ281ckhSYW5wc1lvaE9GYnJIUC1vUHBEZ0p4Y21zZC1TV0pIWGIxSXB2bXgxY1cxQlQ0TmYyY3lISzBKZ0V1WkNlV25uT1V4aU5mVzhiQkxFbTg?oc=5",
 "tags": [
 "Fed",
 "Dollar"
@@ -107,6 +162,16 @@
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSC1nS1VnMEN5c3FjNTRQT2R1aUVfUjQtM05IWWZVOUdrOXVETlMxMjZSb2d2alhpb0pKdVNyTkMzaUFZTlRwMjFHVGFIM0ZWRTZVVzdQT0JPLTY1VWJOd2NhUF9ITWxILUl0RElPQ1E0aVhrcVEyeXNwU2hmWlY1NnByVEpFZHc2UENDdlpBcXVpUDZaT0tGcG9fVlctXzdDTFJR?oc=5",
 "tags": [
 "Fed"
+]
+},
+{
+"usd": true,
+"t": 1798665773,
+"title": "December 30, 2026: 2Y US Treasury yield on Dec 31, 2026 Financial Prediction Market",
+"src": "Robinhood",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWDZ5V0cwc0prTHdieWZ4aVQ1bEk2N0JfcnVVd0dUeGdQRGdWeE96QmZlM1h1S3I3WUlCQmg5ek12WnBzWi00LUNLWUd4dGtJTDBJdnExMURERnZ4X0x1MmZtT2RQd0J6ay1iTEVxV21TZlEwd0lNb2lZX2NjY3NWRjczcWZaLWQtTFFKdmJpREdaMjExb1VNZE5EOXdpT2xPdUtSQ1lzV1FIRGZoNWZRZU9B?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -192,6 +257,16 @@
 },
 {
 "usd": true,
+"t": 1798662602,
+"title": "GBP/USD, Oil Forecast: Two trades to watch",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1NkN2hJQTVpMGc3cDkwdmVXd0dYR0RsandYaXFwUnhDUWM1S25PdGdmSHFCQ21ZYVpDUEhjSTd2QzFTUWtxZDI5SG56V1pFSE5RZ1N1cEZmcnpnbjZweXdfbG1sQUw4MElOWVAyanByY0tEQjJUV2NXX2Ywb0dMVnhTdTlFVXRfTkxoNmVYVDJaM2NiaUZTNFlB?oc=5",
+"tags": [
+"Oil"
+]
+},
+{
+"usd": true,
 "t": 1798662536,
 "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
 "src": "FXStreet",
@@ -211,6 +286,25 @@
 "Fed",
 "Gold price"
 ]
+},
+{
+"usd": true,
+"t": 1798661224,
+"title": "Gold falls as strong U.S. dollar and rate bets weigh",
+"src": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFFkcjctX0tKS0s4WXFfV0tYWjAwSUtWT2k3empzUEFDbC1BanRhRUR3NXM1bTloUlktbG9CNDFlVWVVclg4aTNWVnRuV0VjLXBsSnctWFFBa0hWTlE4RmIxMUZSNnM4V3N4X3NyOFM0Slk0R2JCNkloZXFHM2phZmU4Wm5IOUE?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798661224,
+"title": "10 jobs artificial intelligence could transform in 2027",
+"src": "Ticker News",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXRvdFJ4aVZ2Rk9zN1A1SWk2blE1VmZKc3Z3dlIzRXhOQ2plYUZZY0JoeWFfNFl1QmxkWGd0OHA2R3VhWTBGRVdOTmtuR0stOTdmcHNoN2pmZWVONVFjS1N1V1RXR3lET3VCbGd5bGVpTzJQd3BncG02VllBQnRGdHRVcTg?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -233,17 +327,6 @@
 },
 {
 "usd": true,
-"t": 1798661025,
-"title": "Gold falls as strong U.S. dollar and rate bets weigh",
-"src": "Ticker News",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFFkcjctX0tKS0s4WXFfV0tYWjAwSUtWT2k3empzUEFDbC1BanRhRUR3NXM1bTloUlktbG9CNDFlVWVVclg4aTNWVnRuV0VjLXBsSnctWFFBa0hWTlE4RmIxMUZSNnM4V3N4X3NyOFM0Slk0R2JCNkloZXFHM2phZmU4Wm5IOUE?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
 "t": 1798660954,
 "title": "Gold holds losses as Fed minutes show more rate hikes likely",
 "src": "PrimeXBT",
@@ -262,81 +345,6 @@
 "tags": [
 "Fed",
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798660800,
-"title": "Fed signals more US interest rate rises to keep inflation in check",
-"src": "The Times",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
-"tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798660713,
-"title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
-"src": "Livemint",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHNWSjVKOFRmVDB4UWdicTZwUmI0TFVxUXJTeFhncWpUbjFpZkliSXFNd0dwRmdMY1d3b0FnUVJWSVpsR3dWTl9rQ1ZmMVE3cWdHS2x0VnlyU08zbzV6a1dTVVVRa3oxZndPR2NkN09VaGE0TUEweDVuVTg0NE9SNWprdE5sMk5oSkwwVDlaWDVKMnUzcHlhdGZRMWlMbngwRWdxLTlna0dlaEpGWEZuRlluY9IBuAFBVV95cUxQcVRaazVVVXg0Rkt2Z0tkMWJvR0J1aTUySHprR01ibHVQWkdLc21pcUdIWkN3bnFadjZQenlMcTM4Ny1KaWJ6ajdyTFRYeUFIVGpxM195VDhkbkdaSHc5MTNpZ1Vwb0lXVXFlZGF0S3V0UVJhdXZHa3FmTzdYdm0wbV90XzZQWlRlV1k4a2xTV21YNHF4RU9mVHAyTVp1ajdZSnBBRXRISmw3TmVFd09pYlhrNUF4a2t5?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798660201,
-"title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-"src": "Bloomberg",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-"tags": [
-"Dollar",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798659796,
-"title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-"src": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-"tags": [
-"Fed",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798659660,
-"title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-"src": "MarketWatch",
-"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS0JqLVlfMm5IYWFQeTQwYXZDQnpEaFhyanFhVlpIQjhYNnFpaVF3ZnBZOTZJZlhvSFlCVUFzZWI3R19pTURHMzNhblJNa0p5RDhBYWNzUS04MU8tQ1o5dlNJWmhMbEJxZHBNajZqNU1oVnJVVTB1RkZ3WFc0VXZYMWlXSEtMN2dGODdUdjhXZjFBano0Z3VPbkZ3bFBkb3l4Z2FXVWFNWkNsWXNrZFZnaHFTMXlkSVRobG1TQXNBOUg2ejQtUk5GSWRpajQxSU5DRjRKSE4wWEdhazVkMFRMR2dZOGVUd3BNZFl2V1hyTjlrd2dLRjJDS2lFZnE5VS14d1JtYkdHWndUeU1v?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798659351,
-"title": "Evening digest: Cybersecurity stocks rally, Fed Minutes signals rate hikes for 2027",
-"src": "Invezz",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV01GdVlWdzlmZmUxMTN6OWoxX2g0dzI5VnRCRTVTRXJVeHRDTGxpdnNnT1JjejZvWTRYaE9OUmxvbE5XejVtcTZQbUxlSnU0eUpOUk9uQXNpallnWDkwVHoyTUNDUjNHRFRMSl9OdzZUZExDRzdZM0RSR1F3VmhOODhGLURGaFhfcFBLLUdueldvRUh0TFRtZjg3aE9HSHRKajNLd1JkUFR4bXVPWDVtN0QtcGZXaGgy?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798659102,
-"title": "Fed minutes point to more rate hikes as inflation refuses to cool",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEtWVHN2QjRoM1d0NGY0dHJON2VEZjJFclA2aFlPNHM1UGE5SXpoM0ZCY2VOV0pxTDhocThfX2dkalFVVWxHWmlmdEFEZGRsa2M3WHZLVjJ4TUtGZHg3NXBmcFVvVjVkVGpHaHJTSTFwektTNGVYZWV3M2NTSnh6cWg2cktxdElIeFpWVW1mbmZ4R3NPWUoyaGtrRFdBa0lLQkJqY1Y1YTg0QjhkOEZfWHgzS3hGZWhwR285YWZrT3lZTkE1clZDcmtsSUhlZFlHNWNwX284RFp5N1VraGpJVTJEcGJBVXdkdXN30gHwAUFVX3lxTFBQdjdCWVBDcGVNSmF1aGZVaF8xM1VvVGRtaFo0dkVtNFRCRmF3Tzl4ZnN5RTZXQnNtMGEwU3JDWVJZTElzaGxzUDBkWTY0c1F2V0tjeE1rNEhHVzd0VUhuVXlSTzRFWmQ0VzB6eVJERjd5VHF4X1Q5R1p6UGdoSTJJQzVCN1RUcmVFbzNJMl95NGZrdDNVMi01WWpvM0o0VkxRc1pmQlcwalowLWZTNUlMV2RxYnk0OGJxTmJRYUtGeTJQSjJ1bW02bGVIS0tqYUotMkVzanJhQktvSlhFbTNUZmZUSWh4NTY5RG5OMl8taQ?oc=5",
-"tags": [
-"Fed",
-"Inflation"
 ]
 },
 {
@@ -381,16 +389,6 @@
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLWNCMDhVVmxpNHh2LVRtSzM3X1U5VE1QOWR3VUQyYTdHMllpZ0tsZGlOWTNnZG5uSWtjLTVNV1JKckZVdzY2cHV0TzdLQTRaSmI2WUFYemRNZ0JJU256aXRELWxRQUg2bFR5TjM2ZUdpcGxwVGgtTExHeVdkbFhJc3J3UGd3YTNpNDltSVBKS3hKWTY1UFE1QWV3Y2dQS2dxVDF0VC02c0ZLaHlRUy1z?oc=5",
 "tags": [
 "Trade"
-]
-},
-{
-"usd": false,
-"t": 1798643061,
-"title": "Gold Fell for Two Sessions After the U.S. Strikes on Cuba. What Was the Market Watching?",
-"src": "GoldSilver",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUJQbHM2UmUxWndsUEU2V1NWWU10RWJKNHc0OHg2SF9ZaDEyVW9zdnkzVlJYMG1JcWxFUFgtZTMzR0FTeGhuRnpPQ2haZ2ptX1M4UDVqN0g3elRjalVhZHcxSzY0Z2t3OUZyQm5wa05fRTNiYnhhZDV3MkxWWGJHeldPUDRObHE1X0RIQQ?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
