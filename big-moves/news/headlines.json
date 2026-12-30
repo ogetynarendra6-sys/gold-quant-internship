@@ -1,12 +1,106 @@
 {
-"updated": "2026-12-30T08:43:54+00:00",
+"updated": "2026-12-30T09:38:56+00:00",
 "items": [
 {
+"usd": false,
+"t": 1798622473,
+"title": "Syrian gold prices fall as global bullion faces annual decline",
+"src": "سانا",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tX0FTZy1xb3V0UmJpc09vQ2lGazBuY2xjV3VmaG5LZzBzT0dkUXVFSnktTXpiT2QxNU41QTVVSi1IOS1aa2gtR1ZtdHA?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "usd": true,
-"t": 1798618930,
+"t": 1798621820,
+"title": "Stocks Fall Amid Higher Treasury Yields, Light Trading | The Wall Street Journal - newspaper",
+"src": "Magzter",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2k4M051dG1oV3FDN3ozVUZDVFVUWFJtX2Z3YTY2dUlCX2RRRmRNY1VhYUJhZmM4TzJOZ0pRa2VXa3VHMGRuRkFCdUFlSXNyVFA2QW9iaXZoTG5hN01lU3Y2c1NwR2FzVWl0UHVMRkctbzN6OXI4TjNpRDdyWkdTeFBuLTdYMFRQUjlXSHZZX01iVWlac2c1WldhdEZIS2ZJTEcwdGRVeDdiLVRqekg4WmUzaUljTGtDZ0g4?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798621738,
+"title": "Gold Could Rally In 2027, But Record High May Be Out Of Reach",
+"src": "Forbes Middle East",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkd5cDZjSFVSRUpnX2doZUtEWDJHNkgwbDRyVjF1Q1IzWnFRaWlzYzJRVFFPTlN3TnFJVmhfYk9oYnVXbmlMX3FiVmRyUGF1dG1INTJjcGxWMVBTVVpVdkxuZnNRYmdCM21OVldyTm9UNzNLX2dBOE5EUGtFX3ZYSjFEV0ZyTHFFWUpwUktWUy0xX0VTVEt5NHRGY1ZXZldCNUp6WVJxZ2c2NDBxbHlpeg?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798621687,
+"title": "Stock futures mixed as investors await Fed minutes",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamdhVTNQODFGMEMtN241cGRHTGQ1RXRjMTlLRTBTdThfalhwN1dVVG8yZExBQzBaQldmcjFhVm5neUNNcW5pb1pGOEdCakFucGo2dHVlWHFXdVJiczhONlFOUFc5YzFqcUZoTkVPTTVyOXRRQnNqMDRHTmlsSldLWG1yWl93UHRGVzVuWWJFMWhtMXNwclZLaFNhaHkzd05WOG4wVjV6UDNzV2Q4NFl0UlQwcw?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
+"t": 1798621678,
 "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
 "src": "Bloomberg.com",
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798621620,
+"title": "Stock Market Today: Nasdaq eyes gains as tech stocks rise, but Dow and S&P 500 called flat as Treasury yields hold recent highs with Fed minutes on tap: live updates",
+"src": "MarketWatch",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798620889,
+"title": "Gold rebounds from December lows: Could the Fed minutes trigger another sell-off?",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOamZtQWc1QVRKNnU0b2daM1JJRWJXWVdXejI3MnlmOGMtNnFFcWhvUmxKa2dRYkx0SE1HVkl2ckthTDZQbGNSOHRIbGpTOUIxUTMzYWFtZlFQMEQ2elZPV1RVc20wUXhKTDZQX3p6NDdXOGhyS2R0Z1NuWjdnQlJZM2VjdnZNMk93SmFybmQ1QzZ2bFh2dUt5YnRhVDgtMXkxNnl5dGVMbVlhRVFvMERJRW1HdVRURlk4YlNjamJBd3lzLUt5?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798620730,
+"title": "World gold prices reverse direction, Fed holds decisive signal",
+"src": "Laodong.vn",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGcwcGpYSEFMOEdtOUZScXhaaDU0MERKN2hYUW5pb3NrZW1KMFRFOUZhSTdqSmsxRW5mbnNuLTI0cE0zckZFSkFrb2c4cGdPVTZ4TW1oNE1zcWQtYzdvUGJQdmxGSnM0MkVMc0hIX2p6WGR4OUJCblJxQXZ1M3h0TE5zUGMzcGpUTjJOMG1VQWN3R2RXLXBnX0ttcnM5UlQtTkZDcFk1VjRDVlJoTVhR?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798620180,
+"title": "U.S. Treasury Yields Edge Higher Due to Geopolitical Uncertainty",
+"src": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GWWp5WHREM1pQdDhMa045TGVkWS1TR1p6cjMzaEVzVV9uR2VmZDFrOEpBOVRRWXJIaFNyb250LTJaQ2t5Nm9IblNFQlhQM0k3SFhIdGhVeTgzQldka1JEM3R4ZDBEeFdVajhKSk03S2Ria3hQVDNVdGxsX3E?oc=5",
+"tags": [
+"Dollar",
+"Geopolitics"
+]
+},
+{
+"usd": true,
+"t": 1798619940,
+"title": "Asian Shares Mixed As AI Worries Mount, Yields Climb",
+"src": "Nasdaq",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaUVGR3RMYlBoajBGOEIxa0d6dmNpYWdaUXl5S1c3azk4LXN0SlZ4czUxdWhVYWJyS1FUcU93TWxqejFzNEpJSzRVWk50NTlTVk9qN0VQMHBMeDBHRVVzRkw1elFSX2pldWxGLUVXa2c2djZzOWRNTGdXUUZUV21NYjBubXBfQjQ?oc=5",
 "tags": [
 "Dollar"
 ]
@@ -77,16 +171,6 @@
 },
 {
 "usd": true,
-"t": 1798617152,
-"title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-"src": "cfo.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemJvR2RscXh0UnV2VlNILU1wQk1QQm96QVEzZnE0LUt4MW5tSncydWhpOG41bDE0Y1R6M1dfZ25EZVVpR18ybDBkamNRb1FDek5wd09PaTdGOVgzSnBFWGMtLWhpS256aTRqRE1TUElyck53N0YtMXpTeGxXcWVqS0VqVXZWdHlvbmpoN0VBZjhmNktrU05jRDlma0xUaVpGR205UGNuU2hzUl9teG56NGJ4TFlmbWPSAbwBQVVfeXFMT2Zmck93b2Iza1hoSEJnZE8wZW1Xb0N4eE44ajBXdVkzRXdrX3lMOE93Y2t4YVJQRFVXbkFSMWNibHdfZXJ3c2VnVU84bUVzYmk1S2lBN0FrWWxHT2VpYUVNdXdkZzRNUExMRFhkTFRlaFU2UVp4Zmhxb0d6UU9BMWtQYkJ0QVk2WTNPa0JJSWh2U0pEUnBLcU5EN3hPRnhiMFYyUjBGNk9rZ2UydEZnLTVNbkJtbDRPLUh1Ums?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798616983,
 "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
 "src": "CNBC",
@@ -94,6 +178,16 @@
 "tags": [
 "Fed",
 "Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798616663,
+"title": "SJC gold bar prices hit their lowest point since the beginning of the year, with buyers at the peak temporarily losing nearly 64 million VND per ounce.",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEhlQkxkQ1N4ZDVqaGoxMHViY2lNT1FRV19mWGIzWUE2NWpzWkVTVmo2eE9VcGxwZnM3d1BSR2QtTUFYYjRKTEUyMFREbVpjaW5wa0c3dkhTd3NTTDFtUGZsNVZSUE9ESGpLeXRxWVhydmZWS1psRnZ1STctMHYtNW1lZThJeXhNRU1lbGhuaV90OUFNT01TSUF5NHl5M1JLeXZacmJ2VGtzcUZxNHVaZg?oc=5",
+"tags": [
+"Gold price"
 ]
 },
 {
@@ -175,6 +269,16 @@
 },
 {
 "usd": true,
+"t": 1798614819,
+"title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
+"src": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcTh3RW8wNUJiaU12OGtZRzlRdk9aUkJRLV9qY05rX0RSUlA0b0FlZXpkU0J2WEJTWDUxLUg1TUkwa3JQRFkyNC1KSi1QM1ZRODdXN2IxRnViZEgzWEw0Q0czdVQ4Y1RBWlpiSUtKOWgzNHBrOTRFNXVRYXZlUkpVNHB2dHJDcm8wZGZKMUZlbV90UGFxSFB2aldGRXlKUmM?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798614600,
 "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
 "src": "Bloomberg.com",
@@ -227,46 +331,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798613754,
-"title": "Gold Down From Rs 1,75,340 Record to Rs 1,27,160 Today: When Could Prices Recover in 2027?",
-"src": "NiftyTrader",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMWpfTzBHM3JmNkcwU2RuS1BDb0x2X3Z5c0FsY1hxZG54bVdlVmFyRHA4MURqUlpCSVl6bzdjZWxKTnFudnA1QVRYS21BTHpZdVY2Q1NEeG8xU1Y5X0tISWtNQXFYQkR2RWVvZHAtT0ZTZXJYdGc?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798613311,
-"title": "Having lowered its gold price forecast twice, what does Goldman Sachs have to say about the 2027 scenario?",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1p5R09fNEhpc0x5RG16aHFEZFFIWWQ4aS1nc3JPV09wbUFLM1Ryd29RVEhvMW96dFo3YXcwTzB1RURQc0U1R1I4aGU5ZFJna1VxbVNBWDNVeW44My16UnJCS1ZVRl9MWmtpU2hWaFktX0dGSGc3TzdfVXpHUkZtVGVWN0FubnZrcjVBZmJyWVFGd0x2?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798613290,
-"title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
-"src": "Investing.com",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3dRUWtoSnNXVGxhTGdob281ZVItMUdlbU9md2JPS0ZvQy1lNWR2OTJHcmxsUXVjUzEyT0hGZldxS2VvRjBQZ0VmcGZuenc2U1BBaExPTlFTckp2dzBBckplT1RiRlB1bzJZWldBQ3pnNkhLZzdEYy1rd2ZNX3ZpT0JTRUJ6ck1zX0lwZVkyR0NqaFFybjlZd2E5cGJlQ01WRkRURE96bHQ5RmotQzdWUnl4cFB0dlZo?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798613211,
-"title": "Gold (XAUUSD) & Silver Price Forecast: ETFs Drew $40bn, Can Gold Hold $3,503?",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlNiQldwUjk1ZkRXTHdXNXZ6U2txNVltd0hCY21rQnBMWXhsWlN3SFBNM1J3V3B2TlR3VmtZMVZwUk4waUtVUHpqUFNmWHh2RndVTjdhZHdFR1o1LU9KX25oajlVSzhxRktscGc2UjRrZDhFOXlna09vZHdkWWZSVTg4TG9YaTlSUWpDLTBfYjNLREkwZVZfdGd1WXhWQmh3NDI1SVZsc1cyZk1hUG5sQ3dWWlhaNU05RFE?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798612676,
 "title": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
@@ -296,6 +360,17 @@
 "tags": [
 "Fed",
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798610958,
+"title": "INDIA BONDS-Softer oil, US yields buoy India bonds ahead of New Year",
+"src": "bfsi.economictimes.indiatimes.com",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzRLbUNpb04yZnU3Y0VxaUxlMGppOGJxbmlKVFVFZm5NREM1dS1CajlrLUhreWsyRVY2QUhhRTg4WVRMdzBDaWhFQ1lGZUFwa0JzWUROU05DZ0ZqNmM5OEkyQktoRFl6YVdDanRGRGhIclUzN1FtZ3ZCa2dUak1zQldsb3haclZLOFd2eF9ldFNrblMwd1FWN0RTU2NBMnlqMi0zeEJyN1UtZVg4YzhQNE5GbmFyVmNNVEY5TjJBVU5WdFB6eTZHVlJjem_SAcwBQVVfeXFMT3c0S21DaW9OMmZ1N2NFcWlMZTBqaThicW5pSlRVRWZuTURDNXUtQmo5ay1Ia3lrMkVWNkFIYUU4OFlUTHcwQ2loRUNZRmVBcGtCc1lETlNOQ2dGajZjOThJMkJLaERZemFXQ2p0RkRoSHJVMzdRbWd2QmtnVGpNc0JXbG94WnJWSzhXdnhfZXRTa25TMHdRVjdEU1NjQTJ5ajItM3hCcjdVLWVYOGM4UDRORm5hclZjTVRGOU4yQVVOVnRQenk2R1ZSY3pv?oc=5",
+"tags": [
+"Dollar",
+"Oil"
 ]
 },
 {
@@ -336,81 +411,6 @@
 "title": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
 "src": "Reuters",
 "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798607321,
-"title": "Morning briefing: The US treasury yields",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWFUbmtMRGgzVFRnOFQtc2pqUHFGSUludjFxVHRXVDF1LVFPM29hRnBvbEoyQWg3SE5zUU54YXZ5d0ZMNlBKN093Vjc4Yk9lMWJSUVNzLUd5dGZHd1dNbGpjVzlWZUZMbFNtWEJmeW5FbDE0VW1qR0QxS3JEUXlidXJ6Z0RTUVBBbndPOHpvWQ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798606935,
-"title": "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares",
-"src": "Kotak Neo",
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSEFvTUExNTJua3dFWG9ZemwzSDI1LWVhcjFGa0lhQXVaZW5XQXB4YnZHcEVLZElnUVVCQm12eFRlak5WbFl3LXFaUFpjc1AwSVFLX0V2dU5qT1R5SVJqTGM3SnVJRmxBd1ZJN1k2eml1N0Q5ZW1QcThJLVpLaUpQNWNiNWhzQ2JzT3psaFVtOXRBTTJ0NU03MWRqcDFaUGcyMHVYTkEwQnpNUkVsUnhfVjFuTWZrNnVsSEVHSjVpVnFzLU42WVU2cWdjbVhfcXhFb21tUXdHMlRqR25YRDhXUlhGQl85VXZGZTlIZ04zbXpDTU4tRnAtakxn?oc=5",
-"tags": [
-"Dollar",
-"Geopolitics"
-]
-},
-{
-"usd": true,
-"t": 1798605103,
-"title": "Gold rebounds from monthly low; faces headwinds from Fed bets and bullish USD",
-"src": "Mitrade",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2x6VGo4OVJSbGhQWEUxOU9hOEZxWllGODRWeUx3amQ1blQ5MU1FTVMySHRhM0QtQ3BSNzU1QU9FS2NKVnA1M3NQU0ZCV0pSZUlwWmhBaDJ6YXlxaWdiRmk4dWZESDlBN2ZjdFduRW9URkFWeTB6T0RtZmVoQms1b2FfNA?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798605103,
-"title": "Market News Today Australia: Gold Falls Below US$3,600, Oil Extends Losses and US Tech Stocks Slide Ahead of Fed Minutes",
-"src": "Mitrade",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1loMXREMWFyUVZtSy1jaFRzbmRTNUFIOERENjhqYlY1YkxHYTAwdWtPUDJ2ZGhKeTVUVDYtSmFZcUtqWE5pRUZGdlp5NFRtUFdINkZGcWhMVi1oUVMtT1J0d3lZc2ozLURNMmZ3cF9nLWwycF9RaUhRZDRCV0tlV0M2Z1FsT1dKNms2Y21fTmFDd0hYX2M4dl9EazVLMkhtR19CS1dxcUl6UlFvU3c0eFFR?oc=5",
-"tags": [
-"Fed",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798604760,
-"title": "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise",
-"src": "FXEmpire",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFp4Mmg3dm9YaFpoMXJRNDYzQmNZZzllUDB2RVZRaXJOOXJLMHA1SmVVbGxJd1ZSNWowRjl6MDhtaXpzVmhVVElxT2gzVjkzbU1vY21vZmRKZkNRaWZKWkJNLXJERlUxZFJmSFR2QXZTdHoxcmxES0E1cUtzSTJjQ1hnTndJS3FSeGYzMFduQUNJdXFpZXVKQXRXWW1OTklGMVdlRERnRHNqaG94Tk9pVERNT0NnRW8?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798604318,
-"title": "MCX gold prices near Rs 1.23 lakh, silver falls Rs 900/kg as investors await US Fed minutes today. Key lev",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPX3ktWVhCOE1QTmNZbjJrcnVZZjh5aS1CZHBJRXdRSi1reWpadmhVTWdRYkFqOFVQYXNMajA3NENmcDdFOHZVYXp0SXJXU0NMMXd0UWZ3dVR4OTItN2ZzNEZ2eDFZeWc4YURNRW9zaUU0N3h4Nml0VGZfc3VySVBlVGo3aUd1NlNGZUlWT2VNbUhUWTN6VFM4S1dQYkNKMUJGMG9QT3QtWUZVbDNpeHJWWkhhVDllUDZaZGhjcXAxSFhvTDd5dDZSWE5tMnRNRmZkOFNXOFJTLXRYM3RIaDZpMzFEVmZwTVZ6TUZBN2F4bktXcGFtVDJydEE2N1VLTFNtUV9RWGx1R2dhLWRiQjVjbF9FeWlSTU9VN3fSAZ8CQVVfeXFMTlZXemJiMEY1cGxEYVJ5LThRaWk5TzhsZWUwTVoteFZadjVtR09QODBBc0NUb185NlpJd3gwMTBMdE84dEMySHZqajU5YmdvN3lpYnd0SC1DUFZEaEtsc3pHWjQxTnNvSUV2Sk9HNExaM2FHblZsU0wyVlM4ckpsX01iUDB6eEc5TW9SYU5XdVFNNGw4WTVydndjUlNQOG5sb0lhVS1kUndfWmlRb2xGc0Q1ZjBVRlhIR05GN19oclJlT3lQeVh0aGN5UHlmbFgwV2pLdDNySXVvc2o5SzJtbHJhVFozZDRHUnFoNTVjZnl5aVRwNUl6d25Ja21NUHZWelB0MUItNWlwblZpRFY5X3hHTExqeTM5TUZmek9JamM?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798603499,
-"title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmk4bktGNjZ2SmF1WE5tQ2dJczRGUWxBd1o1eEhXUk9Dd21kRlA0LUtLVmtzcUVlOEVGODVuUXhnMWtXam1CS256dFhsY2hYZ01xM2ZZMWJJNXJjaElFcV9GNWNoRjlkV1RKUnFuMnJDLUJwMy1qT3duVlVRb1RWcGlWZG9DMmp2Mnk2QkRuSDB0aTZZbW45TnVURXA?oc=5",
 "tags": [
 "Fed",
 "Dollar"
