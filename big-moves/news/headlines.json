@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-31T08:46:42+00:00",
+"updated": "2026-12-31T09:41:03+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798709166,
+"title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+"src": "cfo.economictimes.indiatimes.com",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYy1sbEtvWkw5YUdGT2l0bkVOZmpLWTZTenNGVTBFZnFaYlQxSVY5R1d4UDg1dkh5WGowMDlqdGtsX1VoMVdXVm9IcjQ4blY2TDdUT193SjZsb0ZBM2d2eVBWdWxoY3NTRVBnbTRaX2IwRE5LVm1ZdE1ucU52cVZSSzc4cHdnYzQ5U2toN1ZMRlhVMjlxTllTaW9kOFpJbFo5MEt1VnA0cS1nTlNnTUl6VkFuN3pCcWkxeTE2WFJfZjHSAb8BQVVfeXFMTnZuMENIU3R4YlpfYUdqcE9kbFRPZi1hVlNCcGYzRjBmUzFsM2pkM2JhdTNCV3JnRHJncGZzenlZeDBGeUxfUVdYMTVIalA4QTFpQXYtVHdLTjROdHlXY1p3aTFSbUF1RS1LTXlIMmdEOXVJVUEzQzUwOHd0Mk1tRVlEb1M5TjZ5ekFxdC1xSnktVzFSVmIxYnlmWEVfcExXN2VpWkNSOFB3Qnhaa2pVRTJJeTB4RVQzRU05WVBNcEk?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": false,
 "t": 1798705407,
@@ -19,6 +29,17 @@
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWlhWHhqREppU3NDNVBsNE1qaGU3MWtCd3lXTjUtWjRYcTd3OXJOeVFlWGIwSGFZd1g4WWFRU0NSaVlVQlhHc0RPWElEeFdXbEtpQmExSnJ1ZTdCQ3dFMDVZU1BiNDVtbXJhS1hZd21VazN0aTljLW4tSENua0RKdTVLZ2hBTXFLZ3BhOXpTVy1kcTJid3o1M3hqQjhDNVFUdzZqWk5WMk00bHd4LUVmZFBUMUY2WnJpanFoeHNXem5EeFg4YUHSAcwBQVVfeXFMUE0xb0NwSjc3RTNMd2pxbk0wOXJvVGhUU3J2MFFzbUFqTUszV0NpNkVEdGt5amhEbTk5eFE1QkpNUkZtWGVqQXVxRm1LNzNDa29JZDhjc21TNlY0ajlVNzloZ3RuUG9TejJSWnFnS1p2QV9hdW1nQ3pMTWx0N18xZHV6Z2dHWHZIaDQwVWFYRUJvVlk2SVVIeDFRLUNjSTdnLUxxRnJUcmpUUHdBcTFNY2RLUktYeHZWaXZOdlNFSkdOYXJqYm5obFdnM0JR?oc=5",
 "tags": [
 "Dollar",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798703697,
+"title": "Gold Could Stage a Recovery Ahead of a Halt in Fed Rate Rises as Markets Look for a Turning Point!",
+"src": "www.tmgm.com",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZnVRRFU1R1ZpWndfbFFhbjA1V0lIUXp2NFZ5aGJVcDZuanRuTXFhTVRScUdYMUgyejR1N2hWWnlrOHRDWVJtbmVYdjhSeXV3LXFGQWVZZXIxVHhtTWUtSjNoaVNiaTZyS0NuWDRVcWk3cEpMSTYzay1yVWxPQlFMYWNWUlU?oc=5",
+"tags": [
+"Fed",
 "Gold price"
 ]
 },
@@ -96,22 +117,11 @@
 {
 "usd": false,
 "t": 1798701803,
-"title": "Gold, silver price today: Why precious metals are rising? Check 24 carat gold rate in Delhi, Mumbai, Chennai, Kolkata",
+"title": "Gold, silver MCX rates today: Why precious metals are rising? 24 carat gold prices in Delhi, Mumbai, Chennai, Kolkata",
 "src": "Livemint",
 "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd2Z3LUI0ZlBmbXg2VTQ2X1pDTnJUempCd0J3SXg4OENXa0ZqMWc5Y29DOGdpcU9UUDEzZlhkQjE1bnp4M1VMS05HaHI2b0h2bkw0NENSVmFiTHRsNzBKZW5JVkN2ZUx1Nk1VNUpSaU1ieVI1WTN4X3lOdThMODFzTEt1WHBsdFhjRGFSd0dmQTRiUXZsZzBYdTJsYndPYmt6SGFUenZfRzBMdXJoR3RueXJXbExmSHVKZ0xDdUJHSXBrT0NoQVBoZHl3N0RlelJ1WFJLZXZxVjl2Wmxkck5reng0bEdSZUR3dE9DeXIzR1M5NGV6end1N0VsV2xGLWlGWi13d1F30gGLAkFVX3lxTE56TmhQdGNkRXVKY3JzQnpHU0N1cXlWamxCbTJadzJlODQ4UzRGREZiSmxBUG1VRW9SMWYteTRsWEotU0locXJybEdPa0pmRF9VOFZKZU1kVUtLSDkyZDNOUTE3RmNVaU8zSVhHbEZmRFRXeXl1eFQwYjVFcnN1Z0p3aW92X1FuanduMnM0bGpyWVRoeU4yeGFIWDhjM1NtMVBiUklFdHlBRGlqcjBKYkZXOUxMU25JblFOYTJ4STNRajZYelduSUpQOVYza24zMUJKR0Zfb1V5Q2E0TE5oaFlURHBuNVZibUNhY1ZxSlVHZnRWM2NBVVZTT3V5WnNCcWxJYW9LMmtUMTVOWQ?oc=5",
 "tags": [
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798701180,
-"title": "US Treasury yields jump after Fed signals rate hikes",
-"src": "Breakingthenews.net",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcmZvTlNFc1dRZzY3ZVp5bjdTaU0yNGN0UXRWYlhsY2tlZ0I3eFhOWDVOZ3pqNnpwOElJUjR0NVlGeGNoTjBNcDZJVjdxdTdfdVVDX2hGMjlNLWhFckxNdXRtaHpMMXRaNXBacDduRVh6LVM1VWFfVVRWNlRJbXJOLU5YenFxY0Z6WDFjQ1FtNDVwVDJ4RXpmcDJ2QlhrQQ?oc=5",
-"tags": [
-"Fed",
-"Dollar"
 ]
 },
 {
@@ -136,21 +146,24 @@
 },
 {
 "usd": true,
-"t": 1798700012,
-"title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
-"src": "cfo.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONlAtdkNKTGs5WmhiVFNJMWtXN2Q1VW9VQ2trTzFodVVVMGxNRHdTdm9KaWNFY0g4WTRMT0lseFFzVkZlUkRGQTZKWHlNaFhTSVBjenRFaVBPLTdPeDJzUGVxUzZYd29HdnB5UUZzc2NHY2Vlc2V4RGRnSncxb080d3dxbWI1LVIxTVBycjFEWnU3MkkycWpDX3V4dk85QWY5T1JuOVdGaUNrd2Z1eEotWkhkWUh4RFdReG9HUkwwSGVhaDdSYUxnLVEzeUtNM2poZEQtTmRUNXlyeEdMQnJNZ3E5ZWJEa2Njd3dlTjQ2YnN6cVRzN0lZTnRmZWlESEVKcWfSAb8BQVVfeXFMTnZuMENIU3R4YlpfYUdqcE9kbFRPZi1hVlNCcGYzRjBmUzFsM2pkM2JhdTNCV3JnRHJncGZzenlZeDBGeUxfUVdYMTVIalA4QTFpQXYtVHdLTjROdHlXY1p3aTFSbUF1RS1LTXlIMmdEOXVJVUEzQzUwOHd0Mk1tRVlEb1M5TjZ5ekFxdC1xSnktVzFSVmIxYnlmWEVfcExXN2VpWkNSOFB3Qnhaa2pVRTJJeTB4RVQzRU05WVBNcEk?oc=5",
+"t": 1798698850,
+"title": "Gold heading for steepest annual drop since 2013 amid Fed tightening",
+"src": "Investment Guru India",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeTRseVdTSncxSmtBOEN2bmZVVGVMcW83ZE83SlV2V0R2bk5CbXdiOEhLS3M4eHpxVUlhNFZzQkJ0MGJ0Nno3bmZubmlLbGJfbFYyQ21yVFVwajBjT3lodzFZR3hXSFlKN1RWTW1ZN20wZTVDZTZuSWttb3VJQjBzTTFLWFJoeHlibDRsa0dyUWdYaXlFczZ6a0tlWmJudFA3dFhzajBFbGVobVFERXJsQzZwSHdWbDFlNFFvQlZ3?oc=5",
 "tags": [
-"Dollar"
+"Fed",
+"Gold price"
 ]
 },
 {
-"usd": false,
-"t": 1798699938,
-"title": "India bonds buckle on last day of worst year in four",
-"src": "bfsi.economictimes.indiatimes.com",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYUJZbVFxR2N2RnFFZHJQcHFxNnB5VGZacFJYTG1wd0dTWVE5Sl9VX3lOSVZCMTk0anNJckV0US1nc181aHZ2YWpkVjRlYWxxcXJRR0JzaENiYjdydjd4bEdPRDd6aFh1QWdnWENTRGRwdmhIR21EOFFTaDZfVXkwNmt3R29ZcXR1ZTdIU3FSRHpBQ1BZczlJWDFRTEJGQ3NqZlZTYWtyVmtleTNvc09La29YWdIBuAFBVV95cUxPMk13R1pvZVd3RVVLOHAzd185S1VwaEN5WGtkbldZQ1N5WXllMEhiSlV4YmdybDJyZVNGUy0xbzNhR0hxSTJJU1ZDbU1YcFl0VnR6TVVNT1MwV2M5bi1oSFJNQTdJTnlua3NWbmpQYVlXRmRfVVlHa3NTc2M0dDEtaTVkMXk5YTdCUVdaQ1h3MWhvaU5pNlVYcFFPUDFwcm4xaklhb0RBZy16aFNKSzdoODhaaml1V1lK?oc=5",
-"tags": []
+"usd": true,
+"t": 1798698291,
+"title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+"src": "Mining.com",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+"tags": [
+"Trade"
+]
 },
 {
 "usd": true,
@@ -208,17 +221,6 @@
 },
 {
 "usd": true,
-"t": 1798695300,
-"title": "World Gold Council Sees Gold Stuck in $3,500-$4,000 Band in 2027 as Yields Weigh",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NDdqazRINE4zaHFOaXVGbWtjanhfZDgyWk1MNzdINEt4Z3lOcHlTejJXaU9YLUt1U0cxUDFZLTRJVjc3VHBqdGdKbUFIcnNFbzNGZ2ZwOG1hbjh5cU41MEZQaHY5RUd0VlpFU1JMNzRXWFlBUUE?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
 "t": 1798695115,
 "title": "Gold set for worst year since 2013 as war and rate hikes bite",
 "src": "The Malaysian Reserve",
@@ -250,13 +252,13 @@
 ]
 },
 {
-"usd": true,
-"t": 1798692583,
-"title": "Morning briefing: The US treasury and the German yields",
-"src": "FXStreet",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamZSdjBJYVVsNURGR0lzbnR2ODhPTkdqNjlhWVl3VFp5Sl9GR004R0wzbEFQV2lYV1ppVG1FUzZqbjlGMlE3TmI3OGNsNmVwYlpFbmd1OElOT1RsZTBvLUtNYWlCYlpURGVPWlFzMmxqSlFCQVU3NFpfVzlSVC13bkl4UXU1YTRqeFRvbDlIRlJVeVNBVVo3T01nNHhzdUhiYnp3?oc=5",
+"usd": false,
+"t": 1798692132,
+"title": "World gold prices recover before the New Year",
+"src": "Laodong.vn",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakx4YkRZdnhaSWo2cGVTdDZWZzZZemVKOTJnSFM3MUhFVmhmTlJ5ZXBRazhUa3VRY05TcGtpUklRcGZjalV5b1F1R2VBLU5Eb0NocUZubUZNVkNkYk55UDZUak9vUEE0cWFLbUtGQkNfRUdWTlBPZE1vMWJZQXRZMFRiU2daVWJadHRTaEJrT25mM3BQeDhqeTl4elA?oc=5",
 "tags": [
-"Dollar"
+"Gold price"
 ]
 },
 {
@@ -272,47 +274,6 @@
 },
 {
 "usd": true,
-"t": 1798690969,
-"title": "3 Stocks That Could Benefit From Higher Treasury Yields",
-"src": "Simply Wall St",
-"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX2xMQmZ2NE9ZWnp3Q3owM21fMVlWaUNSN1lQRXJKb0REQTZiQVJmUXRDUFhzVWhmN0FsQUV0aE1RSkVTLWhIRUZjUXJubTlVYVZMWmVqOWxOZHlyVFphalFGUDc2bWo1QTFrQkZBcHdUN1lBOUhta2l2XzBXNzFRNl81eXBjRE1adXVtMFM0akFxejBUbjRIVWp4T2NpYUQ5dFhPUUVQYjcxZXY1NVh2UW5ZaUFVNFFnR21YUzY0Y0hfYnpnNURoMFRYdS0zX3RZVGVNUkUyLXIxZ9IB3wFBVV95cUxNbFE2U2NjQndzWnVVQVBkRzdMdGpYMUZkMTN2dWRJS0ExeU85ekN0eFNwNGl1YzVqZnBHZ1ZwVjlJZUoxN2hSelhtSFFxeXR6VFNJVWhfbDFZWnJKdkhvaE1BMWRiMzQ5TTZSaXdGc05VM3BYemh6SnNjd2ZGX1dqM2ZlcHhyOGh4cnp0YUJFeEtGeS1PR045NDlzSnRtdFdTaWdZOVNfOERXd2ttYVB6S2UwLWhwS010dnJNVXB3aGgyQ0lMZ05wRzZNVHJwX3ZzdkZJeWFyRmFjMlItNkJV?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798690920,
-"title": "3 Dividend Stocks That Could Look Better Than Bonds If Treasury Yields Stay High",
-"src": "Yahoo Finance",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzVUWTA5U0RJWWs5M0dtTkdPODB3UG5QaElmWWVseTMzTE9ocDlKVVpYQ3J4RFYwNDl2MUhQUEx1bXZkUFpWYnV0WWh0WjNqSWh1Q1FrdmdQT1M2LVhkdHRoX1hKbUZNRWFZeXIxOGpQZmRlTGNadUFvRklIRnlMcldnVFd3WDdzYVN6ZXZwTWFiWUxPdEJ1dA?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798690428,
-"title": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge",
-"src": "The New Indian Express",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0p5Z3RHTElHbVluWW90eGRtd3VaOHhIMjhPcEhGcEI2TU5xUmFSLWplSzY4S0pZeFc1WEM5Mzh2aXFPNHI2QnBwMkl6YVhBTUc5cnlPWEhqbTdXU2E5YTFPNS0xd3FZNjQ4bmdkS19tQmpqY0NHc1FrZFhZZ3FEM18wbHgzdjM5a2xsTUlNeklvWlFuZGd3WFBPZ3p3MTZNQ3F0LWRwQ19VWmxZZDg3YnE4cWIyQU91QVFibGxB0gHLAUFVX3lxTFBDZUZrUHhyYzdoMmVKRktOWnVxSF8zcm5IaXlGMjF6eko1TFhTcTA4NVFsaFlRVzZHdlFUT3hHc0w1bFVHZGxnQ3V3ajlzczJDVHJCWE5oeE1NdzBDZlVDdnlEeV83SlphR3BHOVoyUUw4bzNkQi1pdF9lblpQaUZ1UTNSYnF1WHhQanUzQ001TmU3bEQ5VlNFR1h0LTkzdFQ3Z3pEWHVhdHpnSWJXd1pCVDVLVVNDY0lnZmtHODROQmJvaG1BZWZkejlR?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798690365,
-"title": "Rupee Falls 14 Paise to 93.85 Against US Dollar",
-"src": "Rediff MoneyWiz",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlhkTkpjcHAzWlBxSEdkLUxRZXZQRndreXpiSHloNlBMZmxhMEgteHpfa0p5Q0lTQVFGelREUXgzVWlfLTVOb2gtRUxJTnRhbDVsUWZsTy11QUJqdHZnYjV2TTA0cThrVEhtTDJfVUJFRUFnUkVDZGZfdk10eDhQVXNSSVlLYVdRSFZTSWlBbXJwSEZiQWVjbE8wTklwSEdr0gGmAUFVX3lxTE5ySVFoa3ZUR3ZIZHl0QnJHeUdoeGtSSXJmcXJuY0VpYzlzU3htQ3M1UnJFLUR6dXJIdDRFQW5mSzgwS0dYa2Z2TUoyNEZBVUN3Z0ZNMGowM01KMnR4TU1TWFhKeFExMkJ5RWNsWV9lYjdZZWVid2w4ZUtSNEk4NUxpcTdsM2tyMFp2Vmc0bFNhbGVQekFMOElkU09GMm9kVERhUnYxX0E?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798689457,
 "title": "Gold heads for worst year since 2013 as rate hikes dim its shine",
 "src": "NST Online",
@@ -324,23 +285,13 @@
 },
 {
 "usd": true,
-"t": 1798688034,
-"title": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool",
-"src": "Latin Times",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbHRiMDVEYThUR0FjT2t3NzVKMHFjdnhrR0JkOENjNDRHV1ZDLWtLSnpvMnc4d3doM09sQ2JGaVlYdzB4czR2aDZRRTl3Um1tR1daUGprWG5ZX1FOcnhib2hxRFFvemVfVWdoWUJXYU0xM3hZSGFaREphYw?oc=5",
+"t": 1798687233,
+"title": "Market News Today Australia: Gold Nears US$3,500, US Dollar Hits 107 and Oil Falls for a Fifth Day",
+"src": "Mitrade",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xnX3VaMDlLTHJ4UFVDS1luLVNzRGYzWVBtV3dORmloV2Judl96YzV1X1hNbDd6ZlplVVJhVkN0QVlmTVJSUFdGOWM0X2dKRTNsbTNXWWVzaXZManVKYlJYU2dNTE85ckRfR1hxSnQxMFhxTjVWdDNySW5TTXpZMmJjeGlKX3RuMkZaRkZ3ZFNpdjhvb0pEZFcySDE4em1TTGJmV1VvbUtwMHZ3dUZjaDBvbw?oc=5",
 "tags": [
-"Fed",
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798686573,
-"title": "Treasury Rates Today: December 30, 2026",
-"src": "Forbes",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-"tags": [
-"Dollar"
+"Dollar",
+"Oil"
 ]
 },
 {
@@ -377,16 +328,6 @@
 },
 {
 "usd": true,
-"t": 1798685937,
-"title": "Status of the US Dollar as Global Reserve Currency: USD Share Drops to Lowest in Decades",
-"src": "Wolf Street",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHFQR2RUVkwzN2wzVVY5YTR6cXNmT1VWRmhubFhxQklUZTU5WGtDazFyMWtuaWM1OWFHNWl6MV9SWG5iUVpHdTl3SXlOanZoN0RuT3c2QWR5SDhRQmRNWDQyWTFyVmZUR1pHc1R3MmdlQllaSHg3SWFrRERoVXMzUFhlanRobGY5LUJJZGRPWHM1WVc4enNNeXJ5VW9mdnJ2V3liTndWeUh3QmVLNkxIaFY4dFNUTGhJT290dkxNTQ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798685760,
 "title": "Fed Minutes Signal Further Rate Hikes in 2027; Hong Kong Gold Stocks Under Pressure in Early Trading, Tongguan Gold Falls More Than 3% at One Point",
 "src": "BigGo Finance",
@@ -401,7 +342,7 @@
 "t": 1798685652,
 "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
 "src": "Business Recorder",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFBxN0p1WFNybWxNSUhlYjlvTzBtRTdWNGNueTZ0ay1fc183M2EtYkRTYjUyYzBKZW1oWkNpeFdfU0V1MTR0TFlBWTZhX3BCaEdCUFhYZURVcjM1MDJsUG1WQm1HRjVLSE1LOVpTQnIzOVY0S3FCbWtuTFNNYzdHRXFKTlhqdEUtc2V1WmJ6Q3hXOFZqT3R2YUhQWGpLVjFyaHdOc3gwTTJ1NUR20gFWQVVfeXFMUFRLN0dwOUFWVEg0Ymh1Yks2RjJoSURxT2ZhNjVnS0o1WTdzUDBBRms2Qi1OXzgweFlIamEzNHlaYmcyQUE0VUtsUXZVc3RCYkIxNmZrT1E?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yNGpBUHlOWEFIV3lqc0M5VUNPVzNaUjlta1RPZmRoWTdWdXVBT1hlUzR1UDV5dkdSSC1jdTFWWHJUeDRFcDRLZ1l0VmEteFZo0gFWQVVfeXFMUFRLN0dwOUFWVEg0Ymh1Yks2RjJoSURxT2ZhNjVnS0o1WTdzUDBBRms2Qi1OXzgweFlIamEzNHlaYmcyQUE0VUtsUXZVc3RCYkIxNmZrT1E?oc=5",
 "tags": [
 "Fed",
 "Gold price"
@@ -416,6 +357,71 @@
 "tags": [
 "Dollar",
 "Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798683499,
+"title": "Fed minutes point to more rate hikes in 2027 as US inflation stays elevated",
+"src": "dukagjini.com",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHEteTBSelFjcHlEd1l3dVdCa1BpQXhoSTVXTVpkZDkxVUF6bDAwWERFamczOWRwRUM0eVZtOTFFTDZVSmZYVVlKSm9XdUluYUxTWG5kUTYzdzNNTzhORmtCREZiWkNmamMwN0FTZ1ZnNmkyaC1uc25aZW1ubUVJM2ZBTVZYNVc3SWlSVlNuTkpEQkhI?oc=5",
+"tags": [
+"Fed",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798683395,
+"title": "Gold price falls again as the Fed signals more rate hikes",
+"src": "Kitco",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798683074,
+"title": "Commodity Corner: Oil rises over 2% on Middle East tensions; gold subdued on hawkish Fed outlook",
+"src": "Moneycontrol.com",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVnctMTRHcDlaYU9abkZMcXloRW5XUUJPQ2d3WWVJTXFHUkRmZHVTMFRzdGZsVi1aSno0UEdSMldhTGJ6QWhXYVJNbHpJRDc2UXRhWTJkcXEtOXBmdFBKdHhIQUo1VEFHYkdhT21nYWVGTFg0VXhJQWdCQ2FDcVlGcjhvTmNSRlpNWUo0NmNHVkRSQVpWWnhkcFEtV2pVRTNobGVNNGVsalJXLW10Nk1CbERRQUktOXVwSXR4cWJ2b0lIOGZJYVBTNnc4VkstSFhsaGIwTUc4ckVOeXVpYjdWdnZjZjFnWlgtYmdQSTVEUGxwTzZY0gH6AUFVX3lxTFBweU52c3phd3kwNDFDR05kdEJNYUt0ZFJ1dERpOVJBc243SmVmd01rQTA4TXhEVDk1QVFTM1dmYVdadThBbzhZYU5MeU9TQVBJWVdzZGVRNlB5Y0JKRmNUZk54QnNGdzVwaWd3UG90TDFwclVZN2hWd1lrTWZUZG0tUkk1UGJRa3kwajZlZmFzdXZhcEhjSTFiSG1zRjdsZUtpZGpGXzVEWjhJTER2ZkRzbkN6b2NhTnVNX3FpbXNJejJPQnlmUV9PZ0NNQ0RIUkFlTVRKN3Z6TElZUWhYZFVIRGQ0dVI0SE9UYTk1WG53M0hWemwyVC1nc1E?oc=5",
+"tags": [
+"Fed",
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798682550,
+"title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQejQ5dlpMT1FMbTVERzNFaHBUZGtWUk5HUHZrMGlJYkNtVHFsdHhJYUVQNUhRTVVNVjdLT3RRODVyWUVKZ3hZX3oyOVlQcDBaeUFKclBQQ2ExY0ZoY0NhSVhTMVlGZTZ4bmFKcmc4SmJ1VVBQTm9Zd09Vak8zZFFBZUdhbjRxMkJzNFN4NjEtSDh3WW9aM0JhTDQ1MVUxTFg0R1lfd3FWekVwanAtN21YdDhzVEVPUktfRkNVeG1Yckt5c081MTcyX2Vrek5mS3N1T1dPVFQ5bXZ3NmdyR040bkFTYkjSAeoBQVVfeXFMTkptSnJlanBTQS0tQ19VLXRGUDNKNVEzZVQ2SDBuYVhOTjRJN0FPRTVDeGJILTExWnJPbHZ2ODExZzJ0eGVmTEVsZFZMbHlQdVZUQzlOa1NFay1RZVhsYUpBREZCUVZLUTZxSkRHX2VwbERzRGxfVWdiUl9JenJLUHNxbkxPMFdIYU1Hb3hMd05lNEVxZENaVldORXZTeS1UN0ZQQ0M1OHBnZkp4aHV5eml5S1hNdlFLeHdIOXF4R2ZDa0pwdUdfR210OVhpYXFoMFNEWjlHUG5UM0V2ODdVczZqMHlQb1VRM1Nn?oc=5",
+"tags": [
+"Trade"
+]
+},
+{
+"usd": true,
+"t": 1798681107,
+"title": "The Federal Reserve hints at rate hikes in 2027; the U.S. dollar hits a 22-month high, while gold falls to a five-week low.",
+"src": "Moomoo",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVU5lX1JwTVNYc05zdTUyd0haWmtWZ3FaVWlOZXFfXy1VZFNpUmd4dXBERHRPWHVrZ1dSVDgxa0dndnUyLU9CZ1BwcE84UHgxNEdzMFNVa284ekJrUHFONzN0dWFJamtIcm1WTzJpbVdobHU2SHc5RDRSaXFwblNJaE9KOFVUUGx1OUtrSl95eWN3d2xER3phWlE0Yw?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798680099,
+"title": "Stock Market Today: Gift Nifty, US Fed Minutes To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 31",
+"src": "NDTV Profit",
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS05fYjZTNEdLSlM4eDV3QmVOdGN1UGdmUGxZVVlvdXc4MWZlOEZYNXkyVVRTblBsUHIwakE3Z3IxbjROc2JKNndIWFJhR3BtQUpJc2JDWEpWT3R0LTNUWUVnSUl1SkRRa3FvbzBSVWZKQkRWX3dpeVUyVjZtSlUzUE45bkRjR0V2R185SEpod3VJc3pOZFp6NktPVC1HZzAtdTNWNy1hX2xTbjE0MjVQOFJaaW11Snh3b1dBYTJpdkUzNEkxMzltUlZsWHdjbjE3WDVkMU95R2JBeU4yRUVSNHdIWDE2dDg0ZUJOUUpZdVI1UHNXOUlDadIBgAJBVV95cUxNNFJEd24xR0RyRkNRYlYzQXZkeVZyem5YZ1FlQlF5YURhajd2TW9SbVl4YWFkWmIyT3lqRWVNLU9lYllSYmN5RThCTVFKdHVEajc2d2cxMkFjaG54X0ZEanZZOUJvb1dHcEpkT1hMV1k2bWt6N3Iwd2owa3FUb1lXT3pTTmttZl9yQzVZeDk1UlQwaV8xcVpXLUFsanlvQUFGcGREVmU2UVBzV1hCa1pqa3JtM0hpcUF6djlUSGhOZjlNeGxuSXowbjY3VVNicUN0Q01UNHFLM0FsdlRaNkVZSE4tTlhqQ2JLbkZaSVRQM0dKTWxCdHFqZHEwUmJROWU0?oc=5",
+"tags": [
+"Fed",
+"Gold price"
 ]
 }
 ]
