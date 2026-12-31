@@ -1,6 +1,48 @@
 {
-"updated": "2026-12-31T04:43:14+00:00",
+"updated": "2026-12-31T05:42:15+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798695300,
+"title": "World Gold Council Sees Gold Stuck in $3,500-$4,000 Band in 2027 as Yields Weigh",
+"src": "BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NDdqazRINE4zaHFOaXVGbWtjanhfZDgyWk1MNzdINEt4Z3lOcHlTejJXaU9YLUt1U0cxUDFZLTRJVjc3VHBqdGdKbUFIcnNFbzNGZ2ZwOG1hbjh5cU41MEZQaHY5RUd0VlpFU1JMNzRXWFlBUUE?oc=5",
+"tags": [
+"Dollar",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798692583,
+"title": "Morning briefing: The US treasury and the German yields",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamZSdjBJYVVsNURGR0lzbnR2ODhPTkdqNjlhWVl3VFp5Sl9GR004R0wzbEFQV2lYV1ppVG1FUzZqbjlGMlE3TmI3OGNsNmVwYlpFbmd1OElOT1RsZTBvLUtNYWlCYlpURGVPWlFzMmxqSlFCQVU3NFpfVzlSVC13bkl4UXU1YTRqeFRvbDlIRlJVeVNBVVo3T01nNHhzdUhiYnp3?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798692132,
+"title": "World gold prices recover before the New Year",
+"src": "Laodong.vn",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakx4YkRZdnhaSWo2cGVTdDZWZzZZemVKOTJnSFM3MUhFVmhmTlJ5ZXBRazhUa3VRY05TcGtpUklRcGZjalV5b1F1R2VBLU5Eb0NocUZubUZNVkNkYk55UDZUak9vUEE0cWFLbUtGQkNfRUdWTlBPZE1vMWJZQXRZMFRiU2daVWJadHRTaEJrT25mM3BQeDhqeTl4elA?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798692067,
+"title": "Gold Price Outlook Weakens as Fed Minutes Point to More Rate Hikes",
+"src": "CEOWORLD magazine",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVZmRTR4MU5sQ2FnU3RDSzJKOGs4WFlXd1pwMlFvVF95U2lzOVlydUFmVnI5ZHN2RnVoOWd6S2JLRWpHcE9IUTBQWFRhR0hvSnliQl9TWE1VYVNYNUxBa1dIY2JvN0g5YU1lQlRMMlVaWEpmTEhmRDlxckdOeDJfeTMzblBicHhwcGhKc2t4ZWNSdzZCWnllRXFHOUtyT2Ro?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
 {
 "usd": false,
 "t": 1798691334,
@@ -18,6 +60,16 @@
 "tags": [
 "Fed",
 "Geopolitics"
+]
+},
+{
+"usd": false,
+"t": 1798691109,
+"title": "MCX gold prices rise Rs 1,600/10g; silver soars Rs 4,500/kg in last session of 2026. What’s behind this?",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMTZwU05JaHFLZGtGM1dFX2xWSFpaSzkxV19ORWsyTXhNUk5BeG5qMDdyUExtWm82ZXhCOE9NZWVHWjBRUUVCYV9HRldsNzc1SEp6Vy1aRGVITXBtbjhqZzdPdkJHeGRpaE51WUpMWk1TWG9qMEJQaWFPS1hCVzJ1M0ZScUhSS2t4S0pHYS02cVJJSjNhT0t0dFVwRUpiWVJRUThIekJlenJ1UU9ERFg3dlhYVFZZWGRNdHZCZkMtaDlQYU0ybC1wZ1FwTExCb3dLcEo5RDBkOXR6V2ZCRTlSRDE2cy1XU05uZGFtWkozdzdDZmNNQ1dBMlBlYS1rdmtZdUtCeHdZRUHSAY4CQVVfeXFMT2tMcDBJNUVya3Ytd2VHd2tsUnRpQmUtMnVsVmZLc3YtVUtpdWJmNHlRYVI1VkpfU0kyWkxLbFE5TVBLMGxtUXZCa2FySS1ReVEwX0pqd3ZCblNuTWJpNzVPUzdBUUpqOVJoSWE1VGdIcFZLUGMzZ3Z4OUJzdkc1c1AtRkdQTkc0NUFWM2x4MWI3RE9rZE5JLXByQ2VCMjl5aU9ZMTVIdmxydlBwQVNmcnJUMnFUQ2oxMHNtTHhsYmVnMzlIczFXblhMZkNOeEJ3aFBoZ0c3SDdRdTJBTVItdnBkZVRqWE5qN0ltZTlXOGVsZGJSR0tXT0x6anI0b0I5SVVrQmNlQTlSUWJhQVRR?oc=5",
+"tags": [
+"Gold price"
 ]
 },
 {
@@ -200,27 +252,6 @@
 },
 {
 "usd": false,
-"t": 1798684875,
-"title": "Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council",
-"src": "ET Retail",
-"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdFE5OEt4MjMtRFRIV3VSOFVGNEFrSzVrN19adWpsR3lVU084blZNQ1dHVVdkSGs3WFcwenFiX3FkZGZLNG15Zm1EcXhtLTFnRWNBM2s0VVNLWXB0WEZULWcxMGwwNi1id1gyajN1Y21KSFVYTzduT1YwUENQdFdUbThBbUg4RVBUN1BJbk9BbXg4MmJBdFVmUzZsSXVXRXR0SWh2SThqNlBYYl92QzRub1VuVnVXNTZVcG1yZnF3cjBYOUE1VXhadXBtYW1RZUxrOEEwVllzdUJ3LUFDQ19kQjItV05kSjZlRlBscXR6RXZHXzRWLXY4UUJqZU1JdDRldHBr0gGDAkFVX3lxTE50UTk4S3gyMy1EVEhXdVI4VUY0QWtLNWs3X1p1amxHeVVTTzhuVk1DV0dVV2RIazdYVzB6cWJfcWRkZks0bXlmbURxeG0tMWdFY0EzazRVU0tZcHRYRlQtZzEwbDA2LWJ3WDJqM3VjbUpIVVhPN25PVjBQQ1B0V1RtOEFtSDhFUFQ3UEluT0FteDgyYkF0VWZTNmxJdVdFdHRJaHZJOGo2UFhiX3ZDNG5vVW5WdVc1NlVwbXJmcXdyMFg5QTVVeFp1cG1hbVFlTGs4QTBWWXN1QnctQUNDX2RCMi1XTmRKNmVGUGxxdHpFdkdfNFYtdjhRQmplTUl0NGV0cGs?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798684650,
-"title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop By Investing.com",
-"src": "Investing.com South Africa",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1F0Z3U5Y0hYZmM0UG5TenhPUXZ1bWNDUTZjNnRFT1ppdDllM01RLVNEU2dQTGM3Qzd4dkhXRHc0aVk4b2JjS2QzRFE3YjFZOUZrU3U5U294ZHJFU2JrOGJCUFN0V1lWUWJiYWMxc0g1RkI0ZWNPX2ZtMU9hUm55Q3pHTWFxYm5qamZhSjUtT3psMnlEeTB4SHZueHVLeGh2aTg1dlhLckRDeXdSZDRIeXpudEtyeGVoUnVFekFwa1kxTEdheXgySkd3?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": false,
 "t": 1798684124,
 "title": "Gold prices today, December 31st, have fallen sharply, with market-influenced factors and the possibility of finding a new bottom still present.",
 "src": "Vietnam.vn",
@@ -265,6 +296,17 @@
 "title": "Gold price falls again as the Fed signals more rate hikes",
 "src": "Kitco",
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798683150,
+"title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
+"src": "Investing.com India",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZjhBeVZ0eDE0NUQ2M3VPT1R6Mk1FMjNzQm9ZdE9ZdkRtdGJnYnlJZDQxS0h3bllMOUFacnVVNVYxaG00bmw0MzI0ekV0UkZ3eUVxUDlWZU1WT3dNLVB1OTYyMlVpUHlHWGZ1OXd1aG5KN0U4Y01CY1VieEs0cFhEdjBCS21CM0dPUUU1YzhlQmVkSDg4YWUxN2tRZlE5emN0SVMyWXBSblNuekhvdnNZWHZ4SElsdnVZSzNKM3Y5YUZMeEp5Rk15ZlJn?oc=5",
 "tags": [
 "Fed",
 "Gold price"
@@ -365,39 +407,6 @@
 ]
 },
 {
-"usd": true,
-"t": 1798678900,
-"title": "Gold prices plunged to a five-week low, pressured by a stronger US dollar.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYWd3UFR5RW85UFBaMTFjM3V0VXdWZ2t2NkIxZXJVS3hqZzU5VlpWSFdYUjl5SnNVaUR2WHlrdlAtM2JDaWhCcHpvS0FfSG16Y0IzUmhYbExmSHZ1cHRuM0dpTUFJbUZaUmk1M3k3ZTdzejI0U1QzTzVvMVlHV2Y0akd2U0NPUWF3a0VISXVMU1VVOGpmajk4cHYwM2p3Zw?oc=5",
-"tags": [
-"Dollar",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798678847,
-"title": "Gold prices fall to near a 5-week low as Wall Street comes under pressure following Fed minutes release.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV0JqQldLTUtoUEhhOHJGbnEwLVNONmcyWHZlSjRsUkEtN0lmelZMbVljS0Y3NHd4cF9mWFFkNGpJQWU1YWJpcWp5WTR2MFdIUlVpWGhpZnlQSm5TanZhbUdTeGlqQ2pvVkNueS1WSklzcTZ0bFFOVEx4MjNyWTVTLVNadlU1VUpVVTBzTHRlWHdwZDdxUXk4dzV4Nm8?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798678200,
-"title": "Gold Falls To More Than One-Month Low Below $3,550 On Hawkish Fed Minutes - TalkMarkets",
-"src": "Howl.Link",
-"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fNFl5NkI0VlFwMGVLZmttNllKYVRpdkRhSi1DT1FXZzBiYWZTeE9oUlEzYThJTFBQMFRF?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
 "usd": false,
 "t": 1798676701,
 "title": "Gold prices today, December 31st: Gold plummets at the end of the year, strong USD casts a shadow over 2027.",
@@ -406,14 +415,6 @@
 "tags": [
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798665560,
-"title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
-"src": "WTOP News",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEttMXlocGlSekwxUE1KdkhCaHlxMERUY0I3VHQxQy1wQzJRTlNRM3NyNTVkbFdWRlpZLVAxMFZ2ajg2U2dDdDF4UThOSmR6bEs0azZaVFFhb2h2ZjhNQjlvVVFvdk1RQXpBQmRibTRRUHdFYVpyb0VvVzRoTlgxa1dzTDhPZVhyZTFSaFZIenplWU1RM09JZ2ZYaTRINkNmVkQyWmxMai1sQXlaeEpWd0hR?oc=5",
-"tags": []
 }
 ]
 }
