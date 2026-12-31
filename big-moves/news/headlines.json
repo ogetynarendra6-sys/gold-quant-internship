@@ -1,6 +1,47 @@
 {
-"updated": "2026-12-31T20:27:40+00:00",
+"updated": "2026-12-31T21:06:07+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798750685,
+"title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
+"src": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798750508,
+"title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027",
+"src": "Wolf Street",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDktUTBqbnpXZDdaekQ5cHBhanVUUmtoOFdlTERHelhzaTBvS3J6Q0hydWl3ckZhQWpGbEdTc3loZ3ZNS1prVndEUWhXLTJSSXFXcnVDdDhKb1NfS3JBOVpwWHJwb3kwTmRqLVNPSUhGTmRhbkJLMEw5Uk1xREVLZW5WR1FHZUcwV2d1cGRzajdtVG1Hek9Cc2ZQRGJHMmMzSnpoNk5oVk1kMVN5MXhmQVZZSUdxd3hicXFoenNIQzd2U09TY0ZJdDFNMTEyMXRuX3N6NQ?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": false,
+"t": 1798749720,
+"title": "Gold's December Low: Can it Rebound from US$3,541.89?",
+"src": "Investing News Network",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMmthN3dwSjE1aWhQZ0lTSU1uVDc1TFdDLW94ZXJNbUVPWnd5anMySUZuUGJrSjdvalpJN3Jqb3daZ0FsZjIzckVQZ3F3Mkp3ZGNRQlJpdEdDdFczMHE3SmstYUo?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798748734,
+"title": "10-year Treasury yield hits 5.17%, highest since 2001, as Iran war fears rattle Wall Street",
+"src": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0pDZHBkcGQ5Y2kzUWV2OWFIeElYMTJtQ0k3cDF3dDhnOW1SdF9ncEpwbWpxSFlTVHZRTy0wUWQzZ2I3S1A4UXRmbHFVYkZhZ0E0aktzSlhNN2VGS2gxNUgwT0p0ejJJV2FkcE5KZE0zbld4el9RWndNYUlNaGtoRER1MXhqWUJTYzJXaWhucWF5ZXo4c05XcGZIaS1Nc0h0eWc?oc=5",
+"tags": [
+"Dollar",
+"Geopolitics"
+]
+},
 {
 "usd": true,
 "t": 1798747913,
@@ -45,13 +86,13 @@
 ]
 },
 {
-"usd": false,
-"t": 1798746542,
-"title": "Gold's December Low: Can it Rebound from US$3,541.89?",
-"src": "Investing News Network",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMmthN3dwSjE1aWhQZ0lTSU1uVDc1TFdDLW94ZXJNbUVPWnd5anMySUZuUGJrSjdvalpJN3Jqb3daZ0FsZjIzckVQZ3F3Mkp3ZGNRQlJpdEdDdFczMHE3SmstYUo?oc=5",
+"usd": true,
+"t": 1798746358,
+"title": "Rupee Falls 14 Paise To 93.85 Against US Dollar",
+"src": "BW Businessworld",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFZ5dWEzYTVkM280RFBWVERIWFhpTy1xN00zYnlQV2NMa1g0WXM3c19Jc0g3a0k2RVdlOFVBaVRpYVlaLWw0T0FCWWEwbkFTYW9tMS1STHJIckQ5VE5CV18wVTJXejFXMmlsd2NWTE1rdWJqcTJENTBxc2pRWEFYSUdHRTJ1dThDSmdUYWZtbkdScVQxZkE?oc=5",
 "tags": [
-"Gold price"
+"Dollar"
 ]
 },
 {
@@ -66,20 +107,10 @@
 },
 {
 "usd": true,
-"t": 1798745284,
-"title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-"src": "Bloomberg",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798744969,
 "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-"src": "Idaho State Journal",
-"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORi00XzNsR1RDdGxGelJUUUNNUVlLUXkzbjBiVk1UaThiME1GbDVtYlp1bXl5MUZPWHhRMklHWEdFbk5Oa3JtN3RuWkJrZk1SeW1tcXpuLTNzYk9KSmE0Y3dRVlhFVzhld3lodm93VlVScTNLTzFGRWpMLW9KSzJQbXAyeWFMZzltOFhVZ0lHUHBYYnM2WXhFUno1MGtxeEtqa1BSZ254aUt0Q1Fkei12M3pRYU1Iek1uSjVEb2NxLVM1c1NYQkZSWmFlM18wMVE0RDRiMmcyaEo2NUlLZ0c4c040Tlp2N2M2WUs2cVhfUl9fXzdqRFliVXA2SFFoUjVNVjVnNDNn?oc=5",
+"src": "Richmond Register",
+"link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbmJ3WFF5X0pHLWM3TXhCcWlMTjVPcjNyX0tVbjlwdVpOc3FHX2czRjUtX083enQ2RjNuR0FWRTJZemhaZ0xiYl9KcURwRGNWd2ZQNk1yU3pKSkd2ZXRvZDZlR3RId1VHckFDR1BYbGVqSm9pZGdJbHpvaWhmazFSRTl3UmN5cWN4TjBDeGFRYUtxRFdXNVJvaTJuYmkzVUhCUjd2blVEZG9NMDREbkJXWTVaZ0NvT3JrZW5mOWVKaG1XNUFIWlRpeVg4cTFNY25faHNEM2hVNU1LVy1CX0lVMGViRWdPRExfWWxhaXl4VDJaM1lVbWR1aTlSdzY1d05LX2ZnbjFCbV9CM0k?oc=5",
 "tags": [
 "Dollar",
 "Oil"
@@ -218,10 +249,10 @@
 },
 {
 "usd": true,
-"t": 1798737820,
+"t": 1798737540,
 "title": "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak",
-"src": "Stocktwits",
-"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdnFQVUVibEswbVh1TGR1TTlWX0pnU3hhMmIzSTRaa2RaR1BOZ3NNaTVEV3ZNaGk5RkNQbGQzWWwyZzhMRjg3MENzVHlMeFpZcE9FbmZIbXZhbHVnVkRmUkpVd3Q3bElTSnMzTWp6RF90SzZ2Y2RxRjN1dmFJQlY2NmVIa2RYRkVXZ3ByVlJkUGZLU3VEREdHanZva3RYY21aRU5fanA4WXVlalZ2VE5NUG5wX2FLSEwwb0VrWWtzWkhLVFIwb0ZQNTB0VEJkOXJQU3pmQzM2OU5ISzhQOGg2S090QnZqeHh4bFNRWUZaakRkZnd1Z1Q3djlLUQ?oc=5",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUjhiQUgtTHJnckpEZmtXWjNkem5HMmFrOUVGSkxhc0dZbE5Vb0h6TjlzR0dpcjh0VmY5V2pBWTNNSUFMT2ZuTEwzUk9xNjhrNlg5U1VDX205Y0oyLWRPOUYwX2RoTExWYVFGSWxqYjFvVzJOR01vRy1yXzhsWGRfSHVhOENVY1ppWXEzeDRzOGltbF9lYkNFNUNReldsVzdNYy1PRFhqeUszT3ZUb1RjaXNXLTFuTUNKbUtiVTVYZ29BY0JCMDdmVVNWdWVHMmI0SG4wUEo5U3NlT1VMVGo5NmlHV0sxc0FGa0U0ZTFjM0FUeDNzVzE4?oc=5",
 "tags": [
 "Dollar",
 "Geopolitics"
@@ -343,26 +374,6 @@
 ]
 },
 {
-"usd": true,
-"t": 1798734151,
-"title": "US stocks fall in final 2026 session as AI worries and rate hike fears weigh",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc3FXSkZaVUxhNFhXTmdYN2J5UnV4bzBXU3YtUjRpUFpoSk84aWtCLUJQTzZkeGdsQ0pKQ0hHUXJXd0Zsalk3LTNpQmFXM1JLdlBQckczTnBKZXBFQnktb2JjdFB4Vk9ueU1mQVp4TFdoYndrWFRnOVJnLWZPTXN3UTlyb0NQZUlUSkZ4ejBMYzRXYlMydFFkM3dwdHdKckZkWkw5UUl0WktrZTBfN3NQY0hUTTE3cHZ6Z1M2VXBBdExfWTJ1eTBidk52bDYtMDF3Ul94VlFLcHRpb001WGR3eWc4ekJ4RUVkWTBtanR6Q0pkcDl0MDVBNFh30gH_AUFVX3lxTE5RNXFEdXVSdjEzUXNHeF9mZURvTnNJTHRWaS1rRENUbGpYdllwTHc2YWpxLWMyYU9qQUhFZHJORk5jWmF4MV9BODdIS1Q3YmsxWGliWTZjY2ljNEdQQ1h5SVVoVjlPWUY3UWYtS0xNeTlGQXhzLTBjZGtQVjdjTEthVUN5bjdGblNzTUVWWUZxRjB5Uzk3bUdFOFFUdVZ0QWt0WUNLd0pHbHFPcmhEYUxmeV9XZVZHbXdZX3VfblVJeFBaV2ZYYU4tQWM4VC1NUkJ5X2pHWG43Q0dKUW5lQVlvRU4zT1M1dFF0VVRYWTBTbnljMFRxUGhQR0N5QWowNA?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798734060,
-"title": "US 10-year Treasury yield hits two-month high",
-"src": "Breakingthenews.net",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV0FIbDFsWjdGNEl5WnpRZmdXWEFacHlGTjBQUFQyZjBZQ2RfTHRyYzc0MllRdjV6VXRCN21sajRNemJrdWdSU0kycGYwV2t2WlVLTEQ2ZWtUa2puS1hXN0lyT3YyaExDVV9vOUhMUDQ3NnlYYV9HR3dPb20wc0tsa2ZjODVxcE90Q2liemYtUDd6ZHhC?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
 "usd": false,
 "t": 1798734000,
 "title": "Gold heads for sharpest annual drop since 2013",
@@ -370,17 +381,6 @@
 "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTkFVN0pzM21FSlpMY0ZsYVN2YkFXOTh2RzJRUS11OTM5Ry1IUktORWtqMlh6UHpidEthUFNUT19NT0hqQ1ZWd3Q4TUtvMlhSTEN3d3JDVmpSOEFUQnV4OV9SNnZyYmQwZTBKb3dUVjF6eG5ycEZxbWlzSlptenprQm84cE95TUxDTHp1cXhwbVBybG43SjM00gGcAUFVX3lxTE1GR3VsRU91NV95QkR6T2tfekwyTUVXaXhiTGJwUE9POFIzazRyRGZnc0J5X0JST09kVzN4VUdKa3BxUzg1eHNNeElxWnZyVVhVdjNraWdOX2VVM2JseVNRS1RZUEFHN1o1dHpZZy1XbTVjOGRSam9fdXl2dGp3cjl3SFBPVlpha2VMVWtuUzZQNDJDU212Wk9Wb0xWMA?oc=5",
 "tags": [
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798732718,
-"title": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
-"src": "StreetInsider",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRG5ELTZZT09RTThVdzNNR2FRLWRmN0t1M25aYkhDRmhBSGFIQXdZQmFCdE9tS2VKa0VMc0Foa2dtU3FQaWR3V2RsYTRCNnZiRGJvUGRKaGIwZHQwS2EzbzNvemdsWDltXzR1Qm5HSEt0NUtMbUNYSDJxYnhXZzFzanQxcVlIOHF6U0laS0M1RlhiQnJLbFZwTmxXc2g1enRfNkxQM0FtbHRYRXBrZ01pWUZJQlJvYmM1Sy1VRm0wWEF5Rk1CYlJNZEpHNA?oc=5",
-"tags": [
-"Fed",
-"Dollar"
 ]
 },
 {
@@ -395,6 +395,16 @@
 },
 {
 "usd": false,
+"t": 1798729920,
+"title": "Gold Price Ends Year Under Pressure After Retreat From Record High",
+"src": "Investing News Network",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16T3VhM3RPNFdPd3d1YUplVkcxdHFUTWFPSWRrNDYxWTVlNDJ2c2pYaC1IVVM3TzBqdFRZVGxjbzJVLWZpZEo2dmUwMXZaRnFaZjhnWlVtelZ0UzBRR1ZKOFkwcU04Wmc?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
 "t": 1798729860,
 "title": "Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors",
 "src": "24/7 Wall St.",
@@ -402,14 +412,6 @@
 "tags": [
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798729440,
-"title": "Russell 2000 Today: What Small-Cap Investors Need to Know This Morning",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaW1JY2lNQUlxRUktWDNXa2VEeUI5VXZ5dXBIOUprZ1UzTmNUWV9sSFZIR0p1RXc4c2J5SnVMTE13TndZQWJjczdEaGV2M0p0bGhFMVFtb1ZjdmRPVkJhVk9ONkw4WHZ6dlRDeFd6OGVGdV9DemR3WWR3U3A2TlpvT3RiSlJqSnJhLVlMdG9odzBBeHBFb3RiZGp3cl9uYzl0QW11ZjBjZ3JVLW1ZY0hQWVItTHR5UEJ4TE02WGJKakFDWHRNMUdCUUxqZGJjbTVxZFJMcnMxMWhIb05sWEFuZm1R?oc=5",
-"tags": []
 }
 ]
 }
