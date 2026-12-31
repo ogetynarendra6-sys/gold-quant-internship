@@ -1,15 +1,56 @@
 {
-"updated": "2026-12-31T15:37:25+00:00",
+"updated": "2026-12-31T16:37:35+00:00",
 "items": [
 {
-"usd": false,
-"t": 1798730806,
-"title": "Gold price dip spurs buying in India and China",
-"src": "Mining.com",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
+"usd": true,
+"t": 1798734600,
+"title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+"src": "San Antonio Express-News",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3g4aTFiZTV0bVhBdTFoLXJUYnlwRE5QY1ZGMUhnY1dvV2tnRnFfR25LWGtMUjNqcGVURTVJUXJfeXNZOXYwSlQ1YjhWZDVQVXQ5X2NMZUhQY004VFhRUVpqeHRoMU0ydldCN3U5RWdFZUFyY2pFbm9adzJJbjFoNWp1YkNlcElHLWowMWpmbFA4dDdqUndmXzZIaTZoVEJfTE5EcE9ROHBMWlFMVnc?oc=5",
 "tags": [
-"Geopolitics",
-"Gold price"
+"Dollar",
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798734484,
+"title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
+"src": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798734151,
+"title": "US stocks fall in final 2026 session as AI worries and rate hike fears weigh",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc3FXSkZaVUxhNFhXTmdYN2J5UnV4bzBXU3YtUjRpUFpoSk84aWtCLUJQTzZkeGdsQ0pKQ0hHUXJXd0Zsalk3LTNpQmFXM1JLdlBQckczTnBKZXBFQnktb2JjdFB4Vk9ueU1mQVp4TFdoYndrWFRnOVJnLWZPTXN3UTlyb0NQZUlUSkZ4ejBMYzRXYlMydFFkM3dwdHdKckZkWkw5UUl0WktrZTBfN3NQY0hUTTE3cHZ6Z1M2VXBBdExfWTJ1eTBidk52bDYtMDF3Ul94VlFLcHRpb001WGR3eWc4ekJ4RUVkWTBtanR6Q0pkcDl0MDVBNFh30gH_AUFVX3lxTE5RNXFEdXVSdjEzUXNHeF9mZURvTnNJTHRWaS1rRENUbGpYdllwTHc2YWpxLWMyYU9qQUhFZHJORk5jWmF4MV9BODdIS1Q3YmsxWGliWTZjY2ljNEdQQ1h5SVVoVjlPWUY3UWYtS0xNeTlGQXhzLTBjZGtQVjdjTEthVUN5bjdGblNzTUVWWUZxRjB5Uzk3bUdFOFFUdVZ0QWt0WUNLd0pHbHFPcmhEYUxmeV9XZVZHbXdZX3VfblVJeFBaV2ZYYU4tQWM4VC1NUkJ5X2pHWG43Q0dKUW5lQVlvRU4zT1M1dFF0VVRYWTBTbnljMFRxUGhQR0N5QWowNA?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
+"t": 1798733035,
+"title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+"src": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798731240,
+"title": "Stock Market Oil Prices Treasury Yields | December 31 Barron’s Daily",
+"src": "Barron's",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHpSOGpVeThqSVRMTWpCd29VNHo4Y2pyYkw4MFR6djFCbElaUDdhaFpTclYzLVprX2hYX2RkNmsxWFZKbE9GaUl4SVZlSHlsa2F5NFRIdmxxLTBsQjVzWW1DZVg1M0ZUMS1TMGJNQ1RXd3Z6cWdldkJRQWdNM2ZFTw?oc=5",
+"tags": [
+"Dollar",
+"Oil"
 ]
 },
 {
@@ -34,17 +75,6 @@
 ]
 },
 {
-"usd": true,
-"t": 1798730345,
-"title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
-"src": "The News-Item",
-"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZzVaOGtlcFRidGViNk0zeW1xZmRLRXJaYzdPMElydHRTdEl2Y3pjT05DVHV3RHQ2ZHkwZUhzOV93c2tNQldGVHR4aFRLT0tCYkRKTnR2ZFRneWhCZ2V6WGxvX2hYTVJYZEZFbktmcENpR3p6ZTVxVDQ2aXVvNFVpSlMyTlIzSXVQbElsWURqOGVRcWRmS3NDTHFfUVJTaEVMZ1VhY1lNbm9jbXZDcXgzTnpvTlhJRzlNX1BXQnlFLTViZXR6NTdlaFNPMTFXcTNQX3dXcTRWbGdUTG9TRURBaWFLMHF2VzY0SUJINk1UdGp5Z1BoQldOajVrbmh4dw?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
 "usd": false,
 "t": 1798729860,
 "title": "Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors",
@@ -52,17 +82,6 @@
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHZXY2FKb1NSc2VuekszMGtCWlJOUlVUQk0yTm5NZ0dqTWQ5WTdFYnpGcGdhb2NsUGxfSVQ2LU14a3lQcVRpWTQ5ZDhhM192Q1RVS0dJX1dlS3MtZFFLeUxFc1ktYnh1WExSNWFTaEdQT0E5SmE0SmI5X0NXckI5ODZGU19WQXFvd0g1cHl4SXR2S3RDb0FJaFktNzI5dzhJNDFGRkI2N19zMHpjOWVMZXg0SU9NV2gtUkhF?oc=5",
 "tags": [
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798729656,
-"title": "Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?",
-"src": "CryptoRank",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWtKZ3lYM3VEYmFoM1ZkNklYd2RGTW1YWDVJUEJQUDJualdUWFI3bUJycm1VU2Jfc2tQbXBSZTQ5TDZvSGdYWXRhemFVcDFCdUFpdWYtTzdLaFJNVnpBN2JaUm9mR0VENU5fc2FEb1FEbVl2ZlhQZ0VuSlBRZkdZWV90dVkxeDE5ZXdkMHZkUFBiR0FSVnlwQ3V4MkFpbWxOM0luYURXNTNGX0pOLWxpYXhIQ2NWQUNtc0U5TUNQSU5KM19v?oc=5",
-"tags": [
-"Fed",
-"Inflation"
 ]
 },
 {
@@ -85,22 +104,35 @@
 ]
 },
 {
-"usd": false,
-"t": 1798728341,
-"title": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
-"src": "WSJ",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcExMcFNZVW0zb3dWTlZyMEY4NkpsaFRXUmFKWUJNcHRNVk8zWHU0clNDdmRtYkd3dHhWbV9zN3ltd2FOYTBVWUc4RW5ZX0tWMF9od1lSZ0w1MmxzaGVjTHBvXzh0Y2dtZTFfY1ZQQThFdHNyRXc1SkdmcGFmUVJKQS1CTGpHS3ZBSFA0WU1BLWZSeS1ZZ0M5d3NteTNTR2UtQ1dBUV9VekxUODlZaTYxYUVMWWJrOXhnSUZpVE1uZElyRmU0Ulg1Nw?oc=5",
-"tags": []
+"usd": true,
+"t": 1798728381,
+"title": "U.S. Treasury Yields Rise As Oil Climbs -- Market Talk",
+"src": "Moomoo",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbU1pbFg3bkVobHpoeG1mclVmUzg0dEpaRlhzZVNFcTlUMC15WDZpNmQtai1zcXhQdzdWdXFHWnNYRG5rTDZpQU1uYkJFZG50aXBLalY0eTNFMU55OUpFVk5jaVp1Z3BGUUxnd1Q4Z3dMdEN5TkZxYUZjb3pPdGVXUE45R3RNTjU3N0xWbjh2MHNFUExKUTFjYg?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
 },
 {
 "usd": true,
 "t": 1798728007,
 "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
-"src": "Idaho State Journal",
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSmRUWG9Bc1RBbWZ4d2lsaFowTXdiZVVHX0MtNF82cVlrZlpsTmVxd29nOXl3cVdCSkVoU2ZfRVh1WHp4ZHlBYXJ6Qm5Vd3Utbi1MMkpGSHdldlRDZ2Q4dVNHUGlpYlRsMDZGNlhuYTB3bkQ0cVRLYldHSEpuZEJCRFFUaFdMQlFDcExrZWFMbnVWVnBaWGg5SmVON1hmc09BekdtRVk0b3BIeXlWS0czWFp3S3hUcmZuNWpJdWVYbWFEc2dUUVFlVEY1WDM4OWlmRmJoaUJCeWRJYWdEZXJiZDRtSFZWd3JydERzMV91dXNjMUNXX1BlUDBYLXBnSUFjdnc?oc=5",
+"src": "pmg-ky2.com",
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQlVRMk1hWGhmVkJqdEdnMnp6dVk3bTJBQmwwMHYtamZLYjFRNWNxWGQ2UENTZkM5cjRCNlpjUmVNME5CNWx3SmVpNUxwUzVvUXp4ZFFvX1dRRVpJSFBYcE5nTFZ2TXg1ZEp1aXM3aFhoQ2Fnb2NFWEY1SGd5YWtxNFd3QVA4VDNCY24tcmN4UnNWc3RqWU1neWxQZEN2TGtVSldZZWhfYmh0MWlmLV92M2ZWNzBUdkxKMUc0b1otcm91aG9KLUR2TmNtTjVGQk95RzlhR0dILXF4UlJnX3FVanVMbHpaRXQ1NTI5WTI4aGN5d2pmYlJQdUYwLWlPZw?oc=5",
 "tags": [
 "Dollar",
 "Oil"
+]
+},
+{
+"usd": true,
+"t": 1798728000,
+"title": "U.S. Bancorp (NYSE:USB) Stock Slips Premarket as It Trades Ex-Dividend and Treasury Yields Stay High",
+"src": "kalkine.com",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdTE4elVfYVBfWEJBcUE3MHk5UWtOd1dTWjFZTkQ0M243d0tQcm04LTZhR3ptcWtMTFpyX2ptQnhpcUFoZWFoLUcySzJEc25TdVR4WmlSOFFBT0F1NEpNZl9ZSkFEbWc4b2JxYUNmSnYwUENCeDhIZklBbEhqelpWeDBMbUItR1lRUnRjVWQ1VWF2VUZqSU8zdHJ3a2oybG5OM3N6a1E2OE1BMzUzS0swSXFmWnpaMXlKekZVRFdOQlI0VXZ5bjRJUVNn?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -127,12 +159,24 @@
 },
 {
 "usd": true,
-"t": 1798726261,
-"title": "Phil Rosen: 10-year Treasury yield tops 5.06% for first time in 25 years",
-"src": "Traders Union",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamRITXJtMG9GQjJBMEUyOGl2MVRkbHk1RDR4eXd0QzZmaEF1Q2FNSmdhQ010RDBNbFdlazN1MEFkeENPeHFYR0Z1QTBqQ1B4X0xIcWxLYnVMX3NxQjhYanN2S19rSWpxR190Wmd2OE84bXduRGN3MjRrdXBoUXBaclZLRm43d3Zka0ZVclJwYklKQTdv?oc=5",
+"t": 1798727195,
+"title": "Gold heads for worst year since 2013 amid hawkish Fed outlook",
+"src": "FXStreet",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNckd3aXBxNzZON2dORl94TWd6ZkZGV3BvQ1ItR0h2Ykx3Y2xPMndnTnJXODd1R2JQZERTY3VWVU5pa1RXUUxNeFEtS01WeFJETlFZZUIya0o4QjVOTE5GZTRnZXhlN1hUQTJ0QzAwNDRoRGRIUnNacUZBdkcweGxRZFdmejUybVd0MG9mMVByYUVMczg5OG9UTHdPX2diVGpHc0VxMWloOFQ4bGtXWThxN0Vn?oc=5",
 "tags": [
-"Dollar"
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798726436,
+"title": "U.S. 10-year yield rises above 5.15% on new copper import tariff",
+"src": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUk9pWHpJNng4b2lMaWxqbDZLdjREWW1VQWtmNnJmbllidkVDQkpnTGdJV1BNUzVpa2xKN1JsYUtBc0RfY1p4TmNhenRraDdnZFU3RWpzVl8yM18zcWY2SG1DVmVxMEdBNTJMSUJ1eUdBcXpXRWdBXzZ1aHk5anF0c3BiVVNUeDFJVnRTX2NQNWhXeGJNZlkyem1iMVExQU1DRHZQWkV6WG52RTVIUC1kYXpkWUc1SzdqUlUwQ25YNTQ0dnc?oc=5",
+"tags": [
+"Dollar",
+"Trade"
 ]
 },
 {
@@ -143,6 +187,16 @@
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjZNb3FNMlU4Y0M5c1lfLThCTWJtbWtEbTVEUWFlMXR1QUZXN0tibTk1clF3d3NxRVBZMW1Cc2hBUEFSZHZTR2R1ZXFEOTdPMWpmQWttNU1Nc0prb2FhNTFsMk43Skp2ejlxZS1VQkJiVWpCWU9ObVJ5RnFZMEdnNy1CMDF6SHhDMmZBM3Q3dTV2YUhpb2tmbWFFN185VlNmZGZHdXNjOC1UbDNzUFJR?oc=5",
 "tags": [
 "Oil",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798725830,
+"title": "XAUUSD|Gold|Price:3583.480|Chg%:+61.900",
+"src": "TradingKey",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXYUYtXzJ5MUQ3Q0dqanZ1VjhZcGk2emdzU2hITXhDZl84NmVweXpqeXJlcE1aNXJveVZBdks1TXctbTcyMU1iUzdSdWpmUmRpb3RSUGNQTDU1S3dXVmFKNQ?oc=5",
+"tags": [
 "Gold price"
 ]
 },
@@ -190,6 +244,17 @@
 },
 {
 "usd": true,
+"t": 1798724703,
+"title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+"src": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+"tags": [
+"Fed",
+"Gold price"
+]
+},
+{
+"usd": true,
 "t": 1798724100,
 "title": "Oil Price Surge of 4% Ignites Inflation Fears; 10-Year U.S. Treasury Yield Hits 5.139%, Set to End Year Above 5.1%",
 "src": "BigGo Finance",
@@ -228,6 +293,16 @@
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVF5amxDRWhNaTVYMVZHS2VFM25fM0tfYU9YZUZnY1JkNGtvam9mQ3RiZVFSU0xsb1pxVk0xTVM2V2VVdldNM3N0MTBWdzFDOFFrUmpxeHM4ekZ0Si1tX01Fd3NQU3hXSEc3SEtvVDNCSHg1dnJpejRTM0ltRWxTbFpLM1lvUGUtV3pSUURhckFSSGN2RHlleGdwbkJKN3RT?oc=5",
 "tags": [
 "Oil"
+]
+},
+{
+"usd": false,
+"t": 1798722965,
+"title": "Dollar strength drives down rand to R18 mark at year end",
+"src": "Moneyweb",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3BIeUFDQzkxTlYzUnlHYkpLbEttWGliTmJXRWEwVkgzX21IaVQwNEhQZTBZa1ZqaHBXazBxMFdBaEhzLW9IV2VOMUktdC1JRmlxV0t5aUZPTmduR2cwUVVFZ0xiU2ZZYWQ3VFlLVWd0V1lnN054el9lWHRLQzItcmF4Y21WeEdkc3dqZUlhTlhjWlpRMTBLdG9JVF8wRkhMWkNNdA?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -312,26 +387,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798721203,
-"title": "Gold Price Canada Today | Live Gold Price in CAD",
-"src": "Kitco",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798721108,
-"title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-"src": "Bloomberg",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
 "usd": true,
 "t": 1798721094,
 "title": "2026: The rise and fall of Nifty 50 amid oil shocks and geopolitical risks",
@@ -343,74 +398,19 @@
 ]
 },
 {
-"usd": true,
-"t": 1798720500,
-"title": "Stock Market Oil Prices Treasury Yields | December 31 Barron’s Daily",
-"src": "Barron's",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHpSOGpVeThqSVRMTWpCd29VNHo4Y2pyYkw4MFR6djFCbElaUDdhaFpTclYzLVprX2hYX2RkNmsxWFZKbE9GaUl4SVZlSHlsa2F5NFRIdmxxLTBsQjVzWW1DZVg1M0ZUMS1TMGJNQ1RXd3Z6cWdldkJRQWdNM2ZFTw?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798720363,
-"title": "Bitcoin Faces More Downside Next Year as Higher US Treasury Yields Weigh",
-"src": "bloomingbit",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBaVhLZWdfVEhWeFB6b0RhMWpFV2J0X0tBU0VfM1FZLXFXY2piQ2FpX01zTmRLVk55ZzJLVFgzVjdiWVFvQnh3ZTlGMHpyNjBEXzZtZQ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798720094,
-"title": "10-year Treasury yield tops 5.1% as oil jumps on a report Trump is weighing Iran strikes",
-"src": "Quartz",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PY3V0ZXpKbWpERUFNNHliZkRfNVZ4bVZqUFlRZnlYdDI0bUtnNjRFWVFyNEQ2X2JmUlZjRmJ0VEZjSWgxWjFMVUllTDk1b0RYZjluWGxZaFRDdTE1RjNYT0ctbWtCUWpiRkhSeXV4Q2NfQmM?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798719178,
-"title": "US 30-Year Treasury Yield Rises to 5.47% on 30 December 2026, Its Fifth Straight Daily Gain",
-"src": "Admirals",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONFVBblE3NUFNcnVIRmZHeENmYl9WX1FNNWJ4MXJpVXM4bU9yLXlPWW5fWXI4RUNsWkN2RE9RbEdLTER3OWhmSDFiTVVlZVJSdnNvaWtVUDRaeHllWk1oM0tDZWNKUFVYSnc2RU9QQTR4VWVEZGFPbnVOeExqRGpGSmZ5cWI4aVV1YXE5TUhFZ0g5TnIxZEE?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798718578,
-"title": "December jobs report to test US stocks as S&P 500 heads into 2027",
-"src": "PrimeXBT",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnJNRkpWak1KaXYtTDRDbnNScTNJQmpReUVqMzN3bDNQVnR1ZlpSMENXenVwVlJhWFRJZGE3VVU4LTliRGo2YmlDQ09Wc2dPdjZuRTV6QlAzRFhNNjkzR0ZicnVpd2EzQklhMlZTZ24wWXJwRlNyR09NLVBub3NaMWM5LTZvMHBHd0ZBSzJ1ZGd5SEg3?oc=5",
-"tags": [
-"Jobs"
-]
-},
-{
-"usd": true,
-"t": 1798717624,
-"title": "Oil prices spike as Trump reportedly weighs fresh strikes on Iran",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWpoTE80UlNnZXBhN0VTWV84dlY1aFhiQUxyc2d4cmEtdHlOX0NpN2djZHctOUhxSHJHSldodWcxb3V1SnQ2aGZBSU9HZjNMLUJJTExDZjA1cGk4RUxXdDR6ZTMxLWZNM1YwZkJpamdZZ202NE5VaFMyMWdtTVBQNE1jZ1JoMUViUFI5NmhoWQ?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
-]
+"usd": false,
+"t": 1798717920,
+"title": "Week Ahead for FX, Bonds: U.S. Jobs Data in Focus in First Trading Week of 2027",
+"src": "WSJ",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcExMcFNZVW0zb3dWTlZyMEY4NkpsaFRXUmFKWUJNcHRNVk8zWHU0clNDdmRtYkd3dHhWbV9zN3ltd2FOYTBVWUc4RW5ZX0tWMF9od1lSZ0w1MmxzaGVjTHBvXzh0Y2dtZTFfY1ZQQThFdHNyRXc1SkdmcGFmUVJKQS1CTGpHS3ZBSFA0WU1BLWZSeS1ZZ0M5d3NteTNTR2UtQ1dBUV9VekxUODlZaTYxYUVMWWJrOXhnSUZpVE1uZElyRmU0Ulg1Nw?oc=5",
+"tags": []
 },
 {
 "usd": false,
-"t": 1798714939,
-"title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
-"src": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
+"t": 1798715528,
+"title": "Jobs data could provide early 2027 jolt for US stocks",
+"src": "Merced Sun-Star",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WQjllMTV2Y29TcG05Si1DbDdHaF9hdURvek00akhVVFA2ZXFvS200X21PbC1PeExxeXpLMmZ1TjFMY2IwMTN2YWJjWU9sSXY5NjNIQTUzQUlQZHVkN280ckZNb3ZjbmtNaGs3WUpicjZvSzg?oc=5",
 "tags": []
 }
 ]
