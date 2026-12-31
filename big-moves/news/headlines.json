@@ -1,24 +1,57 @@
 {
-"updated": "2026-12-31T21:59:03+00:00",
+"updated": "2026-12-31T22:31:09+00:00",
 "items": [
 {
 "usd": true,
-"t": 1798753800,
-"title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-"src": "Los Angeles Times",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhLRmtRSEUzM1VnWW1kOVdWMFhPNWY3T0pBOFdmSXFhUzRVa1RidmtkVUVYblBNTmViMWZnT3lhLTAzN2dXeVBYOWRhNGR2T3hERTZqT1JuV0pYSTQ2QU95enV5QnAzaXNKc1FsSDZDemowQU80ZjhaZnVVR2dlX09fVW9WeWwzVEFGQVJHYzAyaWc2eGNuNlQzYS0yVHMtSEFFbDVWVmpjWHdxLXBKSnJDeWFhQTVIZEhLajVFNnJ2Q0l2Q082R1R2Y0tOWFIwS3c?oc=5",
+"t": 1798756087,
+"title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
+"src": "Bloomberg",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798756080,
+"title": "Treasury Yields Surge as Oil Rises on Iran Strike Report",
+"src": "Peradaban.id",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIQ2RVSmI1Tl85Z2Z1NWRLVkJ1Z0x4ZE5SX1RGRkNxUlVrNkdObzhocTlrT3VCTzhaVi10LWtPT2hRQ0FieHc0S2prZV9EOEdDT0xhdlNVMTREaFYw?oc=5",
 "tags": [
 "Dollar",
 "Oil"
 ]
 },
 {
-"usd": false,
-"t": 1798753715,
-"title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note",
-"src": "Invezz",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUw3TG15NGhMaVJrQU1yNjd3THFoaFo3Y0RFQ0htZTdFN1V2LWFlX0ZLVWxlSHd4RlRMallDQ2RXc1lteEVzaXo4b1dCRlVhZk8yQlZKQkN4SEwxS1g2MURRWXpaUlR0ZWJiQlc5aWpIazQ5YlBMWmZSWWQxc3RhdXIteDUwSDllSFJ6MEZfV2hTenlkT3lmYmNiLUF6M3ZCbS14RVFuTHBkQUdlZU41STdzOWRFdVBjcVM4eA?oc=5",
-"tags": []
+"usd": true,
+"t": 1798755405,
+"title": "Copper jumps 10.84% as Treasury yields rise and dollar gains on Dec. 31",
+"src": "CEO Economy",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GM3RSVDV3dndUa0dtT2FBM0VqbVVmQXNCaUNIWS1ta0tJeUJoWVNuc3JrRWxjc0tteEplNkdzRjZ6ZXZSM3JTZ1Z6bE11MHhWdHVUWF91OGNESHR5bUdzYlVYV04?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798754944,
+"title": "3 Asset Manager Stocks Investors Are Watching As Treasury Yields Stay Near 5%",
+"src": "Simply Wall St",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOREdmXzByVUUzZU1BRDhWTGR4MnhNMU5vZWFJVkxGMWc1UjdrYVFFa09JeHVrX2RXcHZlcjUwbDYzNmRXR2VSUGVaTjllMjdYSGM3bVVXNW8tMGhPbVRpMDFYdVBQRktsbWFXRVZhR0lwVEtLYjVSZjhtMzBJcmMxal9fNmZSX1pKelE4YlRDTWx6VE9Rd2RzVDZUbzN2RmpicndyMDJBMXJOZlZITEZhekVkME5uMnhNN0szeks5WHBXMnRmTU1YTWVWekFoSGFyR1BadTRVcVc3enNxdkUwVTlB0gHnAUFVX3lxTFA2N3B2WWctRTdaSzdtbWR2ZTJKTG1PREZUb2ZTMFhaZGdlZFBmY254cWVreU9XLU1fU0dMM290Q1hCQUpkOXJFT1g5WjJSM1VNa0FkbDktSWluUkJWR1RhUHN5N2kxOEZ2ZWFmRmp3X01MSXZycUdXWENXeWNZMkpvazhzeFdyQzVIMDVleXRzb1hHNGgzQkJSS1R3d0l2dktDRkhGTFJ0OGQwdENvMEJoVnFLX2pnNm9zTUJBTGV3OGc4SFNBY1ZkQW90Q0dxbFVpSHhIXzB2Rl9zQVlGRFNPU3N4eHpqOA?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798754771,
+"title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+"src": "Idaho State Journal",
+"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMGcwQjJaQjZUeS04aTZyVWh0V0tOdVpyeTdHMFBmdGMzMTlMa2pocno5V0pUZGphcVg4QjhRbmVJZDc0dmNpcjNXTTJMaFpnaHFLY1F6T2xZVmpfRGwwa2FCQmtONEctT3E5cDZfV3dOd0lGY0hqSHJ4cm5CaU5fODRFRlZVMDhlNUFpUEJDSnR5UVoyY3o3ZjZDWmRQQTZjNmtrNFprWV93S2pOMmN2SDRuTC1lZTV4NWkwVFpJbHFmaVk0cGptQ19DdFNXcFd3Rl95NGpPR3BVS01Yc3BiYXgzYlpJbXotOGJlQzRZamI2YUhUTHVFTzFXNjczam9zaE1Ydg?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
 },
 {
 "usd": true,
@@ -31,6 +64,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798752208,
+"title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note",
+"src": "Invezz",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHRXelZlNmphcnltZTllS1hvcjNFa0k1djF3UEVGY0pWSFVlSWdOVzdjbUEzcmxKNHlhQkV5dGhmMnhnaWlDSE42eWpQMGhCMG9SMDlnVEJ4ZlB1bFp0aE5xZjFzd29vMUY2eG0wOWF5aTYya3RHWUNJUkdhVmR1Q2xvTlRpUkVoNGU5TElOZmdQeXlOSk5xY2ptbERPWVlkWVVZcV9oN3FQY29pd0NVWVh0YXFuSFR3OFIxRA?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798752002,
 "title": "US dollar posts best year in more than a decade",
@@ -38,6 +79,17 @@
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN29iX1ViUHNYNnFRWGRQcVFEcUhDMDRLREJOVDRVR2phRmhwZUprSzV2MFJQbk5yc1g3Q2t2MUE5aWNycGM3dERlZktwdUlmc1psY1FxZDVCWmdrOFVocmQ4ekNhenV6dUhtWU1WVFNHY1JrV1hmT3ZJM3ZTMXFmVDE2NEZiY1JHZ082UU03RmZkMHVCQVRCUF8tUm5lcm5kSmJFcTRCbDFjWm1C?oc=5",
 "tags": [
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798751845,
+"title": "Markets slides, oil prices soar and Treasury yields tick higher to close out turbulent 2026",
+"src": "Indianapolis Business Journal",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1F3WTFSamxhRVlpSzRkSkVvX3N2T1NhX2hzMTU5MU4yVmxseWY3blY1UjQ1ZTlnZVUtcktwYW5lNEJ4R21VS3ZtMjkwZ2U2Yi1JNE9YY1d6b2JNUzNHcGZmWmhmVnFMMFdoMUVvd1hyZ0tFd1UzOG1HcDJGbWlyS19xSDVnMUJjRTBXUzE4M05HNklsbDNTdHNNRWI2VnhaV2tCNmZFNmIyVWpvX3VCTU9JRUNfOXE2RFpUN3NYLXloekU0MC1CampkLXlJVGRSOUI0dGZMamY0dTBIRzg5WUFSTUNFV29YVHNZUVZrc2tSUDVw?oc=5",
+"tags": [
+"Dollar",
+"Oil"
 ]
 },
 {
@@ -81,12 +133,13 @@
 },
 {
 "usd": true,
-"t": 1798750685,
-"title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-"src": "Bloomberg",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+"t": 1798750860,
+"title": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared.",
+"src": "Business Insider",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5",
 "tags": [
-"Dollar"
+"Dollar",
+"Oil"
 ]
 },
 {
@@ -240,22 +293,32 @@
 },
 {
 "usd": true,
-"t": 1798745122,
-"title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-"src": "Mining.com",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVF5amxDRWhNaTVYMVZHS2VFM25fM0tfYU9YZUZnY1JkNGtvam9mQ3RiZVFSU0xsb1pxVk0xTVM2V2VVdldNM3N0MTBWdzFDOFFrUmpxeHM4ekZ0Si1tX01Fd3NQU3hXSEc3SEtvVDNCSHg1dnJpejRTM0ltRWxTbFpLM1lvUGUtV3pSUURhckFSSGN2RHlleGdwbkJKN3RT?oc=5",
+"t": 1798745382,
+"title": "S&P 500 Futures Fall as Iran Fears, Copper Tariff and Rising Yields Hit Wall Street: What to Expect on 4 January",
+"src": "BBN Times",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT1BZMDBiaHQ4dlRDbjlYWDJ3Vk5lUXBCMGJJb09scy1laWpXV25UdVFIVnVHbUljV1UzMm9tRGJuZFhXbDVnRC1iNlR1NnB2QUp3OFVfRFNrY0xoZThWQXJGX0dPLVVIa1BzOUl4UUxwRFVEY3NNdEtNTEw1UER1bFhKdzNZUUhQX0MwTVZCZ0FGeFV2QVhYY19FWjYzQzI1NVJ3VXNQc0g2SDVneFpGQUw0Qi02azBSdmJDaW1pSUk0Y2sya2pxSWJQcWlrNEFYMXRKYjVWYWJUeU9WaXc?oc=5",
+"tags": [
+"Dollar",
+"Trade"
+]
+},
+{
+"usd": true,
+"t": 1798745314,
+"title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally",
+"src": "The American Bazaar",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0pYUk4ya1hhRkdYblczd3c5WHdlbTdCVlhtcTdGUVlLRU5aaVZKcXloaWZSWlB4ajM4VXRQM2RwNWRtSzdZRTE1MzkwSmFQSEFpZVlJQXJTX0M0dUtHOWtXZ1Nkdk85MzV2YlhoZjZ2LTB0OGJUenN3OHVVR1dnRHE5U19tRlRK?oc=5",
 "tags": [
 "Oil"
 ]
 },
 {
 "usd": true,
-"t": 1798744920,
-"title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-"src": "TelegraphHerald.com",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGJvdFVCZmYwc2pfSlkteExrcDRucmhJaUlEeFNRdTVXNHl0WkphTU92Qnl4MU1ndEctX0s2QnVfWjRONHJkRkhJRzFHWTBQa3A5RDBQeGZCMkdiVFBCdGF6blFFcWZaRzFreF9lZmoyUC1XY1ZrOG5CT1I3MGJKY3FXTE9SUG9lVkZ3V09BZm1jTGV1b1JNUA?oc=5",
+"t": 1798745122,
+"title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+"src": "Mining.com",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVF5amxDRWhNaTVYMVZHS2VFM25fM0tfYU9YZUZnY1JkNGtvam9mQ3RiZVFSU0xsb1pxVk0xTVM2V2VVdldNM3N0MTBWdzFDOFFrUmpxeHM4ekZ0Si1tX01Fd3NQU3hXSEc3SEtvVDNCSHg1dnJpejRTM0ltRWxTbFpLM1lvUGUtV3pSUURhckFSSGN2RHlleGdwbkJKN3RT?oc=5",
 "tags": [
-"Dollar",
 "Oil"
 ]
 },
@@ -291,32 +354,12 @@
 ]
 },
 {
-"usd": true,
-"t": 1798743840,
-"title": "My Wife Wants to Put All $800,000 of Our Savings in 10-Year Treasuries and Live on the $40,000 a Year. I Want to Keep Half in Stocks. We're 67. Is She Too Careful, or Am I Too Greedy?",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOd3htUU5UdWhlT3ZyUXZmNDZXTWlJOFBGdmM3enNtRkM2SktlVVJVZGpIRXVZOEhzOVlBT0xYWHdWdDU3UU9hOTVwaktNbXB5YkRqSXlDdFhpYllST0I3WXBzX2dxMFZmU2lwUlB5Zk5CME0yblktN01CeHVYS1lUNXJlNXdqRXM1LTRWZU1fYWluSHgwcXFncnp6X0hjT2lkejgtT09sa1R6cFNBRHExamUwOGIyUXl5XzNITlQ5ZkkwT0dNRkRxSmtZSkRZRy1WOHplV2ZtOUx3bG0wMEJmT3dYYTNGamFfNG1lSm9fOXltNmRaa1Z6WGdpemxVckQtblFTcHM2S0dzSmpNTkg2UWRpUHZ4OVRKV0NBQUVXRDM4X3VrN250Tmt0REphNTl3cXI3YU4wOHBGYVlmYVQtYllRakt3dkE?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
 "usd": false,
 "t": 1798743825,
 "title": "Precious metals market report will not be published on Friday, Jan 1",
 "src": "Reuters",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
 "tags": []
-},
-{
-"usd": true,
-"t": 1798742818,
-"title": "Financial Stocks Fall As Treasury Yields Climb",
-"src": "Finimize",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaTdZN2RJXzBMTllkMW9Zcjg0T3lxcHZUdGJpdGFRSkJhM2t0M01qTHNCbGk5M3Zvb3IxQm9ialZNdHh0QS1Gb2xGT3UxMjhBQmwtb2pBbHBQRURfWHVneUdUZmJ4Vkk2SXhLNGhmYktrNHQ5aXdVLVhWajQ2eC1lbQ?oc=5",
-"tags": [
-"Dollar"
-]
 },
 {
 "usd": false,
@@ -327,37 +370,6 @@
 "tags": []
 },
 {
-"usd": true,
-"t": 1798742105,
-"title": "The New Year Weekender: Fireworks, Five Percent Yields and a Market Running Out of Excuses",
-"src": "The Dark Side Of The Boom",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc21pTVpqT05LYmVWdWdBVzZnbllMWDdOZjZ4elQ5dWJSTkF2UnBjdEtWZ3RMZXlTN09nR1VaN09iUTJaU0VUbHhKUWg1MW93VElKQ1RobkNqQjYtZ2E1WEwxR3UyeU9KcC15T0wyUEZQNHRTaW9GSGxHM0xhRGhvaW1B?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798740124,
-"title": "Trump copper tariff and Iran strike reports lift yields, hit stocks",
-"src": "Quartz",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96blNnQ1BpelRYbTdzcm1NMTVhVVJEYmhNYXRsV2xwVzBDRkE0M1RveEgtLXFnUHJ3U2N4X0s4RTdIOG5VOWNyaUVYMlVmWDRCQjE3QU8ydjhadjRPMWZsYVBrOS1SeDlzYXluVjdTQV9KQzBzQUE?oc=5",
-"tags": [
-"Dollar",
-"Trade"
-]
-},
-{
-"usd": true,
-"t": 1798740000,
-"title": "Treasury Yields Are Climbing - 9 Ways It Hits Your Mortgage, Savings and Credit Cards",
-"src": "FinanceBuzz",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjWWYxZm02RTN3TVAzaGRZamdEeW83QjQxaXJvY01PT0VnNU1IV3JnVjh0NElCSFV0dnVTU3B4X2doT2lXVjZMZExFeUN5SllWOHpQenR4RzJyekt0UDVuck9DcTdsSTQ1NXI0SEJjYWdmZ1FfY2ZaXw?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
 "usd": false,
 "t": 1798739700,
 "title": "UK 10-Year Gilt Yield Rises Above 5.1% as Oil Surge Revives Inflation Fears in European Bond Markets",
@@ -366,17 +378,6 @@
 "tags": [
 "Dollar",
 "Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798739656,
-"title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-"src": "Bloomberg",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
-"tags": [
-"Fed",
-"Geopolitics"
 ]
 },
 {
