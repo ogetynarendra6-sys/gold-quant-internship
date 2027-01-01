@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T14:17:01+00:00",
+"updated": "2027-01-01T15:10:55+00:00",
 "items": [
 {
 "usd": false,
@@ -82,6 +82,16 @@
 ]
 },
 {
+"usd": true,
+"t": 1798802585,
+"title": "Could 2027 Be the Year Investors Return to Bonds as US and UK Government Debt Offers Yields Near 5%?",
+"src": "International Business Times UK",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDM5RDRlcE9FcENkelp1T3JIOEM4VFJtODhtY3FuMFp5NmRqeVdZY253QkhraUN6LVJpZlVCSjE3dlN1eGUtclpLWHpZTnRMR3RuWVJ5OXdScTVkckEtN3ZibWNGcmR0R2d4MTA4OW80SnNIYnJiSjUxeHNXcEQ4QlBBMUE?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
 "usd": false,
 "t": 1798799771,
 "title": "Indian rupee starts 2027 on the defensive, slips on oil and dollar worries",
@@ -115,18 +125,8 @@
 },
 {
 "usd": true,
-"t": 1798799160,
-"title": "Treasury Yields Snapshot: December 31, 2026",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZlBoby1sNk5QRHVpdERwXy1SWDJIVGVnUERsOXc4X3pSbHJsN3NCYVZjbEl5R2V1ZTR2Q3RhbXZoa0dtMVo0ZDhYT0hJdUNUMm1IaS16NE9RMFdIdm0yZHlDSnFrdmV6UVpHTC1vTk56aFVlU3VpNGtnc3FiVzZqYVl0anlHYU1aZEE?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798799040,
-"title": "Doug Ford Calls for 35% Tariffs on US Cars to ‘Fight Back’ Against Trump",
+"title": "Doug Ford Demands Canada ‘Fight Back’ Against Trump’s Car Tariffs",
 "src": "Newsweek",
 "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE11dkM4T1JXVFhjczB1bjdYczBYdkFXWVJuZHA5NDFZZ0syYWVDclZlLXV4NEpoTzVOQWwyQ3MyTVJIaGp6RVdXMFB2M2oxeGRMa0czTVlSM1NYSm9Ta1dwWkNPeWJUUUNKbTVUd3U4S2tZaFdnRTlmOFFvNkNJa0NjT0t2UQ?oc=5",
 "tags": [
@@ -227,6 +227,16 @@
 "tags": []
 },
 {
+"usd": false,
+"t": 1798793165,
+"title": "Gold Posts Its Biggest Annual Decline Since 2013 in 2026",
+"src": "logos-pres",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zSEtsaF9QcjhIbW9qX3lqY1g5M0J5T1RnakR2Ql8td1YzUnJjenVmM3V4T1lpVHl2dTk1ZGdaaWNWZ0ZmLWZ5YTk2LVZRb1Vmel94Sl8tRnRQNVN3b1dxUWhBZF9WZGlEWDRYYUxkaE1yeVc5TXhWb3B3ZTViRTA?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
 "usd": true,
 "t": 1798793132,
 "title": "Week Ahead: US Jobs Report, ISM and Eurozone Inflation Open 2027 Trading",
@@ -277,6 +287,16 @@
 },
 {
 "usd": true,
+"t": 1798789200,
+"title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21%",
+"src": "Seeking Alpha",
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTW9Ld00xd3R5d1dncEMyR0lPOVR3VmhhdElKS1FhM3o3WnV6cGNKeV8zQVRRMy1hQnh5YUJDRFdFdG5GR3h4Q0hmV1VPbTA2a2dmNFRTakktQ21BRW9Ha182VG5RZzF1RWx1aWhlalFfNW1Ud3ROdVk4X01Nc2pUdkhwQ1NCMHlYN2xUQlVOXzRTTXFkYTB2TTh4OFpGM2ttaUxtZlhuNWpPcnNfZlFuN25iYk5tODNGRm8xemhwSkRNenM5bl9LcjVrckFBNXRUeThmdXY2TVExRVRXbFo0dDczNmZVakhSNkZUX2tQYVMyQ2NqaG92aTFVUm9Cdw?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798787940,
 "title": "US 10-year Treasury yield ends 2026 at 5.21%, highest year-end level in 25 years",
 "src": "CEO Magazyn",
@@ -307,16 +327,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798786800,
-"title": "Gold prices maintain green color on the first day of 2027, experts forecast new prospects",
-"src": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTkU0YTBNQnBfMUJlLVBITm4zc1QtSEJJOVdVVlc0elNPaFlIUlk0eXJZOTNLdHZHdExUZkVRNlZUa1NuSG14UFh5ZkFfSVNQbFdfWkJEejEtVnFtNEloNGtocm9uOTc2cXhGTE9KUFNzeVFPczFueGlheXN5dk11cDRUQTBWdlJ2TWFnaGlydXhyVE1xNmVUSHZGNy1lcGhPVnltRjFsMXRUYVJJS0dPNmNZNkFBZFNRZEpual9hcUc?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798786020,
 "title": "Inflation Fears Kill the “Santa Claus Rally”!...",
@@ -324,6 +334,17 @@
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yRjB0ZFlrSlZzRW5sQnQzWkFBMjQ4VXY4alVKcVl6Y2Ffd01yckM4c0UtSFN3bm0takdDRk5sTVBqMEl6STdidklub21LMTdhRG43SUQ3dWRRZVk?oc=5",
 "tags": [
 "Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798782798,
+"title": "US Stocks Sink as Oil Surges on Reports of Possible Strikes on Iran",
+"src": "Malaysia-China Insight",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNektmZ1hqWHhVX0t0UTFnbHFmUDdCWUE0MzZDTHYxOEhZa0V5LS1XYUg2TTRxTE56ZHh6RENjdzV0aTdiX000Y1JlWEcwazVWYk5TMC1TdFJLRnE3TTBZdUlkUHF3N0QzcUIyakVObFJxUG5aWnhvbFhmYzd1R0ZHcjduVTBwYXZheUR0RlA1LWhkTUhicXZtb3JRMlRHSlQ2ZHdF?oc=5",
+"tags": [
+"Oil",
+"Geopolitics"
 ]
 },
 {
@@ -387,28 +408,6 @@
 "tags": [
 "Dollar",
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798773830,
-"title": "Gold price steadies ahead of Fed minutes as annual losses mount",
-"src": "Indonesian Mining Association",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclp3SnJLWDIwLXdaa05DSlZJcHBHYnVRRGlEQVpTX2FBSVptVkNJbW9YakJ6emZKOHJjaEVIT21qSE90dHJlUzNsZTh4emROQUNwNEFya3VnMG03UzdmLUJGeUg4YTBLeVNYeTdqRUhVRk9Oek5oV2JKdDlXaXdFaW5TRXRqZU1JTWxQaA?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798773700,
-"title": "US stocks sink as oil surges on reports of possible strikes on Iran",
-"src": "KLSE Screener",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTNoZ28wajVFYVlYX2R0bDAyb1RicFdESkEzV1VCZU1tTnFaZ05UTl82amRVV1hDaDVVa29YT2ZOQ1A5VlVIYWJXQjVxSDdLUUZjNGxfTV9EVU9JNnNTT08xMnlmMlNOdzQ5R1kwRjNQUlhfVWZZRVFVTVVqZ19lVjFhLV9nU3BBQzlZMkg0R0tfeVMtb0tUTEJxSGo5dGZkN0pLd09CVGhGcGo1TDBlVExoTjRKWFZO?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
 ]
 }
 ]
