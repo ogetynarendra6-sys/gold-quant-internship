@@ -1,6 +1,26 @@
 {
-"updated": "2027-01-01T18:30:01+00:00",
+"updated": "2027-01-01T19:19:56+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798829733,
+"title": "US 2-Year Treasury Yield Ends 2026 at 4.98%, Up 151 bp",
+"src": "Admirals",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNenBuSnhwQjNQWmNzTmFTSUZVUUdHeGZhVlprYXJ0YjJzZmticUdNWDFPbk0waXc0WGs1MHY3eTQxSEgwcEctak5Ib0hpZW1UeG5LUFAwbGhFN2pQQ2xaMDhGdVpORW9VVUh1bkwxSWtfQm1WWWE5MDBhSkZDYkxRSFNMblZEX01r?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798828320,
+"title": "The 10-Year Treasury Just Had Its Worst New Year’s Eve Since Records Began in 1962",
+"src": "24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdXFhdlVkN3p3RmR6WFF0ZzRVdVZHdVJMNUprakUtVkdRbm5FdGJXbGZUR1lvR0swRzk1UHdfYWZteHlSOF9ObFdOQUZMZXE5VjkwWW9SWkxVNGE2NjRWZTVMWk5aNUcycDl0dHpBMkp1SHBJYlhiM01FUXFJRzM3d0h3VmE4Tk1jN3QwTFNBNDNjNTNOQ0FVbEdCWV9UQlJad19BQ2F2QkQ4V21QUktNSUY5UEhfa1BlLU5EVnRYSENKems?oc=5",
+"tags": [
+"Dollar"
+]
+},
 {
 "usd": true,
 "t": 1798827720,
@@ -13,20 +33,21 @@
 },
 {
 "usd": true,
-"t": 1798827600,
-"title": "US Investors Turn to Jobs Report as 2027 Markets Open",
-"src": "Limapagi",
-"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ab1FpZVJvTFJpZlkxaFpSSjFERmRBYnpPQU5nNzFuTHBFYnFvZGFLQ1BMdGxLNWJZWlJWWmk3Zm9FS1cwbnRrdi02UHkwRzF2MUc4T2s2YTI5SWMtRFhZTFpfdw?oc=5",
+"t": 1798827660,
+"title": "US Stocks Face January Test as Jobs Report Shapes Fed Outlook",
+"src": "cwibc.co.id",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iMGkxaGlTZ1hMaVJqN3B5OVViMHBoVjlaSnRBSWcybm5vVG1sVUE0akUzc3R5QWUxU0ZnMnVvV1QwMW9tNnp0QzVfZTdEcUZhQjh5WXpCaFlJbF9PY19SN3JR?oc=5",
 "tags": [
+"Fed",
 "Jobs"
 ]
 },
 {
 "usd": true,
-"t": 1798827540,
-"title": "US Stocks Face January Jobs Report and Corporate Catalysts",
-"src": "Demokratis.co.id",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzSW9icEtFcXJJQTZQVE9IVktQSkdZTm9wZUE1V2pNOGZMUldvX1lRTjhfV1RKRFo1WWdDclVZVWJnVzhoeFUwdGZiX1JCTGpkZU5NTDhGUU9CM210aWktWXJtbjdETEVqTVdDT29DTQ?oc=5",
+"t": 1798827600,
+"title": "US Investors Turn to Jobs Report as 2027 Markets Open",
+"src": "Limapagi",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ab1FpZVJvTFJpZlkxaFpSSjFERmRBYnpPQU5nNzFuTHBFYnFvZGFLQ1BMdGxLNWJZWlJWWmk3Zm9FS1cwbnRrdi02UHkwRzF2MUc4T2s2YTI5SWMtRFhZTFpfdw?oc=5",
 "tags": [
 "Jobs"
 ]
@@ -48,17 +69,6 @@
 "src": "TradingNEWS",
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWp4UndmbXZjVmoyQ050WVlDQjM2OW5pblhhX0EteXdTcGpPMnFNRGQtRE1pMnpOcklmcGFjcF9LcjJqQmgwM2Y3TzB3YmRXVmd1ZHNIMkhsMTFGMFlxVFdqdlVRa1djVk4tLTdiRUphYjRuZUV5YkRVSGdxRnZweUpMVTR6cnNhaXBDNjVObTdpN1R2VEhya1VLcVFDVm1OVGtfaXh2SVAzcE5LRVBpQjhWeU1veE8zV3VwWGZoSktob2Rrdmc?oc=5",
 "tags": []
-},
-{
-"usd": true,
-"t": 1798824007,
-"title": "What Happens to Gold and Silver Between the Fed’s Last Hike and Its First Cut?",
-"src": "GoldSilver",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVUVYS1ZYZXpxbFhPYTBKM1Q0ZktvdzhvRURhUTg1eEI5TUlaenk4cm90TUlZLS03Rmd0RkExbmVxblFtR2N6dzNHQnpCRk1ucjlTWkluZFpaVS16c09ZeUhwcnFxelJfaFpJNEJkdV9PZ3dqaVE?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
 },
 {
 "usd": false,
@@ -103,6 +113,17 @@
 ]
 },
 {
+"usd": true,
+"t": 1798816740,
+"title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+"src": "GreenevilleSun.com",
+"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMHA1TFBZVGJVLXg2YmhrV1FYeVIwVVJGME80RHlBZ2J2WGpFTFlwbGJSTTJBYlhnZ09TRkRjM1dJU2QtcUZiQ1Y3d096d2dxU0ZnNEw4Z0V6aE1KZUJ6TTFNa1hFeEFvLVZINkxnWEp6ZExGTzFINVg4cnBzNHpGLXk0b3pYMFVORWZzbVU3TENnTnBjOVF0dm43Z3p1ck8wNEw5UWVDa2RYUG5LS3dzdG81cTZybEpJQUtFZWRnOTRSblNlSG1WMU9VV01tTEdjd2dJM1ZqeW90VXRuYXVtNUdycEk5SDZhUmFNLWV2eWt5RmJxaWN5WkJkS25Sc0RzdEtHN0Nka0RhUTZqZjdfWQ?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
+},
+{
 "usd": false,
 "t": 1798813497,
 "title": "Seven January 2027 Dates That Could Move Crypto Markets",
@@ -121,14 +142,12 @@
 ]
 },
 {
-"usd": true,
-"t": 1798812720,
-"title": "She Turned $300,000 of Her 401(k) Into a $1,972 Check for Life and Put the Other $500,000 in 10-Year Treasuries. With Social Security, She Collects About $6,240 a Month",
-"src": "24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQb0gwU0psWkRTenUzRWlsNVBWcVdDVzdlSmhCQ3IwOGVmZDRULXdiT19NWW55NFVCWjRLZ2Y0dDdZbHRfdTRNaDhxYjNhQmx1ZTJ5MWtITWZRSkJidmZucVd0VzlQVFM4Y2pycHdzQU92eG5xSmIyeE1tenMyRk9yN1NVSWdGeHRKSVlBc0xaWHRPY2VwVGhaNFMzTGotc0hhdXF5Z3lLLVJqei1keUtINUF1NndmN1JjN25ZMjA0OTZ3UFVUTWtEM2ZwZGlURmJHQlU3Wk5XdUFfdVkzUFdHUWxXZ1ozT1c5ZXR6LTZ6dElXUDd4NG5XYVNxR3pOVVZuZ0kyUy1ZNGRaQ2N4RnhUeVk3WnIwanNlckNwbzFzYzVFbDA5Zm5rQmFvM21aUDNT?oc=5",
-"tags": [
-"Dollar"
-]
+"usd": false,
+"t": 1798812083,
+"title": "Diamondback Energy",
+"src": "energynews.pro",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QejlzWVVpWkw2REtnaGQ0RjgtUVBGR0pydGJOU0JoYWZuNURRRnpHWklqem1iZXBVQVJET0JxR0NxdEZLNENVaHpCYmlEYWJTcHI0RTZzRmE0TkY1TGc?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -174,22 +193,23 @@
 },
 {
 "usd": true,
-"t": 1798810598,
-"title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same",
-"src": "Baltimore Sun",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
 "t": 1798810490,
 "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
 "src": "Al Jazeera",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUpNbElhWkdxc1NYcUNCUTBuRlJ4RE5RQVppUWNqZFpwN3pXUmpXeVlYeHdkQzc5V0cyVTBETzNtcjlWYzRxZ0FTck1DVjBOcXFObTdsTWxCS1AtaTVQemxyWjh2aTVwaE85dUI5Nl9GVjhqX0x2NzA3NzFoNFctMUNtMWU5MVBDUHVaLTBaUlVPaG01bXNwekJIOHVGNUpi0gGmAUFVX3lxTE9fNk5HdERzejZXNm5Hbk83UkM0aHh4NkU4dHowRm9XRksxa0RzTC1xVVJLSV8xR1luVEM3OS1YWTN1RG5mMlBaVE5jNVBUak5xZGhZNGN4bF81c0ZXLUozNU56WGFCbTBUU05DeTJTMU1JRzhaQ2xlVVhwX0poTlU0Zms2Q0s4N2UzSUVpdUxHYm1aMlB2NW5yUTN0dGM3WmtzbWNsVlE?oc=5",
 "tags": [
 "Trade"
+]
+},
+{
+"usd": true,
+"t": 1798809302,
+"title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
+"src": "Gold Eagle",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVDU2OFQzLWZIVXBxUmhaRFZCVjJhUmx3THhfMEpOZ3ZNT0k1Q1J2em9ORjlLUWpVVzMwaEpWRG5zUjBCaHhFTmRLRUNGeUNhTDRpOWtRWGl1S0dJLUJ2aWxiYWxEcXc4clpJQWJ6TFhoekE2cklkbUVsQVJvUHRlRURYbVU4QkFLY19KdnpqSHhCUU02WmJBOTdIM05TMTNXUndIOGpTaXJhck1NQmJFeFlxTzE5WjNKQUtfaXRSMGhCWmt0ZDVpNFhXQkFOQQ?oc=5",
+"tags": [
+"Fed",
+"Inflation"
 ]
 },
 {
@@ -281,17 +301,6 @@
 "tags": [
 "Fed",
 "Oil"
-]
-},
-{
-"usd": false,
-"t": 1798799427,
-"title": "Gold price dip spurs buying in India and China",
-"src": "Mining.com",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
-"tags": [
-"Geopolitics",
-"Gold price"
 ]
 },
 {
@@ -398,17 +407,6 @@
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0NCcjRoeERfMVRHa29oZHVtVEZWUzBHNzZYZWVaRVlLVXgtSWc0d0w4VUFBY0hMYkxTOGllY2t4bFJIbUE2bUVOak90YmhZTE9XZ0RJeHZ6QXRHa0daQjMzdjJjNUl6cVdmNVJXUzExNFVqRzBHTlF2VTBROThLdV9KWTU4Q3J0U0NrMk9KOThYRElDQ2toRlF3TFdhS0VHUnQ4dG5yNWlkT2d3VVdEVURybkl0UjFzeXfSAb8BQVVfeXFMTnZuMENIU3R4YlpfYUdqcE9kbFRPZi1hVlNCcGYzRjBmUzFsM2pkM2JhdTNCV3JnRHJncGZzenlZeDBGeUxfUVdYMTVIalA4QTFpQXYtVHdLTjROdHlXY1p3aTFSbUF1RS1LTXlIMmdEOXVJVUEzQzUwOHd0Mk1tRVlEb1M5TjZ5ekFxdC1xSnktVzFSVmIxYnlmWEVfcExXN2VpWkNSOFB3Qnhaa2pVRTJJeTB4RVQzRU05WVBNcEk?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798793132,
-"title": "Week Ahead: US Jobs Report, ISM and Eurozone Inflation Open 2027 Trading - News by FX Leaders",
-"src": "FXLeaders",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGloVHR4UVpqQWZVYVBYNVViR0R0WThySG5wRjlEZG44d3NNV1J5Z0kybzc1ZVJWODE0MEtwS1ZqQ2RvbnhzV2RuNENJXzZILUVtSGhfWS0zcVgtTWs1Vnc4MENXRmhuVGo0NXNUZDk3ZFMyZTR6U0tZM1A0Y2FqQktkUEFRZF9aLXRMSHBkWDNQMS12WE5uUlVnZw?oc=5",
-"tags": [
-"Inflation",
-"Jobs"
 ]
 }
 ]
