@@ -1,6 +1,36 @@
 {
-"updated": "2027-01-01T11:08:47+00:00",
+"updated": "2027-01-01T12:00:22+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798800795,
+"title": "Americans ring in 2027 amid worries about living costs, jobs",
+"src": "Xinhua",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBSU5Lak5QNHBDWm14OHpnZldXcG5PdGJ3NUZQeVdXQ0ZKWjU3YURQMjFocHYzODJFWURNRXJ3T0pKcFBxZjBrV08xRzc4ckVWT0VUUUNuT2tHSWRoYmk4R1BEMDZjbFRYTGsyTHJTQkpJc1dJNFBJUS1KTXE?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798799771,
+"title": "Indian rupee starts 2027 on the defensive, slips on oil and dollar worries",
+"src": "Investify",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjFqZUVfVHdLeDMyeHYzbEZ4UFBDUENLZjhvZU5hbEpRTDFuTVp3MGhEVTd0SnlVZGd1d2UwNC0zbV9wVDQ3LVBiRmxyZ2RVZUVaRlV4THRDRU5jTDlPQWhuMk9SSU5SYlVXc1pTaUpvWlRwZG94UnBmV0FOMjZmbE5mcFVDT0NqaWVVMmdTclMxSVNZdmZfS04xaDZ5eHdFS1IxTEpZdGYyS050c0YxaTI4c0tkQnc?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798799598,
+"title": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+"src": "Investify",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb0JoR0JMLWFWLWZsNFRGek1FcXhzMHI3T2h6OE1ESGpTT2UzV2x0X05wOVdEQlk5ckxzVGZDc3RHY003RDdNZlRGaDZUQjBRNENPUndiMVMyQzFkUTVLVDNCR1pRdE9UZ09DZFkxTE9CWGIxc0xaMzl0SWU3UndBSHRqS21iS2ktckpueU9HZ1ZZS3BtaVVsS2xnV0JtbjNqZjdmcG9uYkRQZGFfWGtBOA?oc=5",
+"tags": [
+"Fed",
+"Oil"
+]
+},
 {
 "usd": true,
 "t": 1798799400,
@@ -61,6 +91,17 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVJzMThMWUdHU1IwcWxfMW5yQk01ZWpnblY0MVg3c2tPc0s3TGRudEZEMnhCdHViUGdwcmZkN3VDd0Vrem5idGZnejI3RWVMcHB4cHlzT09TcHZJdmJ4dy1JTVdFOTdzN0VBTVhFRUVsaTNZdDdMdTAwUHVjNTlTX0trMVJNaXJNOUt0MTBEUE9CME95VTZ5b2Yyd2JvU1k?oc=5",
 "tags": [
 "Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798796640,
+"title": "Fed minutes expected to show debate on inflation, rate path for 2027",
+"src": "China Labour Bulletin",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUlJqQnhGNkpCcHFMb1VmNFkxdHo2bXRGZi1nN1lqdjlKbGdjUUcwWVhYblZXUkFLanFlOEYxVVhGYkFvWkthaUdIeUlpVThXS1ZzWnZhZW1PNi1YdmxOX1FleWJUeUhyWndmWENZTG5yQkxUZDNGSGxMWmtXaWVVZDRTYmJKZXhSNjNuQ0lhdTU3MW5fRzBKeXBWRmg5TFk?oc=5",
+"tags": [
+"Fed",
+"Inflation"
 ]
 },
 {
@@ -181,23 +222,13 @@
 ]
 },
 {
-"usd": false,
-"t": 1798783337,
-"title": "New year, new start! MCX Gold prices rise Rs 1,200/10 grams; silver soars Rs 5,000/kg in 2 days. Key level",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPcFhvd3RseWVhc01KMTJjSjZYbUI4MktfZTZfRlhzaTVpaXZxbFZaeXF2c1dQWUxseXFyUzZJc1QxbHQ1X2dkblU4aFhnNWpJb1NTb25tb1k3azNoS0tUd04zREI1MmtNUjZ2d3BWWXdhTDFDZmljUlRHU2ZQVWNkdnlXMHJIRGtIeHpCMllJTk8tb29ydWYyY1h1clY3WjhScHVKdVhYVzRPVkw4ZWMySVdqaXh1UWlGdENRMXJKLU1Id1lKVUtuOVdUbUJJS19rSmNrWmhXdjJMTE11UlB4MkR4RGF6aThHVHJyX20taElWUlBQRTVEel9GTjRCbUJaMUxTX2pvWVZuVEFWcW9PT203aE5fRnMy0gGeAkFVX3lxTFB1NGxBVjhJNEFKRkd6RDZocWtJUW15Ul95alYxTmR1b181Ti1oNGZBWmtpZnhZTmF3MkRVenRTcXl6UjR2VGo4NGwwSFgySnBaVnVucWpFcS1jREJqR1RoYXQyVVNMbFNBbGd1LUFVWF9ZWlZNTTVtX0hzZTNUYWNISUl1a0VITFA3Yl9PZkRtb180ZFkyb29BbUpQYlo5d0c1LURvTVRUdGNWVzdSckN4NjdhSFY1ekViMURJbzhEWlphTnctaFdwQ3NYdEFYT0p3amRVd2pDVlluRjU2bmtlcktCc1g2QllTZVRhT3RHYXU5LWxSQmJGMVplQWpZZmdudENsQWNBVlhJVUpRV0tCZUtic3BzQ3VXbEwxN1E?oc=5",
+"usd": true,
+"t": 1798782567,
+"title": "US bond yields exceeding 5%: What does this mean for the market in 2027?",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWRmTEg5WWxqR01UbXNSMGRfOHJWd3owSjZRTXdlSzU3SlZHb19RMzlNX0Y1d3hXRjVCN1VQd01xdm9HLXhNeVNRb3lwZmRsM09MNmdSdTBUU05iOW8wSFVaS3p4TTc1amZUd1JnLS01SUxhSWQzLWVCUGF6S1hna01VOFM0cjE1ZEVMNzNyVnhXQQ?oc=5",
 "tags": [
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798782825,
-"title": "Gold & Silver Price Update for Today, 01-Jan-2027",
-"src": "TechJuice",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpY080bEpQTVFMTlFlX1ZuRnZ5WGdvZEthWDg4ZEdHNzJaNkNmSjROel9BNW9TQV9TeXR3RVVnUlJaNnpZazRmQm9rWTRYVXQxVlp3YVBhLXZLd00wWktHQk82NHc0Y1lKNjVCMjhsT1REYWdoQ21ZRVBrZlc?oc=5",
-"tags": [
-"Gold price"
+"Dollar"
 ]
 },
 {
@@ -219,6 +250,16 @@
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDktUTBqbnpXZDdaekQ5cHBhanVUUmtoOFdlTERHelhzaTBvS3J6Q0hydWl3ckZhQWpGbEdTc3loZ3ZNS1prVndEUWhXLTJSSXFXcnVDdDhKb1NfS3JBOVpwWHJwb3kwTmRqLVNPSUhGTmRhbkJLMEw5Uk1xREVLZW5WR1FHZUcwV2d1cGRzajdtVG1Hek9Cc2ZQRGJHMmMzSnpoNk5oVk1kMVN5MXhmQVZZSUdxd3hicXFoenNIQzd2U09TY0ZJdDFNMTEyMXRuX3N6NQ?oc=5",
 "tags": [
 "Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798778212,
+"title": "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
+"src": "The Economic Times",
+"link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQX3lxYkFmeXQtdWd5RzVTLUJSNC1lUndVZkRRNjZIM3k0Yl9lQ1Zwa1VHMTNTSVhFTUtFZXhKQmVpMHluYkRrTGZWTXBtX0pSN2lHMUd2SFhjUHJmaTlERVNOeWtwd3VfMEluRGU1RUhoQmF4Nk5TbG4zSXdtZm1KYkxHZ2FmeHk1ZE9tTlJCOGRpNTBPM3k4UVVUMjZYcDdyYTJHdmhxbnN1aDBuY0p5TjJMeWN6MWNUVW5aazg4RFMzZFNVMTQ5VTlSNnRCSzVNWmx4OExwaTRmbTJRZ3VXOThhWkZ6S1ZhMjY4Q3I1QkZjd19LemJ5R1J1aFpaek43Y3JWVTdTb0tDN2tDc0HSAZMCQVVfeXFMUE9QWm1NMDRtT0pqcTdXYXZyclpSX3A5UUlHRjJLdURfenJiU08xTzlUTmVwVk11ZmgzbGRORWlPcG4xTF9fbmVzZVpXTGZFaXNzQ3ZnUWFJd3drSWgwbGFGS2ZoNi1valh5UUJnWXB2cTh0bWJ0bGgzSEpSNFBDc045VUphMnV1Z24tZXZ6MXdfOTFPaHRyQXhnRGtKU2NHQWw1aDcxNkFfUGpjemJPQXViQjhadEpNRWJpcE9jMkpBbE12Q184WHo0aU5wZi1PVl82ZDdsV1ROTDMwcjNwSnhndXpzTVdDdWU0Skh6akhPNks4eXFUcVBhbnlaTEc4ZlA4RjFIUDFpMzYzdGIzb0FCVVk?oc=5",
+"tags": [
+"Fed"
 ]
 },
 {
@@ -289,7 +330,7 @@
 "usd": true,
 "t": 1798766887,
 "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-"src": "Bloomberg",
+"src": "Bloomberg.com",
 "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
 "tags": [
 "Dollar"
@@ -367,47 +408,6 @@
 "tags": [
 "Fed",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798758300,
-"title": "Bitcoin Fails to Hold $50,000 at Year-End as Inflation and Rate-Hike Fears Weigh on Final Session",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Rcnp0RlFEVnJ6cWppcEVTTEFVZUpNaHppTHVaT3JaTHduaTlmU3NHa28xTlBYNmxlY3FpdWxvVmtMUmR5SXRjWG5kWlp2YkJNVWxFRE9XVExERUJDZjRrVXhlNk5yZVZzS0RoZzZxZlZGTmpsM2c?oc=5",
-"tags": [
-"Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798758282,
-"title": "Gold set for worst year since 2013 as the Iran war, rate hikes bite",
-"src": "KLSE Screener",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVUhIWnlvRkI1S1lyeHFZWkZfWnNZUk1GN1Z0Sndsc0dOSlF5ZENpbmtJT3pzQ2ZrV2E1Q2NmbDVXV3o3d1JNVzFvaWNLU0JWdkVwZjJnTTVyTWJpanFIYVlDNkJkbmFyUlBVb0djQklrbFpiRHpyZVp2c2ZjczQtOVE1WnRPVXZMXzZCcnhqOUZMaTU4X0J1TEhNNTd4ejBVNDE1U21iU2tqelBtV01QTmxyNFdFOWs?oc=5",
-"tags": [
-"Fed",
-"Geopolitics"
-]
-},
-{
-"usd": true,
-"t": 1798758015,
-"title": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed",
-"src": "South China Morning Post",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjJHR3F0VFBLZ2ljNkhlV3B3Q0xyTVl1bVBjWnRsbFI2clZYdHpBSWRHTW9CSFhGa1dmQ3hyeDI4a1lnZmVqUzBPakNub3kwLTBqLXg5bHpoVXdIYVpMaTJYU3gxRHlmLUl1VzJ5clF2ZU1mN0pLaTNrVF9maUpqYVFsb1dqTHJiTFdLcHNqaDk4eS0zSlA0ME5OSnFCQms0Z0lIdThJREF6cU5fZFdfMVZudWFQRndkaHRsNVJqZ9IBvwFBVV95cUxOX3ZHU08xdktMZE5GNmd4YnlwcnY5ck41U2lldTg1VTFteThVaFY0VFYwSUM0YTZ6a0lxX0VBeFdKMGV0VXlSME4tY2FheVIwYkJhVEpqS0xGTkRKWFJFUFZXUUpJWHhGaGQweFVsd19XRzZZMXBrN3d4UXlJazdSRXlQVTFIR2pfT19JWTFMb3RiYTF1ZjJhNVA0TnJ3NXZlMFRFTDMzUGZ6cFhHWkdXUG9RUm4zbktSX3l0MVVTcw?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
-"t": 1798757650,
-"title": "Utilities Down as Treasury Yields Finish the Year Strong -- Utilities Roundup",
-"src": "marketscreener.com",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcENJTHNDQkN1MlgxbWE4R0ZpNnpUOXdkWm54SGlIeXdWYUxtQ19OX2kyZm40UjJXUU1EWmc3Xy14c21MQnBFTFpFdTJPbmNuM0Y5MW1BYVdHWDNBVmRuSDZMSW5Jc0FzdFJvMUs5NF8zTm1kQjdMWm1XejZHY3JxdEx4bnk5SGFfWnRFbmxKbDRVZ3g4TTFpMjRxdTAwMGJNS0h2SXllVk1vSkpTNHlEVEVxTnJETjhQWXQwY1FIZmJWTlExWmc?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
