@@ -1,13 +1,45 @@
 {
-"updated": "2027-01-01T15:10:55+00:00",
+"updated": "2027-01-01T16:10:04+00:00",
 "items": [
 {
+"usd": true,
+"t": 1798819200,
+"title": "Inflation fears push up Treasury yields",
+"src": "Taipei Times",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdmJJbmFFb2FUeUtWZHN6V2lqSW1oYTM3RENidk0ybjd5SHpadG9ib01aWXNlcVQ4MGVFa1JFaWVYam1xV0NxV1MtcWdlZ3h2REhyZzRidFRZX21ZZTRIMWxQb3JKY3NsUGlNdkRWY2FsNl9ZM3c?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798818600,
+"title": "Interest Rates, the Dollar, and Fear Drive Gold Prices – Even Pros Can’t Forecast Them",
+"src": "Money Crashers",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55OUd3N3dYUUxESjZTRmZZTDBzc3FTaEJUT0QyNzBKdG5GNmZ0bXNVY1NHSDlyNXp1X3N0Wmh1amtJbUZyV1BVOVBGZG9oZjBjQTUzRTFySWZMTDhFS3c?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
 "usd": false,
-"t": 1798812651,
+"t": 1798813497,
 "title": "Seven January 2027 Dates That Could Move Crypto Markets",
 "src": "Coindoo",
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRS0lGZm4tM2huTlR0Tjd5UnhxYTAtRjJPblUtaHhFd3BuT2hteDNycGNMN25qZVNhTGRYeml0Mm85c0Z2bU9NOG5QS2I5UHR3dFU0eWhUaS04VWUxWUQyTmFqT2kzUQ?oc=5",
 "tags": []
+},
+{
+"usd": true,
+"t": 1798812758,
+"title": "Sri Lanka rupee closes at 334.05/20 to US dollar spot, bond yields lower",
+"src": "EconomyNext",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVnljM2w1amc2VDZkTVNkaGZReGJtNUtqdTFfZXNYdmR3U0hvZHBQNXNncktYRV9LbkZZdkVnTzVpZVNkVWdreWhLXzZjb1dmUHdEQmxCZlk3Sm5aX0tBUzJnRFFtVXVsaVRBTkRqY0Y0cGpkZS1mLVVDeTR6SlJYMmhoNmIxOVFOTTVvQ0dHTGNoQmVIZW1RY045WWdNU1pXN1YyY1dR?oc=5",
+"tags": [
+"Dollar"
+]
 },
 {
 "usd": true,
@@ -72,14 +104,12 @@
 ]
 },
 {
-"usd": true,
-"t": 1798805116,
-"title": "Sri Lanka rupee closes at 334.05/20 to US dollar spot, bond yields lower",
-"src": "EconomyNext",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVnljM2w1amc2VDZkTVNkaGZReGJtNUtqdTFfZXNYdmR3U0hvZHBQNXNncktYRV9LbkZZdkVnTzVpZVNkVWdreWhLXzZjb1dmUHdEQmxCZlk3Sm5aX0tBUzJnRFFtVXVsaVRBTkRqY0Y0cGpkZS1mLVVDeTR6SlJYMmhoNmIxOVFOTTVvQ0dHTGNoQmVIZW1RY045WWdNU1pXN1YyY1dR?oc=5",
-"tags": [
-"Dollar"
-]
+"usd": false,
+"t": 1798805736,
+"title": "Americans ring in 2027 amid worries about living costs, jobs",
+"src": "The Peninsula Qatar",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXg5N3pvM09YeEhTQ3pweTd5UVlxNlAzT2lIOWZxNnBwR1l4dHBza0xzRGlzRTFScy0zNlVhUlA1dWswZDlsdmxCcEhnYkRJV1pzUFJvX1EwWTVVMUFfSUgwWHJQRktLNGk5cEJQaXNOTm85Rjc3UHh3a3JCcHF2Mi04SkVGRnRodmc1S2pUdXBWMjdCV1Mzcy16WklvNTJPTEh0cjl6aDV4Skdl?oc=5",
+"tags": []
 },
 {
 "usd": true,
@@ -92,17 +122,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798799771,
-"title": "Indian rupee starts 2027 on the defensive, slips on oil and dollar worries",
-"src": "Investify",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjFqZUVfVHdLeDMyeHYzbEZ4UFBDUENLZjhvZU5hbEpRTDFuTVp3MGhEVTd0SnlVZGd1d2UwNC0zbV9wVDQ3LVBiRmxyZ2RVZUVaRlV4THRDRU5jTDlPQWhuMk9SSU5SYlVXc1pTaUpvWlRwZG94UnBmV0FOMjZmbE5mcFVDT0NqaWVVMmdTclMxSVNZdmZfS04xaDZ5eHdFS1IxTEpZdGYyS050c0YxaTI4c0tkQnc?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
 "usd": true,
 "t": 1798799598,
 "title": "Indian shares end the week little changed; oil, Fed dent risk appetite",
@@ -111,6 +130,17 @@
 "tags": [
 "Fed",
 "Oil"
+]
+},
+{
+"usd": false,
+"t": 1798799427,
+"title": "Gold price dip spurs buying in India and China",
+"src": "Mining.com",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
+"tags": [
+"Geopolitics",
+"Gold price"
 ]
 },
 {
@@ -198,6 +228,14 @@
 ]
 },
 {
+"usd": false,
+"t": 1798796547,
+"title": "US Stocks End 2026 With Four Straight Losses as S&P 500 and Nasdaq Fall",
+"src": "Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDNfLWpXaTVQb3pKUmk3WG1PVThKUWc1WGJDZ1VWQnJZeGZ4bFdGSkxyUVA0QU01dW96X0RzekRNNmFsbG44aC0xWmJCM3NWS3Z0Nnd3Vy1fdC1qeF95cEtZcXVETVhwZVFOaTNoemNTOHhqWDZsbHhNSUJLcERraVlFOVJKaVBNX1hsV3BTOGpweG5WbWl0Ukw1QlVSb2JlTkFjYTdn?oc=5",
+"tags": []
+},
+{
 "usd": true,
 "t": 1798794494,
 "title": "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread",
@@ -258,16 +296,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798791386,
-"title": "Gold, silver end 2026 with deep losses; prices open flat in India on New Year’s Day",
-"src": "The Financial Express",
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVWUzZXpPUUZYbjNWS1NkbmFILU1jNTIyZUl5UGJYeTA4SlEwQkQyYjRVbzJadGZlMXA2LUxHTC1McTVCNldKY1BxRHdQR3pJVHVEWDdyeFpZNWV2QzdHUmRUbFVRWHZfNnl1eEtHY0Z0VmFIVmJwY1R3QnhvOTZqMzh2akNfZWZuOGhRRG0xWjVqNDNSTV9tQmRqYzA5ZkEwV1NCbTQ0THg2V0I4QmY1WG1nMXRzRUJGbE9uUm5GSnpORzlSWHNzTFZBdHIyQVhidnJWVjU3RdIB3gFBVV95cUxPWHA4WVhfMHIwa2JRa3kxa0wyeVlyYjNuamUycFlJSnBudzhwb09SRXRLczdoQXhmXzZJdlpiT3JDUEcwWGVlTm12QzFzZVFhbDNFWVYyckdGVF9ZZTB3NkM1TkZmMmY1UkpmRkdXT2ZCQmRuSDVVYV9yVjlseUFOVllTMWhHQ1pSN0c1dlhZd25BcjRJdmM0ZGlGZGNQNTREb05odmVUaXplS1hocFB5MHk5ZlliWVU0ZmFNamQ4QmFzTnhuNmszVU41SnJkN0xSejBkcV9EV2VaNHd6d3c?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798790548,
 "title": "Jobs report shows hiring accelerated in October",
@@ -276,14 +304,6 @@
 "tags": [
 "Jobs"
 ]
-},
-{
-"usd": false,
-"t": 1798789440,
-"title": "30-year average mortgage rate rises to 7.25%",
-"src": "Northwest Arkansas Democrat-Gazette",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVl9yS21sel9ia0xVZnFKSlctZFBCd3p1dTgzWTFmOTlpamdwcXJRMEFSTVhTNnYxRzd6eXRmaTdIM2hNOENfeEY0aHdfQ044cWZEdDVUWUs3a2FiSFZXbnBrR1NiVlR3SG01TEV1cVJTRWxBVGlLU0xKSVd0VGlsMmhPLUw5RmhEVmZsQk9LMA?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -387,27 +407,6 @@
 "tags": [
 "Dollar",
 "Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798774662,
-"title": "The U.S. dollar closed strongly with a fourth consecutive weekly gain! It rose more than 9% in 2026, marking its best annual performance since 2015.",
-"src": "富途牛牛",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkx5aHlfOWVzVkdUUXpiWm03d3NRUFkxNzhFbVFIUXpYVVN0bnB0blpXQ21QS01USUZZakxwT2Frc2dwbzJ5TTNoNlF6bnBMYVZsYlhDbUVaOENNZVZSN25TSE44bHNhSldVNTI5SmE1em5XcTNGVEFEMm1QZXdYSzBIM2JVejg1TmljUVBVQk5GWFd3QldKTkRNNUo4SVA5bm1HX0xMdEQ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798774319,
-"title": "Oil, US yield surge to weigh on India bonds at 2027 start",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd09yQmF3SUdXZHYybkptYXp6NlZ0M1BsMnBtdVg4Z3NKTGF3a3FUZXduakxZTS11U0xmUWNHV1hzSTE0ME1HUzc2MU16VkI2d2RWMXZHajU2a3ZPWXZGa1RFcnViTHZHSWdEb0RETnZ5cElsUll5RDVPOUhzZnJxenhKY1pTTGh5OHF1QUVLclRCcEhVb2NQU1NIMnNlR2VhejNROFUzZlNZaXpuXzROOXptcDlrRUpJa2k1VVVCbF9vZ9IBxwFBVV95cUxOZWJDeF8zbGJDTDEtY2FGYlNCVk8yN2czbWNrLXlET3B2Wlh5SzZSTGl6eTJtbHZUR21jY1djTHlYanRSQ2RBMVU3Z29VQVF4d1VwS3FuRm41U2tUanU2YzNGd1YtYUl6Q3k0eGR6NTNDU0VLb09HdWFqY09JVDN1NzJMVjdLVWhHMWNmVkxoeEVPR1Fzd3VXaW5UTldCeElJWllUSFJBaWl1T1NKRXprSXgydEVDd3NkbXBUUHQyRDdUR3lhWVdR?oc=5",
-"tags": [
-"Dollar",
-"Oil"
 ]
 }
 ]
