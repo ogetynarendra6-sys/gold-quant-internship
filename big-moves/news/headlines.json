@@ -1,6 +1,24 @@
 {
-"updated": "2027-01-01T17:06:55+00:00",
+"updated": "2027-01-01T17:56:34+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798824883,
+"title": "EUR/USD Price Forecast — Euro Ends 2026 at 1.0540, 1.0759 Target Needs a Close Above 1.0660",
+"src": "TradingNEWS",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWp4UndmbXZjVmoyQ050WVlDQjM2OW5pblhhX0EteXdTcGpPMnFNRGQtRE1pMnpOcklmcGFjcF9LcjJqQmgwM2Y3TzB3YmRXVmd1ZHNIMkhsMTFGMFlxVFdqdlVRa1djVk4tLTdiRUphYjRuZUV5YkRVSGdxRnZweUpMVTR6cnNhaXBDNjVObTdpN1R2VEhya1VLcVFDVm1OVGtfaXh2SVAzcE5LRVBpQjhWeU1veE8zV3VwWGZoSktob2Rrdmc?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798823938,
+"title": "Gold Price Forecast — XAU/USD Rebounds to $3,578, $3,779 Target Opens Above $3,663",
+"src": "TradingNEWS",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOElZUHE3V0t6WkZNOWxsNGUxMlNtQ2JGbU9hS2VSb1dhWTExZkpnNVRldzRycGx4Z1FNOVJFQW9sMVZYelY3RXp1RXViLVEwMGNGSENNcVhXN2lrZ0E2cHFwSUpXaHoyZXVIR21yYlI2YVQ1UlhtQ2xFSmtqVWs3YTdYSEV3R3VJNnRLQWI1OEVxcXVVQVk4SzhJcG54OFdXeTA5NjNjYVBRMWl4ZWc?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "usd": true,
 "t": 1798819200,
@@ -24,14 +42,13 @@
 ]
 },
 {
-"usd": true,
-"t": 1798816740,
-"title": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
-"src": "GreenevilleSun.com",
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMHA1TFBZVGJVLXg2YmhrV1FYeVIwVVJGME80RHlBZ2J2WGpFTFlwbGJSTTJBYlhnZ09TRkRjM1dJU2QtcUZiQ1Y3d096d2dxU0ZnNEw4Z0V6aE1KZUJ6TTFNa1hFeEFvLVZINkxnWEp6ZExGTzFINVg4cnBzNHpGLXk0b3pYMFVORWZzbVU3TENnTnBjOVF0dm43Z3p1ck8wNEw5UWVDa2RYUG5LS3dzdG81cTZybEpJQUtFZWRnOTRSblNlSG1WMU9VV01tTEdjd2dJM1ZqeW90VXRuYXVtNUdycEk5SDZhUmFNLWV2eWt5RmJxaWN5WkJkS25Sc0RzdEtHN0Nka0RhUTZqZjdfWQ?oc=5",
+"usd": false,
+"t": 1798817700,
+"title": "In 2026, gold prices rose from Rs 1.38 lakh to Rs 1.83 lakh per 10g, then fell over 30% from peak and end",
+"src": "The Times of India",
+"link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPZmNXSGZKbjhGLUZIRDJBY0FoUXZYRnZYcm9DSkxxOGJiNnUtdnk2ckc0LXM0ZWlXRW1lYUVzQzNNaEtKNXVtWGFSQWZxcmpicTRKTFdCb05fRkF6RmRiUWE0QmZHZ3NKenR3NUJsRzN4dC1UWGczMk5yUDVmNjZWb2xkQVAwd0hGekxUbWQ0TGxvemwzTHFma3llM3ZDMEk3ZVk1NDJETWtaNEtmejlNU2F5OTg1cDBGOGRmQmxNVExxRnlRcXYwQXpwZUgwcGlNc09VRHdnX2VyRlJNZmRBTFB3aHUzcnNROUxONnF6MGZFVVRzeUlWSHYzOHJnSDBtR1NNLW10UTZXUENBMEw0T0hFcDUtbXoxaU9mTzlVQ05nTFVnUEhSVDk0b0Z1dHVDRkZYZ0ZNY1BWa01qU2RKbmc0aVRNdTF6LV9YczZNUXEwWTJQekJkdWpmREtXUk1Lc2dPS3ZRU2otSXdzbVZFbXlDcC1IMEdpamt0MEdaMV8yd2hOMzZDRkJScUwtZUlqWjZ3RzQta2FpWEFxS3psaktBc0FjM3hfN1FkY1piZng2azA3SER3aGRWa3d0dDBPb3ZOS251dmNxcWpPeE5NaUtSWU9DaVMtWHfSAd8DQVVfeXFMT0RYM1ZSV0laX0QtTlNjZ1JOTjBxZDhDaUgtaERrLVJCd0NzbzllWHpoUURFVlI3alVkaVZzQkJhSm9IQlpvR1FYYkRmMXJzT2xVQ2haUmJtS0tnZDdzUmhqVXpZM21GenI0ZjVzY3VJdEZuNTFobllfVzNwX2p4TW9yc2RoTUY2MUJjbUlyb2xCX3FkaFZyQTljRmxWLTloZF9IS19aemx4UmJ4OWtrSjdsTV9KN0R1Zm5uM2RtdmhZUkFhLUdxQ2E4OFExLWZPaFlCVzl4cEJlTWRxaXIzLTZocVRlY05XdlhvZzF1aFp0MFE5cUpjbWp6SkJGa0Raa3RnLVE1c1ozdU9fQVNsejk1bGFrM3JIWldaa3BlN0JFQkg0OVo0U1BxQzh1eW5Za1ZiWURMYTRTY1Brb2c0dFZjSS1wYUV2aEpFZ0VWblFKeHFFaVBaMUItOGgyZ2MwSkQyZkV3bmtZWnVUUUZVTllTa0R0TWs4VE9GTkN5aXZtWVRqRGlEUkw1YnVPdktpbzZlcTcwT3N0eEVXX2ZwWkdBLXVoSkxzY1VPd0J0U0VxUEVkNDYzQ19iajJoeVplM0swejdLTDFzcXFqcUs2alZWZmUzTGVOWUpkekJKbFE?oc=5",
 "tags": [
-"Dollar",
-"Oil"
+"Gold price"
 ]
 },
 {
@@ -51,14 +68,6 @@
 "tags": [
 "Dollar"
 ]
-},
-{
-"usd": false,
-"t": 1798812083,
-"title": "Diamondback Energy",
-"src": "energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QejlzWVVpWkw2REtnaGQ0RjgtUVBGR0pydGJOU0JoYWZuNURRRnpHWklqem1iZXBVQVJET0JxR0NxdEZLNENVaHpCYmlEYWJTcHI0RTZzRmE0TkY1TGc?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -97,7 +106,7 @@
 "t": 1798810730,
 "title": "Gold, Silver Prices Rise in 2027 Amid Renewed Buying",
 "src": "Rediff MoneyWiz",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVh6UXpsQzQ5VEJXSlN3bmUxX2xlZXdhUi1mMmNsZ1dEUW5vaUY4bkpXczd4RzE1VWMxaXg2Wk9xajVNdnNtalBJeVgwZHRqZnY0bnJodG0wQzFHVjVTTWFmNXRwZ2V6V3FxVG9MeHZvcjJKQVJaS1FuQ094NVBxMXFrOVBPLXlORk5sTmVLZFNfSHlneTBBXzhCY1RTbzJBMzZ5a2FR0gGrAUFVX3lxTE5WYU1ZNUhRY2txZmVqSWZMWTVjM2NZOXMzeXkwOTJMUTFjU0hmNUlJeGVPeXVrd1FuakVEX21WWS1Xc3NTN2x2MDQ2TDNKVExFTWUtWmFiNjBJbFp2V1RvU3pVZElsRjlva2tyY25YQmx0Q1BYajNmRTlrbVJWS1ZISElRV3dDczAwWXg3aWIzLTdvSV9PcXRBZk1mQWJzV2lSaWw1LXRKS0ttQQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVh6UXpsQzQ5VEJXSlN3bmUxX2xlZXdhUi1mMmNsZ1dEUW5vaUY4bkpXczd4RzE1VWMxaXg2Wk9xajVNdnNtalBJeVgwZHRqZnY0bnJodG0wQzFHVjVTTWFmNXRwZ2V6V3FxVG9MeHZvcjJKQVJaS1FuQ094NVBxMXFrOVBPLXlORk5sTmVLZFNfSHlneTBBXzhCY1RTbzJBMzZ5a2FR?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -245,16 +254,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798797690,
-"title": "Gold starts 2027 far cheaper for buyers in the UAE",
-"src": "Gulf News",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXEwWmJ1ZVdKRnZNZXdLOUFFLXFUMVI1QzJHR0d1bnFIMHdFYVN1Nmg4NjZWMU85UEVKOWZrUlVDRmxnTHJXaUFadFVZVjJwYmFuM1cyMlRZZUlUcm1SemlLeEpPdkxnZW1LZ1VLVjRpWDBZRXlpU2hNUDJxYmQ5cHdsZVB3cFFsUkEwMjRlai1YcnVGajcyNGw4alZOLUht0gGzAUFVX3lxTE9LbGJDaWZOZ3BzaVgtaFJkZVhab3ZDZllUUE95UXZvQWhSV1A2bG4zelpOaE05NVF4X3FMbVpUdE1OT20wM2p0TWJpbFlFSEZ1ZTRicTZvYnBSNExrc2gzOEEtRENvcVRWUnNOVzhFOFlqMEFQSV9LazJDX1FnX1E2QWx2RW10ajNHV3hLczB0a2dXS3RwN2pzSVF2Zi1CNGN4S20tZ0hnV0FuQUw1Yl95R20w?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798797318,
 "title": "US Treasury yields surge to 5.2% as Fed flips from cuts to hikes",
@@ -274,16 +273,6 @@
 "tags": [
 "Dollar",
 "Oil"
-]
-},
-{
-"usd": false,
-"t": 1798796702,
-"title": "Gold and Silver Market Outlook for 2027",
-"src": "The CSR Journal",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVJzMThMWUdHU1IwcWxfMW5yQk01ZWpnblY0MVg3c2tPc0s3TGRudEZEMnhCdHViUGdwcmZkN3VDd0Vrem5idGZnejI3RWVMcHB4cHlzT09TcHZJdmJ4dy1JTVdFOTdzN0VBTVhFRUVsaTNZdDdMdTAwUHVjNTlTX0trMVJNaXJNOUt0MTBEUE9CME95VTZ5b2Yyd2JvU1k?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
@@ -352,6 +341,17 @@
 },
 {
 "usd": true,
+"t": 1798788134,
+"title": "Markets Fall as Oil Rises and Treasury Yields Climb",
+"src": "cwibc.co.id",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWVU1QSHgxNHFhYndxTDJkQ1lRQzVYX2EtRVN2OEVhVk5VMENWSXhMNmtZVXlVVzQ2LUR6M0FZcW5ubHcwOXo5X3lUWnV2WUJZVHpXUFFMZUU5UzAzaXY4?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
+},
+{
+"usd": true,
 "t": 1798787940,
 "title": "US 10-year Treasury yield ends 2026 at 5.21%, highest year-end level in 25 years",
 "src": "CEO Magazyn",
@@ -363,7 +363,7 @@
 {
 "usd": true,
 "t": 1798787921,
-"title": "10-Year US Treasury Yield Climbs Above 5%, Raising Concerns Across Global Financial Markets",
+"title": "10-Year US Treasury Yield Climbs Above 5%, Raising Market Concerns, 21Shares to Close and Liquidate Assets",
 "src": "Tekedia",
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVVjcGRlQno4alR5Q1FwLXlyb0FRX2JXc3VYTFpVLWhqbHBBX3pab2oxR2RjQmJ0elFvSzVncmpNNWVFNkhSbW9zYzZEaWhxQm5EV0xXcVpseVdSVkJfSGtINkppQ0xpd3U5T3VzN1FYMnFuTG1OeXdiNUt4NTVKNmJOQUNXeXY4eFhua3NSdlh3NHZ2Z1paOUFNbXpEbVdXczdsQ2tVMGpiS2E0ekNpdTlUVFM?oc=5",
 "tags": [
