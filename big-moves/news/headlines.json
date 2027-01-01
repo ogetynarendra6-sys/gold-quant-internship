@@ -1,6 +1,48 @@
 {
-"updated": "2027-01-01T08:00:35+00:00",
+"updated": "2027-01-01T09:13:51+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798794494,
+"title": "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread",
+"src": "bloomingbit",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NDB5OW5BcnFIbFd5a3JJNGE2VjItTGxXaDBIMGlIeUF0TFdDLXNvMndOcDR5a0dINmx5aXpJVGRsdkhCb18xdlFVeGJGUEdVNDI0VA?oc=5",
+"tags": [
+"Dollar",
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798793132,
+"title": "Week Ahead: US Jobs Report, ISM and Eurozone Inflation Open 2027 Trading",
+"src": "FXLeaders",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaGloVHR4UVpqQWZVYVBYNVViR0R0WThySG5wRjlEZG44d3NNV1J5Z0kybzc1ZVJWODE0MEtwS1ZqQ2RvbnhzV2RuNENJXzZILUVtSGhfWS0zcVgtTWs1Vnc4MENXRmhuVGo0NXNUZDk3ZFMyZTR6U0tZM1A0Y2FqQktkUEFRZF9aLXRMSHBkWDNQMS12WE5uUlVnZw?oc=5",
+"tags": [
+"Inflation",
+"Jobs"
+]
+},
+{
+"usd": false,
+"t": 1798792400,
+"title": "Gold, silver outlook 2027: Will precious metals recover after a volatile year?",
+"src": "India Today",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUFlKTXB5XzF4V0ZBdXpWbmR5cENXcmpHeHdXUVdIWWRtWlBFdXVYV0RWZm1wM3hQdm1qRTNiNWNUN1pMVkY1ekpad1ZiVzZxVnpaYXNCeFZzZkZHWC1jdnFQSWduTFBZYTNqOGFjMlhqSmNNejVQaDVCM1VLOGpCLTBzZU1udzJ0dVpjU2gzRnN5M2dNVG9rN3g0NVJ4MDZRSVd1T2JnWFVJc1ZyRUVqeVlweVRFaGxSSkdsLThSQmx4NWFBMS1IU181STVEVW0yT1NRaXNHNFhuYnNydkpnSjRBaWwwM1F3c052dHp2cFlmeGPSAfMBQVVfeXFMTVBZSk1weV8xeFdGQXV6Vm5keXBDV3JqR3h3V1FXSFlkbVpQRXV1WFdEVmZtcDN4UHZtakUzYjVjVDdaTFZGNXpKWndWYlc2cVZ6WmFzQnhWc2ZGR1gtY3ZxUElnbkxQWWEzajhhYzJYakpjTXo1UGg1QjNVSzhqQi0wc2VNbncydHVaY1NoM0ZzeTNnTVRvazd4NDVSeDA2UUlXdU9iZ1hVSXNWckVFanlZcHlURWhsUkpHbC04UkJseDVhQTEtSFNfNUk1RFVtMk9TUWlzRzRYbmJzcnZKZ0o0QWlsMDNRd3NOdnR6dnBZZnhj?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798791386,
+"title": "Gold, silver end 2026 with deep losses; prices open flat in India on New Year’s Day",
+"src": "The Financial Express",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVWUzZXpPUUZYbjNWS1NkbmFILU1jNTIyZUl5UGJYeTA4SlEwQkQyYjRVbzJadGZlMXA2LUxHTC1McTVCNldKY1BxRHdQR3pJVHVEWDdyeFpZNWV2QzdHUmRUbFVRWHZfNnl1eEtHY0Z0VmFIVmJwY1R3QnhvOTZqMzh2akNfZWZuOGhRRG0xWjVqNDNSTV9tQmRqYzA5ZkEwV1NCbTQ0THg2V0I4QmY1WG1nMXRzRUJGbE9uUm5GSnpORzlSWHNzTFZBdHIyQVhidnJWVjU3RdIB3gFBVV95cUxPWHA4WVhfMHIwa2JRa3kxa0wyeVlyYjNuamUycFlJSnBudzhwb09SRXRLczdoQXhmXzZJdlpiT3JDUEcwWGVlTm12QzFzZVFhbDNFWVYyckdGVF9ZZTB3NkM1TkZmMmY1UkpmRkdXT2ZCQmRuSDVVYV9yVjlseUFOVllTMWhHQ1pSN0c1dlhZd25BcjRJdmM0ZGlGZGNQNTREb05odmVUaXplS1hocFB5MHk5ZlliWVU0ZmFNamQ4QmFzTnhuNmszVU41SnJkN0xSejBkcV9EV2VaNHd6d3c?oc=5",
+"tags": [
+"Gold price"
+]
+},
 {
 "usd": false,
 "t": 1798789440,
@@ -8,16 +50,6 @@
 "src": "The Arkansas Democrat-Gazette",
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXJaejctd2NwcmdEMG5JRlhjRkF0WEhZTjRpUUxXUmxITGhhR29WbE4zSWpWM01RellWSmJaYmUzNlpuWDkzSmlYSEtPOVE5cW1mV2MzOS16UG1Ra2JQcF9FaF94TXZybUZUdXhTVFJvNjZJWE9ocUtTdkVxZUJSMXI3N2I1c3VWazFTckFkUkl1VmxMbnc?oc=5",
 "tags": []
-},
-{
-"usd": true,
-"t": 1798789200,
-"title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21%",
-"src": "Seeking Alpha",
-"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTW9Ld00xd3R5d1dncEMyR0lPOVR3VmhhdElKS1FhM3o3WnV6cGNKeV8zQVRRMy1hQnh5YUJDRFdFdG5GR3h4Q0hmV1VPbTA2a2dmNFRTakktQ21BRW9Ha182VG5RZzF1RWx1aWhlalFfNW1Ud3ROdVk4X01Nc2pUdkhwQ1NCMHlYN2xUQlVOXzRTTXFkYTB2TTh4OFpGM2ttaUxtZlhuNWpPcnNfZlFuN25iYk5tODNGRm8xemhwSkRNenM5bl9LcjVrckFBNXRUeThmdXY2TVExRVRXbFo0dDczNmZVakhSNkZUX2tQYVMyQ2NqaG92aTFVUm9Cdw?oc=5",
-"tags": [
-"Dollar"
-]
 },
 {
 "usd": true,
@@ -119,24 +151,13 @@
 ]
 },
 {
-"usd": false,
-"t": 1798779600,
-"title": "Dollar rate in Pakistan today, Friday 1 January: Rs276.45 (NBP)",
-"src": "Investify",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmFncGFUaTYyOXRMTU1neDFtekF4clVXVWx4Zk1USVVsX0N6UjhDMWo5X2U4N1ZiVnhKTWZEb1pKZldWR0RVdGo5dWdmTkdqUTBuZHZqRFlHODVrMEZleWJmckRhUTNCR3FVaGpUTzdMbTZ0b25NcGZwODRhODBjTVZBanVxZS1WODN4MEVOUWJoSzd0UXpENEFSem1PclBDSVhIYQ?oc=5",
+"usd": true,
+"t": 1798779515,
+"title": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027",
+"src": "Wolf Street",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDktUTBqbnpXZDdaekQ5cHBhanVUUmtoOFdlTERHelhzaTBvS3J6Q0hydWl3ckZhQWpGbEdTc3loZ3ZNS1prVndEUWhXLTJSSXFXcnVDdDhKb1NfS3JBOVpwWHJwb3kwTmRqLVNPSUhGTmRhbkJLMEw5Uk1xREVLZW5WR1FHZUcwV2d1cGRzajdtVG1Hek9Cc2ZQRGJHMmMzSnpoNk5oVk1kMVN5MXhmQVZZSUdxd3hicXFoenNIQzd2U09TY0ZJdDFNMTEyMXRuX3N6NQ?oc=5",
 "tags": [
 "Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798778438,
-"title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeTh0R0lzdXJVV1NoLTFVLW91bVljQ2lOV1pXY1pjTmQxLWRyUWRsYnY0eW9MdnV2QkhDWDQtakFpRkNwYUNQUXRJWTZrNXBVaXhBYTZSdlllVVlaMmVMTlRyWmlWMF90NVZGNU1FQk0xYnptd0t4d0dFS3loajdSaUVmc0c0TnJ2N09IaDVvT2NQSGlqZ2ozUWszc0NXdHRmV3lKQmJnbDJ1LW5TcWxxX0FMRVNPZWtEQ0VIWWlsOVBxSVphVUk3Y05zWV9IdDJJclZlYmJkaDhQM1FVeEFCcnNPbmIyU1czZm42RDk4Q2NlZU5s0gH6AUFVX3lxTE91VjljQThkOXBTM08xYU9hMlBVSjY0enBRbzZaaW5jVE80V1c5Z2RUZzF4YVQtZV9XLXRBd3dTUVlCT2oxTE5VbzRDS0FlNjhORl9oUDJLeVgzVjBwSmFNTjhpanBlUWE4VEFucVRBcWhTNGR4TUoxbWh0aWd4dURpQ05YdXg0bG1fTnlOQ1g3ZWY5Q1RpZFhYQ1JfTW1uWmhZLTNMUjZMaG5jS3VJd0RXTV9RbTF1MlNIbndYU2ZJRGZnajY3QUhlWE5kaGFFS3Rad3haZlNJX2ktX0xWQXZ1SW1qbzJWUl9XWEVxbno2V2RiOUJ4QVJOSUE?oc=5",
-"tags": [
-"Oil",
-"Geopolitics"
 ]
 },
 {
@@ -194,9 +215,20 @@
 },
 {
 "usd": true,
+"t": 1798773700,
+"title": "US stocks sink as oil surges on reports of possible strikes on Iran",
+"src": "KLSE Screener",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTNoZ28wajVFYVlYX2R0bDAyb1RicFdESkEzV1VCZU1tTnFaZ05UTl82amRVV1hDaDVVa29YT2ZOQ1A5VlVIYWJXQjVxSDdLUUZjNGxfTV9EVU9JNnNTT08xMnlmMlNOdzQ5R1kwRjNQUlhfVWZZRVFVTVVqZ19lVjFhLV9nU3BBQzlZMkg0R0tfeVMtb0tUTEJxSGo5dGZkN0pLd09CVGhGcGo1TDBlVExoTjRKWFZO?oc=5",
+"tags": [
+"Oil",
+"Geopolitics"
+]
+},
+{
+"usd": true,
 "t": 1798766887,
 "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-"src": "Bloomberg.com",
+"src": "Bloomberg",
 "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
 "tags": [
 "Dollar"
@@ -253,17 +285,6 @@
 "tags": [
 "Dollar",
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798758564,
-"title": "Gold Ticks up from More Than One-Month Low Ahead of Fed Minutes",
-"src": "ASHARQ AL-AWSAT English",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeTRDZkhIU2EzU0p5QXN2a1pKZHN0blVFSlVOVFdzMWh6MDk5b2ZlLVdrWWl5T2hrTHB0SmZ5UnYwbDFEVWhTTk5HcHc4cGRzam03MmNBYldjTXVvdmU5aktWc2M5T1hVWEZNcjNPSW1yeEt3M3N5QmNGblFyMUJHWUFCT2ZWbnNiSUFGSFB1N29zc2NGNWc?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 },
 {
@@ -388,27 +409,6 @@
 "tags": [
 "Dollar",
 "Inflation"
-]
-},
-{
-"usd": true,
-"t": 1798753800,
-"title": "Market slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-"src": "Los Angeles Times",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhLRmtRSEUzM1VnWW1kOVdWMFhPNWY3T0pBOFdmSXFhUzRVa1RidmtkVUVYblBNTmViMWZnT3lhLTAzN2dXeVBYOWRhNGR2T3hERTZqT1JuV0pYSTQ2QU95enV5QnAzaXNKc1FsSDZDemowQU80ZjhaZnVVR2dlX09fVW9WeWwzVEFGQVJHYzAyaWc2eGNuNlQzYS0yVHMtSEFFbDVWVmpjWHdxLXBKSnJDeWFhQTVIZEhLajVFNnJ2Q0l2Q082R1R2Y0tOWFIwS3c?oc=5",
-"tags": [
-"Dollar",
-"Oil"
-]
-},
-{
-"usd": true,
-"t": 1798752728,
-"title": "Treasury yields notch two-month high in New Year’s Eve sell-off",
-"src": "Scotsman Guide",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlxVGlWSVVDQXhXbjVpazlUeEcxa0hSMENMNnJjZW9ybUVwUzZEdHNqYVdrcU1wdGNTVzN6Y1oyQXdzZVNxQ1l3ek13bUdrNnA1R05WTUZibEVGQWo5c1RvcGgyaFpDaHZNckZOTXV6QjNBcjdRSERUVG9Ham1IVGotV2lNa1ZoNDc4OXhuSzNZekpkUENiNW5NRkFnX1k?oc=5",
-"tags": [
-"Dollar"
 ]
 }
 ]
