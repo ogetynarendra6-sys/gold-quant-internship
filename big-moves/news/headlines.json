@@ -1,6 +1,14 @@
 {
-"updated": "2027-01-01T23:00:29+00:00",
+"updated": "2027-01-01T23:56:08+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798844461,
+"title": "Silver price today, January 2nd, 2027: Silver is affected by many factors.",
+"src": "Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHhaZkk1VHZMMmktYnM4MlNGLUluNVdraGhXQlRYWHZRYlFwMURtY05PMy1ZbEMtUXZpejByWDZRV2g3Y282RnZZeTNZVjB3RV9IbjRkVnNRdmdadk1xbUZQcnFWZjlNOTNtRE1kTE5hVUdQdXh5bzh6UXI3eVROM0hLV0FrNnFXSTRySA?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798842055,
@@ -49,6 +57,24 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVJzMThMWUdHU1IwcWxfMW5yQk01ZWpnblY0MVg3c2tPc0s3TGRudEZEMnhCdHViUGdwcmZkN3VDd0Vrem5idGZnejI3RWVMcHB4cHlzT09TcHZJdmJ4dy1JTVdFOTdzN0VBTVhFRUVsaTNZdDdMdTAwUHVjNTlTX0trMVJNaXJNOUt0MTBEUE9CME95VTZ5b2Yyd2JvU1k?oc=5",
 "tags": [
 "Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798838257,
+"title": "International Business: Jobs data could provide early jolt for US stocks",
+"src": "Gulf Daily News (Bahrain)",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tcFJpd0R1Vi1WRmdWdjUxRHdvekdmT3ZxUzVrUm94T0dHbjNfaThVWGRSbHp5ZFo0aFB1NXhrclFDRUY3dzZjRVRMWEE3dU1BbEdZ?oc=5",
+"tags": []
+},
+{
+"usd": true,
+"t": 1798838187,
+"title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+"src": "cfo.economictimes.indiatimes.com",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0NCcjRoeERfMVRHa29oZHVtVEZWUzBHNzZYZWVaRVlLVXgtSWc0d0w4VUFBY0hMYkxTOGllY2t4bFJIbUE2bUVOak90YmhZTE9XZ0RJeHZ6QXRHa0daQjMzdjJjNUl6cVdmNVJXUzExNFVqRzBHTlF2VTBROThLdV9KWTU4Q3J0U0NrMk9KOThYRElDQ2toRlF3TFdhS0VHUnQ4dG5yNWlkT2d3VVdEVURybkl0UjFzeXfSAb8BQVVfeXFMTnZuMENIU3R4YlpfYUdqcE9kbFRPZi1hVlNCcGYzRjBmUzFsM2pkM2JhdTNCV3JnRHJncGZzenlZeDBGeUxfUVdYMTVIalA4QTFpQXYtVHdLTjROdHlXY1p3aTFSbUF1RS1LTXlIMmdEOXVJVUEzQzUwOHd0Mk1tRVlEb1M5TjZ5ekFxdC1xSnktVzFSVmIxYnlmWEVfcExXN2VpWkNSOFB3Qnhaa2pVRTJJeTB4RVQzRU05WVBNcEk?oc=5",
+"tags": [
+"Dollar"
 ]
 },
 {
@@ -227,6 +253,14 @@
 },
 {
 "usd": false,
+"t": 1798825739,
+"title": "EUR/USD Price Forecast — Euro Ends 2026 at 1.0540, 1.0759 Target Needs a Close Above 1.0660",
+"src": "TradingNEWS",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWp4UndmbXZjVmoyQ050WVlDQjM2OW5pblhhX0EteXdTcGpPMnFNRGQtRE1pMnpOcklmcGFjcF9LcjJqQmgwM2Y3TzB3YmRXVmd1ZHNIMkhsMTFGMFlxVFdqdlVRa1djVk4tLTdiRUphYjRuZUV5YkRVSGdxRnZweUpMVTR6cnNhaXBDNjVObTdpN1R2VEhya1VLcVFDVm1OVGtfaXh2SVAzcE5LRVBpQjhWeU1veE8zV3VwWGZoSktob2Rrdmc?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798825500,
 "title": "UNITED GOLD RESERVE (AU79) - $0.000007595",
 "src": "Bleap",
@@ -234,14 +268,6 @@
 "tags": [
 "Gold price"
 ]
-},
-{
-"usd": false,
-"t": 1798824883,
-"title": "EUR/USD Price Forecast — Euro Ends 2026 at 1.0540, 1.0759 Target Needs a Close Above 1.0660",
-"src": "TradingNEWS",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWp4UndmbXZjVmoyQ050WVlDQjM2OW5pblhhX0EteXdTcGpPMnFNRGQtRE1pMnpOcklmcGFjcF9LcjJqQmgwM2Y3TzB3YmRXVmd1ZHNIMkhsMTFGMFlxVFdqdlVRa1djVk4tLTdiRUphYjRuZUV5YkRVSGdxRnZweUpMVTR6cnNhaXBDNjVObTdpN1R2VEhya1VLcVFDVm1OVGtfaXh2SVAzcE5LRVBpQjhWeU1veE8zV3VwWGZoSktob2Rrdmc?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -276,6 +302,17 @@
 },
 {
 "usd": true,
+"t": 1798823569,
+"title": "Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus",
+"src": "Traders Union",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2FuRkJvaUpvNWNyN2QxWjN2UHE1WlJLQXA5ampZNkdpdEhPUElPV1dzV2s2OGgyZ09URmYwOGMxSDltemQySUlSUXNjcmdRNDRUdXFxSzRaUXNlcnV4eWFOUDE4SjBId3dCYlExemJ1ODhTR1JoUlJEN2lMZkctNUhCMXlYRDJqWGZJaw?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798822836,
 "title": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets (SPY)",
 "src": "Seeking Alpha",
@@ -283,14 +320,6 @@
 "tags": [
 "Jobs"
 ]
-},
-{
-"usd": false,
-"t": 1798822800,
-"title": "Your 3% Mortgage Is Safe. Washington’s Cheap Loans Expire in 2027",
-"src": "Business Model Analyst",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGNHVlNYY05ReHY5UVBsV2J3OWhReEktX1RfZk9FekxNbjZteTljajlGQWxvTWVrYzJucUxIWmY2TXdhS3M3c0ozSmc1YWo5RnBaMUlNLXV2dkU1VDZodTFScFZ6a3dwcWdSRkR2cW4xMHZRQmNUQW81bGtlNkxHYjdwR0pYVUdSQXNn?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -304,12 +333,15 @@
 ]
 },
 {
-"usd": false,
-"t": 1798820631,
-"title": "SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend",
+"usd": true,
+"t": 1798820483,
+"title": "S&P 500, Nasdaq, Dow End Week Higher As Weak Jobs Report Cools Rate Hike Bets — NVDA, BA, SPCX, RIVN, APLD In Focus",
 "src": "Stocktwits",
-"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV09EYVpGVDdTenkxTDhWSG40bXQzNXc5XzdHUXE4VWd4NHVnRWpZcV9BM3pfLUd3ekI1R2lSZ25WcEZMdnBoRGxMWjgxRUx2VTA0emFPQ0lJME5jcktSM3FHV19xYUJBMk9hZnNuaGRPenFBamlkZzVYUW5zWGY3MjBWMGpSdlZGRVdFdnhWaHpELTdYeHVMRmJCUjdLTXBlWm9HU2ZraUZzNUw3UWhkSVNqQndBNXZVYWNhTWxIb0VMUFA0NVN6cUFadVF3LXg0eXZvWGRBNlpuOGhfOUFJYzg2RG9LZVlQX2prbE5Wb0hXMHBsMjRFWkpnbw?oc=5",
-"tags": []
+"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVVMwa3NVNFA0UUwxeks2OGtoTkl3UmFfX1czT0ZIRFhiSEx5UjBHc0V4MWZQMGxLb3lpVE42cnpYVXJxLUlRY1JjYjZvdlFhLXBhUVZDd2N4T0owQ0MzcDdXRGdNS3JRbk5FQnRXajQzZl9HU0ltNkZYOGlIQ1BXckwyWnczT0VqRjlhSzRsT3UzNEI3VG5WcFcwRVdyd1dYbjVmUFJxQlhjOE5pTWVGYmxoX0ZXNVNkQ3dCV2N0S0F2Um1KTjlVcHc5LW9nb2JSZng0OHBXaTZLdkxkbi1GbGpVWFVJekQwblpuUTVmbHZIM0ZOS1J0UmVuX0kzVWtwN3ppc0x3?oc=5",
+"tags": [
+"Fed",
+"Jobs"
+]
 },
 {
 "usd": true,
@@ -368,42 +400,13 @@
 },
 {
 "usd": true,
-"t": 1798813517,
-"title": "Dow Faces Death Cross as Treasury Demand Weakens",
-"src": "BeritaJejaring.co.id",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ONS0xUmM2RUIwV2ZPVkdRM3dWVDZIWno4b1pNalpSbzNtOUxUWVF2UEdFbWYyd1ptQzNlcEJyS2ZQcEdzOFBlZjMyTXBLd2UzelZyWGhZRjdDMkRDdmxYckZPaFJyWldKNGgwZndRQVg?oc=5",
+"t": 1798816013,
+"title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+"src": "seMissourian",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUDVYV0hBOFQ5NEtIZ0ZjYkY0NGpLeDJzT25LMHdsdVNPVWVLZGRyS0djdTZqVkM1Y0V5Rko4NG9CS2pqUDZTbElobHpUeldFWS1FZENDRGVfVm1mOVVmTk9sOTJJbDRnRmNQb1FjVFdvN3VEdmllUnBDUXVVcXFrV0hicFpwNVdHbm1rc3kwUTlVUGM4Yzl0M0JQNmIwTG9MMHk2em9BZjRhaDFJUUFJdHB6RDVVNUl2TnVFYW1jV2cySW5WMFlJMHBWNXpzN3FySGdXV1lDV0dkT3ps?oc=5",
 "tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798813409,
-"title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-"src": "PBS",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmNfbnd3eG1TMmhwSzdTd0NCZWRENjUtYmxHaVBySmoxckF6bFhXa0dublZNcWRXNXlsZmxMQUpGUXVFaWRRMzdYT053eFRxLU9hX2RFbGZHSHFoMUttZ1FDXzZCT0JoVnAzTGRteU5iOHpmNVEyWWtjUkI3NUJPblhuOEsyYTJ4QnFxWmRJcEVLXzRhM0xlQWxxUXNRU0xwUjZUaVpoN2dDYk9MemFB?oc=5",
-"tags": [
-"Trade"
-]
-},
-{
-"usd": true,
-"t": 1798813306,
-"title": "WTI crude falls 6.6% in a week as risk asset environment scores 57",
-"src": "TOKENPOST",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81U1l2UWJNZHNQQ3B2LWVsRGFFZGQxUjhFRG1uM2VpR0pCcHB1d1JIVTZmZlFtVEg2MnZrOUJ3aW9vNDgxZFdrM2dxbEptelhKaUYzNWd3Vlk2Zw?oc=5",
-"tags": [
+"Dollar",
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798812032,
-"title": "U.S. tariffs on Canadian vehicles rise to 35%",
-"src": "Canada Motor Jobs",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDMtbVZYMk5felB2OFFuUGdGejhQTzZYNnZIM0dlN0xaUEdfSGZvWG9lS0RMVlNSZFlLMGdSV0x2elFSZGMwT2tLNTRja3JIeWo1c3VTdGJ3OUJIZG4tdWlHanV3WWg3OWkxc0d0WFR5ajBlUDViR25wSnRmMEtPalJmZGEzdHg4NlE?oc=5",
-"tags": [
-"Trade"
 ]
 }
 ]
