@@ -1,6 +1,44 @@
 {
-"updated": "2027-01-02T07:30:43+00:00",
+"updated": "2027-01-02T08:30:32+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798878461,
+"title": "The attacks have resumed; the gold investor is deeply worried.",
+"src": "Haberler.com",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3VXbFp0aXdsVXhSZ2dOQ0ZMakdhdFRhejg5VnUxZzQ5a2YyeFRERG84MTlBVHpwTjNlWTVKUkc2QTV3d0NZcWMyYW8xWU8zM2tPQjhLblhGRXpWYXQ4U3hsR3dyMlg4dHJpWXNnTWJQbVFsZVhzMWJ1aUFTS290YUZrVUM?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798877712,
+"title": "Gold, silver start 2027 on firm note amid renewed buying",
+"src": "ET Retail",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2hIVUcxZ1VBUGVKeEl5Y1FoaUVOeHJiMHNyUmhseXUzcXBDeUxwUFNYSzAwV20tVHZBT200Yzh0Q0ROeUxSWURkNE5ncWo3eXZwZFRGYTBpdXZIVXJOVHB5dXVoVEl0cmhxZG0xX29Vam1JVHdKUnQ3TUtQQkhoYndZUDNTZzB2VlhZU09DT2otX2N4TWFPX0U3Zm9SNWpjeU05djI3Zlp6X19DZjNqbWpfNUFvaGp2UXNuX3VxZ21vY2R5SXJLR3o1V0ExdDhpeXpqc3I4ONIB3AFBVV95cUxPSkhxRDVLRGp1M0NNVDF3NTh0d0xsclM4bFo4RnllV0p4QjdaU1NmQXQtSU9TUmxZSjdWbDNXeWd6Y01EQUE5dGlmRk9PTm56dklQM0FZTnRHT0lFQktLNHRoUFhCU0x2QThVZVhkZlh6dDY4MFhlTUN1aWhOWUxKUXJzSmlmNGFJaUgyUVVScW5PMkZJRnZyZ2NmNEduTDlqcEJCQUdUbXpmX2Q4YU1BVERLemdpQmZGbDBGRmc2S180OW9QMEltcW0ybjU2ZTBKeUl1MTdVYzctWnZU?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798877551,
+"title": "Bitcoin price and crypto market: Iran strikes, XRP update",
+"src": "CryptoTicker.io",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0NU9HU3ZXZEUyOGV1X29YcGFlQnc5THBiNDhFUjVVTXN6YVpacTlFTkVuOVE4WXB0dUlmdVpCMHdPQVkwTjlENHJtQ25tYVh0b2ZEM2ZMaFdvdEhvZVdkVWxCRFVyTHc?oc=5",
+"tags": [
+"Geopolitics"
+]
+},
+{
+"usd": false,
+"t": 1798875179,
+"title": "Three ETFs Offer Investors Protection Against a 2027 Sell-Off",
+"src": "BeritaJejaring.co.id",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uNnNXMGlfUkd1UWppM2RfYmRsQXowVjlHTnNkcERfNkdvNGEwdHVKUlJGS0xweHBFT3FRY21RdWx4T0JETEM2aW1mdF9XdkR0WGxXYlZMX0JpMnQzN0pPQThjYUhrSXFKMVc2ZXJxNjI0TDJtRlNVZA?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798874204,
@@ -13,16 +51,8 @@
 ]
 },
 {
-"usd": false,
-"t": 1798872862,
-"title": "PLTR Stock $210.54: 25% December Gain Before Jobs Week",
-"src": "FinanceFeeds",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3BFbEp5bzcxeDNLb1U5UUxJNUNRSGFjei0xcFFxSVZkYmtvbnh2VXczS3VfZG9OMWJneWVUOVZfTnJiYzdvYXhJVml1ZVgxeDU0UWMyUDc3MzRVRFdvbHV4Mm53Qms0VXNlRVJ5ZUtJVzk5MEd2aFBvRGpXMnlzcWhIMHlSSEx5MHNnRlozQzJRbXJpbGVMeDNtM3k4T2phYm1pUUtmaVplQmlDU2t6NXBVUQ?oc=5",
-"tags": []
-},
-{
 "usd": true,
-"t": 1798872845,
+"t": 1798872892,
 "title": "Oil Price Today: Brent $90.33, Iran Strikes Before Reopen",
 "src": "FinanceFeeds",
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3ZtQ1lBS1JmcGFKY3ZHWUYzWkEzYWt5czNmQ3BPV05fdjJreDE4MElxS3pQQmRLT3pBWHV0TndaRVFseFdWM2Y1dmRremV5SDlWQmUxV2ZuUzM3QzZCVi1jTHotVXBEZmN5R09ZNExYRlhZZjhiQkJuNm1PYUdfNnQzODlfLU1VZWV3R0NxSVUzTXE1X05Qd0hxQS1RUjZydDBfbXJqSkMyakxCY3NiUENR?oc=5",
@@ -30,6 +60,14 @@
 "Oil",
 "Geopolitics"
 ]
+},
+{
+"usd": false,
+"t": 1798872862,
+"title": "PLTR Stock $210.54: 25% December Gain Before Jobs Week",
+"src": "FinanceFeeds",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3BFbEp5bzcxeDNLb1U5UUxJNUNRSGFjei0xcFFxSVZkYmtvbnh2VXczS3VfZG9OMWJneWVUOVZfTnJiYzdvYXhJVml1ZVgxeDU0UWMyUDc3MzRVRFdvbHV4Mm53Qms0VXNlRVJ5ZUtJVzk5MEd2aFBvRGpXMnlzcWhIMHlSSEx5MHNnRlozQzJRbXJpbGVMeDNtM3k4T2phYm1pUUtmaVplQmlDU2t6NXBVUQ?oc=5",
+"tags": []
 },
 {
 "usd": false,
@@ -59,16 +97,6 @@
 "src": "MLQ.ai",
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmVtQkdPUi0zNXBlYW1oV2xBcDUza3NRV1pneVNNNlJ0UjVmMUhWdy15TXl1VWdkT2pGR1E1c1ZzNDRSV3hLZS1lTk5kSkNmUUZnT2kyR3l0dlFueENXbHV3dU16VzFSUm5yZ0NFU2dYNHl6YVlLRTJkbUpMaGpCNHdIYVR4bUNmY3pBTERR?oc=5",
 "tags": []
-},
-{
-"usd": false,
-"t": 1798871407,
-"title": "Gold, silver start 2027 on firm note amid renewed buying",
-"src": "ET Retail",
-"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2hIVUcxZ1VBUGVKeEl5Y1FoaUVOeHJiMHNyUmhseXUzcXBDeUxwUFNYSzAwV20tVHZBT200Yzh0Q0ROeUxSWURkNE5ncWo3eXZwZFRGYTBpdXZIVXJOVHB5dXVoVEl0cmhxZG0xX29Vam1JVHdKUnQ3TUtQQkhoYndZUDNTZzB2VlhZU09DT2otX2N4TWFPX0U3Zm9SNWpjeU05djI3Zlp6X19DZjNqbWpfNUFvaGp2UXNuX3VxZ21vY2R5SXJLR3o1V0ExdDhpeXpqc3I4ONIB3AFBVV95cUxPSkhxRDVLRGp1M0NNVDF3NTh0d0xsclM4bFo4RnllV0p4QjdaU1NmQXQtSU9TUmxZSjdWbDNXeWd6Y01EQUE5dGlmRk9PTm56dklQM0FZTnRHT0lFQktLNHRoUFhCU0x2QThVZVhkZlh6dDY4MFhlTUN1aWhOWUxKUXJzSmlmNGFJaUgyUVVScW5PMkZJRnZyZ2NmNEduTDlqcEJCQUdUbXpmX2Q4YU1BVERLemdpQmZGbDBGRmc2S180OW9QMEltcW0ybjU2ZTBKeUl1MTdVYzctWnZU?oc=5",
-"tags": [
-"Gold price"
-]
 },
 {
 "usd": true,
@@ -145,48 +173,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798866094,
-"title": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More",
-"src": "NDTV Profit",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5",
-"tags": [
-"Geopolitics",
-"Gold price"
-]
-},
-{
-"usd": false,
-"t": 1798866000,
-"title": "Dollar rate in Pakistan today, Saturday 2 January: Rs276 (NBP)",
-"src": "Investify",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzhwWVhiZkxBU1BWckZ3bkdTUVltSWtndEJDRGlHYjREUWVuWFlZRFBCQzFuTGIzT3lXREN5WlJ2RUZhZWNNWGJZZnl5VlhwbFJ4YnJOcGp1NGNOVFhhQjZfUUUwZHI3aDRSUlhQalF2dklTTVFGbC1ZaEoxS0xlSHhqLUNNWUo2b19YczlYczZ0bjRrT1BHSE8xNUs4ODlOQTJB?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": false,
-"t": 1798865700,
-"title": "Gold Rate 2027: How Interest Rates Could Change Gold Prices in India? What Investors Should Watch",
-"src": "theopenpress.in",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuU1pxZmZpUFVITEd4ZUw5WjJabUtkSE4zQXpSZ0hiclFXd0x4cjkwQTZ1T2t1dzNEVjNKa3Zrc0trNmEtaWI2M1J4enJxTmJLYlFiX2tub2NBZmU4NV9wRFJxc25tNkUxVEd3S0E2Um5vSHlqREZDc3dFWl90NTA?oc=5",
-"tags": [
-"Fed",
-"Gold price"
-]
-},
-{
-"usd": true,
-"t": 1798863047,
-"title": "10-Year U.S. Treasury Note Sep 2027 Overview (TYU27)",
-"src": "Barron's",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96WW1HSzVnajlsQkVuVjdoQ0RlTWpweUZuUGVPcXdNX21Hc2dFVTNwUFBCTDhFcTBQOUZnUm5xZHotUWtBVGJ1b0FBRmxzQVNFMTBaMkxjYzc1Y1RNUFE?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
 "usd": true,
 "t": 1798860626,
 "title": "Treasury Yields Hit 5.2% as Oil Prices Surge on Iran Report",
@@ -257,17 +243,6 @@
 "tags": [
 "Dollar",
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798843356,
-"title": "US Dollar Bulls Face a High Fed Hurdle, Gold Rallies Towards Resistance",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmJsQmhRSGZwYXoybzZocC1KVDIwb2RPcWd2ZjlkdDhzTlNQOTE5ZVVmYk1PcXVfOGgxcUw3YVZoM2doZFhEX0VnQzZ2Zy0yQW9EcWhmX2NqRmxNYXIzTHdGcjlxaXN2LTc3eFl0UE5FV0JLWGxNX3JVY3ZjS3pDcWtjYWtkOEhZcFJBd2RnT2x6Tk1BYVVXRnhIZy1WTy13VGZtblVQTjZOMVBESnVZOTZtcFdPNU5h?oc=5",
-"tags": [
-"Fed",
-"Dollar"
 ]
 },
 {
@@ -411,6 +386,27 @@
 "title": "US 2-Year Treasury Yield Ends 2026 at 4.98%, Up 151 bp",
 "src": "Admirals",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNenBuSnhwQjNQWmNzTmFTSUZVUUdHeGZhVlprYXJ0YjJzZmticUdNWDFPbk0waXc0WGs1MHY3eTQxSEgwcEctak5Ib0hpZW1UeG5LUFAwbGhFN2pQQ2xaMDhGdVpORW9VVUh1bkwxSWtfQm1WWWE5MDBhSkZDYkxRSFNMblZEX01r?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798829211,
+"title": "S&P 500 Closed for New Year’s Day at 7,265.61 After a Fourth Straight Loss as Oil Jumps 7% and Treasury Yields Hit 5.21%",
+"src": "BBN Times",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTHJjU29WV2JMSWFrUzhaRTdSSV9ZRlVpU1lvdHBFdXhDZW5fNXdiRU5HdWhWa3QzeDNGbGcwY0ZvM195bk9tMk1ZbFU2U3EtSWdwQzBJZmNKaDBOODY5U211TklCb000Vmh5VTI1ZTE0WmxBUEJPaERicW9vbEhIWTRhYnhkLWRTOWM0Wmg0T1dOSW84WHFDeEpzQ09DQkNQRld6QkN5cTRBMlhINnEzRHd1TUw0eE45UHhnYTZXeDY1N3ZwSnlEX1dsVkhTbTFsVUFOM05iWXQydFRyMjlTUkVDVGNLWG9yYWVvcl9NMA?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798828320,
+"title": "The 10-Year Treasury Just Had Its Worst New Year’s Eve Since Records Began in 1962",
+"src": "24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdXFhdlVkN3p3RmR6WFF0ZzRVdVZHdVJMNUprakUtVkdRbm5FdGJXbGZUR1lvR0swRzk1UHdfYWZteHlSOF9ObFdOQUZMZXE5VjkwWW9SWkxVNGE2NjRWZTVMWk5aNUcycDl0dHpBMkp1SHBJYlhiM01FUXFJRzM3d0h3VmE4Tk1jN3QwTFNBNDNjNTNOQ0FVbEdCWV9UQlJad19BQ2F2QkQ4V21QUktNSUY5UEhfa1BlLU5EVnRYSENKems?oc=5",
 "tags": [
 "Dollar"
 ]
