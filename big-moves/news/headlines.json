@@ -1,6 +1,32 @@
 {
-"updated": "2027-01-02T11:55:45+00:00",
+"updated": "2027-01-02T12:27:45+00:00",
 "items": [
+{
+"usd": true,
+"t": 1798891725,
+"title": "A 6,000-job drop caught markets off guard in November. Now jobs data and Fed rate hikes could test stocks in 2027",
+"src": "MoneyWise.com",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WNG1BMGZOSG5mMWJqcGw4RlY2dURQcHBCNW52ckJrcmxpWjA1eFJFNWg4dV81Q1pURVFnVW9SN212WUtyUWN2N3pRRXMwNzlKNVJlX1R3SEZwbHVIRUZWREJMSUpLQUlMR19kR2tENy1WSy1OQ0dtSWJUaw?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": false,
+"t": 1798891562,
+"title": "The Bond Market Did Something in 2026 It Hadn’t Done Since 1994. Here’s What It Could Mean for Stocks in 2027.",
+"src": "The Motley Fool",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWF9URUhmUk1LZklwOVFRRlZUMzM5SFR0SHNVNmY5RW14LWNJSVlvUFB1M21pcGtxenFQZjNVYjJKc0ZZdGc4T3hOT29kRGRpS3BuVHZLd0VpYTlkTWs4UjZzWU15cTFsT3dZblhoeVlRczAyNE9waHhUNzVoeURGQktCRFJFeGpQcnc1YmwtMXdrZi0xVl9Melhldk1CdXJUeE9EWWIxT3VKc3pkYy1EZlIzUzN2ZjlpRWF1VmoybWY2cHhMZHBtLWxJdjAtcFl0aUNYQUppUS1KOXdnazVmQjYyOHphQQ?oc=5",
+"tags": []
+},
+{
+"usd": false,
+"t": 1798891430,
+"title": "Bitcoin price slips 8% after a weekly sweep: Will BTC fall more or rebound?",
+"src": "SunCrypto",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiVVJ6WW56SlNiYjEtd1lZWFlGV0JVZGc0UHpHc2VBR0xESUdOWWx5aFNDSlZReERCZU90ZXR3SjhzTmVzR0VUZEVaLUpJdHZYUndwRjlTTWxxeWhGSWNIclA4VUtIODZha2x2Yg?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798890665,
@@ -80,13 +106,13 @@
 },
 {
 "usd": true,
-"t": 1798883335,
-"title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDdJOE0wdGVfTXpTUnR1OVRZMnRMaElZLUVMUW1SajNiYk1wV1J3Mm5XcUJIeWNHWWdvRE5ZR3B5VlpydXg4WXVXU3ZlTWZCYUNURFVMZE5ocDR6ZmlOOG93NVExVVNGNWVPNHl3ZDVRaFRHbXJqYUM1NDRqR2FidGJ5MFlJaUZ4RWowTHA0TjVjUENZOWlpX2NMTTlLMHhwR2xxdGRaOXFCY0pnSFZ5VmZHN3jSAboBQVVfeXFMTV9YTzk0SVlLYXhDRmE3M1B2VFQ2RG9rS2pIXzNtdUdaTmVEMXNON3JEYVpPT3ExbUNsSllsc3drdVBxWEp0Wm9SSE16eVY3ZkpuSkd4VkI0UzRhTHVFWkpmWmhWTkVEdUJBT0hPdElGaWpyeTk0ZFFVTU80THBJMDl2NTd2cmhZenpteFJzVWFkNnBTLUV3eno1N3FLV2NjMnVLaFRhWExxOVFGOTV6UFBEMlNfQ01wc0J3?oc=5",
+"t": 1798884926,
+"title": "How to Read US Payrolls, CPI and GDP",
+"src": "Longbridge",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYmZHSzlZRldFLVZKVGZWSjNzN2haclJQajZOMS1jU3RFcXFsc3FDY3Z6UkRhTnhoWklLN3VveGNvVWRpS3BTRTUtUzMzcTVrSjZ3dWlPQUc0S1ZzNkZ0Z0FIcjJlNUw1UzJmWTlCeDRFTFBKQnN6T3BfazBMbEgwblhkY1NwWVpISm4tMENOVk1STHBoLWJmcDdVWUN5MWR1aS13dzJfbWwyWGwxT2NDdWpfV28tWGNFdFdsRjZ6NUV3bTJtZkNB?oc=5",
 "tags": [
-"Fed",
-"Inflation"
+"Inflation",
+"Jobs"
 ]
 },
 {
@@ -116,22 +142,6 @@
 "title": "When the Calendar Turns but the Market Doesn’t: BTIG’s Warning for Wall Street",
 "src": "The Dark Side Of The Boom",
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZU1SRVdwYzU0ckdET3plMWpxYkdMYkZ6WUMyVXNQNmNZR1RQZEc0Y1hKRUtfMHBGcHotVFJNVXA5VFh3RDR1cjAzY0FNT28wa2doUUEtQjFraEZ1VFp5bXVTSGhMd2k4V3dOb0s1XzlDRzlhenF6cF80NDA5RUcwb1R4VFdXMEtrQ2c?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798882187,
-"title": "MemeCore Price Prediction: Can M Break Its Key Level in January?",
-"src": "Coin Edition",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDZybjVnZnlpUlB6ZWNobzhiZmx3WGpWTWtjSzdnMEU4ZmQzYTFINHRMWl9HREJYUGdPVU4xU3kyS3E3amltclRUX09iOElTZWNjVHZiNG5LeWJJYjNJeENVSnpCRWlyMVp5NXV4M09qN2ljR0tGb3dwT1BocWdUWGVkWV9jbm5xdVMzR1NWMFE?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798880700,
-"title": "Yardeni Warns 2027 Opens With Too Many Red Flags, Calls AI Hackers His Top Concern",
-"src": "BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBueWhTMWRlcFVXcV91SklTbzAxYTVXdTZfandMdXB3LW5OX2w1dVlQR2hUeHJ2QXBsWEx4MkZYVWZKLTZpQm1ueVBWYnYtLXV1VHBKZDQ1a3RkUWpsM2lIaUJQSlMzLW95WlF0SDJpWm9BZmF1UHc?oc=5",
 "tags": []
 },
 {
@@ -211,6 +221,16 @@
 },
 {
 "usd": true,
+"t": 1798864362,
+"title": "Global Bonds Sell Off Ahead of FOMC Minutes. Why Isn't Bitcoin Following?",
+"src": "BeInCrypto",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVDUxTW1fdnBfWDdEaXJBU29FaF9MT3ZrWlpCTFR4TTJWSElrRUlsWDdvTEdoeGFRVEhhVlF6XzcwRFZtWUpfUDhoZ29RZkx2aWRHbk5pNjJBTWNqUDBtWW9GaXBqSVhNV085dUp6ZGtrcmRBVHc?oc=5",
+"tags": [
+"Fed"
+]
+},
+{
+"usd": true,
 "t": 1798863047,
 "title": "10-Year U.S. Treasury Note Sep 2027 Overview (TYU27)",
 "src": "Barron's",
@@ -263,16 +283,6 @@
 },
 {
 "usd": true,
-"t": 1798855514,
-"title": "Fed Dot Plot & December 2026 Rate Decision: 25bp Hike",
-"src": "Longbridge",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWlud2dOa1BET2g5clJqOU9CZXd6UmJNaDc0Y1NnOVduU2d2ejJSVWN4YldYYnB1WVRTelItWXdYRUpXeFo2TGxWbW40cGl0dXpUNG13QTdkbUNMZ20zN3FVdHAta2JmRXFWcnZieUJONTB2N0hwRDBLT3VPYmJpMEtBQ1d3TWdfajBjVzlXUHNQZGJweWRmdHlXNFNzclN2M29yU3VUeWRPRllHZDdnYmJYeW94bndzX05MMHpYSDI4Y0hZUm9n?oc=5",
-"tags": [
-"Fed"
-]
-},
-{
-"usd": true,
 "t": 1798849080,
 "title": "Middle East conflict threatens Tyrone petrol and household costs as global oil prices soar",
 "src": "www.omaghnow.co.uk",
@@ -304,43 +314,12 @@
 },
 {
 "usd": true,
-"t": 1798846320,
-"title": "Convert 0.01 USDY (Ondo U.S. Dollar Yield) to INR (Indian Rupee)",
-"src": "Bybit",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxQUp4cEZjYnY0aXJHREh4ckFtWXpaUDBoVDFzUmk2ZFh3SVVHdkNRYWtRYzdzU1V3MlFtdDA0M3lBeGgxMkxEdzk1amJVSUZBTWRXZ2RlWUowaGpZdTlZ?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798844531,
 "title": "Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ahead",
 "src": "PrimeXBT",
 "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHhwU1dNVGNNV1F2ZURnNUFNemF4cTJPaV9mX2NRY09xMTlscWN6Rl96ZmRsdXdZbEtRdTJHVHRRTm43ci1VWmNHNnowT18tb1NGbHdrSUJyUHpxOXBPOU9PYkJRamVqaDBrU1ZucHdYQ3o4QnVfY3c0b0swQ0tGNzVmYlM2b2xlWWxTVHVEMWhlTDhGeUN2UXFn?oc=5",
 "tags": [
 "Fed"
-]
-},
-{
-"usd": true,
-"t": 1798843356,
-"title": "US Dollar Bulls Face a High Fed Hurdle, Gold Rallies Towards Resistance",
-"src": "Forex.com",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmJsQmhRSGZwYXoybzZocC1KVDIwb2RPcWd2ZjlkdDhzTlNQOTE5ZVVmYk1PcXVfOGgxcUw3YVZoM2doZFhEX0VnQzZ2Zy0yQW9EcWhmX2NqRmxNYXIzTHdGcjlxaXN2LTc3eFl0UE5FV0JLWGxNX3JVY3ZjS3pDcWtjYWtkOEhZcFJBd2RnT2x6Tk1BYVVXRnhIZy1WTy13VGZtblVQTjZOMVBESnVZOTZtcFdPNU5h?oc=5",
-"tags": [
-"Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798841400,
-"title": "Convert 50 AED (UAE Dirham) to USDY (Ondo U.S. Dollar Yield)",
-"src": "Bybit",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SNGpoQ2RHc21NVUlPU0oyaUxqZktxeWd1MXhzU01uQTRTbnNPNWtXWDh2M3lxTjdmNjZxNnoyaVEwbVYzVDhtUDBoaF9OSHh5YjFRNjFDNGFaTFVi?oc=5",
-"tags": [
-"Dollar"
 ]
 },
 {
@@ -396,11 +375,33 @@
 },
 {
 "usd": true,
-"t": 1798837739,
-"title": "USD/JPY Price Forecast — USDJPY (162.92) 163.99 Upside Target on 5.21% Treasury Yield and Intervention Risk",
-"src": "TradingNEWS",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkVjNzBHeWpZUkNpUnN3TkppYnRZUUVPMnhFVUVNSmQxbFVZT1c4VFRxU3RYNlZUNXVxTWhad2pRbkZRYkNadVE0MHBMVXc5S2JGSUQyUzNvdjgzbWg3OTBOdS1DWTR2R2VMRU9xa3pQRzdaQ2RGOTV6MDY4WnlleVlmbWI2VDFrMFM2dHBzNGtxRUFIYVEzckYxVzByaWJaYlpCQnM2LUF0Qy1FTEVJMDlFSDJNOW5YYXlJM1JrNVRfQm8?oc=5",
+"t": 1798837610,
+"title": "Next CPI Report: January 13, 2027, After 3.7% in November",
+"src": "FourWeekMBA",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxOXFJemowanREbGVpSVBJcGpkRi0zanZRd3JiS082eDZHN1drRGxSdjNWTWgwODRSeURNMGdwSl9KQThQRmlGeVBYU3RuYVBjMVhQMUFQNktTZG9Qcms2azVoWHE5b3M?oc=5",
 "tags": [
+"Inflation"
+]
+},
+{
+"usd": true,
+"t": 1798836381,
+"title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+"src": "The Iron Mountain Daily News",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeXAyQzFwVkdtSnJQa2c0M0E1YWhfdU54TVl5WWlsVlBOZjR1cjFzbm9QUFFIalQxdDE5VFlVS2t0eXk5LTRLZXpJR245OExDWGVMbndwUmtYUlVrUnJsY2VKdWRJUkpYR2JFRFVUVm5Pa1RSYWRJZGpMblloTzVLeFNLM3M5LUNqQmdPRHZfT25nbWhVRDc2OHVnVVlUTDA2V1lZUldCcVktSDlVdjREQ2xZeV92b19xQTZxOEtJeThTU04ycTd4dUkyUEM3Tmw0R3dKckFUN0gwcXc2MmdQZVFRWHdKWUk?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
+},
+{
+"usd": true,
+"t": 1798835823,
+"title": "S&P 500 Futures Slip 0.14% to 7,469 as 10-Year Treasury Yield Hits 5.10%: What to Expect Before the Fed Minutes",
+"src": "BBN Times",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1Uzd2xpRlN3bmc5U2ZaQnFGdFFIOFJydTlaMU0tUlNqLV81OGJTVlEwUG11dDFDWTFMWEhTUnJGM0ZaS2laN0VHNTg5NEJ4UUc4UGZRMmZoT0oyRVFxakxKSW9qVFJnaEFBU3RUc0tXTDdNS1hGT1NzUGRYVXJwV0NWY1B5dnFzelhtdDhuRzhINDk0djFFNk5aOUo2S2hGQjBKeVNkVy1qQmphbjhwZmcyOVlRMzNkcl9iU0JveGFpZncySkp4SWhTX3hhU3ZXZlFFcUxmdHdiQnM?oc=5",
+"tags": [
+"Fed",
 "Dollar"
 ]
 }
