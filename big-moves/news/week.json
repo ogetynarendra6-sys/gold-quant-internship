@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T03:34:23+00:00",
+"updated": "2027-01-02T04:34:59+00:00",
 "bls_try": 1797588174.903021,
 "events": [
 {
@@ -13,6 +13,13 @@
 "title": "FOMC Meeting Minutes",
 "date": "2026-12-30T14:00:00-05:00",
 "impact": "High",
+"forecast": "",
+"previous": ""
+},
+{
+"title": "President Trump Speaks",
+"date": "2027-01-02T09:00:00-05:00",
+"impact": "Medium",
 "forecast": "",
 "previous": ""
 }

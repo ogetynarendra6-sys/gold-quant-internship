@@ -1,6 +1,48 @@
 {
-"updated": "2027-01-02T03:34:23+00:00",
+"updated": "2027-01-02T04:34:59+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798864071,
+"title": "Iran Strikes Test Gold Safe Haven Demand",
+"src": "Demokratis.co.id",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WRENDRVJjaVZGdEc1NWFQV0xsRmRYcTRaTGtQa2lHOW5EUGdOZ28wR1NDN211eXFDWVlDWFIwMzAwYkF4TXQ5Y3FVSFZ2bkVfVDNxRDhQdWI0Zk1ZWkJYbXNKcjdxeHZ3?oc=5",
+"tags": [
+"Geopolitics",
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798863518,
+"title": "ING projects gold price to average $4,200 per ounce in 2027",
+"src": "NEPSE Trading",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQODRYRk9DWEsxRThESHNGTmtFZW9ZVXNoVUlNVUV4TTh3eTlmZWpsZzJUa3FtaGYyaW8wZ0QwZ1lXZjJyVjZ1eEpFUVkxT3kwdktoU1ExX1Nsc3lqbE1MajlIbGZGQzAyV1V3ZThJT2h4VGV2MjhjNDhIQWtjQ2R1cVJFbm80bzg2ZVppM1Q0SEY3SVhJ?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": false,
+"t": 1798862054,
+"title": "Planning to buy gold? Prices could face more pressure in first week of 2027",
+"src": "The Sun Malaysia",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSGU4bkNibk9qbGc0eklHZHVrQW9iMy1aSHdxMkk0NG5OTUlya3RmQ1ozUUZTWDhFVUVRM1FZXzhpbmplVUttLWZPbEp0VjdONEdXQXowcFhMcFhwVkVRUmRWVFdxWFlXZ0VqbUhEWVFENTljSHNrX3Y2cHg0MzBDXzlEN3NwZzNtcy1Xd0ZGcWZQdjJkVWFCME43T3VJZVk?oc=5",
+"tags": [
+"Gold price"
+]
+},
+{
+"usd": true,
+"t": 1798860626,
+"title": "Treasury Yields Hit 5.2% as Oil Prices Surge on Iran Report",
+"src": "BeritaJejaring.co.id",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwUF9jc2V1R29CcTk0MVBtSzc0VGI5bkgtUEV4SjV1ekstaDVPNDR1d0xVNVhQX21VVEprb0xfMVFtUWl4ZWNIVnNOWDF6VXAwN1ljeVA2OUdYWFM2ZDZQdXRnTjV4WUZ2cEZ1aC1TVHM?oc=5",
+"tags": [
+"Dollar",
+"Oil"
+]
+},
 {
 "usd": false,
 "t": 1798859669,
@@ -42,6 +84,14 @@
 },
 {
 "usd": false,
+"t": 1798852974,
+"title": "Doug Ford wants a 35 percent tax on US vehicles",
+"src": "Turkville",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2NOV3RnSnppazlXUFA4R3pseVRXWTJWdDByOVgyWjJwZGFCTkJ0WFktNkZ2bUFCeTdqN0J1U3F0cnZrS2Z0aGhQQnhuLWtRVWhfSXdjQ1ZOWnRMRkZpQVlHUnB1b1ZSZ3FaWW9lZzNKeFAwUkk0WWpQM1ZHWWlYdHRDclhnaHpvQnNqM0ZIYjlNUkFMV1ZtM3REZGllYmlPRXZWRmVHMDI2Z2xuNXl1aHZGaFNDTGtsVmV2V3c5dkQxYUNyWWhPSG1lUlpTQQ?oc=5",
+"tags": []
+},
+{
+"usd": false,
 "t": 1798851272,
 "title": "Gold and Silver Market Outlook for 2027",
 "src": "The CSR Journal",
@@ -69,16 +119,6 @@
 "tags": []
 },
 {
-"usd": false,
-"t": 1798849862,
-"title": "Gold prices today, January 2nd: Lost over $2,000 from peak, recovery expected.",
-"src": "Vietnam.vn",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQclZfRktoV0dtY0I2ODVDWE5BNXJzaG5UekR2d3FNNF92MUpFclQ1cjBGRkpsc2tMc0dfNjZlNHJpSlprMnM5enRMVHM2S25jaXhfcUpRZ1dnakhuNWFLUGI5c2c5OWh4WUpfbjFzMnZ5N28wd2NVNkJjZGk0SWlpQUs4MWI3ek1KRGZBajJEWV8yZ0k?oc=5",
-"tags": [
-"Gold price"
-]
-},
-{
 "usd": true,
 "t": 1798849080,
 "title": "Middle East conflict threatens Tyrone petrol and household costs as global oil prices soar",
@@ -86,16 +126,6 @@
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM05PTExZMlgzTXNPM2RJcDlYNWdtZy1nWTVHVXhyVXhGVHNLelNIQlVZRk9iZUNEQWNWek80bldoRGpPbWkwQncxejZyT01CTkJCczBNdlVlNkdsaHBJQ3VHNHpSZjJMbmlVdkhwMVM4cUxCY0F3U2lGRzFzTVU1NHBWLVFmUm1CTm5EcWpDenJhQmNFQzlSa181elMyVWcyNW5Bamw3b3lHZHR5bzZrSnZFRmFCakti?oc=5",
 "tags": [
 "Oil"
-]
-},
-{
-"usd": false,
-"t": 1798848960,
-"title": "UNITED GOLD RESERVE (UGR) - $0.000002903",
-"src": "Bleap",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MUFF3NXp0LWx0czUyUmZaSVpxdlJ6RkJ1eUwtYnE4VTRxYWNMWmt1bWt6NnY5MjFmOG84bXRMN3hOR0tpcWx2TVRkbjJ5ZkNXMjhDM3NicnFrQnhR?oc=5",
-"tags": [
-"Gold price"
 ]
 },
 {
@@ -108,22 +138,6 @@
 "Dollar",
 "Oil"
 ]
-},
-{
-"usd": false,
-"t": 1798848139,
-"title": "Stocks close out year with worst final trading day since 201...",
-"src": "New Hampshire Union Leader",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHByUXpscWMzOGRsZjZOQzNkT1Atc0lGVjM0Z0FpVWZUbFM5VXljaWRFZFJ5dG1UT3VkMjJva3VaZkp4X0JOZjAxcWxyR0pWaUNUZmNjVjduU1hXOUlvQnJ5ZlFoRlB3UDNYdTFkSGNIT0NQSkRyM1hTRjQ5UG8yazBqSTlEN0FwQ3ZXQjlmbWNDVnNSU3ZWcTE3ZXpzbjlGVVlpaDhhNHRCMDNMdG12OTlzMm51ODJa?oc=5",
-"tags": []
-},
-{
-"usd": false,
-"t": 1798845105,
-"title": "Mortgage Rate Predictions for 2029 and 2030: What Forecasters Expect",
-"src": "Norada Real Estate Investments",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXdmTUZWUUszWFFJNjM5eUtLaWlKRk51djVwQkxfd2djZnlXaEE2VWw4dW9jV2g3Tm42Z3ZQRlh4OU1HMTBaaTYzWkx1ZmZNcW5vSW5FanFVT2lkMTVyY0Flc2tZOVpBd00zb0wwN25YNmNvQ3dfYm9Cc2c0NlhNMGdJUTdFWjQxd2RqNE9OTm1HdlV0eDJTM08yd3kwMHlpbWZDTVZ6Um1sUQ?oc=5",
-"tags": []
 },
 {
 "usd": true,
@@ -379,16 +393,6 @@
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2FuRkJvaUpvNWNyN2QxWjN2UHE1WlJLQXA5ampZNkdpdEhPUElPV1dzV2s2OGgyZ09URmYwOGMxSDltemQySUlSUXNjcmdRNDRUdXFxSzRaUXNlcnV4eWFOUDE4SjBId3dCYlExemJ1ODhTR1JoUlJEN2lMZkctNUhCMXlYRDJqWGZJaw?oc=5",
 "tags": [
 "Fed",
-"Dollar"
-]
-},
-{
-"usd": true,
-"t": 1798823280,
-"title": "Convert 500 ZAR (South African Rand) to USDY (Ondo U.S. Dollar Yield)",
-"src": "Bybit",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGNRVEhsTWZOYmNHNWhmN0daU1dRSGRsVTZmU01yeXo0YjNqZlhtejF6anR5RWIxaWE3UlUtUEI5NlJ1QzhVRzdMZU9pWlMybXBSRFpydWxPaG4yZXc?oc=5",
-"tags": [
 "Dollar"
 ]
 },
