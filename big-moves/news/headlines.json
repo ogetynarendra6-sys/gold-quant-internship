@@ -1,6 +1,14 @@
 {
-"updated": "2027-01-02T09:26:24+00:00",
+"updated": "2027-01-02T10:03:02+00:00",
 "items": [
+{
+"usd": false,
+"t": 1798882187,
+"title": "MemeCore Price Prediction: Can M Break Its Key Level in January?",
+"src": "Coin Edition",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDZybjVnZnlpUlB6ZWNobzhiZmx3WGpWTWtjSzdnMEU4ZmQzYTFINHRMWl9HREJYUGdPVU4xU3kyS3E3amltclRUX09iOElTZWNjVHZiNG5LeWJJYjNJeENVSnpCRWlyMVp5NXV4M09qN2ljR0tGb3dwT1BocWdUWGVkWV9jbm5xdVMzR1NWMFE?oc=5",
+"tags": []
+},
 {
 "usd": false,
 "t": 1798878385,
@@ -51,14 +59,6 @@
 ]
 },
 {
-"usd": false,
-"t": 1798873680,
-"title": "Pune couple buys 2.5 acre barren land for Rs 23.75 lakh, builds farmstay and now earns Rs 1.2 crore withou",
-"src": "The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQa3hvZkZIY1JmdEhJSy1pZ2ZWczI3NGdfd3pSRHpDaFhvd2tuQUR4UEFTc0loaURvV1VDM2x3eXlZVllqN2FRWFY0NTRwazRQSmZlYVFwaFpzd0RzSGdWZjdKY0gxU1JGSVR5bWV2dnozR0YxT3IxUTNFRHNaRWRiTGhnYVNrM0Y2aFZFVGtkd3pEZmpMNWRTbFVhZ1o4RUNoRDFsbm53eVI0Y0trcWc5TkxEbnJoalNjU2FtZlhldnB5enE2dXI1TTh4Q1FtOGxPWFg2aU5Tak0zWlFkb0NEZjFjUFFKaDBRTjh2WFRwY3hWd3lLXzQwQlo1WE45VV9XYm1MR1pfR0Q5MXBGLVZWenc2R29UZWhEZ1pSU0dGTVkzd9IBogJBVV95cUxQa3hvZkZIY1JmdEhJSy1pZ2ZWczI3NGdfd3pSRHpDaFhvd2tuQUR4UEFTc0loaURvV1VDM2x3eXlZVllqN2FRWFY0NTRwazRQSmZlYVFwaFpzd0RzSGdWZjdKY0gxU1JGSVR5bWV2dnozR0YxT3IxUTNFRHNaRWRiTGhnYVNrM0Y2aFZFVGtkd3pEZmpMNWRTbFVhZ1o4RUNoRDFsbm53eVI0Y0trcWc5TkxEbnJoalNjU2FtZlhldnB5enE2dXI1TTh4Q1FtOGxPWFg2aU5Tak0zWlFkb0NEZjFjUFFKaDBRTjh2WFRwY3hWd3lLXzQwQlo1WE45VV9XYm1MR1pfR0Q5MXBGLVZWenc2R29UZWhEZ1pSU0dGTVkzdw?oc=5",
-"tags": []
-},
-{
 "usd": true,
 "t": 1798872892,
 "title": "Oil Price Today: Brent $90.33, Iran Strikes Before Reopen",
@@ -103,7 +103,7 @@
 "t": 1798871694,
 "title": "Gold fell 17% last year in biggest drop in 13 years, but banks see a rebound this year",
 "src": "联合早报",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczYzUUd4QmdsQnhsVVB2eXpGdnA4VTU2ZTdHamlUb2I0dGpyUDZPN256WUc0NEVjNEtaMzJLUFhLTkVZbnZjSDRmUVUwdlpYVFpfeDhscVZ0ZVpqSWEtRm9yb2s4SnNDLWZoYWhlQ2pfYkZQUDBhU1BLY0FKSzJVVjUtZWxuV0ZDeExLVmQ1dDJQM2l1ZGxyakMxVFRoWlNIYzZaaUI4YjdfdjVZTXIzQUQ0cw?oc=5",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRTd4a0I5cWctd0pCNm44aUo3VHc2ZDhYem5UY2pTVmJVT01wRms3RVFxbmk0RnpGRk5VMkFxZWctcW9RU2RENllOYUNTWk1RWHFTSnVZRVkzSmZwLXB0VXBjLUU2ZDRZNWdNVXJQNXBnYW1vMzVlNG1XLXZ5TkZ4UzhoYTBMb3I4WWp0UnVDYzZ3OEZ5WVYyQkxva09PNmQ0SERCcGxwT1VsY2FzZlZr?oc=5",
 "tags": [
 "Gold price"
 ]
@@ -257,6 +257,27 @@
 },
 {
 "usd": true,
+"t": 1798843356,
+"title": "US Dollar Bulls Face a High Fed Hurdle, Gold Rallies Towards Resistance",
+"src": "Forex.com",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmJsQmhRSGZwYXoybzZocC1KVDIwb2RPcWd2ZjlkdDhzTlNQOTE5ZVVmYk1PcXVfOGgxcUw3YVZoM2doZFhEX0VnQzZ2Zy0yQW9EcWhmX2NqRmxNYXIzTHdGcjlxaXN2LTc3eFl0UE5FV0JLWGxNX3JVY3ZjS3pDcWtjYWtkOEhZcFJBd2RnT2x6Tk1BYVVXRnhIZy1WTy13VGZtblVQTjZOMVBESnVZOTZtcFdPNU5h?oc=5",
+"tags": [
+"Fed",
+"Dollar"
+]
+},
+{
+"usd": true,
+"t": 1798841400,
+"title": "Convert 50 AED (UAE Dirham) to USDY (Ondo U.S. Dollar Yield)",
+"src": "Bybit",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SNGpoQ2RHc21NVUlPU0oyaUxqZktxeWd1MXhzU01uQTRTbnNPNWtXWDh2M3lxTjdmNjZxNnoyaVEwbVYzVDhtUDBoaF9OSHh5YjFRNjFDNGFaTFVi?oc=5",
+"tags": [
+"Dollar"
+]
+},
+{
+"usd": true,
 "t": 1798841308,
 "title": "Bitcoin Investors Face January Jobs Data and Fed Meeting",
 "src": "TOKENPOST",
@@ -297,16 +318,6 @@
 },
 {
 "usd": true,
-"t": 1798837739,
-"title": "USD/JPY Price Forecast — USDJPY (162.92) 163.99 Upside Target on 5.21% Treasury Yield and Intervention Risk",
-"src": "TradingNEWS",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkVjNzBHeWpZUkNpUnN3TkppYnRZUUVPMnhFVUVNSmQxbFVZT1c4VFRxU3RYNlZUNXVxTWhad2pRbkZRYkNadVE0MHBMVXc5S2JGSUQyUzNvdjgzbWg3OTBOdS1DWTR2R2VMRU9xa3pQRzdaQ2RGOTV6MDY4WnlleVlmbWI2VDFrMFM2dHBzNGtxRUFIYVEzckYxVzByaWJaYlpCQnM2LUF0Qy1FTEVJMDlFSDJNOW5YYXlJM1JrNVRfQm8?oc=5",
-"tags": [
-"Dollar"
-]
-},
-{
-"usd": true,
 "t": 1798837610,
 "title": "Next CPI Report: January 13, 2027, After 3.7% in November",
 "src": "FourWeekMBA",
@@ -324,17 +335,6 @@
 "tags": [
 "Dollar",
 "Oil"
-]
-},
-{
-"usd": true,
-"t": 1798836157,
-"title": "Gold Prices Fall Nearly 2% After US Fed Rate Hike: What It Means for Gold Buyers in India",
-"src": "LiveChennai",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wM2hTVkhLNjBPaUlORURIVkN6NGVQTkIyN1JiYzBGaGlhcVBReHI3alR6UFRsVWQ5RTlqYk11NVRXWXFhVWo4WE1URkNORmc5Slk1MHJQSUJPR1JtUE5SV1U4RVF2MTk0UXJQYXQ3RVd5aDEydFc2Q0pB?oc=5",
-"tags": [
-"Fed",
-"Gold price"
 ]
 },
 {
@@ -381,20 +381,20 @@
 },
 {
 "usd": true,
-"t": 1798830019,
-"title": "Dollar Surges to 22-Month High, Poised for Strongest Annual Performance Since 2014",
-"src": "Sada Elbalad English",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzM0NjNVaWtTWjVBa1JxT2lsZjBQNlFhazNXQWdVMXhoWTl0X084MXFNaTZjTXU5ZU5qRlpZZXZnTUFvdnM1NmRTUWFUcmRScldDZElLZU5rM0dNeklFN0laWEJaWWNvWmpOZWpmYk1jUFQwNDEwT255eVBSVnpzZHFlcWZRZ1dGREJBQkVnSnY5TjRQQWd0STVmVm5rRlE?oc=5",
+"t": 1798830435,
+"title": "I Bonds Now Pay 5.51% and One of These 2 High-Yield Dividend Stocks Has Already Cut Its Payout by 36%",
+"src": "AOL.ca",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rOWZwQ0p2ajVvTkZud2FRYWZIQzItOGdiSXVKVUdBTFIwb0tkcFl2bEtXdGtOOEw0bkdONTNVWnhQSVpMSVA0VlRiRWRtTHhIQjBNbS1RVUZjcmR0RG9rZEg1RG9yTUdDaVJXVG1n?oc=5",
 "tags": [
 "Dollar"
 ]
 },
 {
 "usd": true,
-"t": 1798829964,
-"title": "US Stock Indices End Week Lower On Pressure From Elevated Long-Duration Treasury Yields — PSKY, MSTR, WMT, TSLA, NVDA In Focus",
-"src": "Stocktwits",
-"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORkpyaHM2ajZJS0JaelRSRzBCNWZ3QldfeGwtd2RRc01ZVktxZEcyN3pvaG9reWNUZ3pYTWt3WVJJelUyYkNPSmNvYUMtazFPelhmQXdKNkY5V0xNcWlPTkw4QlJnbG81SVR2MmdsN1JGY3VhYzBwdC12RVRLWVVpQlZPcFVsdmU4cmxJY0hQODZBakRRVDRNdGFXOUVUR0lQZ01LMjRXSEdmdmpxNFFOU3Bnd1JGaHJpcGc2ZFpnLUZXVVFtMUt5NnY3cmdkWlRRRXVvVjJqYkY4QzhlQm5YTjF4TXEtdG5NeGhTXw?oc=5",
+"t": 1798830019,
+"title": "Dollar Surges to 22-Month High, Poised for Strongest Annual Performance Since 2014",
+"src": "Sada Elbalad English",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzM0NjNVaWtTWjVBa1JxT2lsZjBQNlFhazNXQWdVMXhoWTl0X084MXFNaTZjTXU5ZU5qRlpZZXZnTUFvdnM1NmRTUWFUcmRScldDZElLZU5rM0dNeklFN0laWEJaWWNvWmpOZWpmYk1jUFQwNDEwT255eVBSVnpzZHFlcWZRZ1dGREJBQkVnSnY5TjRQQWd0STVmVm5rRlE?oc=5",
 "tags": [
 "Dollar"
 ]
